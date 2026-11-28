@@ -27,10 +27,15 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
-    return Object.entries(REMOVED_PRODUCTS).flatMap(([from, to]) => [
+    // The French and English brand pages live under their language prefix; Google logged 16 requests for /marques/<brand> without it (404 in Search Console, 2026-11-20 to 22).
+    const unprefixed = [
+      {source: '/marques/:slug*', destination: '/fr/marques/:slug*', permanent: true},
+      {source: '/brands/:slug*', destination: '/en/brands/:slug*', permanent: true}
+    ];
+    return [...unprefixed, ...Object.entries(REMOVED_PRODUCTS).flatMap(([from, to]) => [
       {source: `/shop/${from}`, destination: `/shop/${to}`, permanent: true},
       {source: `/:locale(fr|nl|it|es|pt)/shop/${from}`, destination: `/:locale/shop/${to}`, permanent: true}
-    ]);
+    ])];
   },
   // Security headers for every page. The site loads nothing from third parties (fonts are self-hosted, images are local), so the policy stays on 'self'.
   // 'unsafe-inline' is needed for the inline bootstrap scripts and styles Next.js emits without a nonce.

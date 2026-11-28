@@ -90,7 +90,8 @@ export async function POST(req: Request) {
     subtotal, discount, shipping, total,
     customer: { name: `${customer.firstName} ${customer.lastName}`, email: customer.email, phone: customer.phone, address: [`${customer.street} ${customer.houseNumber}`, `${customer.zip} ${customer.city}`, customer.country].filter(Boolean), country: customer.country, note: customer.note },
   });
-  const shopMail = build('de', placedDe);
+  const source = str(body?.source, 280) || 'direkt';
+  const shopMail = { ...build('de', placedDe), source };
   const custMail = build(lang, placed);
   try {
     // @ts-ignore nodemailer ships no type declarations
@@ -102,7 +103,7 @@ export async function POST(req: Request) {
       auth: { user: process.env.EMAIL_SERVER_USER, pass: process.env.EMAIL_SERVER_PASSWORD }
     });
     const m = MARKET[lang];
-    const shopText = `Herkunft: ${m.code} (${m.name}), Website: ${m.site}, Lieferland: ${customer.country}\n\n${summary}\n\nKunde:\n${addr}`;
+    const shopText = `Herkunft: ${m.code} (${m.name}), Website: ${m.site}, Lieferland: ${customer.country}\nQuelle (erster Besuch): ${source}\n\n${summary}\n\nKunde:\n${addr}`;
     await transport.sendMail({ from: process.env.EMAIL_FROM, to: process.env.ORDER_TO_EMAIL, replyTo: customer.email, subject: `Neue Bestellung ${ref} [${m.code}] · ${eur(total)}`, html: shopEmailHtml(shopMail), text: shopText });
     await transport.sendMail({ from: process.env.EMAIL_FROM, to: customer.email, subject: customerSubject(lang, ref), html: customerEmailHtml(custMail), text: customerEmailText(custMail) });
   } catch {

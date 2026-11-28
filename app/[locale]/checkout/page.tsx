@@ -8,6 +8,7 @@ import { useCart } from '@/context/cart-context';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { useI18n } from '@/context/i18n-context';
 import { localName } from '@/lib/l10n-names';
+import { readSource } from '@/components/layout/source-tracker';
 import { COUNTRY_VALUES, countryLabel, allCountries } from '@/lib/ui';
 
 const MIN_ORDER = 500;
@@ -53,6 +54,7 @@ export default function CheckoutPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           locale,
+          source: readSource(),
           customer: form,
           payment,
           items: items.map((i) => ({ slug: i.product.slug, quantity: i.quantity, frame: i.selectedFrameSize, batteryWh: i.selectedBattery.capacityWh, color: i.selectedColor.name }))

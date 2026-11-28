@@ -21,6 +21,7 @@ export interface MailData {
   lang: OrderLang; ref: string; placed: string; payment: 'bank' | 'crypto'; lines: MailLine[];
   subtotal: number; discount: number; shipping: number; total: number;
   customer: { name: string; email: string; phone: string; address: string[]; country: string; note: string };
+  source?: string; // first visit source (campaign, ad click, search engine, referrer), shop e-mail only
 }
 
 interface Strings {
@@ -143,7 +144,7 @@ export function shopEmailHtml(d: MailData): string {
     <td style="background:${C.dark};border-radius:6px 0 0 6px;padding:8px 12px;font:800 13px ${FONT};color:#ffffff;letter-spacing:1px;">${m.code}</td>
     <td style="background:#EAF9F0;border:1px solid #BFE9D0;border-left:0;border-radius:0 6px 6px 0;padding:8px 14px;font:700 13px ${FONT};color:${C.dark};">Bestellung aus: ${esc(m.name)} · Website: ${esc(m.site)}</td>
   </tr></table></td></tr>`;
-  const extra = row('Website-Sprache', `${esc(m.site)} (${m.code})`) + row('Lieferland', esc(d.customer.country));
+  const extra = row('Website-Sprache', `${esc(m.site)} (${m.code})`) + row('Lieferland', esc(d.customer.country)) + row('Quelle (erster Besuch)', esc(d.source || 'direkt'));
   const body = `${orderBlock(d, de, 'de', extra)}${addressBlock(d, de, 'Kunde', 'Lieferadresse', 'Hinweis zur Lieferung')}
   <tr><td style="padding:22px 28px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFF4EF;border-left:4px solid ${C.orange};border-radius:6px;"><tr><td style="padding:14px 16px;font:400 14px/1.5 ${FONT};color:${C.text};">
     <b>Nächster Schritt:</b> Bestellung prüfen und dem Kunden die Zahlungsdaten per E-Mail senden${d.lang === 'de' ? '' : ` (Kundensprache: ${esc(m.site)})`}. Ein Klick auf Antworten geht direkt an ${esc(d.customer.email)}.
