@@ -28,8 +28,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-ago-performance/tenways-ago-performance-v1-2.webp",
       "/products/tenways-ago-performance/tenways-ago-performance-v1-3.webp"
     ],
-    "shortDescription": "Urban E-Bike mit Bosch Performance Line Motor, 540 Wh Bosch PowerTube Akku, Gates Riemenantrieb und stufenloser Enviolo Nabe.",
-    "description": "Urban E-Bike mit Bosch Performance Line Motor, 540 Wh Bosch PowerTube Akku, Gates Riemenantrieb und stufenloser Enviolo Nabe. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways AGO Performance: Urban E-Bike mit Bosch Performance Line Motor, 540 Wh Bosch PowerTube Akku, Gates Riemenantrieb und stufenloser Enviolo Nabe.",
+    "description": "Tenways AGO Performance: Urban E-Bike mit Bosch Performance Line Motor, 540 Wh Bosch PowerTube Akku, Gates Riemenantrieb und stufenloser Enviolo Nabe. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "Rahmengröße wird bei der Bestellbestätigung abgestimmt"
@@ -83,8 +83,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-ago-air/tenways-ago-air-v1-2.webp",
       "/products/tenways-ago-air/tenways-ago-air-v1-3.webp"
     ],
-    "shortDescription": "Leichtes Urban E-Bike mit 80 Nm Mittelmotor, 560 Wh Wechselakku, Federgabel und hydraulischen Scheibenbremsen.",
-    "description": "Leichtes Urban E-Bike mit 80 Nm Mittelmotor, 560 Wh Wechselakku, Federgabel und hydraulischen Scheibenbremsen. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways AGO AIR: Leichtes Urban E-Bike mit 80 Nm Mittelmotor, 560 Wh Wechselakku, Federgabel und hydraulischen Scheibenbremsen.",
+    "description": "Tenways AGO AIR: Leichtes Urban E-Bike mit 80 Nm Mittelmotor, 560 Wh Wechselakku, Federgabel und hydraulischen Scheibenbremsen. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "Rahmengröße wird bei der Bestellbestätigung abgestimmt"
@@ -148,8 +148,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-ago-x/tenways-ago-x-v1-2.webp",
       "/products/tenways-ago-x/tenways-ago-x-v1-3.webp"
     ],
-    "shortDescription": "Trekking E-Bike mit 80 Nm Mittelmotor, Wechselakku, Shimano 10-Gang Schaltung und hydraulischen Scheibenbremsen.",
-    "description": "Trekking E-Bike mit 80 Nm Mittelmotor, Wechselakku, Shimano 10-Gang Schaltung und hydraulischen Scheibenbremsen. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways AGO X: Trekking E-Bike mit 80 Nm Mittelmotor, Wechselakku, Shimano 10-Gang Schaltung und hydraulischen Scheibenbremsen.",
+    "description": "Tenways AGO X: Trekking E-Bike mit 80 Nm Mittelmotor, Wechselakku, Shimano 10-Gang Schaltung und hydraulischen Scheibenbremsen. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "L"
@@ -205,8 +205,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-ago-t/tenways-ago-t-v1-2.webp",
       "/products/tenways-ago-t/tenways-ago-t-v1-3.webp"
     ],
-    "shortDescription": "Trekking E-Bike mit 80 Nm Mittelmotor, 504 Wh Wechselakku, Gates Riemenantrieb und stufenloser Enviolo Nabe.",
-    "description": "Trekking E-Bike mit 80 Nm Mittelmotor, 504 Wh Wechselakku, Gates Riemenantrieb und stufenloser Enviolo Nabe. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways AGO T: Trekking E-Bike mit 80 Nm Mittelmotor, 504 Wh Wechselakku, Gates Riemenantrieb und stufenloser Enviolo Nabe.",
+    "description": "Tenways AGO T: Trekking E-Bike mit 80 Nm Mittelmotor, 504 Wh Wechselakku, Gates Riemenantrieb und stufenloser Enviolo Nabe. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "Rahmengröße wird bei der Bestellbestätigung abgestimmt"
@@ -266,8 +266,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo009/tenways-cgo009-v1-2.webp",
       "/products/tenways-cgo009/tenways-cgo009-v1-3.webp"
     ],
-    "shortDescription": "Urban E-Bike mit Gates Riemenantrieb, magnetischem Drehmomentsensor, Wechselakku und Smart Connect Modul.",
-    "description": "Urban E-Bike mit Gates Riemenantrieb, magnetischem Drehmomentsensor, Wechselakku und Smart Connect Modul. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways CGO009: Urban E-Bike mit Gates Riemenantrieb, magnetischem Drehmomentsensor, Wechselakku und Smart Connect Modul.",
+    "description": "Tenways CGO009: Urban E-Bike mit Gates Riemenantrieb, magnetischem Drehmomentsensor, Wechselakku und Smart Connect Modul. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "Rahmengröße wird bei der Bestellbestätigung abgestimmt"
@@ -330,8 +330,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo-compact/tenways-cgo-compact-v1-2.webp",
       "/products/tenways-cgo-compact/tenways-cgo-compact-v1-3.webp"
     ],
-    "shortDescription": "Kompaktes E-Bike mit 500 Wh Wechselakku, Gates Riemenantrieb, MIK HD Gepäckträger und hydraulischen Scheibenbremsen.",
-    "description": "Kompaktes E-Bike mit 500 Wh Wechselakku, Gates Riemenantrieb, MIK HD Gepäckträger und hydraulischen Scheibenbremsen. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways CGO COMPACT: Kompaktes E-Bike mit 500 Wh Wechselakku, Gates Riemenantrieb, MIK HD Gepäckträger und hydraulischen Scheibenbremsen.",
+    "description": "Tenways CGO COMPACT: Kompaktes E-Bike mit 500 Wh Wechselakku, Gates Riemenantrieb, MIK HD Gepäckträger und hydraulischen Scheibenbremsen. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "Rahmengröße wird bei der Bestellbestätigung abgestimmt"
@@ -383,8 +383,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo600/tenways-cgo600-v1-2.webp",
       "/products/tenways-cgo600/tenways-cgo600-v1-3.webp"
     ],
-    "shortDescription": "Leichtes Urban E-Bike mit 15 kg, Gates Riemenantrieb, magnetischem Drehmomentsensor und Hinterradnabenmotor.",
-    "description": "Leichtes Urban E-Bike mit 15 kg, Gates Riemenantrieb, magnetischem Drehmomentsensor und Hinterradnabenmotor. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways CGO600: Leichtes Urban E-Bike mit 15 kg, Gates Riemenantrieb, magnetischem Drehmomentsensor und Hinterradnabenmotor.",
+    "description": "Tenways CGO600: Leichtes Urban E-Bike mit 15 kg, Gates Riemenantrieb, magnetischem Drehmomentsensor und Hinterradnabenmotor. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "L",
@@ -449,8 +449,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo800s/tenways-cgo800s-v1-2.webp",
       "/products/tenways-cgo800s/tenways-cgo800s-v1-3.webp"
     ],
-    "shortDescription": "E-Bike mit tiefem Einstieg, Wechselakku, magnetischem Drehmomentsensor, Federgabel und Hinterradnabenmotor.",
-    "description": "E-Bike mit tiefem Einstieg, Wechselakku, magnetischem Drehmomentsensor, Federgabel und Hinterradnabenmotor. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways CGO800S: E-Bike mit tiefem Einstieg, Wechselakku, magnetischem Drehmomentsensor, Federgabel und Hinterradnabenmotor.",
+    "description": "Tenways CGO800S: E-Bike mit tiefem Einstieg, Wechselakku, magnetischem Drehmomentsensor, Federgabel und Hinterradnabenmotor. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "Rahmengröße wird bei der Bestellbestätigung abgestimmt"
@@ -518,8 +518,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cargo-one/tenways-cargo-one-v1-2.webp",
       "/products/tenways-cargo-one/tenways-cargo-one-v1-3.webp"
     ],
-    "shortDescription": "Cargo E-Bike mit extragroßer Transportbox, 960 Wh Wechselakku, Gates CDX Riemen und stufenloser Enviolo Nabe.",
-    "description": "Cargo E-Bike mit extragroßer Transportbox, 960 Wh Wechselakku, Gates CDX Riemen und stufenloser Enviolo Nabe. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
+    "shortDescription": "Tenways CARGO ONE: Cargo E-Bike mit extragroßer Transportbox, 960 Wh Wechselakku, Gates CDX Riemen und stufenloser Enviolo Nabe.",
+    "description": "Tenways CARGO ONE: Cargo E-Bike mit extragroßer Transportbox, 960 Wh Wechselakku, Gates CDX Riemen und stufenloser Enviolo Nabe. Rahmengröße und Farbe wählen Sie bei der Bestellung, die Auslieferung erfolgt per Spedition.",
     "options": {
       "frameSizes": [
         "Rahmengröße wird bei der Bestellbestätigung abgestimmt"
@@ -569,8 +569,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/abus-iven-kettenschloss-140-cm/abus-iven-kettenschloss-140-cm-v1-1.webp"
     ],
-    "shortDescription": "Kettenschloss mit 140 cm Länge zum Sichern von Rahmen und Laufrad an einem festen Gegenstand.",
-    "description": "Kettenschloss mit 140 cm Länge zum Sichern von Rahmen und Laufrad an einem festen Gegenstand. Passend für: Universal.",
+    "shortDescription": "ABUS IVEN Kettenschloss 8210, 140 cm: Kettenschloss mit 140 cm Länge zum Sichern von Rahmen und Laufrad an einem festen Gegenstand.",
+    "description": "ABUS IVEN Kettenschloss 8210, 140 cm: Kettenschloss mit 140 cm Länge zum Sichern von Rahmen und Laufrad an einem festen Gegenstand. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "140cm length"
@@ -617,8 +617,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/abus-iven-kettenschloss-85-cm/abus-iven-kettenschloss-85-cm-v1-1.webp"
     ],
-    "shortDescription": "Kettenschloss mit 85 cm Länge, handlich für Rahmen und Laufrad am Fahrradständer.",
-    "description": "Kettenschloss mit 85 cm Länge, handlich für Rahmen und Laufrad am Fahrradständer. Passend für: Universal.",
+    "shortDescription": "ABUS IVEN Kettenschloss 8210, 85 cm: Kettenschloss mit 85 cm Länge, handlich für Rahmen und Laufrad am Fahrradständer.",
+    "description": "ABUS IVEN Kettenschloss 8210, 85 cm: Kettenschloss mit 85 cm Länge, handlich für Rahmen und Laufrad am Fahrradständer. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "85cm length"
@@ -665,8 +665,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/abus-rahmenschloss/abus-rahmenschloss-v1-1.webp"
     ],
-    "shortDescription": "Rahmenschloss, das am Hinterbau montiert wird und das Hinterrad mit einer Bewegung sperrt.",
-    "description": "Rahmenschloss, das am Hinterbau montiert wird und das Hinterrad mit einer Bewegung sperrt. Passend für: Universal.",
+    "shortDescription": "ABUS Rahmenschloss: Rahmenschloss, das am Hinterbau montiert wird und das Hinterrad mit einer Bewegung sperrt.",
+    "description": "ABUS Rahmenschloss: Rahmenschloss, das am Hinterbau montiert wird und das Hinterrad mit einer Bewegung sperrt. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -712,8 +712,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/abus-faltschloss/abus-faltschloss-v1-1.webp"
     ],
-    "shortDescription": "Faltschloss aus Stahlgliedern, zusammengeklappt kompakt zu verstauen.",
-    "description": "Faltschloss aus Stahlgliedern, zusammengeklappt kompakt zu verstauen. Passend für: Universal.",
+    "shortDescription": "ABUS Faltschloss: Faltschloss aus Stahlgliedern, zusammengeklappt kompakt zu verstauen.",
+    "description": "ABUS Faltschloss: Faltschloss aus Stahlgliedern, zusammengeklappt kompakt zu verstauen. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "BORDO XPLUS 6000K (90cm)",
@@ -761,8 +761,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-universal-handyhalterung/tenways-universal-handyhalterung-v1-1.webp",
       "/products/tenways-universal-handyhalterung/tenways-universal-handyhalterung-v1-2.webp"
     ],
-    "shortDescription": "Handyhalterung für den Lenker, passend für verschiedene Smartphones.",
-    "description": "Handyhalterung für den Lenker, passend für verschiedene Smartphones. Passend für: Universal, alle Modelle.",
+    "shortDescription": "Tenways Universal Handyhalterung: Handyhalterung für den Lenker, passend für verschiedene Smartphones.",
+    "description": "Tenways Universal Handyhalterung: Handyhalterung für den Lenker, passend für verschiedene Smartphones. Passend für: Universal, alle Modelle.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -810,8 +810,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-eh20-smart-helm/tenways-eh20-smart-helm-v1-2.webp",
       "/products/tenways-eh20-smart-helm/tenways-eh20-smart-helm-v1-3.webp"
     ],
-    "shortDescription": "Fahrradhelm mit integrierter Beleuchtung vorn und hinten für bessere Sichtbarkeit im Stadtverkehr.",
-    "description": "Fahrradhelm mit integrierter Beleuchtung vorn und hinten für bessere Sichtbarkeit im Stadtverkehr. Passend für: Universal.",
+    "shortDescription": "Tenways EH20 Smart Helm: Fahrradhelm mit integrierter Beleuchtung vorn und hinten für bessere Sichtbarkeit im Stadtverkehr.",
+    "description": "Tenways EH20 Smart Helm: Fahrradhelm mit integrierter Beleuchtung vorn und hinten für bessere Sichtbarkeit im Stadtverkehr. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -863,8 +863,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-elektrische-luftpumpe/tenways-elektrische-luftpumpe-v1-2.webp",
       "/products/tenways-elektrische-luftpumpe/tenways-elektrische-luftpumpe-v1-3.webp"
     ],
-    "shortDescription": "Kompakte Akku-Luftpumpe mit Display zum schnellen Aufpumpen von Fahrradreifen.",
-    "description": "Kompakte Akku-Luftpumpe mit Display zum schnellen Aufpumpen von Fahrradreifen. Passend für: Universal.",
+    "shortDescription": "Tenways Elektrische Luftpumpe: Kompakte Akku-Luftpumpe mit Display zum schnellen Aufpumpen von Fahrradreifen.",
+    "description": "Tenways Elektrische Luftpumpe: Kompakte Akku-Luftpumpe mit Display zum schnellen Aufpumpen von Fahrradreifen. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -911,8 +911,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-gepaecktasche/tenways-gepaecktasche-v1-1.webp",
       "/products/tenways-gepaecktasche/tenways-gepaecktasche-v1-2.webp"
     ],
-    "shortDescription": "Wasserdichte Gepäckträgertasche zum Transport von Einkauf und Arbeitsgepäck.",
-    "description": "Wasserdichte Gepäckträgertasche zum Transport von Einkauf und Arbeitsgepäck. Passend für: Universal.",
+    "shortDescription": "Tenways Gepäcktasche: Wasserdichte Gepäckträgertasche zum Transport von Einkauf und Arbeitsgepäck.",
+    "description": "Tenways Gepäcktasche: Wasserdichte Gepäckträgertasche zum Transport von Einkauf und Arbeitsgepäck. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "M",
@@ -959,8 +959,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-gepaecktasche-m/tenways-gepaecktasche-m-v1-1.webp"
     ],
-    "shortDescription": "Wasserdichte Gepäckträgertasche in Größe M.",
-    "description": "Wasserdichte Gepäckträgertasche in Größe M. Passend für: Universal.",
+    "shortDescription": "Tenways Gepäcktasche M: Wasserdichte Gepäckträgertasche in Größe M.",
+    "description": "Tenways Gepäcktasche M: Wasserdichte Gepäckträgertasche in Größe M. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1007,8 +1007,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-gepaecktasche-l/tenways-gepaecktasche-l-v1-1.webp"
     ],
-    "shortDescription": "Wasserdichte Gepäckträgertasche in Größe L für mehr Stauraum.",
-    "description": "Wasserdichte Gepäckträgertasche in Größe L für mehr Stauraum. Passend für: Universal.",
+    "shortDescription": "Tenways Gepäcktasche L: Wasserdichte Gepäckträgertasche in Größe L für mehr Stauraum.",
+    "description": "Tenways Gepäcktasche L: Wasserdichte Gepäckträgertasche in Größe L für mehr Stauraum. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1055,8 +1055,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-huefttasche/tenways-huefttasche-v1-1.webp"
     ],
-    "shortDescription": "Hüfttasche für Schlüssel, Handy und Kleinigkeiten unterwegs.",
-    "description": "Hüfttasche für Schlüssel, Handy und Kleinigkeiten unterwegs. Passend für: Universal.",
+    "shortDescription": "Tenways Hüfttasche: Hüfttasche für Schlüssel, Handy und Kleinigkeiten unterwegs.",
+    "description": "Tenways Hüfttasche: Hüfttasche für Schlüssel, Handy und Kleinigkeiten unterwegs. Passend für: Universal.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1102,8 +1102,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-regenschutz/tenways-regenschutz-v1-1.webp"
     ],
-    "shortDescription": "Regenverdeck für die Transportbox des Cargo E-Bikes mit transparenten Seitenfenstern.",
-    "description": "Regenverdeck für die Transportbox des Cargo E-Bikes mit transparenten Seitenfenstern. Passend für: Tenways CARGO ONE.",
+    "shortDescription": "Tenways Regenschutz für Cargo E-Bike: Regenverdeck für die Transportbox des Cargo E-Bikes mit transparenten Seitenfenstern.",
+    "description": "Tenways Regenschutz für Cargo E-Bike: Regenverdeck für die Transportbox des Cargo E-Bikes mit transparenten Seitenfenstern. Passend für: Tenways CARGO ONE.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1149,8 +1149,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-kindersitz-mik-hd/tenways-kindersitz-mik-hd-v1-1.webp"
     ],
-    "shortDescription": "Kindersitz für Gepäckträger mit MIK HD Aufnahme.",
-    "description": "Kindersitz für Gepäckträger mit MIK HD Aufnahme. Passend für: Gepäckträger mit MIK HD Aufnahme.",
+    "shortDescription": "Tenways Kindersitz MIK HD: Kindersitz für Gepäckträger mit MIK HD Aufnahme.",
+    "description": "Tenways Kindersitz MIK HD: Kindersitz für Gepäckträger mit MIK HD Aufnahme. Passend für: Gepäckträger mit MIK HD Aufnahme.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1197,8 +1197,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo009-gepaecktraeger-hinten/tenways-cgo009-gepaecktraeger-hinten-v1-1.webp",
       "/products/tenways-cgo009-gepaecktraeger-hinten/tenways-cgo009-gepaecktraeger-hinten-v1-2.webp"
     ],
-    "shortDescription": "Hinterer Gepäckträger für das Tenways CGO009.",
-    "description": "Hinterer Gepäckträger für das Tenways CGO009. Passend für: Tenways CGO009.",
+    "shortDescription": "Tenways CGO009 Gepäckträger hinten: Hinterer Gepäckträger für das Tenways CGO009.",
+    "description": "Tenways CGO009 Gepäckträger hinten: Hinterer Gepäckträger für das Tenways CGO009. Passend für: Tenways CGO009.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1245,8 +1245,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo009-gepaecktraeger-vorne/tenways-cgo009-gepaecktraeger-vorne-v1-1.webp",
       "/products/tenways-cgo009-gepaecktraeger-vorne/tenways-cgo009-gepaecktraeger-vorne-v1-2.webp"
     ],
-    "shortDescription": "Frontgepäckträger für das Tenways CGO009 New Edition.",
-    "description": "Frontgepäckträger für das Tenways CGO009 New Edition. Passend für: Tenways CGO009 New Edition.",
+    "shortDescription": "Tenways CGO009 Frontgepäckträger: Frontgepäckträger für das Tenways CGO009 New Edition.",
+    "description": "Tenways CGO009 Frontgepäckträger: Frontgepäckträger für das Tenways CGO009 New Edition. Passend für: Tenways CGO009 New Edition.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1292,8 +1292,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-cgo-compact-gepaecktraeger-hinten/tenways-cgo-compact-gepaecktraeger-hinten-v1-1.webp"
     ],
-    "shortDescription": "Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways CGO COMPACT.",
-    "description": "Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways CGO COMPACT. Passend für: Tenways CGO COMPACT.",
+    "shortDescription": "Tenways CGO COMPACT Gepäckträger hinten: Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways CGO COMPACT.",
+    "description": "Tenways CGO COMPACT Gepäckträger hinten: Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways CGO COMPACT. Passend für: Tenways CGO COMPACT.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1339,8 +1339,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-ago-air-gepaecktraeger/tenways-ago-air-gepaecktraeger-v1-1.webp"
     ],
-    "shortDescription": "Hinterer Gepäckträger mit Rücklicht für das Tenways AGO AIR.",
-    "description": "Hinterer Gepäckträger mit Rücklicht für das Tenways AGO AIR. Passend für: Tenways AGO AIR.",
+    "shortDescription": "Tenways AGO AIR Gepäckträger: Hinterer Gepäckträger mit Rücklicht für das Tenways AGO AIR.",
+    "description": "Tenways AGO AIR Gepäckträger: Hinterer Gepäckträger mit Rücklicht für das Tenways AGO AIR. Passend für: Tenways AGO AIR.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1386,8 +1386,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-ago-x-gepaecktraeger-hinten/tenways-ago-x-gepaecktraeger-hinten-v1-1.webp"
     ],
-    "shortDescription": "Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways AGO X.",
-    "description": "Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways AGO X. Passend für: Tenways AGO X.",
+    "shortDescription": "Tenways AGO X Gepäckträger hinten: Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways AGO X.",
+    "description": "Tenways AGO X Gepäckträger hinten: Hinterer Gepäckträger mit MIK HD Aufnahme für das Tenways AGO X. Passend für: Tenways AGO X.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1434,8 +1434,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo600-gepaecktraeger/tenways-cgo600-gepaecktraeger-v1-1.webp",
       "/products/tenways-cgo600-gepaecktraeger/tenways-cgo600-gepaecktraeger-v1-2.webp"
     ],
-    "shortDescription": "Gepäckträger für das Tenways CGO600 und CGO600 Pro.",
-    "description": "Gepäckträger für das Tenways CGO600 und CGO600 Pro. Passend für: Tenways CGO600 und CGO600 Pro.",
+    "shortDescription": "Tenways CGO600 Gepäckträger: Gepäckträger für das Tenways CGO600 und CGO600 Pro.",
+    "description": "Tenways CGO600 Gepäckträger: Gepäckträger für das Tenways CGO600 und CGO600 Pro. Passend für: Tenways CGO600 und CGO600 Pro.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1482,8 +1482,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo600-schutzbleche/tenways-cgo600-schutzbleche-v1-1.webp",
       "/products/tenways-cgo600-schutzbleche/tenways-cgo600-schutzbleche-v1-2.webp"
     ],
-    "shortDescription": "Schutzblech-Set für das Tenways CGO600.",
-    "description": "Schutzblech-Set für das Tenways CGO600. Passend für: Tenways CGO600.",
+    "shortDescription": "Tenways CGO600 Schutzbleche: Schutzblech-Set für das Tenways CGO600.",
+    "description": "Tenways CGO600 Schutzbleche: Schutzblech-Set für das Tenways CGO600. Passend für: Tenways CGO600.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1529,8 +1529,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-ago-air-schutzbleche/tenways-ago-air-schutzbleche-v1-1.webp"
     ],
-    "shortDescription": "Schutzblech-Set für das Tenways AGO AIR.",
-    "description": "Schutzblech-Set für das Tenways AGO AIR. Passend für: Tenways AGO AIR.",
+    "shortDescription": "Tenways AGO AIR Schutzbleche: Schutzblech-Set für das Tenways AGO AIR.",
+    "description": "Tenways AGO AIR Schutzbleche: Schutzblech-Set für das Tenways AGO AIR. Passend für: Tenways AGO AIR.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1577,8 +1577,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo009-schutzbleche/tenways-cgo009-schutzbleche-v1-1.webp",
       "/products/tenways-cgo009-schutzbleche/tenways-cgo009-schutzbleche-v1-2.webp"
     ],
-    "shortDescription": "Schutzblech-Set für das Tenways CGO009.",
-    "description": "Schutzblech-Set für das Tenways CGO009. Passend für: Tenways CGO009.",
+    "shortDescription": "Tenways CGO009 Schutzbleche: Schutzblech-Set für das Tenways CGO009.",
+    "description": "Tenways CGO009 Schutzbleche: Schutzblech-Set für das Tenways CGO009. Passend für: Tenways CGO009.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1624,8 +1624,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-ago-x-schutzbleche/tenways-ago-x-schutzbleche-v1-1.webp"
     ],
-    "shortDescription": "Schutzblech-Set für das Tenways AGO X.",
-    "description": "Schutzblech-Set für das Tenways AGO X. Passend für: Tenways AGO X.",
+    "shortDescription": "Tenways AGO X Schutzbleche: Schutzblech-Set für das Tenways AGO X.",
+    "description": "Tenways AGO X Schutzbleche: Schutzblech-Set für das Tenways AGO X. Passend für: Tenways AGO X.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1672,8 +1672,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo600-seitenstaender/tenways-cgo600-seitenstaender-v1-1.webp",
       "/products/tenways-cgo600-seitenstaender/tenways-cgo600-seitenstaender-v1-2.webp"
     ],
-    "shortDescription": "Seitenständer für das Tenways CGO600 und CGO600 Pro.",
-    "description": "Seitenständer für das Tenways CGO600 und CGO600 Pro. Passend für: Tenways CGO600 und CGO600 Pro.",
+    "shortDescription": "Tenways CGO600 Seitenständer: Seitenständer für das Tenways CGO600 und CGO600 Pro.",
+    "description": "Tenways CGO600 Seitenständer: Seitenständer für das Tenways CGO600 und CGO600 Pro. Passend für: Tenways CGO600 und CGO600 Pro.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1719,8 +1719,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
     "gallery": [
       "/products/tenways-ago-air-seitenstaender/tenways-ago-air-seitenstaender-v1-1.webp"
     ],
-    "shortDescription": "Seitenständer für das Tenways AGO AIR.",
-    "description": "Seitenständer für das Tenways AGO AIR. Passend für: Tenways AGO AIR.",
+    "shortDescription": "Tenways AGO AIR Seitenständer: Seitenständer für das Tenways AGO AIR.",
+    "description": "Tenways AGO AIR Seitenständer: Seitenständer für das Tenways AGO AIR. Passend für: Tenways AGO AIR.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"
@@ -1767,8 +1767,8 @@ export const TENWAYS_PRODUCTS: Product[] = [
       "/products/tenways-cgo009-seitenstaender/tenways-cgo009-seitenstaender-v1-1.webp",
       "/products/tenways-cgo009-seitenstaender/tenways-cgo009-seitenstaender-v1-2.webp"
     ],
-    "shortDescription": "Seitenständer für das Tenways CGO009.",
-    "description": "Seitenständer für das Tenways CGO009. Passend für: Tenways CGO009.",
+    "shortDescription": "Tenways CGO009 Seitenständer: Seitenständer für das Tenways CGO009.",
+    "description": "Tenways CGO009 Seitenständer: Seitenständer für das Tenways CGO009. Passend für: Tenways CGO009.",
     "options": {
       "frameSizes": [
         "Einheitsgröße"

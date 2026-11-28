@@ -199,6 +199,25 @@ export function AccessoryContent({ product }: { product: Product }) {
           </div>
         )}
 
+        {(() => {
+          const ring = PRODUCTS.filter((x) => x.category === 'Zubehör').sort((x, y) => x.brand.localeCompare(y.brand) || x.slug.localeCompare(y.slug));
+          const i = ring.findIndex((x) => x.slug === product.slug);
+          const rel = i < 0 ? [] : Array.from({ length: Math.min(4, ring.length - 1) }, (_, k) => ring[(i + 1 + k) % ring.length]);
+          return rel.length > 0 ? (
+            <div className="space-y-3">
+              <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Weiteres E-Bike Zubehör im Sortiment</h2>
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 text-sm">
+                {rel.map((r) => (
+                  <li key={r.slug}>
+                    <Link href={`/shop/${r.slug}`} className="font-semibold text-[#FF5722] hover:underline">{r.name}</Link>
+                    <span className="text-gray-500">{' '}({r.brand})</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null;
+        })()}
+
         <div className="space-y-3">
           <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Preis, Zahlung und Garantie</h2>
           <p className="text-sm sm:text-base text-gray-700 leading-relaxed max-w-4xl">Der Preis liegt bei {price} inklusive 19 % Mehrwertsteuer. Bei Vorkasse überweisen Sie genau diesen Betrag, bei Zahlung in Kryptowährung gilt der Preis von {eur(product.price * 0.9)}. Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht. Versandkosten und Lieferzeit nennen wir Ihnen im Bestellvorgang.</p>

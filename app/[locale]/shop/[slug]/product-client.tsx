@@ -53,6 +53,12 @@ const EN_PC: Record<string, string> = {
 
 export interface FrView { lead: string; specs: [string, string][]; category: string; h1?: string }
 
+// German H1: the product name, plus the main keyword when the name does not already contain it (so the H1 always carries the keyword the page is mapped to)
+const h1Norm = (x: string) => x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ß/g, 'ss').replace(/&amp;/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
+function h1WithKeyword(name: string, kw: string): string {
+  if (!kw || h1Norm(name).includes(h1Norm(kw))) return name;
+  return name + ' – ' + kw.charAt(0).toUpperCase() + kw.slice(1);
+}
 export function ProductDetailClient({ product, focusKeyword, frView }: { product: Product; focusKeyword: string; frView?: FrView }) {
   const { locale, u } = useI18n();
   const fr = (locale === 'fr' || locale === 'en') && !!frView;
@@ -172,7 +178,7 @@ export function ProductDetailClient({ product, focusKeyword, frView }: { product
                 </div>
 
                 <h1 className="text-2xl sm:text-3xl font-black text-[#131A22] leading-tight">
-                  {fr && frView!.h1 ? frView!.h1 : product.name}
+                  {fr && frView!.h1 ? frView!.h1 : h1WithKeyword(product.name, focusKeyword)}
                 </h1>
 
                 {/* Rating */}

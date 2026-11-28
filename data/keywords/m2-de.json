@@ -230,6 +230,166 @@
    "tVolume": 0,
    "ratio": null,
    "exception": "model-family page: the model name is the page keyword; the best Transactional or Commercial alternative is far smaller"
+  },
+  "/shop/abus-rahmenschloss": {
+   "primary": "rahmenschloss fahrrad",
+   "intent": "C",
+   "volume": 880,
+   "bestT": "abus kette für rahmenschloss",
+   "tVolume": 390,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/tenways-elektrische-luftpumpe": {
+   "primary": "elektrische fahrradpumpen",
+   "intent": "C",
+   "volume": 880,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/tenways-eh20-smart-helm": {
+   "primary": "fahrradhelm für e bike",
+   "intent": "C",
+   "volume": 260,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/tenways-gepaecktasche": {
+   "primary": "fahrrad gepäcktaschen",
+   "intent": "C",
+   "volume": 1600,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/lezyne-sv-pro-7-multitool": {
+   "primary": "multitool fahrrad",
+   "intent": "C",
+   "volume": 1000,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/lezyne-m-caddy-satteltasche": {
+   "primary": "satteltasche für ebike",
+   "intent": "C",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/hercules-roberta-r5-600-wh-28-zoll": {
+   "primary": "hercules roberta",
+   "intent": "C",
+   "volume": 260,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/gazelle-chamonix-c5": {
+   "primary": "gazelle chamonix",
+   "intent": "C",
+   "volume": 390,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/haibike-alltrail-4": {
+   "primary": "haibike alltrail 4",
+   "intent": "C",
+   "volume": 720,
+   "bestT": "haibike alltrail 6",
+   "tVolume": 320,
+   "exception": "no Transactional keyword for this exact model within 2x of the Commercial primary"
+  },
+  "/shop/kalkhoff-image-3-advance": {
+   "primary": "image kalkhoff",
+   "intent": "C",
+   "volume": 480,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/tenways-cgo600-seitenstaender": {
+   "primary": "fahrradständer am fahrrad",
+   "intent": "C",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/gazelle-miss-grace-c7-400-wh-28-zoll": {
+   "primary": "gazelle miss grace e bike",
+   "intent": "C",
+   "volume": 1300,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/ktm-macina-gran-820-800-wh-28-zoll": {
+   "primary": "ktm macina gran",
+   "intent": "C",
+   "volume": 390,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/ktm-macina-city-px-830-belt-800-wh-28-zoll": {
+   "primary": "ktm macina city px 830 belt",
+   "intent": "C",
+   "volume": 140,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/ktm-macina-team-893-800-wh-29-zoll": {
+   "primary": "ktm macina team",
+   "intent": "C",
+   "volume": 110,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/riese-und-mueller-nevo4-gt-vario-750-wh-27-5-zoll": {
+   "primary": "riese & müller nevo4 gt vario",
+   "intent": "C",
+   "volume": 170,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/winora-yakun-x10-800-wh-27-5-zoll": {
+   "primary": "winora yakun",
+   "intent": "C",
+   "volume": 320,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/cube-kathmandu-hybrid-one-800": {
+   "primary": "cube kathmandu hybrid one 800",
+   "intent": "C",
+   "volume": 2400,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/cube-supreme-hybrid-comfort-one-600": {
+   "primary": "cube supreme hybrid comfort one 600",
+   "intent": "C",
+   "volume": 90,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/specialized-turbo-tero-x-5-0": {
+   "primary": "specialized tero x 5",
+   "intent": "C",
+   "volume": 170,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
   }
  },
  "rejected": {}

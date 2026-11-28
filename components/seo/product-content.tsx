@@ -27,10 +27,12 @@ export function productTags(p: Product): { label: string; href: string }[] {
   return tags;
 }
 
+// Ring of the category sorted by brand and price: each product links to the next four models, so every model also receives four inbound links (same brand first, then close in price)
 function related(p: Product): Product[] {
-  return PRODUCTS.filter((x) => x.category === p.category && x.slug !== p.slug && x.category !== 'Zubehör')
-    .sort((a, b) => Math.abs(a.price - p.price) - Math.abs(b.price - p.price))
-    .slice(0, 4);
+  const ring = PRODUCTS.filter((x) => x.category === p.category).sort((x, y) => x.brand.localeCompare(y.brand) || x.price - y.price || x.slug.localeCompare(y.slug));
+  const i = ring.findIndex((x) => x.slug === p.slug);
+  if (i < 0 || ring.length < 2) return [];
+  return Array.from({ length: Math.min(4, ring.length - 1) }, (_, k) => ring[(i + 1 + k) % ring.length]);
 }
 
 export function ProductContent({ product }: { product: Product }) {
@@ -77,7 +79,7 @@ export function ProductContent({ product }: { product: Product }) {
 
         {rel.length > 0 && (
           <div className="space-y-3">
-            <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Ähnliche {CATEGORY_LABEL[product.category]}s im Preisbereich</h2>
+            <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Weitere {CATEGORY_LABEL[product.category]}s im Sortiment</h2>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 text-sm">
               {rel.map((r) => (
                 <li key={r.slug}>
