@@ -297,6 +297,12 @@
    "secondary": [],
    "faq": [
     {
+     "keyword": "s pedelec",
+     "volume": 390,
+     "kd": 17,
+     "intent": "N"
+    },
+    {
      "keyword": "vélo électrique 45 km/h",
      "intent": "I",
      "volume": 140,
@@ -1063,6 +1069,12 @@
      "kd": 19
     },
     {
+     "keyword": "gravel electrique giant",
+     "volume": 110,
+     "kd": 18,
+     "intent": "N"
+    },
+    {
      "keyword": "velo electrique giant route",
      "intent": "T",
      "volume": 90,
@@ -1462,10 +1474,10 @@
      "kd": 11
     },
     {
-     "keyword": "velo electrique scott pour femme",
-     "intent": "T",
-     "volume": 110,
-     "kd": 12
+     "keyword": "velo de course scott",
+     "volume": 140,
+     "kd": 13,
+     "intent": "N"
     }
    ]
   },
@@ -1545,7 +1557,14 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "velo stromer",
+     "volume": 320,
+     "kd": 22,
+     "intent": "N"
+    }
+   ]
   },
   {
    "display": "Tenways vélo électrique",
@@ -1896,7 +1915,7 @@
    ]
   },
   {
-   "display": "Sacoche pour vélo",
+   "display": "Sacoche pour velo",
    "url": "/accessoires/sacoches-paniers/",
    "dePath": "/zubehoer/taschen-koerbe",
    "name": "Sacoches et paniers",
@@ -1904,78 +1923,72 @@
    "source": "bank",
    "primary": {
     "keyword": "sacoche pour velo",
-    "intent": "T",
     "volume": 1900,
     "kd": 15,
+    "intent": "T",
     "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "sacoche porte bagage vélo",
-     "intent": "C",
-     "volume": 1600,
-     "kd": 8
-    },
-    {
-     "keyword": "sacoche pour porte bagage vélo",
-     "intent": "T",
-     "volume": 1300,
-     "kd": 19
-    },
-    {
      "keyword": "sac à vélo",
-     "intent": "C",
      "volume": 1300,
-     "kd": 15
+     "kd": 15,
+     "intent": "C"
     },
     {
-     "keyword": "sacoche guidon velo",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 15
+     "keyword": "sac avant pour velo",
+     "volume": 480,
+     "kd": 12,
+     "intent": "T"
     },
     {
-     "keyword": "sacoche pour cadre de vélo",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 13
+     "keyword": "sacoche pour velo route",
+     "volume": 480,
+     "kd": 27,
+     "intent": "C"
+    },
+    {
+     "keyword": "acheter sacoche velo",
+     "volume": 20,
+     "kd": 3,
+     "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "panier velo",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 14
-    },
-    {
-     "keyword": "panier vélo arrière",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 13
-    },
-    {
-     "keyword": "panier à vélo avant",
-     "intent": "I",
-     "volume": 880,
-     "kd": 10
-    },
-    {
-     "keyword": "sacoche porte bagages velo",
-     "intent": "C",
-     "volume": 880,
-     "kd": 13
-    },
-    {
      "keyword": "sacoche velo electrique",
-     "intent": "I",
      "volume": 880,
-     "kd": 9
+     "kd": 9,
+     "intent": "I"
+    },
+    {
+     "keyword": "sacoche pour velo electrique",
+     "volume": 720,
+     "kd": 2,
+     "intent": "I"
+    },
+    {
+     "keyword": "sac velo etanche",
+     "volume": 590,
+     "kd": 12,
+     "intent": "I"
+    },
+    {
+     "keyword": "sac pour vélo",
+     "volume": 480,
+     "kd": 12,
+     "intent": "I"
+    },
+    {
+     "keyword": "sacoches velo electrique",
+     "volume": 480,
+     "kd": 1,
+     "intent": "I"
     }
    ]
   },
   {
-   "display": "Porte bagages vélo avant",
+   "display": "Porte bagages velo avant",
    "url": "/accessoires/porte-bagages/",
    "dePath": "/zubehoer/gepaecktraeger-anhaenger",
    "name": "Porte-bagages et remorques",
@@ -1983,18 +1996,12 @@
    "source": "bank",
    "primary": {
     "keyword": "porte bagages velo avant",
-    "intent": "T",
     "volume": 1300,
     "kd": 12,
+    "intent": "T",
     "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "remorque velo pas cher",
-     "intent": "C",
-     "volume": 140,
-     "kd": 13
-    },
     {
      "keyword": "porte bagages gravel",
      "volume": 480,
@@ -2002,54 +2009,42 @@
      "intent": "C"
     },
     {
-     "keyword": "remorque électrique",
-     "volume": 110,
+     "keyword": "porte bagage velo pas cher",
+     "volume": 20,
      "kd": 17,
-     "intent": "T"
-    },
-    {
-     "keyword": "remorque velo prix",
-     "intent": "T",
-     "volume": 20,
-     "kd": 11
-    },
-    {
-     "keyword": "siege bebe velo pas cher",
-     "intent": "C",
-     "volume": 20,
-     "kd": 6
+     "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "remorque velo",
-     "intent": "N",
-     "volume": 12100,
-     "kd": 24
-    },
-    {
-     "keyword": "remorque velo enfant",
-     "intent": "I",
-     "volume": 5400,
-     "kd": 13
-    },
-    {
-     "keyword": "siege bebe velo",
-     "intent": "I",
-     "volume": 2900,
-     "kd": 25
-    },
-    {
      "keyword": "porte bagage velo",
-     "intent": "I",
      "volume": 2900,
-     "kd": 18
+     "kd": 18,
+     "intent": "I"
     },
     {
      "keyword": "siege enfant velo",
-     "intent": "I",
      "volume": 2400,
-     "kd": 27
+     "kd": 27,
+     "intent": "I"
+    },
+    {
+     "keyword": "vélo porte bagage avant",
+     "volume": 1900,
+     "kd": 20,
+     "intent": "I"
+    },
+    {
+     "keyword": "porte bagage vtt",
+     "volume": 1600,
+     "kd": 16,
+     "intent": "I"
+    },
+    {
+     "keyword": "porte bagage pour vtt",
+     "volume": 1300,
+     "kd": 21,
+     "intent": "I"
     }
    ]
   },
@@ -2566,65 +2561,34 @@
    ]
   },
   {
-   "display": "Acheter selle vélo",
+   "display": "Sonnette vélo",
    "url": "/accessoires/selles-guidons/",
    "dePath": "/zubehoer/sattel-lenker",
    "name": "Selles, guidons et poignées",
    "type": "accessory",
    "source": "bank",
    "primary": {
-    "keyword": "acheter selle velo",
-    "intent": "T",
-    "volume": 20,
-    "kd": 19,
+    "keyword": "sonnette velo",
+    "volume": 1600,
+    "kd": 8,
+    "intent": "I",
     "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "selle velo pas cher",
-     "intent": "C",
-     "volume": 30,
-     "kd": 18
+     "keyword": "sonnette velo electrique",
+     "volume": 170,
+     "kd": 17,
+     "intent": "I"
     },
     {
-     "keyword": "selle velo prix",
-     "intent": "T",
-     "volume": 20,
-     "kd": 11
+     "keyword": "sonnette electrique pour velo",
+     "volume": 140,
+     "kd": 11,
+     "intent": "I"
     }
    ],
-   "faq": [
-    {
-     "keyword": "selle velo",
-     "intent": "I",
-     "volume": 3600,
-     "kd": 14
-    },
-    {
-     "keyword": "sonnette velo",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 8
-    },
-    {
-     "keyword": "selle velo confortable",
-     "intent": "I",
-     "volume": 480,
-     "kd": 15
-    },
-    {
-     "keyword": "sonnette velo electrique",
-     "intent": "I",
-     "volume": 170,
-     "kd": 17
-    },
-    {
-     "keyword": "vélo électrique avec accélérateur poignée",
-     "intent": "I",
-     "volume": 90,
-     "kd": 12
-    }
-   ]
+   "faq": []
   },
   {
    "display": "Accessoires pour vélo",

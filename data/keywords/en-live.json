@@ -3255,81 +3255,69 @@
    ]
   },
   {
-   "display": "Bicycle helmet female",
+   "display": "E bike helmet",
    "url": "/accessories/helmets/",
    "dePath": "/zubehoer/helme",
    "name": "Helmets",
    "type": "accessory",
    "source": "bank",
    "primary": {
-    "keyword": "bicycle helmet female",
-    "intent": "T",
-    "volume": 2400,
-    "kd": 13,
+    "keyword": "e bike helmet",
+    "volume": 720,
+    "kd": 6,
+    "intent": "C",
     "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "road bike cycling helmets",
-     "intent": "C",
-     "volume": 1900,
-     "kd": 21
+     "keyword": "ebike helmet",
+     "volume": 590,
+     "kd": 4,
+     "intent": "C"
     },
     {
-     "keyword": "helmet bike mens",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 23
+     "keyword": "electric bike helmet",
+     "volume": 390,
+     "kd": 16,
+     "intent": "C"
     },
     {
-     "keyword": "bicycle road helmets",
-     "intent": "C",
-     "volume": 1300,
-     "kd": 22
+     "keyword": "folding helmet",
+     "volume": 260,
+     "kd": 19,
+     "intent": "T"
     },
     {
-     "keyword": "bicycle helmet road bike",
-     "intent": "C",
-     "volume": 1300,
-     "kd": 15
+     "keyword": "buy bike helmet",
+     "volume": 110,
+     "kd": 26,
+     "intent": "T"
     },
     {
-     "keyword": "womens bike helmet",
-     "intent": "C",
-     "volume": 1000,
-     "kd": 13
+     "keyword": "bike helmet uk",
+     "volume": 110,
+     "kd": 28,
+     "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "male cycle helmet",
-     "intent": "I",
-     "volume": 3600,
-     "kd": 17
+     "keyword": "bike helmet",
+     "volume": 12100,
+     "kd": 30,
+     "intent": "I"
     },
     {
-     "keyword": "road bike helmet",
-     "intent": "I",
-     "volume": 2400,
-     "kd": 23
+     "keyword": "smart bike helmet",
+     "volume": 210,
+     "kd": 2,
+     "intent": "I"
     },
     {
-     "keyword": "helmet bike women's",
-     "intent": "I",
-     "volume": 2400,
-     "kd": 13
-    },
-    {
-     "keyword": "women's helmet for bike",
-     "intent": "I",
-     "volume": 1900,
-     "kd": 13
-    },
-    {
-     "keyword": "ladies cycle helmet",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 14
+     "keyword": "buy cycle helmet",
+     "volume": 70,
+     "kd": 16,
+     "intent": "C"
     }
    ]
   },
@@ -3342,146 +3330,134 @@
    "source": "bank",
    "primary": {
     "keyword": "panniers bike",
-    "intent": "T",
     "volume": 1300,
     "kd": 19,
+    "intent": "T",
     "source": "bank"
    },
    "secondary": [
     {
      "keyword": "cycle panniers",
-     "intent": "C",
      "volume": 1900,
-     "kd": 23
+     "kd": 23,
+     "intent": "C"
     },
     {
      "keyword": "bike pannier",
-     "intent": "C",
      "volume": 1000,
-     "kd": 28
+     "kd": 28,
+     "intent": "C"
+    },
+    {
+     "keyword": "bike pannier bag",
+     "volume": 1000,
+     "kd": 18,
+     "intent": "C"
     },
     {
      "keyword": "cycle pannier",
-     "intent": "C",
      "volume": 590,
-     "kd": 19
+     "kd": 19,
+     "intent": "C"
     },
     {
      "keyword": "panniers bicycle",
-     "intent": "C",
      "volume": 320,
-     "kd": 28
-    },
-    {
-     "keyword": "bike panniers uk",
-     "intent": "C",
-     "volume": 260,
-     "kd": 22
+     "kd": 28,
+     "intent": "C"
     }
    ],
    "faq": [
     {
      "keyword": "bicycle with panniers",
-     "intent": "I",
      "volume": 2400,
-     "kd": 28
-    },
-    {
-     "keyword": "basketbike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 28
+     "kd": 28,
+     "intent": "I"
     },
     {
      "keyword": "panniers for bikes",
-     "intent": "I",
      "volume": 720,
-     "kd": 26
-    },
-    {
-     "keyword": "bikebasket",
-     "intent": "I",
-     "volume": 590,
-     "kd": 13
+     "kd": 26,
+     "intent": "I"
     },
     {
      "keyword": "bicycle panniers uk",
-     "intent": "C",
      "volume": 260,
-     "kd": 22
+     "kd": 22,
+     "intent": "C"
+    },
+    {
+     "keyword": "bike panniers uk",
+     "volume": 260,
+     "kd": 22,
+     "intent": "C"
     }
    ]
   },
   {
-   "display": "Bicycle trailer",
+   "display": "Pannier rack",
    "url": "/accessories/racks-trailers/",
    "dePath": "/zubehoer/gepaecktraeger-anhaenger",
    "name": "Racks, seats and trailers",
    "type": "accessory",
    "source": "bank",
    "primary": {
-    "keyword": "bicycle trailer",
+    "keyword": "pannier rack",
+    "volume": 1900,
+    "kd": 23,
     "intent": "T",
-    "volume": 1600,
-    "kd": 13,
     "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "child bike seat",
-     "intent": "C",
-     "volume": 2900,
-     "kd": 15
-    },
-    {
-     "keyword": "baby bike seat",
-     "intent": "C",
-     "volume": 2400,
-     "kd": 21
-    },
-    {
      "keyword": "bicycle rack",
-     "intent": "T",
      "volume": 1300,
-     "kd": 26
+     "kd": 26,
+     "intent": "T"
     },
     {
-     "keyword": "bike seat for child",
-     "intent": "C",
-     "volume": 40,
-     "kd": 19
+     "keyword": "rear pannier rack",
+     "volume": 210,
+     "kd": 24,
+     "intent": "C"
+    },
+    {
+     "keyword": "bike rack uk",
+     "volume": 70,
+     "kd": 12,
+     "intent": "T"
     }
    ],
    "faq": [
     {
      "keyword": "bike rack",
-     "intent": "I",
      "volume": 14800,
-     "kd": 16
+     "kd": 16,
+     "intent": "I"
     },
     {
-     "keyword": "bike trailer",
-     "intent": "I",
-     "volume": 5400,
-     "kd": 26
-    },
-    {
-     "keyword": "kids bike trailer",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 11
+     "keyword": "bike carrier",
+     "volume": 1900,
+     "kd": 28,
+     "intent": "I"
     },
     {
      "keyword": "front bike rack",
-     "intent": "I",
      "volume": 1300,
-     "kd": 25
+     "kd": 25,
+     "intent": "I"
     },
     {
      "keyword": "rear bike rack",
-     "intent": "I",
      "volume": 1000,
-     "kd": 14
+     "kd": 14,
+     "intent": "I"
+    },
+    {
+     "keyword": "bike child seat",
+     "volume": 590,
+     "kd": 21,
+     "intent": "I"
     }
    ]
   },
@@ -3857,81 +3833,39 @@
    ]
   },
   {
-   "display": "Saddle bicycle seats",
+   "display": "Bike bell",
    "url": "/accessories/saddles-handlebars/",
    "dePath": "/zubehoer/sattel-lenker",
    "name": "Saddles and handlebars",
    "type": "accessory",
    "source": "bank",
    "primary": {
-    "keyword": "saddle bicycle seats",
-    "intent": "T",
-    "volume": 1600,
-    "kd": 25,
+    "keyword": "bike bell",
+    "volume": 2400,
+    "kd": 27,
+    "intent": "C",
     "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "bike bell",
-     "intent": "C",
+     "keyword": "bicycle bell",
      "volume": 2400,
-     "kd": 27
+     "kd": 22,
+     "intent": "C"
     },
     {
-     "keyword": "mt bike grips",
-     "intent": "C",
-     "volume": 2400,
-     "kd": 20
-    },
-    {
-     "keyword": "mountain bike grips",
-     "intent": "C",
-     "volume": 1600,
-     "kd": 19
-    },
-    {
-     "keyword": "bicycle saddle",
-     "intent": "C",
-     "volume": 1300,
-     "kd": 23
-    },
-    {
-     "keyword": "bike saddles",
-     "intent": "C",
-     "volume": 720,
-     "kd": 17
+     "keyword": "bicycle bell uk",
+     "volume": 70,
+     "kd": 16,
+     "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "bike grips",
-     "intent": "I",
-     "volume": 2900,
-     "kd": 27
-    },
-    {
      "keyword": "bell bike bell",
-     "intent": "I",
      "volume": 2400,
-     "kd": 13
-    },
-    {
-     "keyword": "bike saddle",
-     "intent": "I",
-     "volume": 2400,
-     "kd": 22
-    },
-    {
-     "keyword": "saddle in bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 20
-    },
-    {
-     "keyword": "saddle of bicycle",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 15
+     "kd": 13,
+     "intent": "I"
     }
    ]
   },

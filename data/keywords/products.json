@@ -1509,12 +1509,6 @@
    ],
    "faq": [
     {
-     "keyword": "scott gravel bike",
-     "volume": 4400,
-     "kd": 28,
-     "intent": "-"
-    },
-    {
      "keyword": "scott e gravel",
      "volume": 140,
      "kd": 23,
@@ -21255,12 +21249,6 @@
    },
    "secondary": [
     {
-     "keyword": "faltschloss",
-     "volume": 1900,
-     "kd": 21,
-     "intent": "C"
-    },
-    {
      "keyword": "faltschloss für fahrrad",
      "volume": 880,
      "kd": 16,
@@ -21374,12 +21362,6 @@
      "keyword": "ebike helm",
      "volume": 480,
      "kd": 12,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradhelm e bike",
-     "volume": 320,
-     "kd": 9,
      "intent": "I"
     },
     {

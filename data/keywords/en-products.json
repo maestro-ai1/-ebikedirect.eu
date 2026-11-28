@@ -65071,12 +65071,6 @@
    },
    "secondary": [
     {
-     "keyword": "bike bell",
-     "intent": "C",
-     "volume": 2400,
-     "kd": 27
-    },
-    {
      "keyword": "bicycle bell",
      "intent": "C",
      "volume": 2400,
@@ -65140,12 +65134,6 @@
     "source": "name"
    },
    "secondary": [
-    {
-     "keyword": "bike bell",
-     "intent": "C",
-     "volume": 2400,
-     "kd": 27
-    },
     {
      "keyword": "bicycle bell",
      "intent": "C",
@@ -65211,12 +65199,6 @@
    },
    "secondary": [
     {
-     "keyword": "bike bell",
-     "intent": "C",
-     "volume": 2400,
-     "kd": 27
-    },
-    {
      "keyword": "bicycle bell",
      "intent": "C",
      "volume": 2400,
@@ -65280,12 +65262,6 @@
     "source": "name"
    },
    "secondary": [
-    {
-     "keyword": "bike bell",
-     "intent": "C",
-     "volume": 2400,
-     "kd": 27
-    },
     {
      "keyword": "bicycle bell",
      "intent": "C",

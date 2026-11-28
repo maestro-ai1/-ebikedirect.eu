@@ -6,7 +6,14 @@ const dry = process.argv.includes('--dry');
 const mk = (process.argv[2] || 'fr,en').split(',');
 const FILES = { fr: 'data/keywords/fr-live.json', en: 'data/keywords/en-live.json', de: 'data/keywords/de.json' };
 // pages whose bigger keyword does not describe what the page sells (read one by one, see the audit report)
-const NOFIT = new Set(['/fr/velos-electriques/vtt-electrique/', '/en/accessories/rain-clothing/']);
+const NOFIT = new Set(['/fr/velos-electriques/vtt-electrique/', '/en/accessories/rain-clothing/',
+  // German pages, read one by one 2026-11-28: bigger keyword names goods the shop does not sell or that have their own page, or fits only part of the page
+  '/de/marken/bosch/', // Bosch computers are not sold
+  '/de/zubehoer/werkzeug-pflege/', // pumps have their own page /zubehoer/luftpumpen-inflatoren
+  '/de/e-bikes/radgroesse/', // "e bike 20 zoll" fits only one of the wheel sizes the page lists: needs a decision
+  '/de/e-bikes/leichte-carbon-e-bikes/', // "light e mtb" fits only the mountain-bike part of the page: needs a decision
+  '/de/zubehoer/sattel-lenker/' // the shop sells bells, no grips: "fahrradgriffe ergonomisch" names goods not sold (swap reverted 2026-11-28)
+]);
 const rows = JSON.parse(fs.readFileSync('.image-work/tc-audit.json', 'utf8')).filter((r) => r.kind === 'page' && mk.includes(r.m));
 for (const m of mk) {
   const f = FILES[m]; const d = JSON.parse(fs.readFileSync(f, 'utf8')); const log = [];

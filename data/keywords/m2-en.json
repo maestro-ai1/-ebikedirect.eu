@@ -129,6 +129,14 @@
    "tVolume": 0,
    "ratio": null
   },
+  "/en/accessories/helmets": {
+   "primary": "e bike helmet",
+   "intent": "C",
+   "volume": 720,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
   "/en/accessories/mudguards-stands": {
    "primary": "mud guards for bicycles",
    "intent": "C",
@@ -144,6 +152,14 @@
    "bestT": "mountain bike phone case",
    "tVolume": 90,
    "ratio": 40
+  },
+  "/en/accessories/saddles-handlebars": {
+   "primary": "bike bell",
+   "intent": "C",
+   "volume": 2400,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
   },
   "/en/brands": {
    "primary": "electric bike brands",

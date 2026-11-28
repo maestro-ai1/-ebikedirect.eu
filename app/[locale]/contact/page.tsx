@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { useI18n } from '@/context/i18n-context';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
+import { readSource } from '@/components/layout/source-tracker';
 import { MapPin, Mail, Phone, Clock, Send, CheckCircle2, ShieldCheck, Wrench } from '@/components/ui/icons';
 
 export default function ContactPage() {
@@ -15,10 +16,35 @@ export default function ContactPage() {
     message: ''
   });
   const [submitted, setSubmitted] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [trap, setTrap] = useState(''); // honeypot: hidden from people, filled by bots
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const ERR: Record<string, { server: string; fields: string; net: string }> = {
+    de: { server: 'Die Nachricht konnte gerade nicht gesendet werden. Bitte schreiben Sie uns an sales@ebikedirect.eu oder per WhatsApp an +49 177 9354855.', fields: 'Bitte Name, gültige E-Mail-Adresse und eine Nachricht eingeben.', net: 'Keine Verbindung. Bitte versuchen Sie es erneut.' },
+    fr: { server: "Le message n'a pas pu être envoyé. Écrivez-nous à sales@ebikedirect.eu ou sur WhatsApp au +49 177 9354855.", fields: 'Veuillez saisir votre nom, une adresse e-mail valide et un message.', net: 'Pas de connexion. Veuillez réessayer.' },
+    en: { server: 'Your message could not be sent right now. Please write to sales@ebikedirect.eu or message us on WhatsApp at +49 177 9354855.', fields: 'Please enter your name, a valid e-mail address and a message.', net: 'No connection. Please try again.' }
+  };
+  const er = ERR[locale] || ERR.en;
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (busy) return;
+    setBusy(true);
+    setError('');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...formData, locale, source: readSource(), website: trap })
+      });
+      const j = await res.json().catch(() => ({}));
+      if (res.ok && j.ok) setSubmitted(true);
+      else setError(res.status === 400 ? er.fields : er.server);
+    } catch {
+      setError(er.net);
+    }
+    setBusy(false);
   };
 
   return (
@@ -215,9 +241,16 @@ export default function ContactPage() {
                     />
                   </div>
 
+                  <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}>
+                    <label>Website<input type="text" tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} /></label>
+                  </div>
+
+                  {error && <div role="alert" className="text-xs font-semibold text-[#c62828] bg-red-50 border border-red-200 rounded-md px-3 py-2">{error}</div>}
+
                   <button
                     type="submit"
-                    className="w-full py-3 px-4 rounded-xl bg-[#FF5722] hover:bg-[#E64A19] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#FF5722]/30 transition-all flex items-center justify-center gap-2"
+                    disabled={busy}
+                    className="w-full py-3 px-4 rounded-xl bg-[#FF5722] hover:bg-[#E64A19] disabled:opacity-60 text-white text-xs sm:text-sm font-bold shadow-md shadow-[#FF5722]/30 transition-all flex items-center justify-center gap-2"
                   >
                     <Send className="w-4 h-4" />
                     <span>{u('contact.send')}</span>

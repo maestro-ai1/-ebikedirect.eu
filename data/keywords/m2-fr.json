@@ -129,6 +129,14 @@
    "tVolume": 110,
    "ratio": 21.8
   },
+  "/fr/accessoires/selles-guidons": {
+   "primary": "sonnette velo",
+   "intent": "I",
+   "volume": 1600,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
   "/fr/accessoires": {
    "primary": "accessoires pour velo",
    "intent": "C",

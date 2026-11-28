@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 
 // WebForge robots: search crawlers, AI agents (allowed to read the public catalogue) and bulk scrapers (blocked) are separate groups.
 // Private paths (cart, checkout, order API) stay closed for everyone.
-const PRIVATE = ['/api/order', '/cart', '/checkout', '/checkout/*'];
+const PRIVATE = ['/api/order', '/api/contact', '/cart', '/checkout', '/checkout/*'];
 
 export default function robots(): MetadataRoute.Robots {
   const baseUrl = process.env.APP_URL || 'https://ebikedirect.eu';

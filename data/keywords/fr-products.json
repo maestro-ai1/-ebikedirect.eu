@@ -58401,14 +58401,7 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": [
-    {
-     "keyword": "sonnette velo",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 8
-    }
-   ]
+   "faq": []
   },
   "crane-mini-karen-fahrradklingel": {
    "name": "Crane Mini Karen Sonnette de vélo",
@@ -58422,14 +58415,7 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": [
-    {
-     "keyword": "sonnette velo",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 8
-    }
-   ]
+   "faq": []
   },
   "crane-mini-suzu-fahrradklingel": {
    "name": "Crane Mini Suzu Sonnette de vélo",
@@ -58443,14 +58429,7 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": [
-    {
-     "keyword": "sonnette velo",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 8
-    }
-   ]
+   "faq": []
   },
   "basil-portland-fahrradklingel-messing": {
    "name": "Basil Portland Sonnette de vélo Laiton",
@@ -58464,14 +58443,7 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": [
-    {
-     "keyword": "sonnette velo",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 8
-    }
-   ]
+   "faq": []
   },
   "garmin-edge-540": {
    "name": "Garmin Edge 540 compteur GPS vélo",

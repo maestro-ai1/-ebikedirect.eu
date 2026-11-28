@@ -8,17 +8,18 @@
    "type": "home",
    "name": "Startseite",
    "primary": {
-    "keyword": "e-bike kaufen",
-    "volume": 2900,
-    "kd": 20,
-    "intent": "T"
+    "keyword": "elektrofahrrad",
+    "volume": 33100,
+    "kd": 29,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "elektrofahrrad",
-     "volume": 33100,
-     "kd": 29,
-     "intent": "C"
+     "keyword": "e-bike kaufen",
+     "volume": 2900,
+     "kd": 20,
+     "intent": "T"
     },
     {
      "keyword": "elektrorad",
@@ -28,8 +29,9 @@
     }
    ],
    "faq": [],
-   "metaTitle": "E-Bike kaufen: Elektrofahrrad online | ebikedirect.eu",
-   "metaDescription": "E-Bike kaufen bei ebikedirect.eu: Elektrofahrräder von Kalkhoff, Haibike, Cube und Riese & Müller. 2 Jahre Garantie, große Auswahl. Jetzt entdecken!"
+   "metaTitle": "Elektrofahrrad kaufen: E-Bike online | ebikedirect.eu",
+   "metaDescription": "Elektrofahrrad kaufen bei ebikedirect.eu: E-Bikes von Kalkhoff, Haibike, Cube und Riese & Müller. 2 Jahre Garantie, große Auswahl. Jetzt entdecken!",
+   "display": "Elektrofahrrad"
   },
   {
    "url": "/e-bikes/",
@@ -243,17 +245,18 @@
    "type": "category",
    "name": "Damen-E-Bikes",
    "primary": {
-    "keyword": "damen e bike kaufen",
-    "volume": 590,
-    "kd": 26,
-    "intent": "T"
+    "keyword": "e bike damen",
+    "volume": 27100,
+    "kd": 20,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "e bike damen",
-     "volume": 27100,
-     "kd": 20,
-     "intent": "C"
+     "keyword": "damen e bike kaufen",
+     "volume": 590,
+     "kd": 26,
+     "intent": "T"
     },
     {
      "keyword": "e fahrrad damen",
@@ -311,24 +314,26 @@
      "kd": 11,
      "intent": "I"
     }
-   ]
+   ],
+   "display": "E bike damen"
   },
   {
    "url": "/e-bikes/s-pedelec/",
    "type": "category",
    "name": "S-Pedelec (45 km/h)",
    "primary": {
-    "keyword": "s pedelec kaufen",
-    "volume": 720,
-    "kd": 18,
-    "intent": "T"
+    "keyword": "e bike bis 45 km h",
+    "volume": 1600,
+    "kd": 16,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "e bike bis 45 km h",
-     "volume": 1600,
-     "kd": 16,
-     "intent": "C"
+     "keyword": "s pedelec kaufen",
+     "volume": 720,
+     "kd": 18,
+     "intent": "T"
     },
     {
      "keyword": "pedelec über 45 km h",
@@ -363,6 +368,12 @@
      "intent": "I"
     },
     {
+     "keyword": "s-pedelecs",
+     "volume": 3600,
+     "kd": 30,
+     "intent": "N"
+    },
+    {
      "keyword": "e bike 45 km h",
      "volume": 2400,
      "kd": 15,
@@ -379,14 +390,9 @@
      "volume": 1300,
      "kd": 17,
      "intent": "I"
-    },
-    {
-     "keyword": "e bike mit 45 km h",
-     "volume": 1000,
-     "kd": 18,
-     "intent": "I"
     }
-   ]
+   ],
+   "display": "E bike bis 45 km h"
   },
   {
    "url": "/e-bikes/leichte-carbon-e-bikes/",
@@ -618,17 +624,18 @@
    "type": "category",
    "name": "Herren-E-Bikes",
    "primary": {
-    "keyword": "herren e bike kaufen",
-    "volume": 480,
-    "kd": 28,
-    "intent": "T"
+    "keyword": "e bike herren",
+    "volume": 22200,
+    "kd": 22,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "e bike herren",
-     "volume": 22200,
-     "kd": 22,
-     "intent": "C"
+     "keyword": "herren e bike kaufen",
+     "volume": 480,
+     "kd": 28,
+     "intent": "T"
     },
     {
      "keyword": "ebike herren",
@@ -686,7 +693,8 @@
      "kd": 10,
      "intent": "I"
     }
-   ]
+   ],
+   "display": "E bike herren"
   },
   {
    "url": "/finanzierung-leasing/",
@@ -1101,17 +1109,18 @@
    "type": "category",
    "name": "Kinder- & Jugend-E-Bikes",
    "primary": {
-    "keyword": "e-bike kinder 10 jahre",
-    "volume": 590,
-    "kd": 21,
-    "intent": "T"
+    "keyword": "kinder e bike",
+    "volume": 4400,
+    "kd": 14,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "kinder e bike",
-     "volume": 4400,
-     "kd": 14,
-     "intent": "C"
+     "keyword": "e-bike kinder 10 jahre",
+     "volume": 590,
+     "kd": 21,
+     "intent": "T"
     },
     {
      "keyword": "e bike kinderen",
@@ -1169,7 +1178,8 @@
      "kd": 11,
      "intent": "I"
     }
-   ]
+   ],
+   "display": "Kinder e bike"
   },
   {
    "url": "/e-bikes/senioren-komfort/",
@@ -1302,14 +1312,14 @@
      "intent": "I"
     },
     {
-     "keyword": "gravel bike e bike",
-     "volume": 1000,
-     "kd": 17,
-     "intent": "I"
+     "keyword": "e gravel",
+     "volume": 1300,
+     "kd": 20,
+     "intent": "N"
     },
     {
-     "keyword": "rennrad ebike",
-     "volume": 480,
+     "keyword": "gravel bike e bike",
+     "volume": 1000,
      "kd": 17,
      "intent": "I"
     }
@@ -1440,6 +1450,12 @@
      "intent": "N"
     },
     {
+     "keyword": "cube bike",
+     "volume": 6600,
+     "kd": 25,
+     "intent": "N"
+    },
+    {
      "keyword": "cube e bike fully",
      "volume": 5400,
      "kd": 27,
@@ -1455,12 +1471,6 @@
      "keyword": "cube mtb",
      "volume": 2900,
      "kd": 24,
-     "intent": "N"
-    },
-    {
-     "keyword": "cube trekking e bike",
-     "volume": 1900,
-     "kd": 18,
      "intent": "N"
     }
    ]
@@ -2319,6 +2329,12 @@
      "intent": "N"
     },
     {
+     "keyword": "flyer bikes",
+     "volume": 1000,
+     "kd": 30,
+     "intent": "N"
+    },
+    {
      "keyword": "damen ebike flyer",
      "volume": 880,
      "kd": 12,
@@ -2537,10 +2553,11 @@
    "type": "brand",
    "name": "Tenways",
    "primary": {
-    "keyword": "tenways e bike",
-    "volume": 2900,
-    "kd": 28,
-    "intent": "N"
+    "keyword": "tenways",
+    "volume": 12100,
+    "kd": 17,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2570,9 +2587,9 @@
    ],
    "faq": [
     {
-     "keyword": "tenways",
-     "volume": 12100,
-     "kd": 30,
+     "keyword": "tenways e bike",
+     "volume": 2900,
+     "kd": 28,
      "intent": "N"
     },
     {
@@ -2651,15 +2668,15 @@
      "intent": "N"
     },
     {
-     "keyword": "winora fahrräder",
-     "volume": 390,
-     "kd": 27,
+     "keyword": "winora e bikes",
+     "volume": 590,
+     "kd": 19,
      "intent": "N"
     },
     {
-     "keyword": "winora bikes",
+     "keyword": "winora fahrräder",
      "volume": 390,
-     "kd": 28,
+     "kd": 27,
      "intent": "N"
     }
    ]
@@ -2669,10 +2686,11 @@
    "type": "brand",
    "name": "Scott",
    "primary": {
-    "keyword": "scott ebike",
-    "volume": 2400,
-    "kd": 27,
-    "intent": "N"
+    "keyword": "scott gravel bike",
+    "volume": 4400,
+    "kd": 16,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2726,10 +2744,10 @@
      "intent": "I"
     },
     {
-     "keyword": "ebike fully scott",
-     "volume": 320,
-     "kd": 23,
-     "intent": "I"
+     "keyword": "scott ebike",
+     "volume": 2400,
+     "kd": 27,
+     "intent": "N"
     }
    ]
   },
@@ -3026,10 +3044,11 @@
    "type": "brand",
    "name": "Kettler",
    "primary": {
-    "keyword": "kettler fahrrad",
-    "volume": 3600,
-    "kd": 20,
-    "intent": "N"
+    "keyword": "kettler e bike",
+    "volume": 2900,
+    "kd": 21,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3065,10 +3084,10 @@
    ],
    "faq": [
     {
-     "keyword": "kettler e bike",
-     "volume": 2900,
-     "kd": 21,
-     "intent": "I"
+     "keyword": "kettler fahrrad",
+     "volume": 3600,
+     "kd": 20,
+     "intent": "N"
     },
     {
      "keyword": "kettler ebike",
@@ -3347,6 +3366,12 @@
      "intent": "I"
     },
     {
+     "keyword": "giant e bikes fully",
+     "volume": 590,
+     "kd": 20,
+     "intent": "N"
+    },
+    {
      "keyword": "fahrrad giant",
      "volume": 480,
      "kd": 28,
@@ -3363,12 +3388,6 @@
      "volume": 260,
      "kd": 27,
      "intent": "I"
-    },
-    {
-     "keyword": "giant e bike herren",
-     "volume": 260,
-     "kd": 28,
-     "intent": "N"
     }
    ]
   },
@@ -3698,10 +3717,11 @@
    "type": "brand",
    "name": "Yamaha (Motor-Marke)",
    "primary": {
-    "keyword": "yamaha e bike motoren",
-    "volume": 720,
-    "kd": 17,
-    "intent": "N"
+    "keyword": "e bike yamaha",
+    "volume": 1300,
+    "kd": 19,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3719,10 +3739,10 @@
    ],
    "faq": [
     {
-     "keyword": "e bike yamaha",
-     "volume": 1300,
-     "kd": 15,
-     "intent": "I"
+     "keyword": "yamaha e bike motoren",
+     "volume": 720,
+     "kd": 17,
+     "intent": "N"
     },
     {
      "keyword": "yamaha ebike",
@@ -4580,16 +4600,17 @@
    "type": "brand",
    "name": "Urban Arrow",
    "primary": {
-    "keyword": "fahrrad urban arrow",
-    "volume": 70,
-    "kd": 20,
-    "intent": "T"
+    "keyword": "urban arrow",
+    "volume": 5400,
+    "kd": 18,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "urban arrow",
-     "volume": 5400,
-     "kd": 18,
+     "keyword": "fahrrad urban arrow",
+     "volume": 70,
+     "kd": 20,
      "intent": "T"
     },
     {
@@ -4648,74 +4669,51 @@
      "kd": 12,
      "intent": "I"
     }
-   ]
+   ],
+   "display": "Urban arrow"
   },
   {
    "url": "/zubehoer/helme/",
    "type": "accessory",
    "name": "Helme",
    "primary": {
-    "keyword": "abus fahrradhelm",
-    "volume": 9900,
-    "kd": 27,
-    "intent": "T"
+    "keyword": "fahrradhelm e bike",
+    "volume": 320,
+    "kd": 14,
+    "intent": "C",
+    "source": "bank"
    },
-   "secondary": [
-    {
-     "keyword": "fahrradhelm ökotest",
-     "volume": 3600,
-     "kd": 24,
-     "intent": "C"
-    },
-    {
-     "keyword": "rennrad helme",
-     "volume": 2900,
-     "kd": 15,
-     "intent": "C"
-    },
-    {
-     "keyword": "poc fahrradhelm",
-     "volume": 2400,
-     "kd": 23,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradhelm damen testsieger",
-     "volume": 1900,
-     "kd": 27,
-     "intent": "C"
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "fahrradhelm damen",
      "volume": 22200,
-     "kd": 23,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "fahrradhelm herren",
      "volume": 14800,
-     "kd": 20,
+     "kd": 16,
      "intent": "I"
     },
     {
-     "keyword": "fahrradhelm kinder",
-     "volume": 12100,
-     "kd": 26,
+     "keyword": "helm für fahrrad",
+     "volume": 2900,
+     "kd": 11,
      "intent": "I"
     },
     {
-     "keyword": "rennrad helm",
-     "volume": 8100,
+     "keyword": "fahrrad helm herren",
+     "volume": 2400,
+     "kd": 16,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrradhelme herren",
+     "volume": 1900,
      "kd": 17,
      "intent": "I"
-    },
-    {
-     "keyword": "fahrradhelm mit visier",
-     "volume": 5400,
-     "kd": 19,
-     "intent": "-"
     }
    ]
   },
@@ -4724,24 +4722,13 @@
    "type": "accessory",
    "name": "Gepäckträger & Anhänger",
    "primary": {
-    "keyword": "uebler fahrradträger",
-    "volume": 4400,
-    "kd": 18,
-    "intent": "T"
+    "keyword": "gepäckträger fahrrad",
+    "volume": 5400,
+    "kd": 27,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "fahrradträger 4 fahrräder",
-     "volume": 3600,
-     "kd": 19,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrrad anhängerkupplung",
-     "volume": 2900,
-     "kd": 22,
-     "intent": "T"
-    },
     {
      "keyword": "fahrradgepäckträger",
      "volume": 2400,
@@ -4749,47 +4736,59 @@
      "intent": "T"
     },
     {
-     "keyword": "fahrradhalter für e bikes",
-     "volume": 1900,
-     "kd": 25,
+     "keyword": "gepäckträger für fahrrad",
+     "volume": 1000,
+     "kd": 24,
      "intent": "T"
     },
     {
-     "keyword": "fahrrad gepäckträger vorne",
-     "volume": 1900,
-     "kd": 17,
+     "keyword": "gepäckträger für e bike",
+     "volume": 480,
+     "kd": 10,
+     "intent": "T"
+    },
+    {
+     "keyword": "gepäckträger e bike",
+     "volume": 480,
+     "kd": 16,
+     "intent": "C"
+    },
+    {
+     "keyword": "e bike mit gepäckträger",
+     "volume": 320,
+     "kd": 12,
      "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "fahrradträger e bike",
-     "volume": 6600,
-     "kd": 19,
-     "intent": "I"
-    },
-    {
-     "keyword": "gepäckträger fahrrad",
-     "volume": 5400,
-     "kd": 27,
-     "intent": "I"
-    },
-    {
-     "keyword": "e bike fahrradhalter",
+     "keyword": "gepäckträgertasche",
      "volume": 4400,
-     "kd": 20,
+     "kd": 23,
      "intent": "I"
     },
     {
-     "keyword": "fahrradträger von übler",
-     "volume": 4400,
-     "kd": 22,
+     "keyword": "fahrrad gepäckträger vorne",
+     "volume": 1900,
+     "kd": 10,
      "intent": "I"
     },
     {
-     "keyword": "anhängerkupplung fahrradträger",
-     "volume": 3600,
-     "kd": 29,
+     "keyword": "frontgepäckträger fahrrad",
+     "volume": 1300,
+     "kd": 10,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrräder mit gepäckträger vorne",
+     "volume": 1000,
+     "kd": 12,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrrad mit gepäckträger vorne",
+     "volume": 880,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -4799,72 +4798,61 @@
    "type": "accessory",
    "name": "Taschen & Körbe",
    "primary": {
-    "keyword": "reisenthel fahrradkorb",
-    "volume": 5400,
-    "kd": 17,
-    "intent": "T"
+    "keyword": "packtaschen fahrrad",
+    "volume": 1600,
+    "kd": 22,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "fahrradtaschen gepäckträger",
-     "volume": 6600,
+     "keyword": "fahrradtasche rahmen",
+     "volume": 1300,
+     "kd": 11,
+     "intent": "T"
+    },
+    {
+     "keyword": "kleine fahrradtasche",
+     "volume": 880,
      "kd": 23,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradkörbe von reisenthel",
-     "volume": 3600,
-     "kd": 23,
      "intent": "T"
     },
     {
-     "keyword": "klickfix fahrradkorb",
-     "volume": 2900,
-     "kd": 25,
-     "intent": "T"
-    },
-    {
-     "keyword": "fahrrad korb hinten",
-     "volume": 1900,
-     "kd": 18,
-     "intent": "T"
-    },
-    {
-     "keyword": "klickfix fahrradkorb vorne",
-     "volume": 1900,
-     "kd": 21,
+     "keyword": "fahrradtasche mit rucksack",
+     "volume": 720,
+     "kd": 24,
      "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "fahrradkorb hinten",
-     "volume": 9900,
-     "kd": 17,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradkorb",
-     "volume": 9900,
-     "kd": 24,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradkorb vorne",
-     "volume": 8100,
-     "kd": 17,
+     "keyword": "satteltasche fahrrad",
+     "volume": 5400,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "fahrradtasche rucksack",
      "volume": 4400,
-     "kd": 22,
-     "intent": "-"
+     "kd": 20,
+     "intent": "I"
     },
     {
      "keyword": "fahrrad tasche",
-     "volume": 3600,
-     "kd": 26,
+     "volume": 4400,
+     "kd": 29,
+     "intent": "I"
+    },
+    {
+     "keyword": "gepäckträgertasche",
+     "volume": 4400,
+     "kd": 23,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrradtaschen rucksack",
+     "volume": 1600,
+     "kd": 25,
      "intent": "I"
     }
    ]
@@ -4949,34 +4937,23 @@
    "type": "accessory",
    "name": "Beleuchtung",
    "primary": {
-    "keyword": "lupine fahrradlampe",
-    "volume": 880,
-    "kd": 25,
-    "intent": "T"
+    "keyword": "rücklicht",
+    "volume": 1300,
+    "kd": 18,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
+     "keyword": "led fahrradlicht",
+     "volume": 1000,
+     "kd": 27,
+     "intent": "T"
+    },
+    {
      "keyword": "licht für e bikes",
      "volume": 590,
-     "kd": 11,
-     "intent": "C"
-    },
-    {
-     "keyword": "rennrad rücklicht blinkend",
-     "volume": 590,
-     "kd": 18,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrrad lampe vorne",
-     "volume": 590,
-     "kd": 24,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradbeleuchtungsset",
-     "volume": 590,
-     "kd": 25,
+     "kd": 7,
      "intent": "C"
     }
    ],
@@ -4984,26 +4961,32 @@
     {
      "keyword": "fahrradlicht",
      "volume": 6600,
-     "kd": 26,
+     "kd": 32,
      "intent": "I"
     },
     {
      "keyword": "fahrradbeleuchtung",
-     "volume": 5400,
-     "kd": 29,
+     "volume": 4400,
+     "kd": 22,
      "intent": "I"
     },
     {
      "keyword": "fahrrad licht",
      "volume": 4400,
-     "kd": 28,
+     "kd": 29,
      "intent": "I"
     },
     {
      "keyword": "fahrrad rücklicht",
      "volume": 3600,
-     "kd": 19,
-     "intent": "-"
+     "kd": 29,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrradlampe vorne",
+     "volume": 2400,
+     "kd": 26,
+     "intent": "I"
     }
    ]
   },
@@ -5087,109 +5070,82 @@
    "type": "accessory",
    "name": "Schutzbleche & Ständer",
    "primary": {
-    "keyword": "fahrradständer eufab",
-    "volume": 3600,
-    "kd": 24,
-    "intent": "T"
+    "keyword": "fahrradständer",
+    "volume": 33100,
+    "kd": 22,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "fahrradständer",
-     "volume": 27100,
-     "kd": 22,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrrad ständer",
-     "volume": 4400,
-     "kd": 20,
-     "intent": "C"
+     "keyword": "fahrrad seitenständer",
+     "volume": 1000,
+     "kd": 12,
+     "intent": "T"
     },
     {
      "keyword": "seitenständer für fahrräder",
-     "volume": 720,
-     "kd": 15,
+     "volume": 880,
+     "kd": 25,
      "intent": "C"
-    },
-    {
-     "keyword": "fahrradständer mtb",
-     "volume": 720,
-     "kd": 14,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradständer seitenständer",
-     "volume": 720,
-     "kd": 18,
-     "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "schutzblech fürs fahrrad",
-     "volume": 5400,
-     "kd": 21,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradständer boden",
-     "volume": 4400,
-     "kd": 28,
-     "intent": "I"
-    },
-    {
      "keyword": "schutzblech fahrrad",
      "volume": 4400,
-     "kd": 21,
+     "kd": 19,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrrad ständer",
+     "volume": 4400,
+     "kd": 17,
      "intent": "I"
     },
     {
      "keyword": "fahrradständer e bike",
      "volume": 2900,
-     "kd": 13,
+     "kd": 10,
      "intent": "I"
     },
     {
-     "keyword": "wohnwagen fahrradständer",
+     "keyword": "schutzblech",
      "volume": 1900,
-     "kd": 16,
+     "kd": 21,
+     "intent": "I"
+    },
+    {
+     "keyword": "schutzbleche fahrrad",
+     "volume": 1900,
+     "kd": 17,
      "intent": "I"
     }
-   ]
+   ],
+   "display": "Fahrradständer"
   },
   {
    "url": "/zubehoer/schloesser/",
    "type": "accessory",
    "name": "Schlösser",
    "primary": {
-    "keyword": "fahrrad schloss",
-    "volume": 3600,
-    "kd": 25,
-    "intent": "T"
+    "keyword": "faltschloss",
+    "volume": 1900,
+    "kd": 21,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "fahrradschloss kinder",
-     "volume": 1600,
-     "kd": 18,
+     "keyword": "faltschloss fahrrad",
+     "volume": 2400,
+     "kd": 28,
      "intent": "C"
     },
     {
-     "keyword": "airbus fahrradschloss",
+     "keyword": "fahrradschloss mit alarm",
      "volume": 1300,
-     "kd": 25,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradschloss e bike",
-     "volume": 1000,
-     "kd": 20,
-     "intent": "C"
-    },
-    {
-     "keyword": "zahlenschloss fahrrad",
-     "volume": 1000,
-     "kd": 19,
+     "kd": 24,
      "intent": "T"
     },
     {
@@ -5197,38 +5153,50 @@
      "volume": 1000,
      "kd": 19,
      "intent": "C"
+    },
+    {
+     "keyword": "faltschloss für fahrrad",
+     "volume": 880,
+     "kd": 17,
+     "intent": "C"
+    },
+    {
+     "keyword": "abus rahmenschlösser",
+     "volume": 480,
+     "kd": 8,
+     "intent": "T"
     }
    ],
    "faq": [
     {
      "keyword": "abus fahrradschloss",
      "volume": 12100,
-     "kd": 30,
+     "kd": 33,
      "intent": "N"
     },
     {
-     "keyword": "testsieger fahrradschloss",
-     "volume": 1600,
+     "keyword": "fahrrad schloss",
+     "volume": 3600,
      "kd": 27,
      "intent": "I"
     },
     {
-     "keyword": "fahrradschloss mit alarm",
-     "volume": 1300,
-     "kd": 24,
+     "keyword": "kettenschloss fahrrad",
+     "volume": 2900,
+     "kd": 18,
+     "intent": "I"
+    },
+    {
+     "keyword": "rahmenschloss",
+     "volume": 1600,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "fahrradschlösser von abus",
      "volume": 1300,
-     "kd": 30,
+     "kd": 24,
      "intent": "N"
-    },
-    {
-     "keyword": "trelock fahrradschloss",
-     "volume": 1300,
-     "kd": 23,
-     "intent": "I"
     }
    ]
   },
@@ -5387,75 +5355,29 @@
    "type": "accessory",
    "name": "Sättel, Lenker & Griffe",
    "primary": {
-    "keyword": "fahrradklingel elektrisch",
-    "volume": 590,
-    "kd": 20,
-    "intent": "T"
+    "keyword": "fahrradklingel",
+    "volume": 6600,
+    "kd": 24,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "fahrradgriffe ergonomisch",
-     "volume": 1300,
-     "kd": 27,
+     "keyword": "fahrrad klingel",
+     "volume": 2400,
+     "kd": 25,
      "intent": "C"
-    },
-    {
-     "keyword": "klingel für fahrräder",
-     "volume": 1000,
-     "kd": 23,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradklingel laut",
-     "volume": 720,
-     "kd": 23,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradspiegel e-bike pedelec testsieger",
-     "volume": 390,
-     "kd": 15,
-     "intent": "C"
-    },
-    {
-     "keyword": "klingel kinderfahrrad",
-     "volume": 390,
-     "kd": 14,
-     "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "fahrradklingel",
-     "volume": 6600,
-     "kd": 26,
-     "intent": "-"
-    },
-    {
-     "keyword": "fahrradspiegel",
-     "volume": 4400,
-     "kd": 15,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradgriffe",
-     "volume": 4400,
-     "kd": 22,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrrad klingel",
-     "volume": 2400,
-     "kd": 24,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradklingel kinder",
-     "volume": 2400,
-     "kd": 14,
+     "keyword": "klingel für fahrrad",
+     "volume": 720,
+     "kd": 20,
      "intent": "I"
     }
-   ]
+   ],
+   "display": "Fahrradklingel"
   },
   {
    "url": "/zubehoer/gps-fahrradcomputer/",
@@ -5552,68 +5474,69 @@
    "type": "accessory",
    "name": "Pedale",
    "primary": {
-    "keyword": "pedale kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "pedalen",
+    "volume": 1000,
+    "kd": 15,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "gravel pedale",
+     "volume": 880,
+     "kd": 14,
+     "intent": "T"
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "klickpedale",
+     "volume": 2900,
+     "kd": 19,
+     "intent": "I"
+    },
+    {
+     "keyword": "pedale",
+     "volume": 2900,
+     "kd": 30,
+     "intent": "I"
+    },
+    {
+     "keyword": "klickpedale gravel",
+     "volume": 1000,
+     "kd": 13,
+     "intent": "I"
+    },
+    {
+     "keyword": "plattformpedale",
+     "volume": 480,
+     "kd": 17,
+     "intent": "I"
+    }
+   ]
   },
   {
    "url": "/zubehoer/luftpumpen-inflatoren/",
    "type": "accessory",
    "name": "Luftpumpen und Inflatoren",
    "primary": {
-    "keyword": "luftpumpen und inflatoren",
-    "volume": 0,
-    "kd": null,
-    "intent": "T",
-    "source": "name"
-   },
-   "secondary": [],
-   "faq": []
-  },
-  {
-   "url": "/zubehoer/werkzeug-pflege/",
-   "type": "accessory",
-   "name": "Werkzeug & Pflege",
-   "primary": {
-    "keyword": "standluftpumpe fahrrad",
-    "volume": 390,
-    "kd": 16,
-    "intent": "T"
+    "keyword": "fahrradpumpe",
+    "volume": 5400,
+    "kd": 26,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "fahrradpumpe",
-     "volume": 5400,
-     "kd": 23,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrrad werkzeug",
+     "keyword": "elektrische luftpumpe fahrrad",
      "volume": 1600,
-     "kd": 19,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrrad luftpumpen elektrisch",
-     "volume": 1600,
-     "kd": 21,
+     "kd": 27,
      "intent": "C"
     },
     {
      "keyword": "fahrrad luftpumpe elektrisch",
      "volume": 1000,
-     "kd": 24,
-     "intent": "C"
-    },
-    {
-     "keyword": "fahrradpumpen elektrisch",
-     "volume": 1000,
-     "kd": 21,
+     "kd": 23,
      "intent": "C"
     }
    ],
@@ -5621,21 +5544,61 @@
     {
      "keyword": "luftpumpe fahrrad",
      "volume": 3600,
-     "kd": 18,
+     "kd": 17,
      "intent": "I"
-    },
-    {
-     "keyword": "elektrische fahrradpumpe",
-     "volume": 3600,
-     "kd": 28,
-     "intent": "-"
     },
     {
      "keyword": "fahrradpumpe elektrisch",
      "volume": 2400,
-     "kd": 16,
+     "kd": 26,
      "intent": "I"
     },
+    {
+     "keyword": "luftpumpen für fahrrad",
+     "volume": 1600,
+     "kd": 21,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrrad luftpumpen elektrisch",
+     "volume": 1600,
+     "kd": 18,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrradpumpen elektrisch",
+     "volume": 1000,
+     "kd": 12,
+     "intent": "I"
+    }
+   ]
+  },
+  {
+   "url": "/zubehoer/werkzeug-pflege/",
+   "type": "accessory",
+   "name": "Werkzeug & Pflege",
+   "primary": {
+    "keyword": "fahrrad flickzeug",
+    "volume": 1900,
+    "kd": 24,
+    "intent": "T",
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "fahrradwerkzeug set",
+     "volume": 1000,
+     "kd": 17,
+     "intent": "T"
+    },
+    {
+     "keyword": "flickzeug für fahrrad",
+     "volume": 880,
+     "kd": 24,
+     "intent": "T"
+    }
+   ],
+   "faq": [
     {
      "keyword": "fahrradwerkzeug",
      "volume": 1900,
@@ -5643,9 +5606,27 @@
      "intent": "I"
     },
     {
-     "keyword": "fahrrad flickzeug",
+     "keyword": "kettenwachs fahrrad",
      "volume": 1900,
-     "kd": 17,
+     "kd": 16,
+     "intent": "I"
+    },
+    {
+     "keyword": "kettenöl fahrrad",
+     "volume": 1900,
+     "kd": 24,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrrad werkzeug set",
+     "volume": 1600,
+     "kd": 21,
+     "intent": "I"
+    },
+    {
+     "keyword": "fahrrad werkzeug",
+     "volume": 1600,
+     "kd": 22,
      "intent": "I"
     }
    ]
@@ -5806,75 +5787,35 @@
    "type": "accessory",
    "name": "Zubehör (Übersicht)",
    "primary": {
-    "keyword": "fahrradzubehör in meiner nähe",
-    "volume": 480,
-    "kd": 19,
-    "intent": "T"
+    "keyword": "e bike zubehör",
+    "volume": 1300,
+    "kd": 12,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "e bike zubehör",
-     "volume": 1300,
-     "kd": 12,
-     "intent": "C"
-    },
-    {
      "keyword": "ebike zubehör",
      "volume": 590,
-     "kd": 13,
+     "kd": 10,
      "intent": "C"
-    },
-    {
-     "keyword": "fahrradträger thule zubehör",
-     "volume": 480,
-     "kd": 21,
-     "intent": "T"
     },
     {
      "keyword": "elektro bike zubehör",
      "volume": 320,
      "kd": 11,
      "intent": "C"
-    },
-    {
-     "keyword": "kinderfahrrad zubehör",
-     "volume": 320,
-     "kd": 13,
-     "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "fahrradzubehör sale",
-     "volume": 590,
-     "kd": 20,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradzubehör kind",
-     "volume": 590,
-     "kd": 10,
-     "intent": "I"
-    },
-    {
-     "keyword": "fahrradzubehör kinder",
-     "volume": 480,
-     "kd": 11,
-     "intent": "I"
-    },
-    {
-     "keyword": "zubehör für kinderfahrräder",
-     "volume": 320,
-     "kd": 12,
-     "intent": "I"
-    },
-    {
      "keyword": "fahrradzubehör set",
      "volume": 320,
-     "kd": 21,
+     "kd": 20,
      "intent": "I"
     }
-   ]
+   ],
+   "display": "E bike zubehör"
   },
   {
    "url": "/zubehoer/handyhalter/",
