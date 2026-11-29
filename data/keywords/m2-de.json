@@ -390,6 +390,22 @@
    "bestT": null,
    "tVolume": 0,
    "exception": "no Transactional keyword for this exact model; the T keywords in the bank belong to other models, to the whole brand (brand page) or to a model family shared by several products (one keyword = one URL)"
+  },
+  "/shop/flyer-g1-gotour-7-23-nl-schloss-750-wh-28-zoll": {
+   "primary": "flyer g1 gotour 7.23",
+   "intent": "C",
+   "volume": 170,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model in the refreshed bank; the brand-level T keywords belong to the brand page"
+  },
+  "/shop/focus-aventura2-6-8-800-wh-29-zoll": {
+   "primary": "focus aventura2",
+   "intent": "C",
+   "volume": 320,
+   "bestT": null,
+   "tVolume": 0,
+   "exception": "no Transactional keyword for this exact model in the refreshed bank; the brand-level T keywords belong to the brand page"
   }
  },
  "rejected": {}
