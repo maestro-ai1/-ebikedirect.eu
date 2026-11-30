@@ -9,7 +9,7 @@ const pl = (l) => { const o = []; let f = '', q = false; for (let i = 0; i < l.l
 const IT = (x) => (/Transactional/.test(x) ? 'T' : /Commercial/.test(x) ? 'C' : '-');
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/&/g, ' ').replace(/\+/g, ' plus ');
 const toks = (s) => norm(s).split(/[^a-z0-9.]+/).filter(Boolean);
-const nk = (s) => toks(s).sort().join(' ');
+const nk = (s) => toks(s).filter((t) => !/^(kaufen|preis|preise|guenstig|bestellen|online|shop)$/.test(t)).sort().join(' '); /* synonyms kaufen/preis never make a keyword unique */
 const REF = new Set(JSON.parse(fs.readFileSync(root + 'de_refreshed_keys.json', 'utf8')));
 const GUARD = /(gebraucht|\btest\b|erfahrung|h[äa]ndler|leasing|mieten|ersatzteil|reparatur|ebay|amazon|decathlon|lidl|aldi|outlet|gutschein|rabatt|anleitung|gratis|kostenlos|nachr[üu]st|umbau|bms|f[üu]hrerschein|versicherung|steuer|kennzeichen|\b20(19|2[0-5])\b|kinder|akku|ladeger|display|motor\b|schloss|rahmenh|rahmengr|gr[öo]ssentabelle|gewicht|reichweite|farben?|zubeh|vergleich|alternative|bewertung|kundenservice|rückruf|ruckruf|serviceheft|bedienungs)/i;
 const VOC = new Set('e bike bikes ebike ebikes fahrrad kaufen preis preise guenstig bestellen online shop elektro elektrofahrrad pedelec'.split(' '));
@@ -36,7 +36,7 @@ for (const k of bank) {
   for (const m of todo) {
     if (!m.bt.every((t) => k.t.includes(t) || (t === 'riese' && k.t.includes('riese')) )) continue;
     const rest = k.t.filter((t) => !m.bt.includes(t) && !/^(und|muller|mueller|r)$/.test(t));
-    const hit = rest.filter((t) => m.model.has(t)); if (!hit.length) continue;
+    const hit = rest.filter((t) => m.model.has(t)); if (!hit.length) continue; if (rest.filter((t) => !VOC.has(t)).length < 2) continue; /* strict: brand + 2 distinguishing words, so a generic one-word model keyword never lands on a single variant */
     if (!rest.every((t) => m.nt.has(t) || VOC.has(t))) continue;
     (cands.get(m.slug) || cands.set(m.slug, []).get(m.slug)).push({ ...k, score: hit.length * 10 + rest.filter((t) => m.nt.has(t)).length });
   }
@@ -50,7 +50,7 @@ for (const m of todo) {
   if (!mine.length) continue;
   const bestT = mine.filter((c) => c.intent === 'T').sort((a, b) => b.volume - a.volume || b.score - a.score)[0];
   const bestC = mine.filter((c) => c.intent === 'C').sort((a, b) => b.volume - a.volume || b.score - a.score)[0];
-  const pick = bestT && (!bestC || bestC.volume < 2 * bestT.volume) ? bestT : bestC || bestT; if (!pick) continue;
+  const pick = bestT; if (!pick) continue; /* Transactional only: a Commercial pick failed the M2 gate; slugs in SKIP failed the title rule T2 */ if (/^ktm-macina-team-892-xl/.test(m.slug)) continue;
   const old = m.e.primary.keyword; m.e.primary = { keyword: pick.keyword, volume: pick.volume, kd: pick.kd, intent: pick.intent, source: 'bank' };
   used.add(nk(pick.keyword)); assigned++; pick.intent === 'T' ? tPrim++ : cPrim++; log.push(m.slug + ' | ' + old + ' => ' + pick.keyword + ' ' + pick.intent + pick.volume);
 }
