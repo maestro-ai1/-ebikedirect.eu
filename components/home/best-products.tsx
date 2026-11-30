@@ -1,9 +1,10 @@
 import React from 'react';
+import { localHref } from '@/lib/category-pages';
 import Link from 'next/link';
 import { PRODUCTS } from '@/lib/products';
 import { ProductCard } from '@/components/shop/product-card';
 import { productFocusKeyword } from '@/lib/product-keywords';
-import { Locale, getLocalizedPath } from '@/lib/i18n';
+import { Locale } from '@/lib/i18n';
 import { ArrowRight } from '@/components/ui/icons';
 
 // Nine popular bikes from the three best categories (mountain, trekking, city): an even 3 x 3 grid.
@@ -31,7 +32,7 @@ export function BestProducts({ locale }: { locale: Locale }) {
             <h2 id="best-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#131A22] tracking-tight">Beliebte E-Bikes: Elektrofahrrad Modelle aus den Top-Kategorien</h2>
             <p className="mt-2 text-sm sm:text-base text-gray-600">E-Mountainbike, Trekking und City: neun lieferbare Modelle mit Preis, Motor und Akku auf einen Blick.</p>
           </div>
-          <Link href={getLocalizedPath('/e-bikes', locale)} className="inline-flex items-center gap-2 text-sm font-bold text-[#131A22] border-b-2 border-[#FF5722] pb-1 hover:text-[#FF5722] transition-colors">
+          <Link href={localHref(locale, '/e-bikes')} className="inline-flex items-center gap-2 text-sm font-bold text-[#131A22] border-b-2 border-[#FF5722] pb-1 hover:text-[#FF5722] transition-colors">
             Alle E-Bikes ansehen
             <ArrowRight className="w-4 h-4" />
           </Link>

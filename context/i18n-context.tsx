@@ -68,7 +68,7 @@ export function I18nProvider({ children, locale: initialLocale }: { children: Re
 
   const getLocalizedHref = (path: string): string => {
     // a page that exists in this language under its own URL (for example /marken -> /fr/marques) links there
-    if (locale !== 'de') { const hit = l10nByDePath(locale, path); if (hit) return `/${locale}${hit.url.replace(/\/$/, '')}`; }
+    if (locale !== 'de') { const hit = l10nByDePath(locale, path); if (hit) return `/${locale}${hit.url.replace(/\/$/, '')}`; if (/^\/e-bikes(\/|$)/.test(path)) return `/${locale}/shop`; }
     return getLocalizedPath(path, locale);
   };
 

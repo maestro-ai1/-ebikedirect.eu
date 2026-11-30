@@ -1,8 +1,9 @@
 import React from 'react';
+import { localHref } from '@/lib/category-pages';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PRODUCTS } from '@/lib/products';
-import { MESSAGES, Locale, getLocalizedPath } from '@/lib/i18n';
+import { MESSAGES, Locale } from '@/lib/i18n';
 import { ArrowRight } from '@/components/ui/icons';
 
 // Each tile shows a bright colour lifestyle photo (owner-supplied, 1200 x 800, same size for every tile) of that category.
@@ -33,7 +34,7 @@ export function CategoryTiles({ locale }: { locale: Locale }) {
             const count = t.category ? PRODUCTS.filter((p) => p.category === t.category).length : PRODUCTS.filter((p) => p.category !== 'Zubehör').length;
             return (
               <li key={t.key}>
-                <Link href={getLocalizedPath(t.path, locale)} className="group block bg-white rounded-3xl overflow-hidden border border-gray-200 transition-transform duration-300 hover:-translate-y-1 hover:shadow-md">
+                <Link href={localHref(locale, t.path)} className="group block bg-white rounded-3xl overflow-hidden border border-gray-200 transition-transform duration-300 hover:-translate-y-1 hover:shadow-md">
                   <div className="relative aspect-3/2 overflow-hidden">
                     <Image src={`/lifestyle/${t.photo}.webp`} alt={locale === 'de' ? t.alt : m.cat[t.key]} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.05]" />
                   </div>

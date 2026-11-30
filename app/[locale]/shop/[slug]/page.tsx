@@ -12,6 +12,8 @@ import { productTitle, productDescription } from '@/lib/product-seo';
 import { productFocusKeyword } from '@/lib/product-keywords';
 import { L10nProductContent } from '@/components/seo/l10n-product-content';
 import { productKit } from '@/lib/l10n-product-kit';
+import type { Locale } from '@/lib/i18n';
+import { categoryHref } from '@/lib/category-pages';
 import { localName } from '@/lib/l10n-names';
 import { withReviews, productReviews } from '@/lib/product-reviews';
 import { ProductReviews } from '@/components/seo/product-reviews';
@@ -67,7 +69,7 @@ export default async function ProductDetailPage({ params }: Props) {
     return (
       <>
         <ProductJsonLd product={product} description={built.lead} urlPrefix={`/${locale}`} name={localName(locale, product.name)} reviews={reviews} />
-        <Breadcrumbs items={[{ label: K.ui.shop, href: `/${locale}/shop` }, { label: K.categoryLabel[product.category] || product.category, href: `/${locale}/shop` }, { label: localName(locale, product.name), href: `/${locale}/shop/${product.slug}` }]} />
+        <Breadcrumbs items={[{ label: K.ui.shop, href: `/${locale}/shop` }, { label: K.categoryLabel[product.category] || product.category, href: categoryHref(locale as Locale, product.category) }, { label: localName(locale, product.name), href: `/${locale}/shop/${product.slug}` }]} />
         <ProductDetailClient product={product} focusKeyword={focus} frView={{ lead: built.lead, specs: built.specs, category: K.categoryLabel[product.category] || product.category, h1: K.h1(product) }} />
         <ProductReviews slug={product.slug} locale={locale} />
         <L10nProductContent product={product} locale={locale} />
@@ -81,7 +83,7 @@ export default async function ProductDetailPage({ params }: Props) {
       <Breadcrumbs
         items={[
           { label: 'E-Bike Sortiment', href: '/shop' },
-          { label: product.category, href: `/shop?category=${product.category}` },
+          { label: product.category, href: categoryHref('de', product.category) },
           { label: product.name, href: `/shop/${product.slug}` }
         ]}
       />

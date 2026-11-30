@@ -139,27 +139,27 @@ export function Footer() {
             </p>
             <ul className="space-y-2">
               <li>
-                <Link href={getLocalizedHref('/shop?category=E-MTB')} className="hover:text-[#FF5722] transition-colors">
+                <Link href={getLocalizedHref('/e-bikes/e-mountainbikes')} className="hover:text-[#FF5722] transition-colors">
                   {u('ft.mtb')}
                 </Link>
               </li>
               <li>
-                <Link href={getLocalizedHref('/shop?category=E-Trekking')} className="hover:text-[#FF5722] transition-colors">
+                <Link href={getLocalizedHref('/e-bikes/trekking-e-bikes')} className="hover:text-[#FF5722] transition-colors">
                   {u('ft.trekking')}
                 </Link>
               </li>
               <li>
-                <Link href={getLocalizedHref('/shop?category=E-City')} className="hover:text-[#FF5722] transition-colors">
+                <Link href={getLocalizedHref('/e-bikes/city-e-bikes')} className="hover:text-[#FF5722] transition-colors">
                   {u('ft.city')}
                 </Link>
               </li>
               <li>
-                <Link href={getLocalizedHref('/shop?category=Speed-Pedelec')} className="hover:text-[#FF5722] transition-colors">
+                <Link href={getLocalizedHref('/e-bikes/s-pedelec')} className="hover:text-[#FF5722] transition-colors">
                   {u('ft.speed')}
                 </Link>
               </li>
               <li>
-                <Link href={getLocalizedHref('/shop?category=Cargo-E-Bike')} className="hover:text-[#FF5722] transition-colors">
+                <Link href={getLocalizedHref('/e-bikes/cargo-bikes')} className="hover:text-[#FF5722] transition-colors">
                   {u('ft.cargo')}
                 </Link>
               </li>

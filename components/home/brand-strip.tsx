@@ -1,6 +1,7 @@
 import React from 'react';
+import { localHref } from '@/lib/category-pages';
 import Link from 'next/link';
-import { MESSAGES, Locale, getLocalizedPath } from '@/lib/i18n';
+import { MESSAGES, Locale } from '@/lib/i18n';
 import { BRAND_LOGOS } from '@/lib/brand-logos';
 import { getMappedPage } from '@/lib/mapped-pages';
 
@@ -20,7 +21,7 @@ export function BrandStrip({ locale }: { locale: Locale }) {
             return (
               <li key={b.slug}>
                 <Link
-                  href={getLocalizedPath(href, locale)}
+                  href={localHref(locale, href)}
                   aria-label={b.name}
                   className="group flex h-20 sm:h-24 items-center justify-center rounded-2xl border border-gray-200 bg-white px-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#FF5722] hover:shadow-[0_12px_28px_-16px_rgba(19,26,34,0.35)]"
                 >
@@ -32,7 +33,7 @@ export function BrandStrip({ locale }: { locale: Locale }) {
           })}
         </ul>
         <div className="mt-6 text-right">
-          <Link href={getLocalizedPath('/marken', locale)} className="inline-flex items-center gap-2 text-sm font-bold text-[#131A22] border-b-2 border-[#FF5722] pb-1 hover:text-[#FF5722] transition-colors">
+          <Link href={localHref(locale, '/marken')} className="inline-flex items-center gap-2 text-sm font-bold text-[#131A22] border-b-2 border-[#FF5722] pb-1 hover:text-[#FF5722] transition-colors">
             {m.brandsAll}
           </Link>
         </div>

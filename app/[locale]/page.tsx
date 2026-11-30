@@ -1,4 +1,5 @@
 import React from 'react';
+import { localHref } from '@/lib/category-pages';
 import { HeroSlideshow, HeroSlide } from '@/components/home/hero-slideshow';
 import { BestProducts } from '@/components/home/best-products';
 import { TrustpilotWidget } from '@/components/home/trustpilot-widget';
@@ -7,7 +8,7 @@ import { CategoryTiles } from '@/components/home/category-tiles';
 import { ServiceBand } from '@/components/home/service-band';
 import { GuideTeaser } from '@/components/home/guide-teaser';
 import { HomeFaq } from '@/components/home/home-faq';
-import { isLocale, DEFAULT_LOCALE, MESSAGES, getLocalizedPath } from '@/lib/i18n';
+import { isLocale, DEFAULT_LOCALE, MESSAGES } from '@/lib/i18n';
 import { PRODUCTS } from '@/lib/products';
 import { getKeywordPage, buildTitle } from '@/lib/seo';
 
@@ -31,13 +32,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     const p = PRODUCTS.find((x) => x.slug === s.slug);
     if (!p) return [];
     const label = (m.home.cat as Record<string, string>)[s.key];
-    return [{ id: s.key, label, productName: p.name, image: p.image, alt: `${primary}: ${p.name}`, href: getLocalizedPath(s.path, locale), cta: label }];
+    return [{ id: s.key, label, productName: p.name, image: p.image, alt: `${primary}: ${p.name}`, href: localHref(locale, s.path), cta: label }];
   });
   const why = m.home.why as string[][];
 
   return (
     <>
-      <HeroSlideshow h1={h1} sub={locale === 'de' ? `${primary.charAt(0).toUpperCase() + primary.slice(1)} bei ebikedirect.eu: ${m.seo.s1} ${m.seo.s3}` : `${m.seo.s1} ${m.seo.s3}`} allText={m.hero.explore} allHref={getLocalizedPath('/e-bikes', locale)} slides={slides} bullets={[why[0][1], why[2][1]]} />
+      <HeroSlideshow h1={h1} sub={locale === 'de' ? `${primary.charAt(0).toUpperCase() + primary.slice(1)} bei ebikedirect.eu: ${m.seo.s1} ${m.seo.s3}` : `${m.seo.s1} ${m.seo.s3}`} allText={m.hero.explore} allHref={localHref(locale, '/e-bikes')} slides={slides} bullets={[why[0][1], why[2][1]]} />
       <CategoryTiles locale={locale} />
       <BestProducts locale={locale} />
       <ServiceBand locale={locale} />
