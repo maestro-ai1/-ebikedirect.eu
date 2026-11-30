@@ -35,7 +35,7 @@ bank.sort((a, b) => b.volume - a.volume);
 const pf = 'data/keywords/products.json';
 const D = JSON.parse(fs.readFileSync(pf, 'utf8'));
 const live = require('../data/keywords/de.json').pages;
-const mains = new Set(); for (const p of live) mains.add(nk(p.primary.keyword)); for (const e of Object.values(D.products)) mains.add(nk(e.primary.keyword));
+const mains = new Set(); for (const f of (require('../data/keywords/families.json').families || [])) mains.add(nk(f.primary.keyword)); /* family pages own their main keyword */ for (const p of live) mains.add(nk(p.primary.keyword)); for (const e of Object.values(D.products)) mains.add(nk(e.primary.keyword));
 let faqShort = 0;
 const report = { short: [], full: 0 }; const cache = new Map();
 for (const [slug, e] of Object.entries(D.products)) {
