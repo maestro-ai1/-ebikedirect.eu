@@ -3021,12 +3021,6 @@
      "kd": 25
     },
     {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
-    },
-    {
      "keyword": "cube speed pedelec 45 km h",
      "intent": "I",
      "volume": 110,
@@ -3043,6 +3037,12 @@
      "intent": "I",
      "volume": 2400,
      "kd": 21
+    },
+    {
+     "keyword": "speed pedelec",
+     "intent": "I",
+     "volume": 1900,
+     "kd": 28
     }
    ]
   },
@@ -3351,12 +3351,6 @@
      "kd": 14
     },
     {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
-    },
-    {
      "keyword": "stadt e bike",
      "intent": "C",
      "volume": 140,
@@ -3407,12 +3401,6 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
     }
    ],
    "faq": [
@@ -3611,12 +3599,6 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
     }
    ],
    "faq": [
@@ -3680,12 +3662,6 @@
      "keyword": "urban e bike",
      "intent": "T",
      "volume": 1300,
-     "kd": 14
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
      "kd": 14
     },
     {
@@ -3937,12 +3913,6 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
     }
    ],
    "faq": [
@@ -4035,11 +4005,11 @@
    "brand": "Conway",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "conway cairon suv 4.0 800 wh 27,5 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "conway e bike cairon",
+    "volume": 90,
+    "kd": 14,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -4047,12 +4017,6 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
     }
    ],
    "faq": [
@@ -4169,12 +4133,6 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
     }
    ],
    "faq": [
@@ -4227,12 +4185,6 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
     }
    ],
    "faq": [
@@ -4273,12 +4225,6 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
-     "kd": 14
     }
    ],
    "faq": [
@@ -4336,12 +4282,6 @@
      "keyword": "urban e bike",
      "intent": "T",
      "volume": 1300,
-     "kd": 14
-    },
-    {
-     "keyword": "conway e bike cairon",
-     "intent": "T",
-     "volume": 90,
      "kd": 14
     },
     {
@@ -21410,11 +21350,11 @@
    "brand": "KTM",
    "category": "E-MTB",
    "primary": {
-    "keyword": "ktm macina lycan 892 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "ktm lycan",
+    "volume": 90,
+    "kd": 10,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -21450,12 +21390,6 @@
    ],
    "faq": [
     {
-     "keyword": "ktm lycan",
-     "intent": "T",
-     "volume": 90,
-     "kd": 10
-    },
-    {
      "keyword": "ktm e bike fully",
      "intent": "I",
      "volume": 1000,
@@ -21478,6 +21412,12 @@
      "intent": "I",
      "volume": 320,
      "kd": 24
+    },
+    {
+     "keyword": "ktm mtb bikes",
+     "intent": "I",
+     "volume": 210,
+     "kd": 8
     }
    ]
   },
@@ -21592,12 +21532,6 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
-    },
-    {
-     "keyword": "ktm lycan",
-     "intent": "T",
-     "volume": 90,
-     "kd": 10
     }
    ],
    "faq": [
@@ -22238,12 +22172,6 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
-    },
-    {
-     "keyword": "ktm lycan",
-     "intent": "T",
-     "volume": 90,
-     "kd": 10
     }
    ],
    "faq": [
@@ -38259,12 +38187,6 @@
    },
    "secondary": [
     {
-     "keyword": "cube touring",
-     "intent": "T",
-     "volume": 1300,
-     "kd": 14
-    },
-    {
      "keyword": "e bike cube",
      "intent": "T",
      "volume": 6600,
@@ -38287,15 +38209,15 @@
      "intent": "T",
      "volume": 110,
      "kd": 12
-    }
-   ],
-   "faq": [
+    },
     {
      "keyword": "cube bike touring",
      "intent": "T",
      "volume": 70,
      "kd": 16
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "e bike trekking",
      "intent": "I",
@@ -38323,12 +38245,6 @@
    },
    "secondary": [
     {
-     "keyword": "cube touring",
-     "volume": 1300,
-     "kd": 24,
-     "intent": "C"
-    },
-    {
      "keyword": "cube touring hybrid pro",
      "volume": 390,
      "kd": 21,
@@ -38351,6 +38267,12 @@
      "intent": "T",
      "volume": 6600,
      "kd": 21
+    },
+    {
+     "keyword": "ebike cube",
+     "intent": "C",
+     "volume": 5400,
+     "kd": 30
     }
    ],
    "faq": [
@@ -38379,11 +38301,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "cube touring hybrid one 600 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cube touring",
+    "volume": 1300,
+    "kd": 14,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38391,12 +38313,6 @@
      "volume": 1900,
      "kd": 26,
      "intent": "T"
-    },
-    {
-     "keyword": "cube touring",
-     "intent": "T",
-     "volume": 1300,
-     "kd": 14
     },
     {
      "keyword": "e bike cube",
@@ -38415,15 +38331,15 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    }
-   ],
-   "faq": [
+    },
     {
      "keyword": "cube bike touring",
      "intent": "T",
      "volume": 70,
      "kd": 16
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "e bike trekking",
      "intent": "I",
@@ -38475,10 +38391,10 @@
      "kd": 10
     },
     {
-     "keyword": "cube kathmandu ebike",
+     "keyword": "trekking bikes cube",
      "intent": "T",
-     "volume": 210,
-     "kd": 24
+     "volume": 110,
+     "kd": 12
     }
    ],
    "faq": [
@@ -38531,12 +38447,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
     },
     {
      "keyword": "trekking bikes cube",
@@ -38603,10 +38513,10 @@
      "kd": 10
     },
     {
-     "keyword": "cube kathmandu ebike",
+     "keyword": "trekking bikes cube",
      "intent": "T",
-     "volume": 210,
-     "kd": 24
+     "volume": 110,
+     "kd": 12
     }
    ],
    "faq": [
@@ -38659,12 +38569,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
     },
     {
      "keyword": "trekking bikes cube",
@@ -38725,12 +38629,6 @@
      "kd": 10
     },
     {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
-    },
-    {
      "keyword": "trekking bikes cube",
      "intent": "T",
      "volume": 110,
@@ -38789,12 +38687,6 @@
      "kd": 10
     },
     {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
-    },
-    {
      "keyword": "trekking bikes cube",
      "intent": "T",
      "volume": 110,
@@ -38827,11 +38719,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "cube kathmandu hybrid slx 800 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cube kathmandu ebike",
+    "volume": 210,
+    "kd": 24,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38851,12 +38743,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
     },
     {
      "keyword": "trekking bikes cube",
@@ -38915,12 +38801,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
     },
     {
      "keyword": "trekking bikes cube",
@@ -39001,12 +38881,6 @@
      "kd": 25
     },
     {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
-    },
-    {
      "keyword": "e bike trekking",
      "intent": "I",
      "volume": 4400,
@@ -39071,12 +38945,6 @@
      "kd": 25
     },
     {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
-    },
-    {
      "keyword": "cube trekking ebike",
      "intent": "T",
      "volume": 260,
@@ -39125,12 +38993,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
     },
     {
      "keyword": "trekking bikes cube",
@@ -39211,12 +39073,6 @@
      "kd": 25
     },
     {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
-    },
-    {
      "keyword": "e bike trekking",
      "intent": "I",
      "volume": 4400,
@@ -39259,12 +39115,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
     },
     {
      "keyword": "trekking bikes cube",
@@ -39329,12 +39179,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "cube kathmandu ebike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 24
     }
    ],
    "faq": [
@@ -40879,12 +40723,6 @@
      "intent": "T"
     },
     {
-     "keyword": "cube kathmandu ebike",
-     "volume": 140,
-     "kd": 19,
-     "intent": "C"
-    },
-    {
      "keyword": "cube bike kathmandu",
      "volume": 140,
      "kd": 22,
@@ -40895,6 +40733,12 @@
      "volume": 140,
      "kd": 18,
      "intent": "T"
+    },
+    {
+     "keyword": "e bike cube",
+     "intent": "T",
+     "volume": 6600,
+     "kd": 21
     }
    ],
    "faq": [
@@ -41035,12 +40879,6 @@
    },
    "secondary": [
     {
-     "keyword": "cube fold",
-     "intent": "T",
-     "volume": 320,
-     "kd": 10
-    },
-    {
      "keyword": "e bike cube",
      "intent": "T",
      "volume": 6600,
@@ -41079,19 +40917,13 @@
    "brand": "Cube",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "cube fold hybrid 540 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cube fold",
+    "volume": 320,
+    "kd": 10,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "cube fold",
-     "intent": "T",
-     "volume": 320,
-     "kd": 10
-    },
     {
      "keyword": "e bike cube",
      "intent": "T",
@@ -41155,12 +40987,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": []
@@ -41170,11 +40996,11 @@
    "brand": "Cube",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "cube cargo hybrid comfort pro family 800 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cube cargo bike",
+    "volume": 110,
+    "kd": 21,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -41194,12 +41020,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": []
@@ -41233,12 +41053,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": []
@@ -41259,12 +41073,6 @@
      "keyword": "cube hybrid 800",
      "volume": 140,
      "kd": 16,
-     "intent": "T"
-    },
-    {
-     "keyword": "cube cargo bike",
-     "volume": 110,
-     "kd": 22,
      "intent": "T"
     },
     {
@@ -41317,12 +41125,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": []
@@ -41356,12 +41158,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": []
@@ -41401,12 +41197,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": []
@@ -41440,12 +41230,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": []
@@ -41487,10 +41271,10 @@
      "kd": 30
     },
     {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
+     "keyword": "lastenfahrrad e bike",
+     "intent": "C",
+     "volume": 1600,
+     "kd": 17
     }
    ],
    "faq": [
@@ -41499,12 +41283,6 @@
      "intent": "I",
      "volume": 170,
      "kd": 9
-    },
-    {
-     "keyword": "lastenfahrrad e bike",
-     "intent": "C",
-     "volume": 1600,
-     "kd": 17
     }
    ]
   },
@@ -41537,12 +41315,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": [
@@ -41583,12 +41355,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": [
@@ -41629,12 +41395,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": [
@@ -41675,12 +41435,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "cube cargo bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 21
     }
    ],
    "faq": [
@@ -42159,12 +41913,6 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
-    },
-    {
-     "keyword": "ktm lycan",
-     "intent": "T",
-     "volume": 90,
-     "kd": 10
     }
    ],
    "faq": [
@@ -42235,12 +41983,6 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
-    },
-    {
-     "keyword": "ktm lycan",
-     "intent": "T",
-     "volume": 90,
-     "kd": 10
     }
    ],
    "faq": [
@@ -42311,12 +42053,6 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
-    },
-    {
-     "keyword": "ktm lycan",
-     "intent": "T",
-     "volume": 90,
-     "kd": 10
     }
    ],
    "faq": [
@@ -42387,12 +42123,6 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
-    },
-    {
-     "keyword": "ktm lycan",
-     "intent": "T",
-     "volume": 90,
-     "kd": 10
     }
    ],
    "faq": [
@@ -52889,9 +52619,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -52929,9 +52683,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -52969,9 +52747,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53009,9 +52811,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53049,9 +52875,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53089,9 +52939,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53129,9 +53003,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53169,9 +53067,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53209,9 +53131,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53249,9 +53195,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53289,9 +53259,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53329,9 +53323,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53369,9 +53387,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53409,9 +53451,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53449,9 +53515,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53489,9 +53579,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53529,9 +53643,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53569,9 +53707,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53609,9 +53771,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53649,9 +53835,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53689,9 +53899,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53729,9 +53963,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53769,9 +54027,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53809,9 +54091,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53849,9 +54155,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53889,9 +54219,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53929,9 +54283,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -53969,9 +54347,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -54009,9 +54411,33 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bike fully",
+     "intent": "T",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "bulls mtb bike",
+     "intent": "T",
+     "volume": 720,
+     "kd": 13
     }
    ],
    "faq": [
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -54037,7 +54463,20 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54064,7 +54503,20 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54091,7 +54543,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54118,7 +54583,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54145,7 +54623,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54172,7 +54663,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54211,6 +54715,18 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54251,6 +54767,18 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54291,6 +54819,18 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54331,6 +54871,18 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54371,6 +54923,18 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54405,6 +54969,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54439,6 +55015,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54473,6 +55061,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54507,6 +55107,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54541,6 +55153,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54581,6 +55205,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54627,6 +55263,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "bulls ebike",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 14
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
     }
    ],
    "faq": [
@@ -54664,6 +55312,24 @@
    "secondary": [],
    "faq": [
     {
+     "keyword": "diamant ebike",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    },
+    {
+     "keyword": "diamant bikes",
+     "intent": "I",
+     "volume": 480,
+     "kd": 28
+    },
+    {
+     "keyword": "diamant e bikes",
+     "intent": "I",
+     "volume": 140,
+     "kd": 10
+    },
+    {
      "keyword": "e bike trekking",
      "intent": "I",
      "volume": 4400,
@@ -54690,6 +55356,24 @@
    },
    "secondary": [],
    "faq": [
+    {
+     "keyword": "diamant ebike",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    },
+    {
+     "keyword": "diamant bikes",
+     "intent": "I",
+     "volume": 480,
+     "kd": 28
+    },
+    {
+     "keyword": "diamant e bikes",
+     "intent": "I",
+     "volume": 140,
+     "kd": 10
+    },
     {
      "keyword": "e bike trekking",
      "intent": "I",
@@ -54718,6 +55402,24 @@
    "secondary": [],
    "faq": [
     {
+     "keyword": "diamant ebike",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    },
+    {
+     "keyword": "diamant bikes",
+     "intent": "I",
+     "volume": 480,
+     "kd": 28
+    },
+    {
+     "keyword": "diamant e bikes",
+     "intent": "I",
+     "volume": 140,
+     "kd": 10
+    },
+    {
      "keyword": "e bike trekking",
      "intent": "I",
      "volume": 4400,
@@ -54745,6 +55447,24 @@
    "secondary": [],
    "faq": [
     {
+     "keyword": "diamant ebike",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    },
+    {
+     "keyword": "diamant bikes",
+     "intent": "I",
+     "volume": 480,
+     "kd": 28
+    },
+    {
+     "keyword": "diamant e bikes",
+     "intent": "I",
+     "volume": 140,
+     "kd": 10
+    },
+    {
      "keyword": "e bike trekking",
      "intent": "I",
      "volume": 4400,
@@ -54769,7 +55489,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54796,7 +55535,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54823,7 +55581,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54850,7 +55627,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54877,7 +55673,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54904,7 +55719,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54931,7 +55765,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54958,7 +55811,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -54985,7 +55857,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55012,7 +55903,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55039,7 +55949,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55066,7 +55995,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "klapp e bike",
@@ -55093,7 +56041,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "klapp e bike",
@@ -55120,7 +56087,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "klapp e bike",
@@ -55147,7 +56133,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55174,7 +56179,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55201,7 +56225,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55228,7 +56271,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55255,7 +56317,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55282,7 +56363,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55309,7 +56409,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55336,7 +56455,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55363,7 +56501,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55390,7 +56547,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55417,7 +56593,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55444,7 +56639,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55471,7 +56685,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55498,7 +56731,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -55537,6 +56789,24 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
     }
    ],
    "faq": [
@@ -55583,6 +56853,24 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
     }
    ],
    "faq": [
@@ -55629,6 +56917,24 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "victoria e bike",
+     "intent": "C",
+     "volume": 2900,
+     "kd": 13
+    },
+    {
+     "keyword": "fahrrad victoria e bike",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "e bikes victoria",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
     }
    ],
    "faq": [
