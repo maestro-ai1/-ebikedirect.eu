@@ -62,8 +62,9 @@ for (const [slug, e] of Object.entries(D.products)) {
     cache.set(fam, pool);
   }
   const poolAll = cache.get(fam);
-  const poolTC = poolAll.filter((k) => k.intent === 'T' || k.intent === 'C');
-  { const keep = (e.secondary || []).filter((k) => (k.intent === 'T' || k.intent === 'C') && (+k.volume || 0) >= 10 && !mains.has(nk(k.keyword))); const seenK = new Set(); e.secondary = [...keep, ...poolTC].filter((k) => { const n = nk(k.keyword); if (seenK.has(n)) return false; seenK.add(n); return true; }).slice(0, 5); }
+  const slugNum = ' ' + slug.replace(/-/g, ' ').replace(/(\d) (\d)/g, '$1.$2') + ' ' + slug.replace(/-/g, ' ') + ' '; /* a secondary naming a number that is not in this product slug points at another trim (giant stance 1 on stance e+ 2) */ const numOk = (kw) => (kw.match(/(?<![\w.])\d[\d.,]*(?![\w])/g) || []).every((n) => slugNum.includes(' ' + n.replace(',', '.') + ' ') || slugNum.includes(' ' + n.replace(',', ' ') + ' '));
+  const poolTC = poolAll.filter((k) => (k.intent === 'T' || k.intent === 'C') && numOk(k.keyword));
+  { const keep = (e.secondary || []).filter((k) => (k.intent === 'T' || k.intent === 'C') && (+k.volume || 0) >= 10 && numOk(k.keyword) && !mains.has(nk(k.keyword))); const seenK = new Set(); e.secondary = [...keep, ...poolTC].filter((k) => { const n = nk(k.keyword); if (seenK.has(n)) return false; seenK.add(n); return true; }).slice(0, 5); }
   const secK = new Set(e.secondary.map((k) => k.keyword));
   const brandFirst = (k) => !brand.some((x) => k.keyword.split(" ").includes(x)) || k.keyword.startsWith(brand[0] + " ");
   e.faq = poolAll.filter((k) => !secK.has(k.keyword) && brandFirst(k)).slice(0, 5);
