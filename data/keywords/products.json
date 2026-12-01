@@ -33,13 +33,13 @@
      "kd": 23
     },
     {
-     "keyword": "kalkhoff endeavour e bike",
+     "keyword": "kalkhoff endeavour kaufen",
      "intent": "T",
-     "volume": 170,
-     "kd": 22
+     "volume": 20,
+     "kd": 10
     },
     {
-     "keyword": "kalkhoff endeavour kaufen",
+     "keyword": "kalkhoff endeavour preis",
      "intent": "T",
      "volume": 20,
      "kd": 10
@@ -51,12 +51,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 17
-    },
-    {
-     "keyword": "kalkhoff endeavour preis",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     },
     {
      "keyword": "e bike trekking",
@@ -171,12 +165,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "kalkhoff e bike image 3",
-     "intent": "T",
-     "volume": 70,
-     "kd": 21
     },
     {
      "keyword": "kalkhoff image e bike",
@@ -1447,7 +1435,7 @@
      "intent": "T"
     },
     {
-     "keyword": "cannondale moterra e bike",
+     "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
      "kd": 17
@@ -1467,12 +1455,6 @@
      "kd": 10
     },
     {
-     "keyword": "cannondale moterra e mtb",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra kaufen",
      "intent": "T",
      "volume": 20,
@@ -1483,6 +1465,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "cannondale ebike moterra",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
     }
    ]
   },
@@ -2093,12 +2081,6 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
-    },
-    {
-     "keyword": "ktm macina gravelator",
-     "intent": "T",
-     "volume": 70,
-     "kd": 10
     }
    ],
    "faq": [
@@ -2445,12 +2427,6 @@
      "intent": "T"
     },
     {
-     "keyword": "specialized comp",
-     "volume": 110,
-     "kd": 25,
-     "intent": "T"
-    },
-    {
      "keyword": "specialized turbo creo 2 comp",
      "volume": 90,
      "kd": 8,
@@ -2461,6 +2437,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "specialized e gravel",
+     "intent": "T",
+     "volume": 210,
+     "kd": 10
     }
    ],
    "faq": [
@@ -2469,12 +2451,6 @@
      "intent": "I",
      "volume": 1300,
      "kd": 29
-    },
-    {
-     "keyword": "specialized e gravel",
-     "intent": "T",
-     "volume": 210,
-     "kd": 10
     },
     {
      "keyword": "gravel e bike",
@@ -2493,6 +2469,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 21
+    },
+    {
+     "keyword": "ebike gravel",
+     "intent": "T",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -2859,12 +2841,6 @@
      "intent": "T"
     },
     {
-     "keyword": "giant bikes defy",
-     "volume": 170,
-     "kd": 21,
-     "intent": "T"
-    },
-    {
      "keyword": "carbon rennrad giant",
      "volume": 140,
      "kd": 24,
@@ -2881,6 +2857,12 @@
      "intent": "T",
      "volume": 210,
      "kd": 15
+    },
+    {
+     "keyword": "ebike gravel",
+     "intent": "T",
+     "volume": 720,
+     "kd": 9
     }
    ],
    "faq": [
@@ -2901,12 +2883,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 21
-    },
-    {
-     "keyword": "ebike gravel",
-     "intent": "T",
-     "volume": 720,
-     "kd": 9
     }
    ]
   },
@@ -3001,12 +2977,6 @@
    ],
    "faq": [
     {
-     "keyword": "cube acid rookie",
-     "intent": "T",
-     "volume": 20,
-     "kd": 6
-    },
-    {
      "keyword": "e bike für kinder",
      "intent": "C",
      "volume": 1000,
@@ -3031,11 +3001,11 @@
    "brand": "Cube",
    "category": "E-Kinder",
    "primary": {
-    "keyword": "cube acid 240 hybrid rookie slx 400x kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cube acid rookie",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3070,12 +3040,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "cube acid rookie",
-     "intent": "T",
-     "volume": 20,
-     "kd": 6
-    },
     {
      "keyword": "e bike für kinder",
      "intent": "C",
@@ -3141,12 +3105,6 @@
    ],
    "faq": [
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    },
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
@@ -3169,6 +3127,12 @@
      "intent": "I",
      "volume": 9900,
      "kd": 30
+    },
+    {
+     "keyword": "e bike 45 km h",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 21
     }
    ]
   },
@@ -3427,6 +3391,12 @@
      "kd": 21
     },
     {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
      "keyword": "s pedelec",
      "intent": "I",
      "volume": 9900,
@@ -3443,12 +3413,6 @@
      "intent": "I",
      "volume": 1900,
      "kd": 28
-    },
-    {
-     "keyword": "e bike mit 45 km h",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 15
     }
    ]
   },
@@ -4541,16 +4505,16 @@
      "intent": "C"
     },
     {
-     "keyword": "one44 cube",
-     "intent": "T",
-     "volume": 90,
-     "kd": 7
-    },
-    {
      "keyword": "e bike cube",
      "intent": "T",
      "volume": 6600,
      "kd": 21
+    },
+    {
+     "keyword": "cube stereo one44 e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -4559,12 +4523,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -4583,6 +4541,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e mountainbike fully",
+     "intent": "T",
+     "volume": 590,
+     "kd": 15
     }
    ]
   },
@@ -4623,10 +4587,10 @@
      "kd": 21
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -4635,12 +4599,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -4659,6 +4617,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e mountainbike fully",
+     "intent": "T",
+     "volume": 590,
+     "kd": 15
     }
    ]
   },
@@ -4719,12 +4683,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -4735,6 +4693,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -4743,11 +4707,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "cube reaction hybrid pro 800 800 wh 29 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cube reaction kaufen",
+    "volume": 30,
+    "kd": 9,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -4795,12 +4759,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -4811,6 +4769,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -4871,12 +4835,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -4887,6 +4845,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -4985,12 +4949,6 @@
      "intent": "C"
     },
     {
-     "keyword": "one44 cube",
-     "volume": 110,
-     "kd": 9,
-     "intent": "T"
-    },
-    {
      "keyword": "cube ebike fully",
      "volume": 720,
      "kd": 22,
@@ -5007,6 +4965,12 @@
      "intent": "T",
      "volume": 6600,
      "kd": 21
+    },
+    {
+     "keyword": "cube stereo one44 e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -5015,12 +4979,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -5039,6 +4997,12 @@
      "intent": "T",
      "volume": 590,
      "kd": 15
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -5175,12 +5139,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -5191,6 +5149,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -5231,10 +5195,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -5243,12 +5207,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -5267,6 +5225,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -5383,10 +5347,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -5395,12 +5359,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -5419,6 +5377,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -5434,12 +5398,6 @@
     "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "cube slx",
-     "volume": 1000,
-     "kd": 16,
-     "intent": "T"
-    },
     {
      "keyword": "cube slx 800",
      "volume": 480,
@@ -5463,6 +5421,12 @@
      "volume": 140,
      "kd": 18,
      "intent": "T"
+    },
+    {
+     "keyword": "cube reaction preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -5479,22 +5443,22 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
-     "keyword": "cube reaction preis",
-     "intent": "T",
-     "volume": 20,
-     "kd": 11
-    },
-    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
+    },
+    {
+     "keyword": "cube e mtb fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 10
     }
    ]
   },
@@ -5535,10 +5499,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -5547,12 +5511,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -5571,6 +5529,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -5611,10 +5575,10 @@
      "kd": 30
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -5623,12 +5587,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -5647,6 +5605,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -5687,10 +5651,10 @@
      "intent": "T"
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -5699,12 +5663,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -5723,6 +5681,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e mountainbike fully",
+     "intent": "T",
+     "volume": 590,
+     "kd": 15
     }
    ]
   },
@@ -5763,10 +5727,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -5775,12 +5739,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -5799,6 +5757,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -5935,12 +5899,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -5951,6 +5909,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -6011,12 +5975,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -6027,6 +5985,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -6163,12 +6127,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -6179,6 +6137,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -6239,12 +6203,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -6255,6 +6213,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -6309,28 +6273,28 @@
      "kd": 21
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube ams e bike",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
+     "volume": 30,
+     "kd": 14
     },
     {
-     "keyword": "cube ebike fully",
+     "keyword": "cube ams one77",
      "intent": "I",
-     "volume": 720,
+     "volume": 30,
+     "kd": 7
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
      "kd": 9
     },
     {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
     }
    ]
   },
@@ -6461,28 +6425,28 @@
      "kd": 21
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube ams e bike",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
+     "volume": 30,
+     "kd": 14
     },
     {
-     "keyword": "cube ebike fully",
+     "keyword": "cube ams one77",
      "intent": "I",
-     "volume": 720,
+     "volume": 30,
+     "kd": 7
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
      "kd": 9
     },
     {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
     }
    ]
   },
@@ -6599,10 +6563,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -6611,12 +6575,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -6635,6 +6593,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -6695,12 +6659,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -6711,6 +6669,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -6751,10 +6715,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -6763,12 +6727,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -6787,6 +6745,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -6847,12 +6811,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -6863,6 +6821,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -6871,11 +6835,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "cube stereo hybrid one44 hpc slx 800 800 wh 27,5 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "one44 cube",
+    "volume": 90,
+    "kd": 7,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -6903,10 +6867,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -6915,12 +6879,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -6939,6 +6897,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -7151,12 +7115,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -7167,6 +7125,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -7221,28 +7185,28 @@
      "kd": 15
     },
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
      "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
     }
    ]
   },
@@ -7283,10 +7247,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -7295,12 +7259,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -7319,6 +7277,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -7359,10 +7323,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -7371,12 +7335,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -7395,6 +7353,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -7435,10 +7399,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -7447,12 +7411,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -7471,6 +7429,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -7531,12 +7495,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -7547,6 +7505,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -7595,6 +7559,24 @@
    ],
    "faq": [
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
@@ -7605,24 +7587,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
     }
    ]
   },
@@ -7663,10 +7627,10 @@
      "kd": 30
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -7675,12 +7639,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -7699,6 +7657,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e mountainbike fully",
+     "intent": "T",
+     "volume": 590,
+     "kd": 15
     }
    ]
   },
@@ -7759,12 +7723,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -7775,6 +7733,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -7835,12 +7799,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -7851,6 +7809,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -7899,6 +7863,24 @@
    ],
    "faq": [
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
@@ -7909,24 +7891,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
-    },
-    {
-     "keyword": "cube e mountainbike hardtail",
-     "intent": "I",
-     "volume": 140,
-     "kd": 15
     }
    ]
   },
@@ -7981,28 +7945,28 @@
      "kd": 15
     },
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
      "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
     }
    ]
   },
@@ -8057,28 +8021,28 @@
      "kd": 15
     },
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
      "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
     }
    ]
   },
@@ -8195,10 +8159,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8207,12 +8171,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -8231,6 +8189,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -8355,6 +8319,24 @@
    ],
    "faq": [
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
@@ -8365,24 +8347,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
-    },
-    {
-     "keyword": "cube e mountainbike hardtail",
-     "intent": "I",
-     "volume": 140,
-     "kd": 15
     }
    ]
   },
@@ -8499,10 +8463,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8511,12 +8475,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -8535,6 +8493,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -8583,6 +8547,24 @@
    ],
    "faq": [
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
@@ -8593,24 +8575,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
-    },
-    {
-     "keyword": "cube e mountainbike hardtail",
-     "intent": "I",
-     "volume": 140,
-     "kd": 15
     }
    ]
   },
@@ -8651,10 +8615,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8663,12 +8627,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -8687,6 +8645,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -8741,28 +8705,28 @@
      "kd": 15
     },
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
      "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
     }
    ]
   },
@@ -8803,10 +8767,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8815,12 +8779,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -8839,6 +8797,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -8879,10 +8843,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8891,12 +8855,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -8915,6 +8873,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -8941,6 +8905,12 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9067,11 +9037,11 @@
    "brand": "Flyer",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "flyer g1 upstreet tr:cf 7.63 (nl-schloss) kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "flyer upstreet e bike",
+    "volume": 20,
+    "kd": 15,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -9085,6 +9055,12 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9143,6 +9119,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9201,6 +9183,12 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9281,6 +9269,12 @@
      "kd": 10
     },
     {
+     "keyword": "flyer gotour kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    },
+    {
      "keyword": "city e bike",
      "intent": "I",
      "volume": 2400,
@@ -9291,12 +9285,6 @@
      "intent": "I",
      "volume": 1300,
      "kd": 23
-    },
-    {
-     "keyword": "ebike citybike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 22
     }
    ]
   },
@@ -9335,6 +9323,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "flyer gotour kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -9393,6 +9387,12 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "flyer gotour kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -9427,11 +9427,11 @@
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "flyer g2 gotour 7.23 (nl-schloss) kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "flyer gotour e bike",
+    "volume": 20,
+    "kd": 12,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -9457,6 +9457,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "flyer gotour kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -9527,6 +9533,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9579,6 +9591,12 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "flyer gotour kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -9643,6 +9661,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9707,6 +9731,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "flyer upstreet kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9771,6 +9801,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "flyer gotour kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -9851,6 +9887,18 @@
    ],
    "faq": [
     {
+     "keyword": "focus jam2 kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "focus jam2 preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    },
+    {
      "keyword": "focus e bike fully",
      "intent": "T",
      "volume": 1300,
@@ -9867,18 +9915,6 @@
      "intent": "T",
      "volume": 320,
      "kd": 15
-    },
-    {
-     "keyword": "focus e mtb fully",
-     "intent": "I",
-     "volume": 110,
-     "kd": 9
-    },
-    {
-     "keyword": "focus ebike fully",
-     "intent": "T",
-     "volume": 90,
-     "kd": 18
     }
    ]
   },
@@ -9939,22 +9975,22 @@
      "kd": 19
     },
     {
+     "keyword": "focus jam2 kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "focus jam2 preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    },
+    {
      "keyword": "focus ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 23
-    },
-    {
-     "keyword": "focus e bike fully",
-     "intent": "T",
-     "volume": 1300,
-     "kd": 13
-    },
-    {
-     "keyword": "focus bikes mtb",
-     "intent": "T",
-     "volume": 590,
-     "kd": 20
     }
    ]
   },
@@ -9963,11 +9999,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "focus thron2 6.8 abs kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "focus thron2 e bike",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10167,6 +10203,12 @@
      "kd": 10
     },
     {
+     "keyword": "focus thron2 eqp",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
      "keyword": "focus e mountainbike",
      "intent": "T",
      "volume": 320,
@@ -10177,12 +10219,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 9
-    },
-    {
-     "keyword": "focus ebike fully",
-     "intent": "T",
-     "volume": 90,
-     "kd": 18
     }
    ]
   },
@@ -10243,22 +10279,22 @@
      "kd": 19
     },
     {
+     "keyword": "focus jam2 kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "focus jam2 preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    },
+    {
      "keyword": "focus e bike fully",
      "intent": "T",
      "volume": 1300,
      "kd": 13
-    },
-    {
-     "keyword": "focus bikes mtb",
-     "intent": "T",
-     "volume": 590,
-     "kd": 20
-    },
-    {
-     "keyword": "focus e mountainbike",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
     }
    ]
   },
@@ -10343,11 +10379,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "focus sam2 6.9 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "focus sam2 e bike",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10547,6 +10583,12 @@
      "kd": 10
     },
     {
+     "keyword": "focus thron2 eqp",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
      "keyword": "focus e mtb fully",
      "intent": "I",
      "volume": 110,
@@ -10557,12 +10599,6 @@
      "intent": "T",
      "volume": 90,
      "kd": 18
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -10647,11 +10683,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "focus jam2 6.7 800 wh 29 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "focus jam2 e bike",
+    "volume": 30,
+    "kd": 16,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10699,22 +10735,22 @@
      "kd": 19
     },
     {
+     "keyword": "focus jam2 kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "focus jam2 preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    },
+    {
      "keyword": "focus e mtb fully",
      "intent": "I",
      "volume": 110,
      "kd": 9
-    },
-    {
-     "keyword": "focus ebike fully",
-     "intent": "T",
-     "volume": 90,
-     "kd": 18
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -10723,11 +10759,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "focus jam2 6.8 600 wh 29 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "focus jam2 6.8 e bike",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10775,22 +10811,22 @@
      "kd": 19
     },
     {
+     "keyword": "focus jam2 kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "focus jam2 preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    },
+    {
      "keyword": "focus e mtb fully",
      "intent": "I",
      "volume": 110,
      "kd": 9
-    },
-    {
-     "keyword": "focus ebike fully",
-     "intent": "T",
-     "volume": 90,
-     "kd": 18
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -10985,6 +11021,12 @@
      "kd": 11
     },
     {
+     "keyword": "gazelle miss",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
      "keyword": "city e bike",
      "intent": "I",
      "volume": 2400,
@@ -10995,12 +11037,6 @@
      "intent": "I",
      "volume": 1300,
      "kd": 23
-    },
-    {
-     "keyword": "ebike citybike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 22
     }
    ]
   },
@@ -11009,11 +11045,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "gazelle miss grace c7 plus rt 400 wh 28 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "gazelle miss grace c7 e bike",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -11061,6 +11097,12 @@
      "kd": 11
     },
     {
+     "keyword": "gazelle miss",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
      "keyword": "city e bike",
      "intent": "I",
      "volume": 2400,
@@ -11071,12 +11113,6 @@
      "intent": "I",
      "volume": 1300,
      "kd": 23
-    },
-    {
-     "keyword": "ebike citybike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 22
     }
    ]
   },
@@ -11149,11 +11185,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "gazelle grenoble c5 600 wh 28 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "gazelle grenoble e bike",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -11545,12 +11581,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "gazelle avignon c380 kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -11649,16 +11679,16 @@
      "kd": 11
     },
     {
+     "keyword": "gazelle miss",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
      "keyword": "city e bike",
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -11938,6 +11968,12 @@
      "kd": 11
     },
     {
+     "keyword": "gazelle miss",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
      "keyword": "city e bike",
      "intent": "I",
      "volume": 2400,
@@ -11948,12 +11984,6 @@
      "intent": "I",
      "volume": 1300,
      "kd": 23
-    },
-    {
-     "keyword": "ebike citybike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 22
     }
    ]
   },
@@ -12164,11 +12194,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "gazelle avignon c380 plus 800 wh 28 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "gazelle avignon c380+ kaufen",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -12194,12 +12224,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "gazelle avignon c380 kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -12270,12 +12294,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "gazelle avignon c380 kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -12744,11 +12762,11 @@
    "brand": "Ghost",
    "category": "E-MTB",
    "primary": {
-    "keyword": "ghost e asx abs low eq 800 wh 27,5 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "ghost asx",
+    "volume": 140,
+    "kd": 9,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -12783,12 +12801,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "ghost asx",
-     "intent": "T",
-     "volume": 140,
-     "kd": 9
-    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -12848,12 +12860,6 @@
    ],
    "faq": [
     {
-     "keyword": "ghost asx",
-     "intent": "T",
-     "volume": 140,
-     "kd": 9
-    },
-    {
      "keyword": "e bike fully",
      "intent": "I",
      "volume": 8100,
@@ -12912,12 +12918,6 @@
    ],
    "faq": [
     {
-     "keyword": "ghost asx",
-     "intent": "T",
-     "volume": 140,
-     "kd": 9
-    },
-    {
      "keyword": "ghost e mtb",
      "intent": "T",
      "volume": 260,
@@ -12940,6 +12940,12 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "emtb fully",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 25
     }
    ]
   },
@@ -12987,12 +12993,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "ghost asx",
-     "intent": "T",
-     "volume": 140,
-     "kd": 9
-    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -13051,12 +13051,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "ghost asx",
-     "intent": "T",
-     "volume": 140,
-     "kd": 9
-    },
     {
      "keyword": "e bike fully",
      "intent": "I",
@@ -13198,6 +13192,12 @@
      "kd": 15
     },
     {
+     "keyword": "giant fathom kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
      "keyword": "giant bikes hardtail",
      "intent": "T",
      "volume": 140,
@@ -13214,12 +13214,6 @@
      "intent": "T",
      "volume": 70,
      "kd": 12
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
     }
    ]
   },
@@ -13344,11 +13338,11 @@
    "brand": "Giant",
    "category": "E-City",
    "primary": {
-    "keyword": "giant explore e+ 0 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "giant explore kaufen",
+    "volume": 10,
+    "kd": 9,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -13524,6 +13518,12 @@
    ],
    "faq": [
     {
+     "keyword": "giant stance e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
+    },
+    {
      "keyword": "giant e mountainbike",
      "intent": "T",
      "volume": 320,
@@ -13546,12 +13546,6 @@
      "intent": "T",
      "volume": 70,
      "kd": 12
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
     }
    ]
   },
@@ -13560,11 +13554,11 @@
    "brand": "Giant",
    "category": "E-City",
    "primary": {
-    "keyword": "giant anytour e+ 2 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "giant anytour e bike",
+    "volume": 20,
+    "kd": 15,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -13732,6 +13726,12 @@
    ],
    "faq": [
     {
+     "keyword": "giant stance e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
+    },
+    {
      "keyword": "giant bikes hardtail",
      "intent": "T",
      "volume": 140,
@@ -13754,12 +13754,6 @@
      "intent": "I",
      "volume": 70,
      "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -13792,12 +13786,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "giant newtour",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
     }
    ],
    "faq": [
@@ -14127,11 +14115,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "haibike adventr 8.5 low 800 wh 27,5 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "haibike adventr low",
+    "volume": 50,
+    "kd": 8,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14173,12 +14161,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike adventr low",
-     "intent": "T",
-     "volume": 50,
-     "kd": 8
-    },
-    {
      "keyword": "haibike e bike mountainbike",
      "intent": "I",
      "volume": 210,
@@ -14195,6 +14177,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 12
+    },
+    {
+     "keyword": "haibike e mountainbike fully",
+     "intent": "T",
+     "volume": 140,
+     "kd": 11
     }
    ]
   },
@@ -14471,6 +14459,12 @@
    ],
    "faq": [
     {
+     "keyword": "haibike lyke kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
      "keyword": "haibike e fully",
      "intent": "T",
      "volume": 1000,
@@ -14493,12 +14487,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 13
-    },
-    {
-     "keyword": "haibike mtb e bike",
-     "intent": "T",
-     "volume": 210,
-     "kd": 12
     }
    ]
   },
@@ -15022,10 +15010,10 @@
      "kd": 12
     },
     {
-     "keyword": "haibike adventr low",
+     "keyword": "haibike e bike fully",
      "intent": "T",
-     "volume": 50,
-     "kd": 8
+     "volume": 1600,
+     "kd": 14
     }
    ],
    "faq": [
@@ -15034,12 +15022,6 @@
      "intent": "I",
      "volume": 140,
      "kd": 10
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
     },
     {
      "keyword": "haibike e fully",
@@ -15058,6 +15040,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 16
+    },
+    {
+     "keyword": "haibike e bike mountainbike",
+     "intent": "I",
+     "volume": 210,
+     "kd": 13
     }
    ]
   },
@@ -15735,11 +15723,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "haibike adventr 4 low 600 wh 27,5 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "haibike adventr 4 low",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -15781,12 +15769,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike adventr low",
-     "intent": "T",
-     "volume": 50,
-     "kd": 8
-    },
-    {
      "keyword": "haibike e bike mountainbike",
      "intent": "I",
      "volume": 210,
@@ -15803,6 +15785,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 12
+    },
+    {
+     "keyword": "haibike e mountainbike fully",
+     "intent": "T",
+     "volume": 140,
+     "kd": 11
     }
    ]
   },
@@ -15857,12 +15845,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike adventr low",
-     "intent": "T",
-     "volume": 50,
-     "kd": 8
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
@@ -15879,6 +15861,12 @@
      "intent": "I",
      "volume": 210,
      "kd": 13
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ]
   },
@@ -17496,12 +17484,6 @@
      "kd": 15
     },
     {
-     "keyword": "kalkhoff e bike image 5",
-     "intent": "T",
-     "volume": 110,
-     "kd": 18
-    },
-    {
      "keyword": "kalkhoff image e bike",
      "intent": "C",
      "volume": 30,
@@ -17616,12 +17598,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 23
-    },
-    {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
     },
     {
      "keyword": "kalkhoff endeavour kaufen",
@@ -17776,11 +17752,11 @@
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "kalkhoff endeavour season kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "kalkhoff endeavour e bike",
+    "volume": 170,
+    "kd": 22,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -17788,12 +17764,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 23
-    },
-    {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
     },
     {
      "keyword": "kalkhoff endeavour kaufen",
@@ -17842,12 +17812,6 @@
      "kd": 23
     },
     {
-     "keyword": "kalkhoff e bike image 5",
-     "intent": "T",
-     "volume": 110,
-     "kd": 18
-    },
-    {
      "keyword": "kalkhoff image e bike",
      "intent": "C",
      "volume": 30,
@@ -17874,11 +17838,11 @@
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "kalkhoff image 5+ advance 300 wh 29 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "kalkhoff e bike image 5",
+    "volume": 110,
+    "kd": 18,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -17886,12 +17850,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 23
-    },
-    {
-     "keyword": "kalkhoff e bike image 5",
-     "intent": "T",
-     "volume": 110,
-     "kd": 18
     },
     {
      "keyword": "kalkhoff image e bike",
@@ -17934,12 +17892,6 @@
      "kd": 23
     },
     {
-     "keyword": "kalkhoff e bike image 5",
-     "intent": "T",
-     "volume": 110,
-     "kd": 18
-    },
-    {
      "keyword": "kalkhoff image e bike",
      "intent": "C",
      "volume": 30,
@@ -17978,12 +17930,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 23
-    },
-    {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
     },
     {
      "keyword": "kalkhoff endeavour kaufen",
@@ -18362,12 +18308,6 @@
      "kd": 15
     },
     {
-     "keyword": "kalkhoff e bike image 3",
-     "intent": "T",
-     "volume": 70,
-     "kd": 21
-    },
-    {
      "keyword": "kalkhoff image e bike",
      "intent": "C",
      "volume": 30,
@@ -18548,12 +18488,6 @@
      "kd": 15
     },
     {
-     "keyword": "kalkhoff e bike image 3",
-     "intent": "T",
-     "volume": 70,
-     "kd": 21
-    },
-    {
      "keyword": "kalkhoff image e bike",
      "intent": "C",
      "volume": 30,
@@ -18638,12 +18572,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 23
-    },
-    {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
     },
     {
      "keyword": "kalkhoff endeavour kaufen",
@@ -18834,11 +18762,11 @@
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "kalkhoff image 3 advance 540 wh 27,5 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "kalkhoff e bike image 3",
+    "volume": 70,
+    "kd": 21,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -18858,12 +18786,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "kalkhoff e bike image 3",
-     "intent": "T",
-     "volume": 70,
-     "kd": 21
     },
     {
      "keyword": "kalkhoff image e bike",
@@ -18982,12 +18904,6 @@
      "kd": 15
     },
     {
-     "keyword": "kalkhoff e bike image 3",
-     "intent": "T",
-     "volume": 70,
-     "kd": 21
-    },
-    {
      "keyword": "kalkhoff image e bike",
      "intent": "C",
      "volume": 30,
@@ -19092,12 +19008,6 @@
      "kd": 23
     },
     {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
-    },
-    {
      "keyword": "kalkhoff endeavour kaufen",
      "intent": "T",
      "volume": 20,
@@ -19142,12 +19052,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 23
-    },
-    {
-     "keyword": "kalkhoff e bike image 5",
-     "intent": "T",
-     "volume": 110,
-     "kd": 18
     },
     {
      "keyword": "kalkhoff image e bike",
@@ -19276,12 +19180,6 @@
      "kd": 23
     },
     {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
-    },
-    {
      "keyword": "kalkhoff endeavour kaufen",
      "intent": "T",
      "volume": 20,
@@ -19340,25 +19238,19 @@
      "kd": 15
     },
     {
-     "keyword": "kalkhoff endeavour e bike",
+     "keyword": "kalkhoff endeavour kaufen",
      "intent": "T",
-     "volume": 170,
-     "kd": 22
+     "volume": 20,
+     "kd": 10
     },
     {
-     "keyword": "kalkhoff endeavour kaufen",
+     "keyword": "kalkhoff endeavour preis",
      "intent": "T",
      "volume": 20,
      "kd": 10
     }
    ],
    "faq": [
-    {
-     "keyword": "kalkhoff endeavour preis",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    },
     {
      "keyword": "city e bike",
      "intent": "I",
@@ -19396,12 +19288,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 23
-    },
-    {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
     },
     {
      "keyword": "kalkhoff endeavour kaufen",
@@ -19508,12 +19394,6 @@
      "kd": 23
     },
     {
-     "keyword": "kalkhoff endeavour e bike",
-     "intent": "T",
-     "volume": 170,
-     "kd": 22
-    },
-    {
      "keyword": "kalkhoff endeavour kaufen",
      "intent": "T",
      "volume": 20,
@@ -19570,12 +19450,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "kalkhoff e bike image 3",
-     "intent": "T",
-     "volume": 70,
-     "kd": 21
     },
     {
      "keyword": "kalkhoff image e bike",
@@ -20054,11 +19928,11 @@
    "brand": "Kettler",
    "category": "E-City",
    "primary": {
-    "keyword": "kettler e comfort p5 rt 545 wh 26 zoll kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "kettler e comfort p5",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -20080,16 +19954,16 @@
      "kd": 15
     },
     {
-     "keyword": "kettler comfort fahrrad",
-     "intent": "T",
-     "volume": 20,
-     "kd": 5
-    },
-    {
      "keyword": "kettler city comfort 28",
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "kettler comfort fahrrad",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
    "faq": [
@@ -20600,12 +20474,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -20670,12 +20538,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -20734,12 +20596,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -20798,12 +20654,6 @@
      "intent": "T",
      "volume": 18100,
      "kd": 17
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -20874,12 +20724,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -20938,12 +20782,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -21002,12 +20840,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -21066,12 +20898,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -21130,12 +20956,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -21206,12 +21026,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -21270,12 +21084,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -21416,12 +21224,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -22196,12 +21998,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -22382,11 +22178,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "ktm macina tour px 720-1 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "ktm macina tour kaufen",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -22400,12 +22196,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -30453,11 +30243,11 @@
    "brand": "Trek",
    "category": "E-City",
    "primary": {
-    "keyword": "trek district+ 4 coaster lowstep kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "district trek bike",
+    "volume": 30,
+    "kd": 17,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -30483,12 +30273,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "district trek bike",
-     "intent": "T",
-     "volume": 30,
-     "kd": 17
     }
    ],
    "faq": [
@@ -30611,12 +30395,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
-    },
-    {
-     "keyword": "district trek bike",
-     "intent": "T",
-     "volume": 30,
-     "kd": 17
     }
    ],
    "faq": [
@@ -31121,12 +30899,6 @@
      "intent": "T"
     },
     {
-     "keyword": "trek charter bike",
-     "volume": 10,
-     "kd": 6,
-     "intent": "T"
-    },
-    {
      "keyword": "trek charter e bike",
      "volume": 10,
      "kd": 15,
@@ -31137,6 +30909,12 @@
      "intent": "C",
      "volume": 590,
      "kd": 22
+    },
+    {
+     "keyword": "e bike trek",
+     "intent": "T",
+     "volume": 480,
+     "kd": 15
     }
    ],
    "faq": [
@@ -31311,11 +31089,11 @@
    "brand": "Trek",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "trek charter+ 4 enviolo belt lowstep kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "trek charter bike",
+    "volume": 10,
+    "kd": 18,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -31329,12 +31107,6 @@
      "intent": "T",
      "volume": 480,
      "kd": 15
-    },
-    {
-     "keyword": "trek charter bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 18
     }
    ],
    "faq": [
@@ -31497,12 +31269,6 @@
      "kd": 6
     },
     {
-     "keyword": "trek charter bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 18
-    },
-    {
      "keyword": "trek e mtb",
      "intent": "I",
      "volume": 320,
@@ -31513,6 +31279,12 @@
      "intent": "I",
      "volume": 260,
      "kd": 20
+    },
+    {
+     "keyword": "trek e mountainbike fully",
+     "intent": "T",
+     "volume": 110,
+     "kd": 19
     }
    ]
   },
@@ -31539,12 +31311,6 @@
      "intent": "T",
      "volume": 480,
      "kd": 15
-    },
-    {
-     "keyword": "trek charter bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 18
     }
    ],
    "faq": [
@@ -32600,12 +32366,6 @@
      "intent": "C"
     },
     {
-     "keyword": "cannondale moterra e bike",
-     "volume": 20,
-     "kd": 16,
-     "intent": "T"
-    },
-    {
      "keyword": "cannondale ebike moterra",
      "volume": 20,
      "kd": 10,
@@ -32622,15 +32382,15 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
-    }
-   ],
-   "faq": [
+    },
     {
      "keyword": "cannondale e bike fully moterra",
      "intent": "T",
      "volume": 20,
      "kd": 14
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cannondale e mtb",
      "intent": "T",
@@ -32654,6 +32414,12 @@
      "intent": "I",
      "volume": 70,
      "kd": 21
+    },
+    {
+     "keyword": "e bike fully",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 24
     }
    ]
   },
@@ -32662,11 +32428,11 @@
    "brand": "Cannondale",
    "category": "E-MTB",
    "primary": {
-    "keyword": "cannondale moterra sl lab71 c65165u kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cannondale moterra e bike",
+    "volume": 20,
+    "kd": 17,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32702,12 +32468,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra kaufen",
      "intent": "T",
      "volume": 20,
@@ -32730,6 +32490,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "cannondale fully e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ]
   },
@@ -32778,12 +32544,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -32806,6 +32566,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "cannondale ebike moterra",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
     }
    ]
   },
@@ -32988,12 +32754,6 @@
      "kd": 10
     },
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -33010,6 +32770,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "cannondale ebike moterra",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
     }
    ]
   },
@@ -33064,12 +32830,6 @@
      "kd": 10
     },
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -33086,6 +32846,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "cannondale ebike moterra",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
     }
    ]
   },
@@ -33140,12 +32906,6 @@
      "kd": 10
     },
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -33162,6 +32922,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "cannondale ebike moterra",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
     }
    ]
   },
@@ -33216,12 +32982,6 @@
      "kd": 10
     },
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -33238,6 +32998,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "cannondale ebike moterra",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
     }
    ]
   },
@@ -33350,12 +33116,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -33378,6 +33138,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "cannondale fully e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ]
   },
@@ -33548,12 +33314,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -33576,6 +33336,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "cannondale fully e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ]
   },
@@ -33624,12 +33390,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -33652,6 +33412,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "cannondale e mountainbike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 9
     }
    ]
   },
@@ -33681,20 +33447,13 @@
    "brand": "Cannondale",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "cannondale tesoro automatiq low stepthru headshok kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cannondale e bike tesoro",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33721,14 +33480,7 @@
     "intent": "T",
     "source": "name"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33767,12 +33519,6 @@
      "volume": 10,
      "kd": 11,
      "intent": "T"
-    },
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -34023,14 +33769,7 @@
     "intent": "T",
     "source": "name"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -34179,14 +33918,7 @@
     "intent": "T",
     "source": "product name, no bank keyword"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -34213,14 +33945,7 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -34253,12 +33978,6 @@
      "intent": "T",
      "volume": 30,
      "kd": 9
-    },
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -34367,12 +34086,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -34395,6 +34108,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "cannondale e mountainbike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
     }
    ]
   },
@@ -34488,14 +34207,7 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -34522,14 +34234,7 @@
     "intent": "T",
     "source": "product name, no bank keyword"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -34694,12 +34399,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -34722,6 +34421,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "cannondale e mountainbike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 9
     }
    ]
   },
@@ -34770,12 +34475,6 @@
    ],
    "faq": [
     {
-     "keyword": "cannondale moterra e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 17
-    },
-    {
      "keyword": "cannondale moterra e mtb",
      "intent": "T",
      "volume": 20,
@@ -34798,6 +34497,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "cannondale e mountainbike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
     }
    ]
   },
@@ -34818,12 +34523,6 @@
      "intent": "T",
      "volume": 30,
      "kd": 9
-    },
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -34852,14 +34551,7 @@
     "intent": "T",
     "source": "name"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -34886,14 +34578,7 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [
-    {
-     "keyword": "cannondale e bike tesoro",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    }
-   ],
+   "secondary": [],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -35734,6 +35419,12 @@
      "kd": 11
     },
     {
+     "keyword": "gazelle miss",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
      "keyword": "city e bike",
      "intent": "I",
      "volume": 2400,
@@ -35744,12 +35435,6 @@
      "intent": "I",
      "volume": 1300,
      "kd": 23
-    },
-    {
-     "keyword": "ebike citybike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 22
     }
    ]
   },
@@ -36699,6 +36384,12 @@
    ],
    "faq": [
     {
+     "keyword": "haibike lyke kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
      "keyword": "haibike e bike mountainbike",
      "intent": "I",
      "volume": 210,
@@ -36721,12 +36412,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 11
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -36775,6 +36460,12 @@
    ],
    "faq": [
     {
+     "keyword": "haibike lyke kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
      "keyword": "haibike e bike mountainbike",
      "intent": "I",
      "volume": 210,
@@ -36797,12 +36488,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 11
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -37775,12 +37460,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -37791,6 +37470,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -37851,12 +37536,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -37867,6 +37546,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -37927,12 +37612,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -37943,6 +37622,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -38003,12 +37688,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -38019,6 +37698,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -38079,12 +37764,6 @@
      "kd": 16
     },
     {
-     "keyword": "cube reaction kaufen",
-     "intent": "T",
-     "volume": 30,
-     "kd": 9
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
@@ -38095,6 +37774,12 @@
      "intent": "I",
      "volume": 5400,
      "kd": 17
+    },
+    {
+     "keyword": "cube ebike fully",
+     "intent": "I",
+     "volume": 720,
+     "kd": 9
     }
    ]
   },
@@ -38135,10 +37820,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -38147,12 +37832,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -38171,6 +37850,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -38211,10 +37896,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -38223,12 +37908,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -38247,6 +37926,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -38287,10 +37972,10 @@
      "kd": 23
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -38299,12 +37984,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -38323,6 +38002,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -38439,10 +38124,10 @@
      "kd": 15
     },
     {
-     "keyword": "one44 cube",
+     "keyword": "cube stereo one44 e bike",
      "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "volume": 10,
+     "kd": 13
     }
    ],
    "faq": [
@@ -38451,12 +38136,6 @@
      "intent": "I",
      "volume": 210,
      "kd": 7
-    },
-    {
-     "keyword": "cube stereo one44 e bike",
-     "intent": "T",
-     "volume": 10,
-     "kd": 13
     },
     {
      "keyword": "cube e bike fully",
@@ -38475,6 +38154,12 @@
      "intent": "I",
      "volume": 720,
      "kd": 10
+    },
+    {
+     "keyword": "cube e fully",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
     }
    ]
   },
@@ -38605,28 +38290,28 @@
      "kd": 15
     },
     {
+     "keyword": "cube ams e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 14
+    },
+    {
+     "keyword": "cube ams kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "cube ams preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
+    },
+    {
      "keyword": "cube e bike fully",
      "intent": "I",
      "volume": 5400,
      "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
-    },
-    {
-     "keyword": "cube e fully",
-     "intent": "I",
-     "volume": 480,
-     "kd": 12
     }
    ]
   },
@@ -38855,12 +38540,6 @@
    ],
    "faq": [
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    },
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
@@ -38923,19 +38602,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39001,12 +38674,6 @@
    ],
    "faq": [
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    },
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
@@ -39069,19 +38736,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39139,19 +38800,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39177,11 +38832,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "cube kathmandu hybrid deluxe exc 800 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "cube kathmandu e bike",
+    "volume": 720,
+    "kd": 22,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -39209,19 +38864,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39279,19 +38928,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39349,19 +38992,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39426,12 +39063,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    },
     {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
@@ -39503,12 +39134,6 @@
    ],
    "faq": [
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    },
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
@@ -39531,6 +39156,12 @@
      "intent": "I",
      "volume": 4400,
      "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
@@ -39571,19 +39202,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39649,12 +39274,6 @@
    ],
    "faq": [
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    },
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
@@ -39717,19 +39336,13 @@
      "kd": 12
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -39787,19 +39400,13 @@
      "kd": 10
     },
     {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
-    }
-   ],
-   "faq": [
-    {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -41329,12 +40936,6 @@
    },
    "secondary": [
     {
-     "keyword": "cube e bike kathmandu",
-     "volume": 590,
-     "kd": 18,
-     "intent": "C"
-    },
-    {
      "keyword": "cube kathmandu 2026",
      "volume": 320,
      "kd": 17,
@@ -41357,21 +40958,15 @@
      "intent": "T",
      "volume": 6600,
      "kd": 21
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "cube kathmandu e bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 22
     },
     {
      "keyword": "cube kathmandu kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 20
-    },
+    }
+   ],
+   "faq": [
     {
      "keyword": "cube kathmandu preis",
      "intent": "T",
@@ -41389,6 +40984,18 @@
      "intent": "I",
      "volume": 110,
      "kd": 11
+    },
+    {
+     "keyword": "s pedelec",
+     "intent": "I",
+     "volume": 9900,
+     "kd": 30
+    },
+    {
+     "keyword": "e bike 45 km h",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 21
     }
    ]
   },
@@ -44555,12 +44162,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -44619,12 +44220,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -44683,12 +44278,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -44747,12 +44336,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -44811,12 +44394,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -44875,12 +44452,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -44939,12 +44510,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -45003,12 +44568,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -45073,12 +44632,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -45143,12 +44696,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -45207,12 +44754,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -45271,12 +44812,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -46145,12 +45680,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -46209,12 +45738,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -46285,12 +45808,6 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
-    },
-    {
-     "keyword": "ktm macina tour kaufen",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
     }
    ],
    "faq": [
@@ -46361,12 +45878,6 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
-    },
-    {
-     "keyword": "ktm macina gravelator",
-     "intent": "T",
-     "volume": 70,
-     "kd": 10
     }
    ],
    "faq": [
@@ -46407,11 +45918,11 @@
    "brand": "KTM",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "ktm macina gravelator sx 10 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "ktm macina gravelator",
+    "volume": 70,
+    "kd": 10,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -46431,12 +45942,6 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
-    },
-    {
-     "keyword": "ktm macina gravelator",
-     "intent": "T",
-     "volume": 70,
-     "kd": 10
     }
    ],
    "faq": [
@@ -46827,11 +46332,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "giant trance advanced eplus 1 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "bike giant trance",
+    "volume": 320,
+    "kd": 20,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -47147,12 +46652,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 22
-    },
-    {
-     "keyword": "giant newtour",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
     }
    ],
    "faq": [
@@ -47175,11 +46674,11 @@
    "brand": "Giant",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "giant newtour e+ 1 lst rt kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "giant newtour",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -47187,12 +46686,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 22
-    },
-    {
-     "keyword": "giant newtour",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
     }
    ],
    "faq": [
@@ -47227,12 +46720,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 22
-    },
-    {
-     "keyword": "giant newtour",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
     }
    ],
    "faq": [
@@ -47403,6 +46890,12 @@
      "kd": 15
     },
     {
+     "keyword": "giant fathom kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -47419,12 +46912,6 @@
      "intent": "I",
      "volume": 70,
      "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -47479,6 +46966,12 @@
      "kd": 15
     },
     {
+     "keyword": "giant fathom kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -47495,12 +46988,6 @@
      "intent": "I",
      "volume": 70,
      "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -47509,11 +46996,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "giant fathom e+ 2 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "giant fathom e bike",
+    "volume": 50,
+    "kd": 13,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -47555,6 +47042,12 @@
      "kd": 15
     },
     {
+     "keyword": "giant fathom kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -47571,12 +47064,6 @@
      "intent": "I",
      "volume": 70,
      "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -47737,11 +47224,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "giant stance e+ 2 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "giant stance",
+    "volume": 880,
+    "kd": 16,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -47777,6 +47264,12 @@
    ],
    "faq": [
     {
+     "keyword": "giant stance e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 15
+    },
+    {
      "keyword": "giant bikes hardtail",
      "intent": "T",
      "volume": 140,
@@ -47799,12 +47292,6 @@
      "intent": "I",
      "volume": 70,
      "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -47837,12 +47324,6 @@
      "intent": "T",
      "volume": 210,
      "kd": 15
-    },
-    {
-     "keyword": "giant bikes defy",
-     "intent": "T",
-     "volume": 170,
-     "kd": 15
     }
    ],
    "faq": [
@@ -47871,11 +47352,11 @@
    "brand": "Giant",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "giant defy advanced e+ elite 1 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "giant bikes defy",
+    "volume": 170,
+    "kd": 15,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -47894,12 +47375,6 @@
      "keyword": "giant advanced",
      "intent": "T",
      "volume": 210,
-     "kd": 15
-    },
-    {
-     "keyword": "giant bikes defy",
-     "intent": "T",
-     "volume": 170,
      "kd": 15
     }
    ],
@@ -56174,12 +55649,6 @@
    },
    "secondary": [
     {
-     "keyword": "bulls cross lite e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 9
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
@@ -56202,6 +55671,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 9
+    },
+    {
+     "keyword": "trekking e bike bulls",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
     }
    ],
    "faq": [
@@ -56232,12 +55707,6 @@
    },
    "secondary": [
     {
-     "keyword": "bulls cross lite e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 9
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
@@ -56260,6 +55729,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 9
+    },
+    {
+     "keyword": "trekking e bike bulls",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
     }
    ],
    "faq": [
@@ -56282,19 +55757,13 @@
    "brand": "Bulls",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "bulls cross lite evo 1 trapez kaufen",
+    "keyword": "bulls cross lite e bike",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "bulls cross lite e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 9
-    },
     {
      "keyword": "bulls ebike",
      "intent": "T",
@@ -56318,6 +55787,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 9
+    },
+    {
+     "keyword": "trekking e bike bulls",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
     }
    ],
    "faq": [
@@ -56348,12 +55823,6 @@
    },
    "secondary": [
     {
-     "keyword": "bulls cross lite e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 9
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
@@ -56376,6 +55845,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 9
+    },
+    {
+     "keyword": "trekking e bike bulls",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
     }
    ],
    "faq": [
@@ -56406,12 +55881,6 @@
    },
    "secondary": [
     {
-     "keyword": "bulls cross lite e bike",
-     "intent": "T",
-     "volume": 20,
-     "kd": 9
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
@@ -56434,6 +55903,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 9
+    },
+    {
+     "keyword": "trekking e bike bulls",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
     }
    ],
    "faq": [
