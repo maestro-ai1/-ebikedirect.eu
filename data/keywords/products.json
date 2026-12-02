@@ -2052,6 +2052,12 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -2060,6 +2066,12 @@
      "intent": "I",
      "volume": 1900,
      "kd": 14
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm gravel bike",
@@ -2078,12 +2090,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 7
-    },
-    {
-     "keyword": "gravel e bike",
-     "intent": "I",
-     "volume": 5400,
-     "kd": 21
     }
    ]
   },
@@ -2862,9 +2868,21 @@
      "intent": "C",
      "volume": 260,
      "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm elektro bike",
      "intent": "I",
@@ -20492,9 +20510,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -20518,12 +20548,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -20550,9 +20574,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -20576,12 +20612,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -20614,9 +20644,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -20640,12 +20682,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -20672,6 +20708,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -20680,6 +20722,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -20698,12 +20746,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -20730,9 +20772,21 @@
      "intent": "T",
      "volume": 18100,
      "kd": 17
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -20756,12 +20810,6 @@
      "intent": "I",
      "volume": 320,
      "kd": 24
-    },
-    {
-     "keyword": "ktm trekkingrad e bike",
-     "intent": "I",
-     "volume": 90,
-     "kd": 10
     }
    ]
   },
@@ -20794,9 +20842,27 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina gran preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina gran 820",
      "intent": "I",
@@ -20820,12 +20886,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -20852,9 +20912,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -20878,12 +20950,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -20910,9 +20976,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -20936,12 +21014,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -20968,6 +21040,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -20976,6 +21054,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -20994,12 +21078,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -21026,9 +21104,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -21052,12 +21142,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -21090,9 +21174,27 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina gran preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina gran 820",
      "intent": "I",
@@ -21116,12 +21218,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 4
-    },
-    {
-     "keyword": "ktm trekking e bike",
-     "intent": "I",
-     "volume": 590,
-     "kd": 11
     }
    ]
   },
@@ -21148,9 +21244,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -21174,12 +21282,6 @@
      "intent": "I",
      "volume": 320,
      "kd": 24
-    },
-    {
-     "keyword": "ktm trekkingrad e bike",
-     "intent": "I",
-     "volume": 90,
-     "kd": 10
     }
    ]
   },
@@ -21228,9 +21330,21 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
      "keyword": "ktm macina kapoho",
      "intent": "I",
      "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
      "kd": 12
     },
     {
@@ -21244,18 +21358,6 @@
      "intent": "I",
      "volume": 480,
      "kd": 11
-    },
-    {
-     "keyword": "ktm e mtb",
-     "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -21282,9 +21384,27 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina gran preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina gran 820",
      "intent": "I",
@@ -21308,12 +21428,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 4
-    },
-    {
-     "keyword": "ktm trekking e bike",
-     "intent": "I",
-     "volume": 590,
-     "kd": 11
     }
    ]
   },
@@ -21362,10 +21476,22 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
      "keyword": "ktm macina aera",
      "intent": "I",
      "volume": 170,
      "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     },
     {
      "keyword": "ktm e bike fully",
@@ -21378,18 +21504,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -21438,9 +21552,21 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
      "keyword": "ktm macina kapoho",
      "intent": "I",
      "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
      "kd": 12
     },
     {
@@ -21454,18 +21580,6 @@
      "intent": "I",
      "volume": 480,
      "kd": 11
-    },
-    {
-     "keyword": "ktm e mtb",
-     "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -21492,9 +21606,21 @@
      "intent": "T",
      "volume": 140,
      "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm elektro bike",
      "intent": "I",
@@ -21544,9 +21670,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -21570,12 +21708,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -21614,9 +21746,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina prowler",
      "intent": "I",
@@ -21640,12 +21784,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -21694,6 +21832,18 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
      "keyword": "ktm e bike fully",
      "intent": "I",
      "volume": 1000,
@@ -21710,18 +21860,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "I",
-     "volume": 210,
-     "kd": 8
     }
    ]
   },
@@ -21770,6 +21908,18 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
      "keyword": "ktm e bike fully",
      "intent": "I",
      "volume": 1000,
@@ -21786,18 +21936,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "I",
-     "volume": 210,
-     "kd": 8
     }
    ]
   },
@@ -21836,9 +21974,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -21862,12 +22012,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -21900,9 +22044,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -21926,12 +22082,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -21964,9 +22114,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina superbelt",
      "intent": "I",
@@ -21990,12 +22152,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -22004,11 +22160,11 @@
    "brand": "KTM",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "ktm macina urbanator sx kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "ktm macina urbanator",
+    "volume": 20,
+    "kd": 13,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -22022,9 +22178,21 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm elektro bike",
      "intent": "I",
@@ -22038,11 +22206,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "ktm macina joy kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "ktm macina joy",
+    "volume": 50,
+    "kd": 9,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -22056,9 +22224,27 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina joy e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 4
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -22082,12 +22268,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -22136,6 +22316,18 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
      "keyword": "ktm e bike fully",
      "intent": "I",
      "volume": 1000,
@@ -22152,18 +22344,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -22196,9 +22376,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina superbelt",
      "intent": "I",
@@ -22222,12 +22414,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -22254,9 +22440,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -22280,12 +22478,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -22324,9 +22516,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -22350,12 +22554,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -22394,9 +22592,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -22420,12 +22630,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -22464,9 +22668,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -22490,12 +22706,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -22528,9 +22738,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -22554,12 +22776,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -22924,11 +23140,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "orbea urrun 20 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "orbea urrun e bike",
+    "volume": 20,
+    "kd": 4,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -23116,11 +23332,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "orbea rise sl m20 630w kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "orbea rise m20 kaufen",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -23192,11 +23408,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "orbea rise sl h30 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "orbea rise h30 e bike",
+    "volume": 20,
+    "kd": 4,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -23244,6 +23460,12 @@
      "kd": 11
     },
     {
+     "keyword": "orbea rise h30 kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
      "keyword": "orbea bikes fully",
      "intent": "I",
      "volume": 140,
@@ -23254,12 +23476,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 11
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -24452,11 +24668,11 @@
    "brand": "QiO",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "qio compact cx5x kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "qio compact cx5x",
+    "volume": 140,
+    "kd": 6,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -24464,6 +24680,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "qio compact",
+     "intent": "T",
+     "volume": 70,
+     "kd": 7
     }
    ],
    "faq": []
@@ -24487,7 +24709,14 @@
      "kd": 17
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "qio long",
+     "intent": "I",
+     "volume": 90,
+     "kd": 17
+    }
+   ]
   },
   "qio-compact-cxninex-800-wh-20-zoll": {
    "name": "QiO Compact CXNINEx",
@@ -24506,9 +24735,22 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "qio compact",
+     "intent": "T",
+     "volume": 70,
+     "kd": 7
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "qio compact cxninex",
+     "intent": "I",
+     "volume": 50,
+     "kd": 3
+    }
+   ]
   },
   "qio-long-cla-800-wh-20-zoll": {
    "name": "QiO Long CLA",
@@ -24529,7 +24771,14 @@
      "kd": 17
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "qio long",
+     "intent": "I",
+     "volume": 90,
+     "kd": 17
+    }
+   ]
   },
   "qio-compact-ap-8-545-wh-20-zoll": {
    "name": "QiO Compact AP-8",
@@ -24548,6 +24797,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "qio compact",
+     "intent": "T",
+     "volume": 70,
+     "kd": 7
     }
    ],
    "faq": []
@@ -24569,6 +24824,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "qio compact",
+     "intent": "T",
+     "volume": 70,
+     "kd": 7
     }
    ],
    "faq": []
@@ -24590,6 +24851,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "qio compact",
+     "intent": "T",
+     "volume": 70,
+     "kd": 7
     }
    ],
    "faq": []
@@ -24599,11 +24866,11 @@
    "brand": "QiO",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "qio compact px5+ kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "qio compact px5",
+    "volume": 30,
+    "kd": 8,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -24611,6 +24878,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "qio compact",
+     "intent": "T",
+     "volume": 70,
+     "kd": 7
     }
    ],
    "faq": []
@@ -24632,9 +24905,22 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "qio compact",
+     "intent": "T",
+     "volume": 70,
+     "kd": 7
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "qio compact pxa",
+     "intent": "I",
+     "volume": 30,
+     "kd": 5
+    }
+   ]
   },
   "raymon-trailray-150-ultra-800-wh-29-zoll": {
    "name": "Raymon Trailray 150 Ultra",
@@ -24781,11 +25067,11 @@
    "brand": "Raymon",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "raymon tourray ultimate 800 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "raymon tourray ultimate",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -24833,11 +25119,11 @@
    "brand": "Raymon",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "raymon tourray ultra 800 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "raymon tourray ultra",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -24955,11 +25241,11 @@
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "raymon tarok pro kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "raymon tarok kaufen",
+    "volume": 20,
+    "kd": 13,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -24984,6 +25270,12 @@
      "keyword": "raymon fully e bike",
      "intent": "T",
      "volume": 110,
+     "kd": 8
+    },
+    {
+     "keyword": "raymon tarok preis",
+     "intent": "T",
+     "volume": 20,
      "kd": 8
     }
    ],
@@ -25183,6 +25475,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "raymon tarok preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -25287,11 +25585,11 @@
    "brand": "Raymon",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "raymon tavano comp kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "raymon tavano",
+    "volume": 70,
+    "kd": 9,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -25571,11 +25869,11 @@
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "raymon korak pro kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "raymon korak",
+    "volume": 30,
+    "kd": 6,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -25636,10 +25934,10 @@
    "category": "E-MTB",
    "primary": {
     "keyword": "raymon tarok ultra kaufen",
-    "volume": 0,
-    "kd": null,
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -25665,6 +25963,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "raymon tarok preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -25681,6 +25985,12 @@
      "kd": 19
     },
     {
+     "keyword": "raymon tarok ultra preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
      "keyword": "raymon e bike",
      "intent": "I",
      "volume": 2900,
@@ -25691,12 +26001,6 @@
      "intent": "I",
      "volume": 2900,
      "kd": 4
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -41422,9 +41726,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina kapoho",
      "intent": "I",
@@ -41448,12 +41764,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -41492,9 +41802,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina kapoho",
      "intent": "I",
@@ -41518,12 +41840,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -41562,9 +41878,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina kapoho",
      "intent": "I",
@@ -41588,12 +41916,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -41642,9 +41964,21 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
      "keyword": "ktm macina kapoho",
      "intent": "I",
      "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
      "kd": 12
     },
     {
@@ -41658,18 +41992,6 @@
      "intent": "I",
      "volume": 480,
      "kd": 11
-    },
-    {
-     "keyword": "ktm e mtb",
-     "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -41708,9 +42030,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina kapoho",
      "intent": "I",
@@ -41734,12 +42068,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -41788,9 +42116,21 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
      "keyword": "ktm macina kapoho",
      "intent": "I",
      "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
      "kd": 12
     },
     {
@@ -41804,18 +42144,6 @@
      "intent": "I",
      "volume": 480,
      "kd": 11
-    },
-    {
-     "keyword": "ktm e mtb",
-     "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -41854,9 +42182,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -41880,12 +42220,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -41924,9 +42258,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -41950,12 +42296,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -41994,9 +42334,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42020,12 +42372,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42064,9 +42410,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42090,12 +42448,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42144,10 +42496,22 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
      "keyword": "ktm macina prowler",
      "intent": "I",
      "volume": 40,
      "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     },
     {
      "keyword": "ktm e bike fully",
@@ -42160,18 +42524,6 @@
      "intent": "I",
      "volume": 480,
      "kd": 11
-    },
-    {
-     "keyword": "ktm e mtb",
-     "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -42210,9 +42562,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina prowler",
      "intent": "I",
@@ -42236,12 +42600,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -42280,9 +42638,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina prowler",
      "intent": "I",
@@ -42306,12 +42676,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -42350,9 +42714,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina aera",
      "intent": "I",
@@ -42376,12 +42752,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -42420,9 +42790,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42446,12 +42828,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42490,9 +42866,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42516,12 +42904,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42560,9 +42942,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42586,12 +42980,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42630,9 +43018,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42656,12 +43056,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42700,9 +43094,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42726,12 +43132,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42770,9 +43170,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42796,12 +43208,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42840,9 +43246,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -42866,12 +43284,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -42910,9 +43322,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina aera",
      "intent": "I",
@@ -42936,12 +43360,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -42980,9 +43398,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina aera",
      "intent": "I",
@@ -43006,12 +43436,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -43050,9 +43474,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina aera",
      "intent": "I",
@@ -43076,12 +43512,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -43120,9 +43550,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina aera",
      "intent": "I",
@@ -43146,12 +43588,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -43190,9 +43626,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina aera",
      "intent": "I",
@@ -43216,12 +43664,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -43260,9 +43702,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina aera",
      "intent": "I",
@@ -43286,12 +43740,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
     }
    ]
   },
@@ -43330,9 +43778,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43356,12 +43816,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43400,9 +43854,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43426,12 +43892,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43470,9 +43930,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43496,12 +43968,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43540,9 +44006,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43566,12 +44044,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43610,9 +44082,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43636,12 +44120,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43680,9 +44158,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43706,12 +44196,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43750,9 +44234,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43776,12 +44272,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43820,9 +44310,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -43846,12 +44348,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43878,6 +44374,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -43886,6 +44388,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -43904,12 +44412,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43936,6 +44438,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -43944,6 +44452,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -43962,12 +44476,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -43994,6 +44502,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -44002,6 +44516,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -44020,12 +44540,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -44052,6 +44566,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -44060,6 +44580,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -44078,12 +44604,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -44110,6 +44630,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -44118,6 +44644,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -44136,12 +44668,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -44168,6 +44694,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -44176,6 +44708,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -44194,12 +44732,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -44226,6 +44758,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -44234,6 +44772,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -44252,12 +44796,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -44284,6 +44822,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -44292,6 +44836,12 @@
      "intent": "I",
      "volume": 590,
      "kd": 21
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm macina tour",
@@ -44310,12 +44860,6 @@
      "intent": "I",
      "volume": 590,
      "kd": 11
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -44342,9 +44886,27 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina gran preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina gran 820",
      "intent": "I",
@@ -44368,12 +44930,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 4
-    },
-    {
-     "keyword": "ktm trekking e bike",
-     "intent": "I",
-     "volume": 590,
-     "kd": 11
     }
    ]
   },
@@ -44400,9 +44956,27 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina gran preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina gran 820",
      "intent": "I",
@@ -44426,12 +45000,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 4
-    },
-    {
-     "keyword": "ktm trekking e bike",
-     "intent": "I",
-     "volume": 590,
-     "kd": 11
     }
    ]
   },
@@ -44458,9 +45026,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -44484,12 +45064,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -44516,9 +45090,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -44542,12 +45128,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -44586,9 +45166,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -44612,12 +45204,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -44650,9 +45236,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -44676,12 +45274,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -44714,9 +45306,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -44740,12 +45344,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -44778,9 +45376,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -44804,12 +45414,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -44842,9 +45446,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -44868,12 +45484,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -44906,9 +45516,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina 820",
      "intent": "I",
@@ -44932,12 +45554,6 @@
      "intent": "I",
      "volume": 2400,
      "kd": 25
-    },
-    {
-     "keyword": "city ebike",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
     }
    ]
   },
@@ -44986,6 +45602,18 @@
    ],
    "faq": [
     {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
      "keyword": "ktm e bike fully",
      "intent": "I",
      "volume": 1000,
@@ -45002,18 +45630,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -45052,9 +45668,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -45078,12 +45706,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -45122,9 +45744,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -45148,12 +45782,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -45192,9 +45820,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -45218,12 +45858,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -45262,9 +45896,21 @@
      "intent": "C",
      "volume": 3600,
      "kd": 23
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm e bike fully",
      "intent": "I",
@@ -45288,12 +45934,6 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
-    },
-    {
-     "keyword": "ktm elektro bike",
-     "intent": "I",
-     "volume": 320,
-     "kd": 24
     }
    ]
   },
@@ -45326,9 +45966,21 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm revelator",
      "intent": "I",
@@ -45352,12 +46004,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 7
-    },
-    {
-     "keyword": "gravel e bike",
-     "intent": "I",
-     "volume": 5400,
-     "kd": 21
     }
    ]
   },
@@ -45384,9 +46030,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -45410,12 +46068,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -45442,9 +46094,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina tour",
      "intent": "I",
@@ -45468,12 +46132,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 10
-    },
-    {
-     "keyword": "e bike trekking",
-     "intent": "I",
-     "volume": 4400,
-     "kd": 29
     }
    ]
   },
@@ -45512,9 +46170,21 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm macina cross",
      "intent": "I",
@@ -45538,12 +46208,6 @@
      "intent": "I",
      "volume": 260,
      "kd": 10
-    },
-    {
-     "keyword": "ktm trekking e bike",
-     "intent": "I",
-     "volume": 590,
-     "kd": 11
     }
    ]
   },
@@ -45582,6 +46246,12 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -45590,6 +46260,12 @@
      "intent": "I",
      "volume": 1900,
      "kd": 14
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm gravel bike",
@@ -45608,12 +46284,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 7
-    },
-    {
-     "keyword": "gravel e bike",
-     "intent": "I",
-     "volume": 5400,
-     "kd": 21
     }
    ]
   },
@@ -45646,6 +46316,12 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -45654,6 +46330,12 @@
      "intent": "I",
      "volume": 1900,
      "kd": 14
+    },
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
     },
     {
      "keyword": "ktm gravel bike",
@@ -45672,12 +46354,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 7
-    },
-    {
-     "keyword": "gravel e bike",
-     "intent": "I",
-     "volume": 5400,
-     "kd": 21
     }
    ]
   },
@@ -45716,9 +46392,21 @@
      "intent": "C",
      "volume": 260,
      "kd": 12
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
+    {
+     "keyword": "ktm macina e bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
     {
      "keyword": "ktm elektro bike",
      "intent": "I",

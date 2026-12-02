@@ -52,7 +52,8 @@ export function productTitle(name: string, focus0?: string): string {
   const focus = focus0 ? focus0.replace(/\s+kaufen$/i, '') : focus0; // name-based keywords already end in "kaufen"; the templates add it once
   const lead = focus && !name.toLowerCase().startsWith(focus.toLowerCase()) ? titleCase(focus) : '';
   const keyed = lead ? [`${lead} kaufen: ${name} | ebikedirect.eu`, `${lead}: ${name} | ebikedirect.eu`, `${lead} kaufen | ebikedirect.eu`, `${lead} | ebikedirect.eu`] : [];
-  const keyedHit = keyed.find((v) => v.length <= 60);
+  const needsKaufen = !!focus0 && /\s+kaufen$/i.test(focus0); // a keyword that ends in "kaufen" must stay whole at the start of the title
+  const keyedHit = keyed.find((v) => v.length <= 60 && (!needsKaufen || v.startsWith(`${lead} kaufen`)));
   if (keyedHit) return keyedHit;
   const variants = [`${name} kaufen: sofort lieferbar | ebikedirect.eu`, `${name} kaufen – ab Lager | ebikedirect.eu`, `${name} kaufen | Bestpreis | ebikedirect.eu`,`${name} kaufen | ebikedirect.eu`, `${name} | ebikedirect.eu`];
   return variants.find((v) => v.length <= 60) || name.slice(0, 60);
