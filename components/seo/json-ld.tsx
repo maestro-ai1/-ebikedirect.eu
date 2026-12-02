@@ -1,6 +1,7 @@
 import React from 'react';
 import { Product, TrustpilotReview } from '@/lib/types';
 import { reviewIsoDate } from '@/lib/product-reviews';
+import { productSku } from '@/lib/sku';
 
 // European countries the shop serves: EU member states, EEA, Switzerland and the UK (return policy covers all European countries)
 const EUROPE = ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'NO', 'IS', 'LI', 'CH', 'GB'];
@@ -83,7 +84,7 @@ export function ProductJsonLd({ product, description, urlPrefix = '', name, revi
     'name': name || product.name,
     'image': [product.image, ...(product.gallery || [])],
     'description': description || product.description,
-    'sku': product.id,
+    'sku': productSku(product.slug),
     'brand': {
       '@type': 'Brand',
       'name': product.brand

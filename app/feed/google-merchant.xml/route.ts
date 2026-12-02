@@ -1,4 +1,5 @@
 import { PRODUCTS } from '@/lib/products';
+import { productSku } from '@/lib/sku';
 
 // Google Merchant Center product feed (RSS 2.0 with the g: namespace), German market. Submit https://ebikedirect.eu/feed/google-merchant.xml as a scheduled fetch in Merchant Center.
 // One item per catalogue product: price is the shop price incl. VAT (never a crossed-out list price), availability follows the catalogue, shipping and returns are set in the Merchant Center account.
@@ -19,7 +20,7 @@ export function GET() {
     const desc = plain(p.description || p.shortDescription || p.name).slice(0, 4900);
     const gallery = (p.gallery || []).filter((g) => g !== p.image).slice(0, 9);
     return `    <item>
-      <g:id>${esc(p.slug)}</g:id>
+      <g:id>${esc(productSku(p.slug))}</g:id>
       <g:title>${esc(title)}</g:title>
       <g:description>${esc(desc)}</g:description>
       <g:link>${BASE}/shop/${esc(p.slug)}</g:link>
