@@ -24680,12 +24680,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "qio compact",
-     "intent": "T",
-     "volume": 70,
-     "kd": 7
     }
    ],
    "faq": []
@@ -24723,11 +24717,11 @@
    "brand": "QiO",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "qio compact cxninex kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "qio compact",
+    "volume": 70,
+    "kd": 7,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -24735,12 +24729,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "qio compact",
-     "intent": "T",
-     "volume": 70,
-     "kd": 7
     }
    ],
    "faq": [
@@ -24797,12 +24785,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "qio compact",
-     "intent": "T",
-     "volume": 70,
-     "kd": 7
     }
    ],
    "faq": []
@@ -24824,12 +24806,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "qio compact",
-     "intent": "T",
-     "volume": 70,
-     "kd": 7
     }
    ],
    "faq": []
@@ -24851,12 +24827,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "qio compact",
-     "intent": "T",
-     "volume": 70,
-     "kd": 7
     }
    ],
    "faq": []
@@ -24878,12 +24848,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "qio compact",
-     "intent": "T",
-     "volume": 70,
-     "kd": 7
     }
    ],
    "faq": []
@@ -24905,12 +24869,6 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
-    },
-    {
-     "keyword": "qio compact",
-     "intent": "T",
-     "volume": 70,
-     "kd": 7
     }
    ],
    "faq": [
@@ -26073,11 +26031,11 @@
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "raymon korak ultra kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "raymon korak ultra",
+    "volume": 70,
+    "kd": 6,
     "intent": "T",
-    "source": "product name, no bank keyword"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -27977,11 +27935,11 @@
    "brand": "Scott",
    "category": "E-MTB",
    "primary": {
-    "keyword": "scott patron st 910 kaufen",
-    "volume": 0,
-    "kd": null,
+    "keyword": "scott patron e bike",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -28023,6 +27981,18 @@
      "kd": 12
     },
     {
+     "keyword": "scott patron kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 17
+    },
+    {
+     "keyword": "scott patron preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
      "keyword": "scott e bike fully",
      "intent": "T",
      "volume": 880,
@@ -28033,18 +28003,6 @@
      "intent": "T",
      "volume": 480,
      "kd": 18
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
     }
    ]
   },
@@ -28105,22 +28063,22 @@
      "kd": 9
     },
     {
+     "keyword": "scott patron kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 17
+    },
+    {
+     "keyword": "scott patron preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
      "keyword": "scott e bike fully",
      "intent": "T",
      "volume": 880,
      "kd": 14
-    },
-    {
-     "keyword": "scott e mountainbike fully",
-     "intent": "I",
-     "volume": 110,
-     "kd": 15
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
