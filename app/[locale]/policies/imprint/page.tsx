@@ -69,9 +69,8 @@ export default async function ImprintPage({ params }: { params: Promise<{ locale
               Elektrofahrräder (Pedelecs, S-Pedelecs) und das zugehörige Zubehör erfüllen die europäischen harmonisierten Normen (EN 15194), die Vorgaben der Maschinenrichtlinie sowie, wo für die Nutzung im öffentlichen Straßenverkehr erforderlich, die StVZO.
             </p>
 
-            <h2 className={H2}>Online-Streitbeilegung</h2>
+            <h2 className={H2}>Verbraucherstreitbeilegung</h2>
             <p>
-              Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <a href="https://ec.europa.eu/consumers/odr" rel="noopener noreferrer" target="_blank" className="text-[#FF5722] font-semibold">https://ec.europa.eu/consumers/odr</a>.
               Wir sind weder gesetzlich verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Unser Kundenservice klärt Anfragen und Fälle nach dem Kauf gerne direkt und einvernehmlich.
             </p>
 
