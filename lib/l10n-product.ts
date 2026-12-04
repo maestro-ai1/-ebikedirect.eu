@@ -123,7 +123,7 @@ export function frDescription(p: Product): string {
     : [`${lead}, moteur ${p.motor}${wh}. ${price}, garantie de 2 ans, livraison par transporteur.`, `${lead}, moteur ${motor}${wh}. ${price}, garantie de 2 ans, livraison par transporteur.`, `${lead}${wh}. ${price}, garantie de 2 ans, retour sous 30 jours, livraison par transporteur.`, `${lead} à ${price}. Garantie de 2 ans, retour sous 30 jours, livraison par transporteur.`];
   let t = tries.find((x) => x.length >= 110 && x.length <= 158) || tries[tries.length - 1];
   if (t.length > 158) t = t.slice(0, 157).replace(/\s+\S*$/, '') + '.';
-  if (t.length < 110) t += ' Paiement par virement ou en crypto.';
+  if (t.length < 110) t += ' Paiement par carte, virement ou crypto.';
   return t;
 }
 
@@ -167,8 +167,8 @@ export function buildFrContent(p: Product): { lead: string; sections: FrSection[
   const secs = e.secondary.slice(0, 5).map((s) => s.keyword);
   if (secs.length) {
     const facts = isAcc
-      ? [`${p.name} coûte ${price}.`, `L’article vient de ${p.brand}.`, `Le paiement se fait par virement ou en crypto ; en crypto, le prix est de ${crypto} (10 % de remise).`, 'Garantie de 2 ans et droit de retour de 30 jours.', 'La livraison se fait par transporteur ; les frais et le délai sont indiqués lors de la commande.']
-      : [`Il coûte ${price} ; le paiement se fait par virement ou en crypto (${crypto} avec 10 % de remise).`, `Le moteur est un ${motor}${p.torqueNm > 0 ? ` avec jusqu’à ${p.torqueNm} Nm de couple` : ''}.`, wh ? `La batterie a une capacité de ${wh} Wh${p.rangeKm > 0 ? `, le fabricant annonce jusqu’à ${p.rangeKm} km d’autonomie` : ''}.` : `La capacité de la batterie figure dans la fiche technique ci-dessus.`, frames(p), 'Livraison par transporteur avec hayon élévateur, garantie de 2 ans et droit de retour de 30 jours.'];
+      ? [`${p.name} coûte ${price}.`, `L’article vient de ${p.brand}.`, `Le paiement se fait par virement, carte bancaire, Apple Pay, Google Pay ou en crypto ; en crypto, le prix est de ${crypto} (10 % de remise).`, 'Garantie de 2 ans et droit de retour de 30 jours.', 'La livraison se fait par transporteur ; les frais et le délai sont indiqués lors de la commande.']
+      : [`Il coûte ${price} ; le paiement se fait par virement, carte, Apple Pay, Google Pay ou en crypto (${crypto} avec 10 % de remise).`, `Le moteur est un ${motor}${p.torqueNm > 0 ? ` avec jusqu’à ${p.torqueNm} Nm de couple` : ''}.`, wh ? `La batterie a une capacité de ${wh} Wh${p.rangeKm > 0 ? `, le fabricant annonce jusqu’à ${p.rangeKm} km d’autonomie` : ''}.` : `La capacité de la batterie figure dans la fiche technique ci-dessus.`, frames(p), 'Livraison par transporteur avec hayon élévateur, garantie de 2 ans et droit de retour de 30 jours.'];
     sections.push({ h2: 'Prix, moteur, batterie et livraison', blocks: secs.map((s, i) => ({ h3: frDisplay(s), text: facts[i] })) });
   }
   if (!isAcc && peers.length >= 3) {
@@ -179,7 +179,7 @@ export function buildFrContent(p: Product): { lead: string; sections: FrSection[
   }
   sections.push({
     h2: 'Prix, paiement, livraison et garantie',
-    blocks: [{ text: `Le prix est de ${price}. En cas de paiement par virement, vous réglez ce montant ; en cas de paiement en crypto, le prix est de ${crypto} (10 % de remise). ${p.price < 1000 ? 'Un forfait transport de 49 € s’ajoute, la livraison est gratuite à partir de 1 000 € de commande.' : 'La livraison est gratuite pour ce montant de commande.'} L’article est livré par transporteur sur rendez-vous. Une garantie de 2 ans et un droit de retour de 30 jours s’appliquent.` }],
+    blocks: [{ text: `Le prix est de ${price}. Vous réglez ce montant par virement, carte bancaire, Apple Pay ou Google Pay et recevez les informations de paiement par e-mail après la commande ; en cas de paiement en crypto, le prix est de ${crypto} (10 % de remise). ${p.price < 1000 ? 'Un forfait transport de 49 € s’ajoute, la livraison est gratuite à partir de 1 000 € de commande.' : 'La livraison est gratuite pour ce montant de commande.'} L’article est livré par transporteur sur rendez-vous. Une garantie de 2 ans et un droit de retour de 30 jours s’appliquent.` }],
   });
   const faqKw = e.faq.slice(0, 5).map((f) => f.keyword);
   const base = isAcc
@@ -188,7 +188,7 @@ export function buildFrContent(p: Product): { lead: string; sections: FrSection[
       { q: 'Cet article convient-il à tous les vélos électriques ?', a: `Cela dépend des cotes de montage. Vérifiez le diamètre, la fixation et la place disponible sur votre vélo avant de commander ; pour toute question, écrivez à sales@ebikedirect.eu.` },
       { q: 'De quelle marque est l’article ?', a: `L’article vient de ${p.brand}.` },
       { q: 'Quelles garanties et quel droit de retour s’appliquent ?', a: 'Une garantie de 2 ans et un droit de retour de 30 jours s’appliquent.' },
-      { q: 'Comment payer l’article ?', a: `Vous payez par virement ou en crypto. En crypto, vous économisez 10 %, soit ${fmt2(p.price * 0.1)} sur cet article.` },
+      { q: 'Comment payer l’article ?', a: `Vous payez par virement, carte bancaire, Apple Pay, Google Pay ou en crypto, et les informations de paiement vous parviennent par e-mail après la commande. En crypto, vous économisez 10 %, soit ${fmt2(p.price * 0.1)} sur cet article.` },
     ]
     : [
       { q: 'Combien coûte ce vélo ?', a: `${price}${p.price < 1000 ? ', plus le forfait transport de 49 € jusqu’à 1 000 € de commande' : ', livraison gratuite'}. En cas de paiement en crypto, le prix est de ${crypto}.` },

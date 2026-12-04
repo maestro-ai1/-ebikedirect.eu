@@ -3,13 +3,14 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ShieldCheck, Truck, CreditCard, Bitcoin, CheckCircle2, Lock, ArrowRight, Phone, AlertCircle, Plus, Minus, Trash2 } from '@/components/ui/icons';
+import { ShieldCheck, Truck, CreditCard, Smartphone, Bitcoin, CheckCircle2, Lock, ArrowRight, Phone, AlertCircle, Plus, Minus, Trash2 } from '@/components/ui/icons';
 import { useCart } from '@/context/cart-context';
 import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { useI18n } from '@/context/i18n-context';
 import { localName } from '@/lib/l10n-names';
 import { readSource } from '@/components/layout/source-tracker';
 import { COUNTRY_VALUES, countryLabel, allCountries } from '@/lib/ui';
+import type { PayMethod } from '@/lib/payment';
 
 const MIN_ORDER = 500;
 const FREE_SHIPPING = 1000;
@@ -20,20 +21,20 @@ const inputCls = 'w-full px-3 py-2.5 text-sm bg-white border border-gray-300 rou
 export default function CheckoutPage() {
   const { formatCurrency, u, locale, getLocalizedHref } = useI18n();
   const uj = (key: string, parts: Record<string, React.ReactNode>) => u(key).split(/(\{\w+\})/).map((s, i) => { const m = s.match(/^\{(\w+)\}$/); return m ? <React.Fragment key={i}>{parts[m[1]]}</React.Fragment> : s; });
-  const { items, subtotal, updateQuantity, removeFromCart, clearCart, setIsCryptoDiscountApplied } = useCart();
-  const [payment, setPayment] = useState<'bank' | 'crypto'>('bank');
+  const { items, subtotal, updateQuantity, removeFromCart, clearCart, setIsCryptoDiscountApplied, isCartReady } = useCart();
+  const [payment, setPayment] = useState<PayMethod>('bank');
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [form, setForm] = useState({ firstName: '', lastName: '', email: '', phone: '', street: '', houseNumber: '', zip: '', city: '', country: 'Deutschland', deliveryNote: '' });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [countries, setCountries] = useState<{ value: string; label: string }[] | null>(null);
   useEffect(() => { try { setCountries(allCountries(locale)); } catch { /* the eight core countries stay */ } }, [locale]);
-  const [done, setDone] = useState<{ ref: string; email: string } | null>(null);
+  const [done, setDone] = useState<{ ref: string; email: string; mailed: boolean } | null>(null);
 
   useEffect(() => {
     fetch('/api/order').then((r) => r.json()).then((j) => setEnabled(Boolean(j.enabled))).catch(() => setEnabled(false));
   }, []);
-  useEffect(() => { setIsCryptoDiscountApplied(payment === 'crypto'); }, [payment, setIsCryptoDiscountApplied]);
+  useEffect(() => { if (isCartReady) setIsCryptoDiscountApplied(payment === 'crypto'); }, [payment, isCartReady, setIsCryptoDiscountApplied]);
 
   const discount = payment === 'crypto' ? Math.round(subtotal * 10) / 100 : 0;
   const shipping = items.length === 0 ? 0 : subtotal >= FREE_SHIPPING ? 0 : SHIPPING;
@@ -62,7 +63,7 @@ export default function CheckoutPage() {
       });
       const j = await res.json().catch(() => ({}));
       if (res.ok && j.ok) {
-        setDone({ ref: j.ref, email: form.email });
+        setDone({ ref: j.ref, email: form.email, mailed: j.mailed !== false });
         clearCart();
       } else {
         setError(j.error || u('co.errServer'));
@@ -81,7 +82,7 @@ export default function CheckoutPage() {
             <div className="w-16 h-16 bg-[#E8F8F0] rounded-full flex items-center justify-center mx-auto text-[#00C853]"><CheckCircle2 className="w-10 h-10" /></div>
             <h1 className="text-2xl font-black text-[#131A22]">{u('co.thanks')}</h1>
             <p className="text-sm text-gray-600">
-              {uj('co.orderNo', { ref: <strong className="text-gray-900 font-mono">{done.ref}</strong>, email: <strong className="text-gray-900">{done.email}</strong> })}
+              {uj(done.mailed ? 'co.orderNo' : 'co.orderNoNoMail', { ref: <strong className="text-gray-900 font-mono">{done.ref}</strong>, email: <strong className="text-gray-900">{done.email}</strong> })}
               {' '}{u('co.payData')}
             </p>
             <Link href={getLocalizedHref('/shop')} className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#FF5722] text-white text-sm font-bold hover:bg-[#E64A19] transition-colors">{u('co.continue')} <ArrowRight className="w-4 h-4" /></Link>
@@ -97,7 +98,9 @@ export default function CheckoutPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2">
         <h1 className="text-2xl sm:text-3xl font-black text-[#131A22] mb-6">{u('co.title')}</h1>
 
-        {items.length === 0 ? (
+        {!isCartReady ? (
+          <div className="min-h-[40vh]" aria-busy="true" />
+        ) : items.length === 0 ? (
           <div className="bg-white rounded-2xl border border-gray-200 p-10 text-center space-y-4">
             <p className="text-lg font-bold text-[#131A22]">{u('co.empty')}</p>
             <p className="text-sm text-gray-600">{u('co.emptyText')}</p>
@@ -183,6 +186,12 @@ export default function CheckoutPage() {
                     <input type="radio" name="payment" checked={payment === 'bank'} onChange={() => setPayment('bank')} className="mt-1 accent-[#FF5722]" />
                     <span><span className="block text-sm font-bold text-[#131A22]">{u('co.bank')}</span><span className="block text-xs text-gray-600 mt-0.5">{u('co.bankText')}</span></span>
                   </label>
+                  {([['card', u('co.card'), CreditCard], ['applepay', 'Apple Pay', Smartphone], ['googlepay', 'Google Pay', Smartphone]] as const).map(([id, label, Icon]) => (
+                    <label key={id} className={`flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer ${payment === id ? 'border-[#FF5722] bg-orange-50/40' : 'border-gray-200'}`}>
+                      <input type="radio" name="payment" checked={payment === id} onChange={() => setPayment(id)} className="mt-1 accent-[#FF5722]" />
+                      <span><span className="flex items-center gap-2 text-sm font-bold text-[#131A22]"><Icon className="w-4 h-4 text-[#FF5722]" /> {label}</span><span className="block text-xs text-gray-600 mt-0.5">{u('co.payLater', { method: label })}</span></span>
+                    </label>
+                  ))}
                   <label className={`flex items-start gap-3 p-4 rounded-xl border-2 cursor-pointer ${payment === 'crypto' ? 'border-[#00C853] bg-emerald-50/50' : 'border-gray-200'}`}>
                     <input type="radio" name="payment" checked={payment === 'crypto'} onChange={() => setPayment('crypto')} className="mt-1 accent-[#00C853]" />
                     <span>

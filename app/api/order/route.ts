@@ -1,7 +1,9 @@
 import { NextResponse } from 'next/server';
 import { PRODUCTS } from '@/lib/products';
 import { localName } from '@/lib/l10n-names';
-import { shopEmailHtml, customerEmailHtml, customerEmailText, customerSubject, asOrderLang, orderError, placedAt, MARKET, MailData } from '@/lib/order-email';
+import { shopEmailHtml, customerEmailHtml, customerEmailText, customerSubject, asOrderLang, orderError, placedAt, MARKET, MailData, paymentLabel } from '@/lib/order-email';
+import { asPayMethod } from '@/lib/payment';
+import { backup } from '@/lib/backup';
 
 // Order endpoint (WebForge pattern): validates the request, prices every line from the catalogue (the browser's prices are never trusted)
 // and sends the order by SMTP to the shop and a confirmation to the customer. It never reports success unless the mail really went out.
@@ -55,7 +57,7 @@ export async function POST(req: Request) {
   if (!customer.firstName || !customer.lastName || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(customer.email) || !customer.phone || !customer.street || !customer.houseNumber || !customer.zip || !customer.city) {
     return NextResponse.json({ error: orderError(lang, 'fields') }, { status: 400 });
   }
-  const payment = body?.payment === 'crypto' ? 'crypto' : body?.payment === 'bank' ? 'bank' : '';
+  const payment = asPayMethod(body?.payment);
   if (!payment) return NextResponse.json({ error: orderError(lang, 'payment') }, { status: 400 });
 
   const lines: { name: string; slug: string; qty: number; unit: number; frame: string; wh: number; color: string; img: string }[] = [];
@@ -81,11 +83,11 @@ export async function POST(req: Request) {
   const placed = placedAt(lang);
   const placedDe = placedAt('de');
   const itemText = lines.map((l) => `- ${l.qty} x ${l.name} (${[l.frame, `${l.wh} Wh`, l.color].filter(Boolean).join(', ')}): ${eur(l.unit * l.qty)}`).join('\n');
-  const summary = `Bestellnummer: ${ref}\nBestellt am: ${placed}\nZahlungsart: ${payment === 'crypto' ? 'Kryptowährung (10 % Rabatt)' : 'Banküberweisung (Vorkasse)'}\n\n${itemText}\n\nWarenwert: ${eur(subtotal)}${discount ? `\nKrypto-Rabatt: -${eur(discount)}` : ''}\nVersand: ${eur(shipping)}\nGesamt inkl. 19 % MwSt.: ${eur(total)}`;
+  const summary = `Bestellnummer: ${ref}\nBestellt am: ${placed}\nZahlungsart: ${paymentLabel('de', payment)}\n\n${itemText}\n\nWarenwert: ${eur(subtotal)}${discount ? `\nKrypto-Rabatt: -${eur(discount)}` : ''}\nVersand: ${eur(shipping)}\nGesamt inkl. 19 % MwSt.: ${eur(total)}`;
   const addr = `${customer.firstName} ${customer.lastName}\n${customer.street} ${customer.houseNumber}\n${customer.zip} ${customer.city}\n${customer.country}\nTelefon: ${customer.phone}\nE-Mail: ${customer.email}${customer.note ? `\nHinweis: ${customer.note}` : ''}`;
 
   const build = (l: typeof lang, when: string): MailData => ({
-    lang, ref, placed: when, payment: payment as 'bank' | 'crypto',
+    lang, ref, placed: when, payment,
     lines: lines.map((x) => ({ name: l === 'de' ? x.name : localName(l === 'fr' ? 'fr' : 'en', x.name), qty: x.qty, unit: x.unit, options: [x.frame, `${x.wh} Wh`, x.color].filter(Boolean).join(' · '), img: x.img, url: l === 'de' ? `/shop/${x.slug}` : `/${l === 'fr' ? 'fr' : 'en'}/shop/${x.slug}` })),
     subtotal, discount, shipping, total,
     customer: { name: `${customer.firstName} ${customer.lastName}`, email: customer.email, phone: customer.phone, address: [`${customer.street} ${customer.houseNumber}`, `${customer.zip} ${customer.city}`, customer.country].filter(Boolean), country: customer.country, note: customer.note },
@@ -93,21 +95,31 @@ export async function POST(req: Request) {
   const source = str(body?.source, 280) || 'direkt';
   const shopMail = { ...build('de', placedDe), source };
   const custMail = build(lang, placed);
+  await backup(`order:${ref}`, { ref, placed: placedDe, lang, total, source, summary, customer: addr });
+  let transport: any;
+  const m = MARKET[lang];
   try {
     // @ts-ignore nodemailer ships no type declarations
     const nm: any = (await import('nodemailer')).default;
-    const transport = nm.createTransport({
+    transport = nm.createTransport({
       host: process.env.EMAIL_SERVER_HOST,
       port: Number(process.env.EMAIL_SERVER_PORT || 587),
       secure: process.env.EMAIL_SERVER_SECURE === 'true',
       auth: { user: process.env.EMAIL_SERVER_USER, pass: process.env.EMAIL_SERVER_PASSWORD }
     });
-    const m = MARKET[lang];
     const shopText = `Herkunft: ${m.code} (${m.name}), Website: ${m.site}, Lieferland: ${customer.country}\nQuelle (erster Besuch): ${source}\n\n${summary}\n\nKunde:\n${addr}`;
     await transport.sendMail({ from: process.env.EMAIL_FROM, to: process.env.ORDER_TO_EMAIL, replyTo: customer.email, subject: `Neue Bestellung ${ref} [${m.code}] · ${eur(total)}`, html: shopEmailHtml(shopMail), text: shopText });
-    await transport.sendMail({ from: process.env.EMAIL_FROM, to: customer.email, subject: customerSubject(lang, ref), html: customerEmailHtml(custMail), text: customerEmailText(custMail) });
-  } catch {
-    return NextResponse.json({ error: NOT_READY }, { status: 503 });
+  } catch (e) {
+    console.error('order: shop mail failed', ref, e instanceof Error ? e.message : e);
+    return NextResponse.json({ error: orderError(lang, 'send') }, { status: 503 });
   }
-  return NextResponse.json({ ok: true, ref, total });
+  // The shop has the order now. A failing customer confirmation must not look like a failed order.
+  let mailed = true;
+  try {
+    await transport.sendMail({ from: process.env.EMAIL_FROM, to: customer.email, subject: customerSubject(lang, ref), html: customerEmailHtml(custMail), text: customerEmailText(custMail) });
+  } catch (e) {
+    mailed = false;
+    console.error('order: customer mail failed', ref, e instanceof Error ? e.message : e);
+  }
+  return NextResponse.json({ ok: true, ref, total, mailed });
 }

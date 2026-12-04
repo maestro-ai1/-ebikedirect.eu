@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { backup } from '@/lib/backup';
 
 // Contact endpoint: validates the message and sends it by SMTP to the shop (same mail settings as the order endpoint). It never reports success unless the mail really went out.
 // Needed: EMAIL_SERVER_HOST, EMAIL_SERVER_PORT, EMAIL_SERVER_SECURE, EMAIL_SERVER_USER, EMAIL_SERVER_PASSWORD, EMAIL_FROM, ORDER_TO_EMAIL.
@@ -27,6 +28,7 @@ export async function POST(req: Request) {
   if (name.length < 2 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || message.length < 5) return NextResponse.json({ error: 'fields' }, { status: 400 });
   if (limited(email.toLowerCase())) return NextResponse.json({ error: 'rate' }, { status: 429 });
   if (!mailConfigured()) return NextResponse.json({ error: 'notReady' }, { status: 503 });
+  await backup(`contact:${Date.now()}`, { name, email, phone, subject, message, locale, source });
   try {
     // @ts-ignore nodemailer ships no type declarations
     const nm: any = (await import('nodemailer')).default;
@@ -39,7 +41,8 @@ export async function POST(req: Request) {
     const text = `Neue Kontaktanfrage (Website-Sprache: ${locale})\n\nName: ${name}\nE-Mail: ${email}\nTelefon: ${phone || '-'}\nThema: ${subject || '-'}\nQuelle (erster Besuch): ${source}\n\nNachricht:\n${message}`;
     const html = `<div style="font:15px/1.5 Arial,sans-serif;color:#131A22"><h2 style="margin:0 0 12px">Neue Kontaktanfrage</h2><p><b>Name:</b> ${esc(name)}<br><b>E-Mail:</b> ${esc(email)}<br><b>Telefon:</b> ${esc(phone || '-')}<br><b>Thema:</b> ${esc(subject || '-')}<br><b>Website-Sprache:</b> ${esc(locale)}<br><b>Quelle (erster Besuch):</b> ${esc(source)}</p><p style="white-space:pre-wrap;border-left:4px solid #FF5722;padding-left:12px">${esc(message)}</p></div>`;
     await transport.sendMail({ from: process.env.EMAIL_FROM, to: process.env.ORDER_TO_EMAIL, replyTo: email, subject: `Kontaktanfrage: ${subject || 'Anfrage'} (${name})`, html, text });
-  } catch {
+  } catch (e) {
+    console.error('contact: mail failed', e instanceof Error ? e.message : e);
     return NextResponse.json({ error: 'notReady' }, { status: 503 });
   }
   return NextResponse.json({ ok: true });

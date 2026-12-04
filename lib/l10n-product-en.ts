@@ -113,7 +113,7 @@ export function enDescription(p: Product): string {
     : [`${lead}, ${motor} motor${wh}. ${price}, 2-year warranty, delivery by freight carrier.`, `${lead}${wh}. ${price}, 2-year warranty, 30-day returns, delivery by freight carrier.`, `${lead} at ${price}. 2-year warranty, 30-day returns, delivery by freight carrier.`];
   let t = tries.find((x) => x.length >= 110 && x.length <= 158) || tries[tries.length - 1];
   if (t.length > 158) t = t.slice(0, 157).replace(/\s+\S*$/, '') + '.';
-  if (t.length < 110) t += ' Pay by bank transfer or crypto.';
+  if (t.length < 110) t += ' Pay by card, bank transfer or crypto.';
   return t;
 }
 
@@ -157,8 +157,8 @@ export function buildEnContent(p: Product): { lead: string; sections: EnSection[
   const secs = e.secondary.slice(0, 5).map((s) => s.keyword);
   if (secs.length) {
     const facts = isAcc
-      ? [`${p.name} costs ${price}.`, `The item is made by ${p.brand}.`, `Payment is by bank transfer or crypto; with crypto the price is ${crypto} (10% discount).`, '2-year warranty and 30-day returns.', 'Delivery is by freight carrier; the cost and the lead time are shown at checkout.']
-      : [`It costs ${price}; payment is by bank transfer or crypto (${crypto} with a 10% discount).`, `The motor is a ${motor}${p.torqueNm > 0 ? ` with up to ${p.torqueNm} Nm of torque` : ''}.`, wh ? `The battery has a capacity of ${wh} Wh${p.rangeKm > 0 ? `, and the manufacturer states a range of up to ${p.rangeKm} km` : ''}.` : 'The battery capacity is shown in the spec sheet above.', frames(p), 'Delivery by freight carrier with a lift gate, 2-year warranty and 30-day returns.'];
+      ? [`${p.name} costs ${price}.`, `The item is made by ${p.brand}.`, `Payment is by bank transfer, credit card, Apple Pay, Google Pay or crypto; with crypto the price is ${crypto} (10% discount).`, '2-year warranty and 30-day returns.', 'Delivery is by freight carrier; the cost and the lead time are shown at checkout.']
+      : [`It costs ${price}; payment is by bank transfer, card, Apple Pay, Google Pay or crypto (${crypto} with a 10% discount).`, `The motor is a ${motor}${p.torqueNm > 0 ? ` with up to ${p.torqueNm} Nm of torque` : ''}.`, wh ? `The battery has a capacity of ${wh} Wh${p.rangeKm > 0 ? `, and the manufacturer states a range of up to ${p.rangeKm} km` : ''}.` : 'The battery capacity is shown in the spec sheet above.', frames(p), 'Delivery by freight carrier with a lift gate, 2-year warranty and 30-day returns.'];
     sections.push({ h2: 'Price, motor, battery and delivery', blocks: secs.map((s, i) => ({ h3: enDisplay(s), text: facts[i] })) });
   }
   if (!isAcc && peers.length >= 3) {
@@ -169,7 +169,7 @@ export function buildEnContent(p: Product): { lead: string; sections: EnSection[
   }
   sections.push({
     h2: 'Price, payment, delivery and warranty',
-    blocks: [{ text: `The price is ${price}. If you pay by bank transfer you pay this amount; if you pay with crypto the price is ${crypto} (10% discount). ${p.price < 1000 ? 'A flat freight charge of 49 € is added; delivery is free from an order value of 1,000 €.' : 'Delivery is free for this order value.'} The item is delivered by freight carrier by appointment. A 2-year warranty and 30-day returns apply.` }],
+    blocks: [{ text: `The price is ${price}. You pay this amount by bank transfer, credit card, Apple Pay or Google Pay and receive the payment details by email after ordering; if you pay with crypto the price is ${crypto} (10% discount). ${p.price < 1000 ? 'A flat freight charge of 49 € is added; delivery is free from an order value of 1,000 €.' : 'Delivery is free for this order value.'} The item is delivered by freight carrier by appointment. A 2-year warranty and 30-day returns apply.` }],
   });
   const faqKw = e.faq.slice(0, 5).map((f) => f.keyword);
   const base = isAcc
@@ -178,7 +178,7 @@ export function buildEnContent(p: Product): { lead: string; sections: EnSection[
       { q: 'Does this item fit every electric bike?', a: 'That depends on the mounting dimensions. Check the diameter, the fixing and the space on your bike before you order; for any question write to sales@ebikedirect.eu.' },
       { q: 'Which brand is the item from?', a: `The item is made by ${p.brand}.` },
       { q: 'Which warranty and returns apply?', a: 'A 2-year warranty and 30-day returns apply.' },
-      { q: 'How do I pay for the item?', a: `You pay by bank transfer or crypto. With crypto you save 10%, which is ${fmt2(p.price * 0.1)} on this item.` },
+      { q: 'How do I pay for the item?', a: `You pay by bank transfer, credit card, Apple Pay, Google Pay or crypto, and the payment details reach you by email after ordering. With crypto you save 10%, which is ${fmt2(p.price * 0.1)} on this item.` },
     ]
     : [
       { q: 'How much does this bike cost?', a: `${price}${p.price < 1000 ? ', plus the flat freight charge of 49 € below an order value of 1,000 €' : ', free delivery'}. If you pay with crypto the price is ${crypto}.` },

@@ -6,6 +6,7 @@ import { CartItem, Product } from '@/lib/types';
 
 interface CartContextType {
   items: CartItem[];
+  isCartReady: boolean;
   addToCart: (
     product: Product,
     selectedFrameSize: string,
@@ -47,24 +48,20 @@ const STANDARD_SHIPPING_FEE = 49; // Insured heavy freight
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
 export function CartProvider({ children }: { children: React.ReactNode }) {
-  const [items, setItems] = useState<CartItem[]>(() => {
-    if (typeof window === 'undefined') return [];
+  // The saved cart is read after the first render: server and browser must render the same HTML first.
+  const [items, setItems] = useState<CartItem[]>([]);
+  const [isCryptoDiscountApplied, setIsCryptoDiscountApplied] = useState(false);
+  const [isCartReady, setIsCartReady] = useState(false);
+  useEffect(() => {
     try {
-      const stored = localStorage.getItem('efs_cart_items');
-      return stored ? JSON.parse(stored) : [];
+      const stored = JSON.parse(localStorage.getItem('efs_cart_items') || '[]');
+      if (Array.isArray(stored)) setItems(stored);
+      setIsCryptoDiscountApplied(localStorage.getItem('efs_crypto_applied') === 'true');
     } catch {
-      return [];
+      // unreadable storage: start with an empty cart
     }
-  });
-
-  const [isCryptoDiscountApplied, setIsCryptoDiscountApplied] = useState<boolean>(() => {
-    if (typeof window === 'undefined') return false;
-    try {
-      return localStorage.getItem('efs_crypto_applied') === 'true';
-    } catch {
-      return false;
-    }
-  });
+    setIsCartReady(true);
+  }, []);
 
   // WebForge cart pattern: no drawer. Opening the cart goes to the full checkout page; "Add to cart" only shows a toast.
   const router = useRouter();
@@ -76,15 +73,16 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const dismissToast = () => setLastAdded(null);
   const [promoCode, setPromoCode] = useState('');
 
-  // Persist to localStorage
+  // Persist to localStorage (only after the saved cart was loaded, so it is never overwritten with the empty start value)
   useEffect(() => {
+    if (!isCartReady) return;
     try {
       localStorage.setItem('efs_cart_items', JSON.stringify(items));
       localStorage.setItem('efs_crypto_applied', isCryptoDiscountApplied ? 'true' : 'false');
     } catch {
       // ignore
     }
-  }, [items, isCryptoDiscountApplied]);
+  }, [items, isCryptoDiscountApplied, isCartReady]);
 
   const addToCart = (
     product: Product,
@@ -172,6 +170,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     <CartContext.Provider
       value={{
         items,
+        isCartReady,
         addToCart,
         removeFromCart,
         updateQuantity,

@@ -30,7 +30,7 @@ const nextConfig: NextConfig = {
     // The French and English pages live under their language prefix; Google logged requests for them without it (404 in Search Console: /marques and /brands 2026-11-20 to 28, /electric-bikes, /accessories, /accessoires 2026-11-28).
     const unprefixed = [
       {source: '/marques/:slug*', destination: '/fr/marques/:slug*', permanent: true},
-      {source: '/brands/:slug*', destination: '/en/brands/:slug*', permanent: true},
+      {source: '/brands/:slug([^./]+)*', destination: '/en/brands/:slug*', permanent: true},
       {source: '/electric-bikes/:slug*', destination: '/en/electric-bikes/:slug*', permanent: true},
       {source: '/accessories/:slug*', destination: '/en/accessories/:slug*', permanent: true},
       {source: '/accessoires/:slug*', destination: '/fr/accessoires/:slug*', permanent: true},

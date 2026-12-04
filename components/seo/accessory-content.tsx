@@ -139,7 +139,7 @@ export function AccessoryContent({ product }: { product: Product }) {
   const secFacts = [
     `${product.name} kostet ${price} inklusive 19 % Mehrwertsteuer.`,
     `Der Artikel stammt von ${product.brand} und gehört zur Rubrik ${g.label}.`,
-    `Bezahlt wird per Vorkasse oder in Kryptowährung; bei Kryptowährung sparen Sie 10 %, das sind ${eur(product.price * 0.1)}.`,
+    `Bezahlt wird per Banküberweisung, Kreditkarte, Apple Pay, Google Pay oder in Kryptowährung; bei Kryptowährung sparen Sie 10 %, das sind ${eur(product.price * 0.1)}.`,
     'Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht.',
     `Passform: ${product.shortDescription} Prüfen Sie vor der Bestellung die Maße an Ihrem Rad.`
   ];
@@ -148,7 +148,7 @@ export function AccessoryContent({ product }: { product: Product }) {
     { q: 'Passt der Artikel an jedes E-Bike?', a: `Das hängt von den Einbaumaßen ab. ${product.shortDescription} Prüfen Sie Durchmesser, Befestigung und Platz an Ihrem Rad vor der Bestellung; bei Fragen hilft sales@ebikedirect.eu.` },
     { q: 'Von welcher Marke ist der Artikel?', a: `Der Artikel stammt von ${product.brand}. Weitere Artikel aus dem Bereich ${g.label} finden Sie auf der Seite ${g.label}.` },
     { q: 'Welche Garantie und welches Rückgaberecht gelten?', a: 'Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht. Einzelheiten stehen in den Bedingungen zu Lieferung, Rückgabe und Garantie.' },
-    { q: 'Wie bezahle ich den Artikel?', a: `Sie zahlen per Vorkasse (Banküberweisung) oder in Kryptowährung. Bei Kryptowährung sparen Sie 10 %, das sind bei diesem Artikel ${eur(product.price * 0.1)}.` }
+    { q: 'Wie bezahle ich den Artikel?', a: `Sie zahlen per Banküberweisung, Kreditkarte, Apple Pay, Google Pay oder in Kryptowährung. Die Zahlungsdaten erhalten Sie nach der Bestellung per E-Mail. Bei Kryptowährung sparen Sie 10 %, das sind bei diesem Artikel ${eur(product.price * 0.1)}.` }
   ];
   const faqKw = (kw?.faq || []).slice(0, 5).map((f) => f.keyword);
   const faqsK = faqs.map((f, i) => (faqKw[i] ? { q: `${titleCase(faqKw[i])}: ${f.q}`, a: f.a } : f));
@@ -220,7 +220,7 @@ export function AccessoryContent({ product }: { product: Product }) {
 
         <div className="space-y-3">
           <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Preis, Zahlung und Garantie</h2>
-          <p className="text-sm sm:text-base text-gray-700 leading-relaxed max-w-4xl">Der Preis liegt bei {price} inklusive 19 % Mehrwertsteuer. Bei Vorkasse überweisen Sie genau diesen Betrag, bei Zahlung in Kryptowährung gilt der Preis von {eur(product.price * 0.9)}. Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht. Versandkosten und Lieferzeit nennen wir Ihnen im Bestellvorgang.</p>
+          <p className="text-sm sm:text-base text-gray-700 leading-relaxed max-w-4xl">Der Preis liegt bei {price} inklusive 19 % Mehrwertsteuer. Sie zahlen diesen Betrag per Banküberweisung, Kreditkarte, Apple Pay oder Google Pay. Bei Zahlung in Kryptowährung gilt der Preis von {eur(product.price * 0.9)}. Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht. Versandkosten und Lieferzeit nennen wir Ihnen im Bestellvorgang.</p>
           <p className="text-sm sm:text-base text-gray-700 leading-relaxed max-w-4xl">Das passende Rad zum Zubehör finden Sie unter <Link href="/e-bikes" className="font-semibold text-[#FF5722] hover:underline">Alle E-Bikes</Link>. Allgemeine Hinweise zu Sicherheit und Ausrüstung am Fahrrad bietet der <a href="https://www.adfc.de/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#FF5722] hover:underline">ADFC</a>. Weitere Artikel für Ihr Rad stehen unter <Link href="/zubehoer/" className="font-semibold text-[#FF5722] hover:underline">E-Bike Zubehör</Link>{g.blog ? <>; Pflegehinweise und Tipps lesen Sie im Beitrag <Link href={g.blog.href} className="font-semibold text-[#FF5722] hover:underline">{g.blog.label}</Link>.</> : '.'}</p>
         </div>
 

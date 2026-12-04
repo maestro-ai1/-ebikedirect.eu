@@ -27,12 +27,12 @@ const CATEGORY_LINKS = [
 
 function Dropdown({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <details name="catalog-nav" className="group relative">
+    <details name="catalog-nav" className="group sm:relative">
       <summary className="cursor-pointer list-none inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-300 hover:border-[#131A22] text-sm font-bold text-[#131A22] [&::-webkit-details-marker]:hidden">
         {label}
         <span aria-hidden="true" className="text-[#FF5722] transition-transform group-open:rotate-180">▾</span>
       </summary>
-      <div className="absolute left-0 top-full mt-2 z-30 w-[min(92vw,640px)] max-h-[70vh] overflow-y-auto bg-white border border-gray-200 rounded-2xl shadow-lg p-5">{children}</div>
+      <div className="absolute left-0 right-0 sm:right-auto sm:top-full mt-2 z-30 sm:w-[min(92vw,640px)] max-h-[70vh] overflow-y-auto bg-white border border-gray-200 rounded-2xl shadow-lg p-5">{children}</div>
     </details>
   );
 }
@@ -63,7 +63,7 @@ export function CatalogNav({ current, locale = 'de' }: { current?: string; local
   const shopHref = locale === 'de' ? '/shop' : `/${locale}/shop`;
   return (
     <nav aria-label={L('nav.label')} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-      <div className="flex flex-wrap items-start gap-3">
+      <div className="relative sm:static flex flex-wrap items-start gap-3">
         <Dropdown label={L('nav.cats')}>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8">
             {CATEGORY_LINKS.map((c) => link(c.path, L(c.key), c.path === '/e-bikes' ? bike.length : count(c.path)))}

@@ -314,7 +314,7 @@ function ShopContent() {
 
             {/* Pagination Controls */}
             {totalPages > 1 && (
-              <div className="bg-white rounded-xl border border-gray-200 p-4 flex items-center justify-between">
+              <div className="bg-white rounded-xl border border-gray-200 p-4 flex flex-wrap items-center justify-between gap-3">
                 <button
                   onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
                   disabled={currentPage === 1}
@@ -324,20 +324,25 @@ function ShopContent() {
                   {u('shop.prev')}
                 </button>
 
-                <div className="flex items-center gap-1.5">
-                  {[...Array(totalPages)].map((_, i) => (
-                    <button
-                      key={i + 1}
-                      onClick={() => setCurrentPage(i + 1)}
-                      className={`w-8 h-8 rounded-md text-xs font-bold transition-colors ${
-                        currentPage === i + 1
-                          ? 'bg-[#FF5722] text-white'
-                          : 'text-gray-700 hover:bg-gray-100'
-                      }`}
-                    >
-                      {i + 1}
-                    </button>
-                  ))}
+                <div className="order-first sm:order-none w-full sm:w-auto flex flex-wrap items-center justify-center gap-1.5">
+                  {[...Array(totalPages)].map((_, i) => i + 1)
+                    .filter((n) => n === 1 || n === totalPages || Math.abs(n - currentPage) <= 2)
+                    .map((n, idx, shown) => (
+                      <React.Fragment key={n}>
+                        {idx > 0 && n - shown[idx - 1] > 1 && <span aria-hidden="true" className="px-1 text-xs text-gray-400">…</span>}
+                        <button
+                          onClick={() => setCurrentPage(n)}
+                          aria-current={currentPage === n ? 'page' : undefined}
+                          className={`w-8 h-8 rounded-md text-xs font-bold transition-colors ${
+                            currentPage === n
+                              ? 'bg-[#FF5722] text-white'
+                              : 'text-gray-700 hover:bg-gray-100'
+                          }`}
+                        >
+                          {n}
+                        </button>
+                      </React.Fragment>
+                    ))}
                 </div>
 
                 <button

@@ -102,7 +102,7 @@ export function Header() {
           {/* Logo */}
           <Link
             href={getLocalizedHref('/')}
-            className="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5722] rounded-md"
+            className="flex items-center gap-2 sm:gap-3 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF5722] rounded-md"
             aria-label={u('hdr.home')}
           >
             <div className="relative w-10 h-10 rounded-xl bg-[#131A22] flex items-center justify-center shrink-0 shadow-sm border border-gray-800">
@@ -110,11 +110,11 @@ export function Header() {
               <div className="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-[#00C853] border-2 border-white" />
             </div>
             <div className="flex flex-col">
-              <span className="text-xl sm:text-2xl font-black tracking-tight text-[#131A22] leading-none">
+              <span className="text-lg sm:text-2xl font-black tracking-tight text-[#131A22] leading-none">
                 ebike<span className="text-[#FF5722]">direct</span>
                 <span className="text-[#00C853]">.eu</span>
               </span>
-              <span className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mt-1">
+              <span className="hidden sm:block text-[10px] uppercase font-bold tracking-widest text-gray-500 mt-1">
                 {u('hdr.tagline')}
               </span>
             </div>
