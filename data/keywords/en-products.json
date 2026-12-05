@@ -26256,6 +26256,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -28980,6 +28986,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29032,6 +29044,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29084,6 +29102,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29136,6 +29160,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29188,6 +29218,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29240,6 +29276,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29292,6 +29334,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29344,6 +29392,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -29396,6 +29450,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 15
+    },
+    {
+     "keyword": "cargo bike electric",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 10
     }
    ],
    "faq": [
@@ -65093,6 +65153,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "buy bicycle bell",
+     "intent": "T",
+     "volume": 20,
+     "kd": 23
     }
    ],
    "faq": [
@@ -65157,6 +65223,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "buy bicycle bell",
+     "intent": "T",
+     "volume": 20,
+     "kd": 23
     }
    ],
    "faq": [
@@ -65221,6 +65293,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "buy bicycle bell",
+     "intent": "T",
+     "volume": 20,
+     "kd": 23
     }
    ],
    "faq": [
@@ -65285,6 +65363,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "buy bicycle bell",
+     "intent": "T",
+     "volume": 20,
+     "kd": 23
     }
    ],
    "faq": [
@@ -65381,7 +65465,20 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "wahoo bolt",
+     "intent": "C",
+     "volume": 590,
+     "kd": 26
+    },
+    {
+     "keyword": "wahoo bolt elemnt",
+     "intent": "T",
+     "volume": 210,
+     "kd": 9
+    }
+   ],
    "faq": []
   },
   "muc-off-fidlock-twist-trinkflasche-600-ml-mit-halter": {
@@ -65563,7 +65660,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bike pump for sale",
+     "intent": "T",
+     "volume": 70,
+     "kd": 28
+    },
+    {
+     "keyword": "bike pump uk",
+     "intent": "C",
+     "volume": 20,
+     "kd": 7
+    },
+    {
+     "keyword": "buy bike pump",
+     "intent": "T",
+     "volume": 20,
+     "kd": 26
+    }
+   ],
    "faq": []
   },
   "muc-off-airmach-mini-handpumpe": {
@@ -65577,7 +65693,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bike pump for sale",
+     "intent": "T",
+     "volume": 70,
+     "kd": 28
+    },
+    {
+     "keyword": "bike pump uk",
+     "intent": "C",
+     "volume": 20,
+     "kd": 7
+    },
+    {
+     "keyword": "buy bike pump",
+     "intent": "T",
+     "volume": 20,
+     "kd": 26
+    }
+   ],
    "faq": []
   },
   "crankbrothers-klic-hv-handpumpe-mit-pluggingtool": {
@@ -65591,7 +65726,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bike pump for sale",
+     "intent": "T",
+     "volume": 70,
+     "kd": 28
+    },
+    {
+     "keyword": "bike pump uk",
+     "intent": "C",
+     "volume": 20,
+     "kd": 7
+    },
+    {
+     "keyword": "buy bike pump",
+     "intent": "T",
+     "volume": 20,
+     "kd": 26
+    }
+   ],
    "faq": []
   },
   "crankbrothers-klic-standpumpe-analog": {
@@ -65605,7 +65759,26 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bike pump for sale",
+     "intent": "T",
+     "volume": 70,
+     "kd": 28
+    },
+    {
+     "keyword": "bike pump uk",
+     "intent": "C",
+     "volume": 20,
+     "kd": 7
+    },
+    {
+     "keyword": "buy bike pump",
+     "intent": "T",
+     "volume": 20,
+     "kd": 26
+    }
+   ],
    "faq": []
   },
   "agu-langarm-regenponcho-urban-outdoor": {
@@ -66151,8 +66324,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-am-sx-i": {
    "name": "Bulls Sonic AM-SX I",
@@ -66165,8 +66394,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-vuca-evo-am-3": {
    "name": "Bulls Vuca EVO AM 3",
@@ -66179,8 +66464,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-vuca-evo-am-2": {
    "name": "Bulls Vuca EVO AM 2",
@@ -66193,8 +66534,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-en-r-2": {
    "name": "Bulls Sonic EN-R 2",
@@ -66207,8 +66604,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-am-sx-2": {
    "name": "Bulls Sonic AM-SX 2",
@@ -66221,8 +66674,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-am-4-abs": {
    "name": "Bulls Sonic AM 4 ABS",
@@ -66235,8 +66744,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-copperhead-evo-am-4": {
    "name": "Bulls Copperhead EVO AM 4",
@@ -66249,8 +66814,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-vuca-evo-am-1": {
    "name": "Bulls Vuca EVO AM 1",
@@ -66263,8 +66884,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-am-3": {
    "name": "Bulls Sonic AM 3",
@@ -66277,8 +66954,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-en-r-1": {
    "name": "Bulls Sonic EN-R 1",
@@ -66291,8 +67024,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-sx-2": {
    "name": "Bulls Sonic SX 2",
@@ -66305,8 +67094,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-am-sx-1": {
    "name": "Bulls Sonic AM-SX 1",
@@ -66319,8 +67164,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-copperhead-evo-am-3": {
    "name": "Bulls Copperhead EVO AM 3",
@@ -66333,8 +67234,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-eva-am-sx-1": {
    "name": "Bulls Sonic EVA AM SX 1",
@@ -66347,8 +67304,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-am-2-abs": {
    "name": "Bulls Sonic AM 2 ABS",
@@ -66361,8 +67374,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-am-1": {
    "name": "Bulls Sonic AM 1",
@@ -66375,8 +67444,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-sx-dakar": {
    "name": "Bulls Sonic SX Dakar",
@@ -66389,8 +67514,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-sx-dakar-low": {
    "name": "Bulls Sonic SX Dakar Low",
@@ -66403,8 +67584,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-sx-1-low": {
    "name": "Bulls Sonic SX 1 Low",
@@ -66417,8 +67654,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-copperhead-evo-am-2": {
    "name": "Bulls Copperhead EVO AM 2",
@@ -66431,8 +67724,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-eva-sx-1": {
    "name": "Bulls Sonic EVA SX 1",
@@ -66445,8 +67794,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-sonic-sx-1": {
    "name": "Bulls Sonic SX 1",
@@ -66459,8 +67864,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-copperhead-evo-am-1": {
    "name": "Bulls Copperhead EVO AM 1",
@@ -66473,8 +67934,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-evo-cx-am-2": {
    "name": "Bulls EVO CX AM 2",
@@ -66487,8 +68004,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-copperhead-evo-1-wave": {
    "name": "Bulls Copperhead EVO 1 Wave",
@@ -66501,8 +68074,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-evo-cx-am-1": {
    "name": "Bulls EVO CX AM 1",
@@ -66515,8 +68144,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-evo-cx-2": {
    "name": "Bulls EVO CX 2",
@@ -66529,8 +68214,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-evo-cx-1": {
    "name": "Bulls EVO CX 1",
@@ -66543,8 +68284,64 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric mountain bikes",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 28
+    },
+    {
+     "keyword": "e bike mountain bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "mountain e bike",
+     "intent": "C",
+     "volume": 880,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mountain electric cycle",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 26
+    },
+    {
+     "keyword": "e mtb",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 24
+    },
+    {
+     "keyword": "ebike mtb",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "e bike mtb",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 22
+    }
+   ]
   },
   "bulls-vuca-evo-fs-2": {
    "name": "Bulls Vuca EVO FS 2",
@@ -66557,8 +68354,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-vuca-evo-fs-1-wave": {
    "name": "Bulls Vuca EVO FS 1 Wave",
@@ -66571,8 +68430,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-iconic-evo-fs": {
    "name": "Bulls Iconic EVO FS",
@@ -66585,8 +68506,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-iconic-evo-belt-wave": {
    "name": "Bulls Iconic EVO Belt Wave",
@@ -66599,8 +68582,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-iconic-evo-2-wave": {
    "name": "Bulls Iconic EVO 2 Wave",
@@ -66613,8 +68658,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-iconic-evo-1-wave": {
    "name": "Bulls Iconic EVO 1 Wave",
@@ -66627,8 +68734,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-machete-evo-sx-2": {
    "name": "Bulls Machete EVO SX 2",
@@ -66641,8 +68810,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric gravel bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 18
+    },
+    {
+     "keyword": "electric gravel bikes",
+     "intent": "C",
+     "volume": 720,
+     "kd": 9
+    },
+    {
+     "keyword": "electric gravel bike uk",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel ebike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gravel e bikes",
+     "intent": "C",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "gravel ebike uk",
+     "intent": "C",
+     "volume": 110,
+     "kd": 14
+    },
+    {
+     "keyword": "best gravel ebike",
+     "intent": "C",
+     "volume": 90,
+     "kd": 5
+    }
+   ]
   },
   "bulls-machete-evo-sx-1": {
    "name": "Bulls Machete EVO SX 1",
@@ -66655,8 +68874,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric gravel bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 18
+    },
+    {
+     "keyword": "electric gravel bikes",
+     "intent": "C",
+     "volume": 720,
+     "kd": 9
+    },
+    {
+     "keyword": "electric gravel bike uk",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel ebike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gravel e bikes",
+     "intent": "C",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "gravel ebike uk",
+     "intent": "C",
+     "volume": 110,
+     "kd": 14
+    },
+    {
+     "keyword": "best gravel ebike",
+     "intent": "C",
+     "volume": 90,
+     "kd": 5
+    }
+   ]
   },
   "bulls-trail-grinder-evo-sx": {
    "name": "Bulls Trail Grinder EVO SX",
@@ -66669,8 +68938,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric gravel bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 18
+    },
+    {
+     "keyword": "electric gravel bikes",
+     "intent": "C",
+     "volume": 720,
+     "kd": 9
+    },
+    {
+     "keyword": "electric gravel bike uk",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel ebike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gravel e bikes",
+     "intent": "C",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "gravel ebike uk",
+     "intent": "C",
+     "volume": 110,
+     "kd": 14
+    },
+    {
+     "keyword": "best gravel ebike",
+     "intent": "C",
+     "volume": 90,
+     "kd": 5
+    }
+   ]
   },
   "bulls-grinder-evo-sx": {
    "name": "Bulls Grinder EVO SX",
@@ -66683,8 +69002,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric gravel bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 18
+    },
+    {
+     "keyword": "electric gravel bikes",
+     "intent": "C",
+     "volume": 720,
+     "kd": 9
+    },
+    {
+     "keyword": "electric gravel bike uk",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel ebike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gravel e bikes",
+     "intent": "C",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "gravel ebike uk",
+     "intent": "C",
+     "volume": 110,
+     "kd": 14
+    },
+    {
+     "keyword": "best gravel ebike",
+     "intent": "C",
+     "volume": 90,
+     "kd": 5
+    }
+   ]
   },
   "bulls-urban-grinder-evo-sx": {
    "name": "Bulls Urban Grinder EVO SX",
@@ -66697,8 +69066,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric gravel bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 18
+    },
+    {
+     "keyword": "electric gravel bikes",
+     "intent": "C",
+     "volume": 720,
+     "kd": 9
+    },
+    {
+     "keyword": "electric gravel bike uk",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "T",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "gravel ebike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gravel e bikes",
+     "intent": "C",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "gravel ebike uk",
+     "intent": "C",
+     "volume": 110,
+     "kd": 14
+    },
+    {
+     "keyword": "best gravel ebike",
+     "intent": "C",
+     "volume": 90,
+     "kd": 5
+    }
+   ]
   },
   "bulls-cross-lite-evo-2-abs": {
    "name": "Bulls Cross Lite EVO 2 ABS",
@@ -66711,8 +69130,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-cross-lite-evo-carbon": {
    "name": "Bulls Cross Lite EVO Carbon",
@@ -66725,8 +69206,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-cross-lite-evo-1-trapez": {
    "name": "Bulls Cross Lite EVO 1 Trapez",
@@ -66739,8 +69282,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-cross-lite-evo-sx-belt-wave": {
    "name": "Bulls Cross Lite EVO SX Belt Wave",
@@ -66753,8 +69358,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-cross-lite-evo-sx-1": {
    "name": "Bulls Cross Lite EVO SX 1",
@@ -66767,8 +69434,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "bulls-sturmvogel-evo": {
    "name": "Bulls Sturmvogel EVO",
@@ -66781,8 +69510,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric commuter bike",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
+    },
+    {
+     "keyword": "electric city bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 16
+    },
+    {
+     "keyword": "electric commuter bikes",
+     "intent": "C",
+     "volume": 480,
+     "kd": 23
+    },
+    {
+     "keyword": "commuter ebike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 9
+    },
+    {
+     "keyword": "commuter e bike",
+     "intent": "C",
+     "volume": 320,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "city e bike",
+     "intent": "C",
+     "volume": 260,
+     "kd": 22
+    },
+    {
+     "keyword": "urban e bikes",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "urban electric bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 7
+    }
+   ]
   },
   "bulls-clunker-evo": {
    "name": "Bulls Clunker EVO",
@@ -66795,8 +69574,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric commuter bike",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
+    },
+    {
+     "keyword": "electric city bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 16
+    },
+    {
+     "keyword": "electric commuter bikes",
+     "intent": "C",
+     "volume": 480,
+     "kd": 23
+    },
+    {
+     "keyword": "commuter ebike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 9
+    },
+    {
+     "keyword": "commuter e bike",
+     "intent": "C",
+     "volume": 320,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "city e bike",
+     "intent": "C",
+     "volume": 260,
+     "kd": 22
+    },
+    {
+     "keyword": "urban e bikes",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "urban electric bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 7
+    }
+   ]
   },
   "diamant-zing-trip-core-545-wh-27-5-zoll": {
    "name": "Diamant Zing Trip Core",
@@ -66809,8 +69638,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "diamant-zing-trip-plus-800-wh-27-5-zoll": {
    "name": "Diamant Zing Trip Plus",
@@ -66823,8 +69714,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "diamant-suvea-trip-plus-800-wh-27-5-zoll": {
    "name": "Diamant Suvea Trip Plus",
@@ -66837,8 +69790,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "diamant-suvea-style-800-wh-27-5-zoll": {
    "name": "Diamant Suvea Style",
@@ -66851,8 +69866,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-avyon-10": {
    "name": "Victoria Avyon 10",
@@ -66865,8 +69942,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-avyon-2": {
    "name": "Victoria Avyon 2",
@@ -66879,8 +70018,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-avyon-4": {
    "name": "Victoria Avyon 4",
@@ -66893,8 +70094,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-avyon-5": {
    "name": "Victoria Avyon 5",
@@ -66907,8 +70170,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-avyon-6": {
    "name": "Victoria Avyon 6",
@@ -66921,8 +70246,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-avyon-11": {
    "name": "Victoria Avyon 11",
@@ -66935,8 +70322,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-fybron-8": {
    "name": "Victoria Fybron 8",
@@ -66949,8 +70398,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-fybron-5": {
    "name": "Victoria Fybron 5",
@@ -66963,8 +70474,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-parcours-4-wave": {
    "name": "Victoria Parcours 4 Wave",
@@ -66977,8 +70550,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-parcours-5-wave": {
    "name": "Victoria Parcours 5 Wave",
@@ -66991,8 +70626,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-parcours-6-wave": {
    "name": "Victoria Parcours 6 Wave",
@@ -67005,8 +70702,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-fylgran-3": {
    "name": "Victoria Fylgran 3",
@@ -67019,8 +70778,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "folding e bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 30
+    },
+    {
+     "keyword": "electric folding bikes",
+     "intent": "C",
+     "volume": 1600,
+     "kd": 15
+    },
+    {
+     "keyword": "folding e bikes",
+     "intent": "C",
+     "volume": 1600,
+     "kd": 29
+    },
+    {
+     "keyword": "electric folding bicycle",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 28
+    },
+    {
+     "keyword": "electric folding bike uk",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 28
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "folding electric bike",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 10
+    },
+    {
+     "keyword": "e bike folding uk",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 28
+    },
+    {
+     "keyword": "folding e cycle",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 29
+    },
+    {
+     "keyword": "folding ebike uk",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "best folding e bike",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 23
+    }
+   ]
   },
   "victoria-fylgran-7": {
    "name": "Victoria Fylgran 7",
@@ -67033,8 +70854,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "folding e bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 30
+    },
+    {
+     "keyword": "electric folding bikes",
+     "intent": "C",
+     "volume": 1600,
+     "kd": 15
+    },
+    {
+     "keyword": "folding e bikes",
+     "intent": "C",
+     "volume": 1600,
+     "kd": 29
+    },
+    {
+     "keyword": "electric folding bicycle",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 28
+    },
+    {
+     "keyword": "electric folding bike uk",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 28
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "folding electric bike",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 10
+    },
+    {
+     "keyword": "e bike folding uk",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 28
+    },
+    {
+     "keyword": "folding e cycle",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 29
+    },
+    {
+     "keyword": "folding ebike uk",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "best folding e bike",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 23
+    }
+   ]
   },
   "victoria-fylgran-1": {
    "name": "Victoria Fylgran 1",
@@ -67047,8 +70930,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "folding e bike",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 30
+    },
+    {
+     "keyword": "electric folding bikes",
+     "intent": "C",
+     "volume": 1600,
+     "kd": 15
+    },
+    {
+     "keyword": "folding e bikes",
+     "intent": "C",
+     "volume": 1600,
+     "kd": 29
+    },
+    {
+     "keyword": "electric folding bicycle",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 28
+    },
+    {
+     "keyword": "electric folding bike uk",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 28
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "folding electric bike",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 10
+    },
+    {
+     "keyword": "e bike folding uk",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 28
+    },
+    {
+     "keyword": "folding e cycle",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 29
+    },
+    {
+     "keyword": "folding ebike uk",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "best folding e bike",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 23
+    }
+   ]
   },
   "victoria-cysalo-5-wave": {
    "name": "Victoria Cysalo 5 Wave",
@@ -67061,8 +71006,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-cysalo-3-wave": {
    "name": "Victoria Cysalo 3 Wave",
@@ -67075,8 +71082,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-cysalo-7": {
    "name": "Victoria Cysalo 7",
@@ -67089,8 +71158,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-cysalo-9": {
    "name": "Victoria Cysalo 9",
@@ -67103,8 +71234,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-manoc-6": {
    "name": "Victoria Manoc 6",
@@ -67117,8 +71310,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-manoc-3": {
    "name": "Victoria Manoc 3",
@@ -67131,8 +71386,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-manoc-5": {
    "name": "Victoria Manoc 5",
@@ -67145,8 +71462,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-manoc-7": {
    "name": "Victoria Manoc 7",
@@ -67159,8 +71538,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-tresalo-5": {
    "name": "Victoria Tresalo 5",
@@ -67173,8 +71614,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-tresalo-4": {
    "name": "Victoria Tresalo 4",
@@ -67187,8 +71690,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-tresalo-8": {
    "name": "Victoria Tresalo 8",
@@ -67201,8 +71766,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-tresalo-6": {
    "name": "Victoria Tresalo 6",
@@ -67215,8 +71842,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-tresalo-9": {
    "name": "Victoria Tresalo 9",
@@ -67229,8 +71918,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-tresalo-7": {
    "name": "Victoria Tresalo 7",
@@ -67243,8 +71994,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "electric touring bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
+    }
+   ]
   },
   "victoria-utilyon-1-wave": {
    "name": "Victoria Utilyon 1 Wave",
@@ -67257,8 +72070,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric commuter bike",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
+    },
+    {
+     "keyword": "electric city bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 16
+    },
+    {
+     "keyword": "electric commuter bikes",
+     "intent": "C",
+     "volume": 480,
+     "kd": 23
+    },
+    {
+     "keyword": "commuter ebike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 9
+    },
+    {
+     "keyword": "commuter e bike",
+     "intent": "C",
+     "volume": 320,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "city e bike",
+     "intent": "C",
+     "volume": 260,
+     "kd": 22
+    },
+    {
+     "keyword": "urban e bikes",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "urban electric bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 7
+    }
+   ]
   },
   "victoria-utilyon-3-wave": {
    "name": "Victoria Utilyon 3 Wave",
@@ -67271,8 +72134,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric commuter bike",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
+    },
+    {
+     "keyword": "electric city bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 16
+    },
+    {
+     "keyword": "electric commuter bikes",
+     "intent": "C",
+     "volume": 480,
+     "kd": 23
+    },
+    {
+     "keyword": "commuter ebike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 9
+    },
+    {
+     "keyword": "commuter e bike",
+     "intent": "C",
+     "volume": 320,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "city e bike",
+     "intent": "C",
+     "volume": 260,
+     "kd": 22
+    },
+    {
+     "keyword": "urban e bikes",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "urban electric bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 7
+    }
+   ]
   },
   "victoria-utilyon-6-wave": {
    "name": "Victoria Utilyon 6 Wave",
@@ -67285,8 +72198,58 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "electric commuter bike",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
+    },
+    {
+     "keyword": "electric city bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 16
+    },
+    {
+     "keyword": "electric commuter bikes",
+     "intent": "C",
+     "volume": 480,
+     "kd": 23
+    },
+    {
+     "keyword": "commuter ebike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 9
+    },
+    {
+     "keyword": "commuter e bike",
+     "intent": "C",
+     "volume": 320,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "city e bike",
+     "intent": "C",
+     "volume": 260,
+     "kd": 22
+    },
+    {
+     "keyword": "urban e bikes",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "urban electric bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 7
+    }
+   ]
   }
  }
 }

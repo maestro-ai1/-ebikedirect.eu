@@ -59332,7 +59332,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-am-sx-i": {
@@ -59346,7 +59371,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-vuca-evo-am-3": {
@@ -59360,7 +59410,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-vuca-evo-am-2": {
@@ -59374,7 +59449,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-en-r-2": {
@@ -59388,7 +59488,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-am-sx-2": {
@@ -59402,7 +59527,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-am-4-abs": {
@@ -59416,7 +59566,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-copperhead-evo-am-4": {
@@ -59430,7 +59605,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-vuca-evo-am-1": {
@@ -59444,7 +59644,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-am-3": {
@@ -59458,7 +59683,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-en-r-1": {
@@ -59472,7 +59722,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-sx-2": {
@@ -59486,7 +59761,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-am-sx-1": {
@@ -59500,7 +59800,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-copperhead-evo-am-3": {
@@ -59514,7 +59839,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-eva-am-sx-1": {
@@ -59528,7 +59878,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-am-2-abs": {
@@ -59542,7 +59917,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-am-1": {
@@ -59556,7 +59956,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-sx-dakar": {
@@ -59570,7 +59995,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-sx-dakar-low": {
@@ -59584,7 +60034,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-sx-1-low": {
@@ -59598,7 +60073,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-copperhead-evo-am-2": {
@@ -59612,7 +60112,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-eva-sx-1": {
@@ -59626,7 +60151,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-sonic-sx-1": {
@@ -59640,7 +60190,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-copperhead-evo-am-1": {
@@ -59654,7 +60229,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-evo-cx-am-2": {
@@ -59668,7 +60268,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-copperhead-evo-1-wave": {
@@ -59682,7 +60307,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-evo-cx-am-1": {
@@ -59696,7 +60346,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-evo-cx-2": {
@@ -59710,7 +60385,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-evo-cx-1": {
@@ -59724,7 +60424,32 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "prix d un vtt electrique",
+     "intent": "T",
+     "volume": 170,
+     "kd": 11
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
+    }
+   ],
    "faq": []
   },
   "bulls-vuca-evo-fs-2": {
@@ -59738,8 +60463,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-vuca-evo-fs-1-wave": {
    "name": "Bulls Vuca EVO FS 1 Wave",
@@ -59752,8 +60515,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-iconic-evo-fs": {
    "name": "Bulls Iconic EVO FS",
@@ -59766,8 +60567,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-iconic-evo-belt-wave": {
    "name": "Bulls Iconic EVO Belt Wave",
@@ -59780,8 +60619,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-iconic-evo-2-wave": {
    "name": "Bulls Iconic EVO 2 Wave",
@@ -59794,8 +60671,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-iconic-evo-1-wave": {
    "name": "Bulls Iconic EVO 1 Wave",
@@ -59808,8 +60723,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-machete-evo-sx-2": {
    "name": "Bulls Machete EVO SX 2",
@@ -59822,8 +60775,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo electrique route",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 10
+    },
+    {
+     "keyword": "vélo gravel electrique",
+     "intent": "C",
+     "volume": 480,
+     "kd": 11
+    },
+    {
+     "keyword": "velo route assistance electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 13
+    },
+    {
+     "keyword": "vélo route à assistance électrique",
+     "intent": "C",
+     "volume": 170,
+     "kd": 10
+    },
+    {
+     "keyword": "velos de course electriques",
+     "intent": "C",
+     "volume": 140,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique pour route",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 15
+    },
+    {
+     "keyword": "velo de course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "velo course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "velos route electriques",
+     "intent": "I",
+     "volume": 390,
+     "kd": 5
+    },
+    {
+     "keyword": "velos de route electrique",
+     "intent": "I",
+     "volume": 140,
+     "kd": 5
+    }
+   ]
   },
   "bulls-machete-evo-sx-1": {
    "name": "Bulls Machete EVO SX 1",
@@ -59836,8 +60851,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo electrique route",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 10
+    },
+    {
+     "keyword": "vélo gravel electrique",
+     "intent": "C",
+     "volume": 480,
+     "kd": 11
+    },
+    {
+     "keyword": "velo route assistance electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 13
+    },
+    {
+     "keyword": "vélo route à assistance électrique",
+     "intent": "C",
+     "volume": 170,
+     "kd": 10
+    },
+    {
+     "keyword": "velos de course electriques",
+     "intent": "C",
+     "volume": 140,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique pour route",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 15
+    },
+    {
+     "keyword": "velo de course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "velo course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "velos route electriques",
+     "intent": "I",
+     "volume": 390,
+     "kd": 5
+    },
+    {
+     "keyword": "velos de route electrique",
+     "intent": "I",
+     "volume": 140,
+     "kd": 5
+    }
+   ]
   },
   "bulls-trail-grinder-evo-sx": {
    "name": "Bulls Trail Grinder EVO SX",
@@ -59850,8 +60927,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo electrique route",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 10
+    },
+    {
+     "keyword": "vélo gravel electrique",
+     "intent": "C",
+     "volume": 480,
+     "kd": 11
+    },
+    {
+     "keyword": "velo route assistance electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 13
+    },
+    {
+     "keyword": "vélo route à assistance électrique",
+     "intent": "C",
+     "volume": 170,
+     "kd": 10
+    },
+    {
+     "keyword": "velos de course electriques",
+     "intent": "C",
+     "volume": 140,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique pour route",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 15
+    },
+    {
+     "keyword": "velo de course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "velo course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "velos route electriques",
+     "intent": "I",
+     "volume": 390,
+     "kd": 5
+    },
+    {
+     "keyword": "velos de route electrique",
+     "intent": "I",
+     "volume": 140,
+     "kd": 5
+    }
+   ]
   },
   "bulls-grinder-evo-sx": {
    "name": "Bulls Grinder EVO SX",
@@ -59864,8 +61003,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo electrique route",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 10
+    },
+    {
+     "keyword": "vélo gravel electrique",
+     "intent": "C",
+     "volume": 480,
+     "kd": 11
+    },
+    {
+     "keyword": "velo route assistance electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 13
+    },
+    {
+     "keyword": "vélo route à assistance électrique",
+     "intent": "C",
+     "volume": 170,
+     "kd": 10
+    },
+    {
+     "keyword": "velos de course electriques",
+     "intent": "C",
+     "volume": 140,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique pour route",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 15
+    },
+    {
+     "keyword": "velo de course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "velo course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "velos route electriques",
+     "intent": "I",
+     "volume": 390,
+     "kd": 5
+    },
+    {
+     "keyword": "velos de route electrique",
+     "intent": "I",
+     "volume": 140,
+     "kd": 5
+    }
+   ]
   },
   "bulls-urban-grinder-evo-sx": {
    "name": "Bulls Urban Grinder EVO SX",
@@ -59878,8 +61079,70 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo electrique route",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 10
+    },
+    {
+     "keyword": "vélo gravel electrique",
+     "intent": "C",
+     "volume": 480,
+     "kd": 11
+    },
+    {
+     "keyword": "velo route assistance electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 13
+    },
+    {
+     "keyword": "vélo route à assistance électrique",
+     "intent": "C",
+     "volume": 170,
+     "kd": 10
+    },
+    {
+     "keyword": "velos de course electriques",
+     "intent": "C",
+     "volume": 140,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique pour route",
+     "intent": "I",
+     "volume": 2400,
+     "kd": 15
+    },
+    {
+     "keyword": "velo de course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "velo course electrique",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 9
+    },
+    {
+     "keyword": "velos route electriques",
+     "intent": "I",
+     "volume": 390,
+     "kd": 5
+    },
+    {
+     "keyword": "velos de route electrique",
+     "intent": "I",
+     "volume": 140,
+     "kd": 5
+    }
+   ]
   },
   "bulls-cross-lite-evo-2-abs": {
    "name": "Bulls Cross Lite EVO 2 ABS",
@@ -59892,8 +61155,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-cross-lite-evo-carbon": {
    "name": "Bulls Cross Lite EVO Carbon",
@@ -59906,8 +61207,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-cross-lite-evo-1-trapez": {
    "name": "Bulls Cross Lite EVO 1 Trapez",
@@ -59920,8 +61259,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-cross-lite-evo-sx-belt-wave": {
    "name": "Bulls Cross Lite EVO SX Belt Wave",
@@ -59934,8 +61311,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-cross-lite-evo-sx-1": {
    "name": "Bulls Cross Lite EVO SX 1",
@@ -59948,8 +61363,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-sturmvogel-evo": {
    "name": "Bulls Sturmvogel EVO",
@@ -59962,8 +61415,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "vélo électrique urbain",
+     "intent": "C",
+     "volume": 390,
+     "kd": 20
+    },
+    {
+     "keyword": "velos vtc electriques",
+     "intent": "C",
+     "volume": 390,
+     "kd": 16
+    },
+    {
+     "keyword": "vélo électrique vtc",
+     "intent": "T",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "vtc assistance electrique",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    },
+    {
+     "keyword": "velo électrique de ville",
+     "intent": "C",
+     "volume": 90,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique ville",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 10
+    }
+   ]
   },
   "bulls-clunker-evo": {
    "name": "Bulls Clunker EVO",
@@ -59976,8 +61467,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "vélo électrique urbain",
+     "intent": "C",
+     "volume": 390,
+     "kd": 20
+    },
+    {
+     "keyword": "velos vtc electriques",
+     "intent": "C",
+     "volume": 390,
+     "kd": 16
+    },
+    {
+     "keyword": "vélo électrique vtc",
+     "intent": "T",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "vtc assistance electrique",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    },
+    {
+     "keyword": "velo électrique de ville",
+     "intent": "C",
+     "volume": 90,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique ville",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 10
+    }
+   ]
   },
   "diamant-zing-trip-core-545-wh-27-5-zoll": {
    "name": "Diamant Zing Trip Core",
@@ -59990,8 +61519,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "diamant-zing-trip-plus-800-wh-27-5-zoll": {
    "name": "Diamant Zing Trip Plus",
@@ -60004,8 +61571,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "diamant-suvea-trip-plus-800-wh-27-5-zoll": {
    "name": "Diamant Suvea Trip Plus",
@@ -60018,8 +61623,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "diamant-suvea-style-800-wh-27-5-zoll": {
    "name": "Diamant Suvea Style",
@@ -60032,8 +61675,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-avyon-10": {
    "name": "Victoria Avyon 10",
@@ -60046,8 +61727,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-avyon-2": {
    "name": "Victoria Avyon 2",
@@ -60060,8 +61779,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-avyon-4": {
    "name": "Victoria Avyon 4",
@@ -60074,8 +61831,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-avyon-5": {
    "name": "Victoria Avyon 5",
@@ -60088,8 +61883,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-avyon-6": {
    "name": "Victoria Avyon 6",
@@ -60102,8 +61935,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-avyon-11": {
    "name": "Victoria Avyon 11",
@@ -60116,8 +61987,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-fybron-8": {
    "name": "Victoria Fybron 8",
@@ -60130,8 +62039,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-fybron-5": {
    "name": "Victoria Fybron 5",
@@ -60144,8 +62091,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-parcours-4-wave": {
    "name": "Victoria Parcours 4 Wave",
@@ -60158,8 +62143,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-parcours-5-wave": {
    "name": "Victoria Parcours 5 Wave",
@@ -60172,8 +62195,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-parcours-6-wave": {
    "name": "Victoria Parcours 6 Wave",
@@ -60186,8 +62247,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-fylgran-3": {
    "name": "Victoria Fylgran 3",
@@ -60242,8 +62341,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-cysalo-3-wave": {
    "name": "Victoria Cysalo 3 Wave",
@@ -60256,8 +62393,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-cysalo-7": {
    "name": "Victoria Cysalo 7",
@@ -60270,8 +62445,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-cysalo-9": {
    "name": "Victoria Cysalo 9",
@@ -60284,8 +62497,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-manoc-6": {
    "name": "Victoria Manoc 6",
@@ -60298,8 +62549,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-manoc-3": {
    "name": "Victoria Manoc 3",
@@ -60312,8 +62601,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-manoc-5": {
    "name": "Victoria Manoc 5",
@@ -60326,8 +62653,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-manoc-7": {
    "name": "Victoria Manoc 7",
@@ -60340,8 +62705,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-tresalo-5": {
    "name": "Victoria Tresalo 5",
@@ -60354,8 +62757,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-tresalo-4": {
    "name": "Victoria Tresalo 4",
@@ -60368,8 +62809,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-tresalo-8": {
    "name": "Victoria Tresalo 8",
@@ -60382,8 +62861,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-tresalo-6": {
    "name": "Victoria Tresalo 6",
@@ -60396,8 +62913,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-tresalo-9": {
    "name": "Victoria Tresalo 9",
@@ -60410,8 +62965,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-tresalo-7": {
    "name": "Victoria Tresalo 7",
@@ -60424,8 +63017,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "victoria-utilyon-1-wave": {
    "name": "Victoria Utilyon 1 Wave",
@@ -60438,8 +63069,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "vélo électrique urbain",
+     "intent": "C",
+     "volume": 390,
+     "kd": 20
+    },
+    {
+     "keyword": "velos vtc electriques",
+     "intent": "C",
+     "volume": 390,
+     "kd": 16
+    },
+    {
+     "keyword": "vélo électrique vtc",
+     "intent": "T",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "vtc assistance electrique",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    },
+    {
+     "keyword": "velo électrique de ville",
+     "intent": "C",
+     "volume": 90,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique ville",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 10
+    }
+   ]
   },
   "victoria-utilyon-3-wave": {
    "name": "Victoria Utilyon 3 Wave",
@@ -60452,8 +63121,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "vélo électrique urbain",
+     "intent": "C",
+     "volume": 390,
+     "kd": 20
+    },
+    {
+     "keyword": "velos vtc electriques",
+     "intent": "C",
+     "volume": 390,
+     "kd": 16
+    },
+    {
+     "keyword": "vélo électrique vtc",
+     "intent": "T",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "vtc assistance electrique",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    },
+    {
+     "keyword": "velo électrique de ville",
+     "intent": "C",
+     "volume": 90,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique ville",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 10
+    }
+   ]
   },
   "victoria-utilyon-6-wave": {
    "name": "Victoria Utilyon 6 Wave",
@@ -60466,8 +63173,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "vélo électrique urbain",
+     "intent": "C",
+     "volume": 390,
+     "kd": 20
+    },
+    {
+     "keyword": "velos vtc electriques",
+     "intent": "C",
+     "volume": 390,
+     "kd": 16
+    },
+    {
+     "keyword": "vélo électrique vtc",
+     "intent": "T",
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "vtc assistance electrique",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    },
+    {
+     "keyword": "velo électrique de ville",
+     "intent": "C",
+     "volume": 90,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique ville",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 10
+    }
+   ]
   }
  }
 }

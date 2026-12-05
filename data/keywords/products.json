@@ -51951,22 +51951,8 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [
-    {
-     "keyword": "fahrradschloss abus faltschloss",
-     "intent": "T",
-     "volume": 390,
-     "kd": 14
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "fahrrad schloss",
-     "intent": "I",
-     "volume": 3600,
-     "kd": 27
-    }
-   ]
+   "secondary": [],
+   "faq": []
   },
   "muc-off-fidlock-twist-trinkflasche-450-ml-mit-halter": {
    "name": "Muc-Off x Fidlock Twist Trinkflasche 450 ml mit Halter",
@@ -51979,22 +51965,8 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [
-    {
-     "keyword": "fahrradschloss abus faltschloss",
-     "intent": "T",
-     "volume": 390,
-     "kd": 14
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "fahrrad schloss",
-     "intent": "I",
-     "volume": 3600,
-     "kd": 27
-    }
-   ]
+   "secondary": [],
+   "faq": []
   },
   "muc-off-elite-fly-trinkflasche": {
    "name": "Muc-Off x Elite Fly Trinkflasche",
