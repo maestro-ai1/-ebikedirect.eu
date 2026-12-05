@@ -10,6 +10,7 @@ import { l10nByUrl, l10nPages } from '@/lib/l10n-pages';
 import { L10N, buildCtx, cap, type PageKind } from '@/lib/l10n-strings';
 import type { Locale } from '@/lib/i18n';
 import { localName } from '@/lib/l10n-names';
+import { buildTopics, type Aspect, type TopicLang } from '@/lib/topics';
 
 const SHOWN = 12;
 
@@ -24,6 +25,7 @@ export function L10nCategoryPage({ locale, url }: { locale: Locale; url: string 
   const fmt = (n: number) => new Intl.NumberFormat(S.intl, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
   const ctx = all.length ? buildCtx(all, fmt) : null;
   if (ctx) { ctx.cheapest = { ...ctx.cheapest, name: localName(locale, ctx.cheapest.name) }; ctx.priciest = { ...ctx.priciest, name: localName(locale, ctx.priciest.name) }; }
+  if (ctx && locale === 'en') ctx.whText = ctx.whText.replace(' à ', ' to ');
   const h1 = page.display;
   const note = S.notes[page.dePath];
   const prefix = `/${locale}`;
@@ -31,6 +33,8 @@ export function L10nCategoryPage({ locale, url }: { locale: Locale; url: string 
   const hubPage = kind === 'brand' ? l10nPages(locale).find((p) => p.type === 'hub') : undefined;
   const facts = ctx ? S.facts(kind, ctx, page.name) : [];
   const faqs = ctx ? S.faq(kind, ctx, page.name).map((f, i) => (page.faq[i] ? { q: `${cap(page.faq[i].keyword)} : ${f.q}`, a: f.a } : f)) : [];
+  const keys: Aspect['key'][] = kind === 'accessory' ? ['range', 'price', 'brands', 'cheapest', 'delivery'] : ['range', 'price', 'battery', 'motor', 'delivery'];
+  const topics = buildTopics(page.secondary.slice(0, 5).map((s) => s.keyword), facts.map((text, i) => ({ key: keys[i], label: S.topicLabels[keys[i]] || '', text })), locale as TopicLang, [...new Set(all.map((p) => p.brand)), ...(kind === 'brand' ? [page.name] : [])]);
   const altSeen = new Set<string>();
   const altFor = (p: { slug: string; name: string }, i: number) => {
     const nm = localName(locale, p.name);
@@ -83,15 +87,14 @@ export function L10nCategoryPage({ locale, url }: { locale: Locale; url: string 
           <p className="text-sm"><Link href={`${prefix}/shop`} className="text-[#FF5722] font-semibold hover:underline">{S.seeAll}</Link></p>
         </section>
 
-        {page.secondary.length > 0 && facts.length > 0 && (
+        {topics.length > 0 && (
           <section aria-labelledby="topics" className="bg-white rounded-2xl border border-gray-200 p-8 space-y-5">
             <h2 id="topics" className="text-xl font-black text-[#131A22]">{S.topicsH2(page.name)}</h2>
-            <p className="text-sm text-gray-700 max-w-3xl">{S.topicsIntro}</p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              {page.secondary.slice(0, 5).map((s, i) => (
-                <div key={s.keyword}>
-                  <h3 className="text-base font-bold text-[#131A22]">{cap(s.keyword)}</h3>
-                  <p className="text-sm text-gray-600 mt-1">{facts[i]}</p>
+              {topics.map((t) => (
+                <div key={t.h3}>
+                  <h3 className="text-base font-bold text-[#131A22]">{t.h3}</h3>
+                  <p className="text-sm text-gray-600 mt-1 leading-relaxed">{t.text}</p>
                 </div>
               ))}
             </div>
@@ -129,13 +132,17 @@ export function L10nHubPage({ locale, url }: { locale: Locale; url: string }) {
   if (!page || !S) notFound();
   const prefix = `/${locale}`;
   const brands = l10nPages(locale).filter((p) => p.type === 'brand').map((p) => ({ p, n: productsForPath(p.dePath).length })).filter((b) => b.n > 0);
-  const total = brands.reduce((t, b) => t + b.n, 0);
-  const top = brands.slice().sort((a, b) => b.n - a.n)[0];
+  // motor-maker pages list the same bikes again, so they count neither in the total nor as the biggest brand
+  const makers = brands.filter((b) => !/\/(bosch|shimano|yamaha-motor)\/?$/.test(b.p.dePath));
+  const total = makers.reduce((t, b) => t + b.n, 0);
+  const top = makers.slice().sort((a, b) => b.n - a.n)[0];
   const fmt = (n: number) => new Intl.NumberFormat(S.intl, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
   const all = productsForPath('/e-bikes');
   const prices = all.map((x) => x.price);
   const hc = { brands: brands.map((b) => b.p.name), total, top: top ? { name: top.p.name, n: top.n } : undefined, min: Math.min(...prices), max: Math.max(...prices), fmt };
   const facts = S.hub.facts(hc);
+  const hubKeys: Aspect['key'][] = ['range', 'brands', 'price', 'motor', 'delivery'];
+  const topics = buildTopics(page.secondary.slice(0, 5).map((s) => s.keyword), facts.map((text, i) => ({ key: hubKeys[i], label: S.hubLabels[i], text })), locale as TopicLang, brands.map((b) => b.p.name));
   const faqs = S.hub.faq(hc).map((f, i) => (page.faq[i] ? { q: `${cap(page.faq[i].keyword)} : ${f.q}`, a: f.a } : f)).filter((f) => f.a);
   return (
     <div className="pb-16">
@@ -159,14 +166,14 @@ export function L10nHubPage({ locale, url }: { locale: Locale; url: string }) {
             ))}
           </ul>
         </section>
-        {page.secondary.length > 0 && (
+        {topics.length > 0 && (
           <section aria-labelledby="topics" className="bg-white rounded-2xl border border-gray-200 p-8 space-y-5">
             <h2 id="topics" className="text-xl font-black text-[#131A22]">{S.topicsH2(page.name)}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              {page.secondary.slice(0, 5).map((s, i) => (
-                <div key={s.keyword}>
-                  <h3 className="text-base font-bold text-[#131A22]">{cap(s.keyword)}</h3>
-                  <p className="text-sm text-gray-600 mt-1">{facts[i]}</p>
+              {topics.map((t) => (
+                <div key={t.h3}>
+                  <h3 className="text-base font-bold text-[#131A22]">{t.h3}</h3>
+                  <p className="text-sm text-gray-600 mt-1 leading-relaxed">{t.text}</p>
                 </div>
               ))}
             </div>

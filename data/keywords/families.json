@@ -22,6 +22,12 @@
      "kd": 16,
      "intent": "C",
      "heldNowBy": "ktm-macina-gran-820-800-wh-28-zoll (secondary/FAQ)"
+    },
+    {
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -70,6 +76,30 @@
      "kd": 21,
      "intent": "T",
      "heldNowBy": "orbea-wild-h20-750-wh-29-zoll (secondary/FAQ)"
+    },
+    {
+     "keyword": "orbea wild e bike",
+     "intent": "T",
+     "volume": 50,
+     "kd": 17
+    },
+    {
+     "keyword": "orbea wild e mtb",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "orbea wild kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 6
+    },
+    {
+     "keyword": "orbea wild mtb",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -125,6 +155,18 @@
      "kd": 18,
      "intent": "C",
      "heldNowBy": "kalkhoff-endeavour-season-400-wh-29-zoll (secondary/FAQ)"
+    },
+    {
+     "keyword": "kalkhoff endeavour kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "kalkhoff endeavour preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
     }
    ],
    "faq": [],
@@ -144,7 +186,20 @@
     "intent": "N",
     "heldNowBy": "conway-xyron-suv-4-0-800-wh-29-zoll (primary)"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "conway xyron kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "conway xyron e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 7
+    }
+   ],
    "faq": [],
    "candidates": 1
   },
@@ -183,13 +238,6 @@
      "kd": 22,
      "intent": "T",
      "heldNowBy": "cube-nuroad-hybrid-c-62-race-400x-400-wh-28-zoll (secondary/FAQ)"
-    },
-    {
-     "keyword": "cube nuroad gebraucht",
-     "volume": 170,
-     "kd": 11,
-     "intent": "C",
-     "heldNowBy": null
     },
     {
      "keyword": "cube nuroad 2023",
@@ -254,11 +302,10 @@
    },
    "secondary": [
     {
-     "keyword": "cube reaction hybrid gebraucht",
-     "volume": 90,
-     "kd": 10,
-     "intent": "C",
-     "heldNowBy": null
+     "keyword": "cube reaction hybrid preis",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
     }
    ],
    "faq": [
@@ -314,7 +361,14 @@
     "intent": "I",
     "heldNowBy": "kalkhoff-entice-7-advance-plus-800-wh-29-zoll (primary)"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "kalkhoff entice e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 20
+    }
+   ],
    "faq": [],
    "candidates": 1
   },
@@ -339,6 +393,30 @@
      "kd": 10,
      "intent": "T",
      "heldNowBy": "focus-jam2-6-9-800-wh-29-zoll (secondary/FAQ)"
+    },
+    {
+     "keyword": "focus bike jam2",
+     "intent": "T",
+     "volume": 20,
+     "kd": 20
+    },
+    {
+     "keyword": "focus bikes jam2",
+     "intent": "T",
+     "volume": 20,
+     "kd": 19
+    },
+    {
+     "keyword": "focus jam2 kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "focus jam2 preis",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
     }
    ],
    "faq": [],

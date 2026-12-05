@@ -13,7 +13,8 @@ import { ProductCard } from '@/components/shop/product-card';
 import { CatalogNav } from '@/components/shop/catalog-nav';
 import { productFocusKeyword } from '@/lib/product-keywords';
 import { familiesOfBrand } from '@/lib/families';
-import { buildMappedFaqs } from '@/lib/mapped-faq';
+import { buildMappedFaqs, buildMappedAspects } from '@/lib/mapped-faq';
+import { buildTopics } from '@/lib/topics';
 import { FaqAccordion } from '@/components/ui/faq-accordion';
 
 const eur = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
@@ -87,6 +88,7 @@ export function MappedPage({ path, pageNum = 1 }: { path: string; pageNum?: numb
   const altSeen = new Set<string>();
   const first = pageNum === 1;
   const faqs = first ? buildMappedFaqs(def, page.name, (page.faq || []).slice(0, 5).map((k) => k.keyword), all) : [];
+  const topics = first ? buildTopics(page.secondary.slice(0, 5).map((s) => s.keyword), buildMappedAspects(def, page.name, all), 'de', [...new Set(all.map((p) => p.brand)), ...(def.brand ? [def.brand] : [])]) : [];
   const h1base = capitalize(page.primary.keyword);
   const h1 = first ? h1base : `${h1base}: Seite ${pageNum}`;
   const banner = BANNERS[path];
@@ -186,19 +188,14 @@ export function MappedPage({ path, pageNum = 1 }: { path: string; pageNum?: numb
           </section>
         )}
 
-        {first && page.secondary.length > 0 && (
+        {topics.length > 0 && (
           <section aria-labelledby="topics" className="bg-white rounded-2xl border border-gray-200 p-8 space-y-5">
-            <h2 id="topics" className="text-xl font-black text-[#131A22]">Worauf Käufer bei {page.name} achten</h2>
-            <p className="text-sm text-gray-700 max-w-3xl">
-              Diese Suchbegriffe zeigen, wonach Kundinnen und Kunden in diesem Bereich am häufigsten suchen. Zu jedem Thema führt der Weg über die Modelle oben oder über unseren Ratgeber.
-            </p>
+            <h2 id="topics" className="text-xl font-black text-[#131A22]">{page.name}: Preise, Auswahl und Lieferung</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              {page.secondary.slice(0, 5).map((s) => (
-                <div key={s.keyword}>
-                  <h3 className="text-base font-bold text-[#131A22]">{capitalize(s.keyword)}</h3>
-                  <p className="text-sm text-gray-600 mt-1">
-                    Passende Modelle für diese Suche finden Sie in der Liste oben, dazu Motor, Akku und Reichweite im direkten Vergleich.
-                  </p>
+              {topics.map((t) => (
+                <div key={t.h3}>
+                  <h3 className="text-base font-bold text-[#131A22]">{t.h3}</h3>
+                  <p className="text-sm text-gray-600 mt-1 leading-relaxed">{t.text}</p>
                 </div>
               ))}
             </div>

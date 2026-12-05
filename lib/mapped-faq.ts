@@ -2,6 +2,7 @@ import type { Product } from '@/lib/types';
 import type { MappedPageDef } from '@/lib/mapped-pages';
 import { CATEGORY_LABEL, titleCase } from '@/lib/product-seo';
 import { familiesOfBrand } from '@/lib/families';
+import type { Aspect } from '@/lib/topics';
 
 // FAQ for the category, brand, motor-maker and accessory pages. Questions carry the page's mapped FAQ keywords as topics; every answer is built
 // from the real catalogue data of that page (counts, prices, motors, batteries) or from owner-confirmed shop terms. Nothing is invented.
@@ -63,4 +64,41 @@ export function buildMappedFaqs(def: MappedPageDef, pageName: string, faqKeyword
     ];
   }
   return base.map((f, i) => (faqKeywords[i] ? { q: `${titleCase(faqKeywords[i])}: ${f.q}`, a: f.a } : f));
+}
+
+// Facts for the buyer information blocks of a German category, brand or accessory page (see lib/topics.ts).
+export function buildMappedAspects(def: MappedPageDef, pageName: string, products: Product[]): Aspect[] {
+  const n = products.length;
+  if (n === 0) return [];
+  const prices = products.map((p) => p.price);
+  const min = Math.min(...prices), max = Math.max(...prices), avg = prices.reduce((a, b) => a + b, 0) / n;
+  const byPrice = products.slice().sort((a, b) => a.price - b.price);
+  const cheapest = byPrice[0];
+  const brands = uniq(products.map((p) => p.brand));
+  const cats = uniq(products.map((p) => CATEGORY_LABEL[p.category]).filter(Boolean));
+  const terms = 'Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht.';
+  const freight = 'Bis 1.000 € Bestellwert kommt eine Speditionspauschale von 49 € hinzu, darüber ist der Versand kostenfrei.';
+  const priceText = min === max ? `Der Preis liegt bei ${eur(min)} inklusive 19 % Mehrwertsteuer.` : `Die Preise liegen zwischen ${eur(min)} und ${eur(max)}, im Durchschnitt bei ${eur(avg)}, jeweils inklusive 19 % Mehrwertsteuer.`;
+  const cheapText = `Am günstigsten ist ${cheapest.name} für ${eur(cheapest.price)}.`;
+  if (def.type === 'accessory') {
+    return [
+      { key: 'price', label: 'Preise', text: priceText },
+      { key: 'range', label: 'Auswahl', text: `${n === 1 ? 'Gelistet ist' : `Gelistet sind ${n} Artikel, zum Beispiel`} ${list(products.slice(0, 3).map((p) => p.name))}.` },
+      { key: 'brands', label: 'Marken', text: `Die Artikel in diesem Bereich stammen von ${list(brands.slice(0, 6))}.` },
+      { key: 'cheapest', label: 'Günstigster Artikel', text: n > 1 ? cheapText : '' },
+      { key: 'delivery', label: 'Versand und Rückgabe', text: `${freight} ${terms}` }
+    ];
+  }
+  const motors = uniq(products.map(motorShort)).slice(0, 4);
+  const whs = products.map((p) => p.batteryStandardWh).filter((w) => w > 0);
+  const rangeText = def.type === 'brand' && def.brand
+    ? `Im Shop sind ${n} ${n === 1 ? 'Modell' : 'Modelle'} von ${def.brand} gelistet, aus ${cats.length === 1 ? 'dem Bereich' : 'den Bereichen'} ${list(cats)}.`
+    : `Im Shop sind ${n} ${n === 1 ? 'Modell' : 'Modelle'} gelistet, von ${list(brands.slice(0, 6))}${brands.length > 6 ? ' und weiteren Marken' : ''}.`;
+  return [
+    { key: 'range', label: 'Modelle', text: rangeText },
+    { key: 'price', label: 'Preise', text: `${priceText}${n > 1 ? ` ${cheapText}` : ''}` },
+    { key: 'motor', label: 'Motoren', text: motors.length ? `Verbaut sind unter anderem ${list(motors)}.` : '' },
+    { key: 'battery', label: 'Akku', text: whs.length ? `${Math.min(...whs) === Math.max(...whs) ? `Die Akkus haben ${Math.min(...whs)} Wh.` : `Die Akkus haben ${Math.min(...whs)} bis ${Math.max(...whs)} Wh.`} Die Reichweite hängt von Fahrer, Strecke und Unterstützungsstufe ab.` : '' },
+    { key: 'delivery', label: 'Lieferung und Garantie', text: `Die Lieferung erfolgt per Spedition mit Hebebühne nach Terminabsprache. ${freight} ${terms}` }
+  ];
 }

@@ -16,16 +16,28 @@
    },
    "secondary": [
     {
-     "keyword": "vtt bh",
-     "volume": 1000,
-     "kd": 20,
-     "intent": "T"
-    },
-    {
      "keyword": "vtt pas cher",
      "volume": 1600,
      "kd": 13,
      "intent": "C"
+    },
+    {
+     "keyword": "velo electrique vtt femme",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -294,7 +306,20 @@
     "volume": 170,
     "kd": 9
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "velo speedbike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    },
+    {
+     "keyword": "speed bikes electrique",
+     "intent": "C",
+     "volume": 210,
+     "kd": 10
+    }
+   ],
    "faq": [
     {
      "keyword": "s pedelec",

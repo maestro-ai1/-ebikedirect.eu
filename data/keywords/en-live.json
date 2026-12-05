@@ -3225,6 +3225,12 @@
      "intent": "C",
      "volume": 880,
      "kd": 19
+    },
+    {
+     "keyword": "buy bike lock",
+     "intent": "T",
+     "volume": 50,
+     "kd": 15
     }
    ],
    "faq": [
@@ -3426,6 +3432,18 @@
      "volume": 70,
      "kd": 12,
      "intent": "T"
+    },
+    {
+     "keyword": "buy bike rack",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    },
+    {
+     "keyword": "buy rear bike rack",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
     }
    ],
    "faq": [
@@ -3811,10 +3829,10 @@
      "kd": 19
     },
     {
-     "keyword": "top rated bike headlights",
-     "intent": "C",
-     "volume": 1000,
-     "kd": 28
+     "keyword": "buy bike lights",
+     "intent": "T",
+     "volume": 30,
+     "kd": 21
     }
    ],
    "faq": [
@@ -3858,6 +3876,24 @@
      "volume": 70,
      "kd": 16,
      "intent": "C"
+    },
+    {
+     "keyword": "bike bell for sale",
+     "intent": "T",
+     "volume": 20,
+     "kd": 6
+    },
+    {
+     "keyword": "buy bike bell",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "buy bicycle bell",
+     "intent": "T",
+     "volume": 20,
+     "kd": 23
     }
    ],
    "faq": [
@@ -4130,7 +4166,38 @@
     "kd": 10,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "electric bike pump",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 20
+    },
+    {
+     "keyword": "mini bike pump",
+     "intent": "C",
+     "volume": 880,
+     "kd": 16
+    },
+    {
+     "keyword": "electric bike pump uk",
+     "intent": "C",
+     "volume": 140,
+     "kd": 23
+    },
+    {
+     "keyword": "bike pump for sale",
+     "intent": "T",
+     "volume": 70,
+     "kd": 28
+    },
+    {
+     "keyword": "buy bike pump",
+     "intent": "T",
+     "volume": 20,
+     "kd": 26
+    }
+   ],
    "faq": []
   }
  ]

@@ -1243,12 +1243,6 @@
      "intent": "I"
     },
     {
-     "keyword": "dreirad e bike gebraucht",
-     "volume": 590,
-     "kd": 30,
-     "intent": "I"
-    },
-    {
      "keyword": "e bike damen tiefeinsteiger",
      "volume": 590,
      "kd": 12,
@@ -1496,12 +1490,6 @@
      "keyword": "ebike bosch mittelmotor",
      "volume": 1300,
      "kd": 22,
-     "intent": "C"
-    },
-    {
-     "keyword": "e-bike klapprad mit bosch mittelmotor testsieger",
-     "volume": 880,
-     "kd": 21,
      "intent": "C"
     },
     {
@@ -2716,6 +2704,12 @@
      "volume": 1600,
      "kd": 30,
      "intent": "C"
+    },
+    {
+     "keyword": "scott e rennrad",
+     "intent": "T",
+     "volume": 170,
+     "kd": 8
     }
    ],
    "faq": [
@@ -2854,6 +2848,18 @@
      "volume": 480,
      "kd": 22,
      "intent": "C"
+    },
+    {
+     "keyword": "trek e mountain bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 20
+    },
+    {
+     "keyword": "trek e mountainbike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 9
     }
    ],
    "faq": [
@@ -2923,12 +2929,6 @@
      "volume": 260,
      "kd": 10,
      "intent": "T"
-    },
-    {
-     "keyword": "victoria e bike gebraucht",
-     "volume": 170,
-     "kd": 10,
-     "intent": "C"
     }
    ],
    "faq": [
@@ -4045,12 +4045,6 @@
      "volume": 210,
      "kd": 16,
      "intent": "I"
-    },
-    {
-     "keyword": "raleigh e bike gebraucht",
-     "volume": 70,
-     "kd": 21,
-     "intent": "I"
     }
    ]
   },
@@ -4683,7 +4677,14 @@
     "intent": "C",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "fahrradhelm für e bikes",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    }
+   ],
    "faq": [
     {
      "keyword": "fahrradhelm damen",
@@ -5367,6 +5368,12 @@
      "volume": 2400,
      "kd": 25,
      "intent": "C"
+    },
+    {
+     "keyword": "fahrradklingel kaufen",
+     "intent": "T",
+     "volume": 110,
+     "kd": 21
     }
    ],
    "faq": [
@@ -5538,6 +5545,12 @@
      "volume": 1000,
      "kd": 23,
      "intent": "C"
+    },
+    {
+     "keyword": "fahrradpumpe kaufen",
+     "intent": "T",
+     "volume": 210,
+     "kd": 22
     }
    ],
    "faq": [
@@ -5596,6 +5609,18 @@
      "volume": 880,
      "kd": 24,
      "intent": "T"
+    },
+    {
+     "keyword": "flickzeug fahrrad kaufen",
+     "intent": "T",
+     "volume": 140,
+     "kd": 26
+    },
+    {
+     "keyword": "bike multitool",
+     "intent": "C",
+     "volume": 90,
+     "kd": 13
     }
    ],
    "faq": [

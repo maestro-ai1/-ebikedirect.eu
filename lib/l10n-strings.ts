@@ -16,7 +16,8 @@ export interface L10nStrings {
   seeAll: string;
   moreCategories: Record<PageKind, string>;
   topicsH2: (name: string) => string;
-  topicsIntro: string;
+  topicLabels: Record<string, string>;
+  hubLabels: string[];
   faqH2: (name: string) => string;
   intro: (kind: PageKind, h1: string, n: number, name: string) => string;
   categoryTag: Record<string, string>;
@@ -46,8 +47,9 @@ const FR: L10nStrings = {
   noModels: 'Aucun modèle n’est listé pour le moment.',
   seeAll: 'Voir toute la gamme dans la boutique',
   moreCategories: { category: 'Autres catégories', brand: 'Autres marques', accessory: 'Autres accessoires' },
-  topicsH2: (name) => `À quoi les acheteurs font attention : ${name}`,
-  topicsIntro: 'Ces thèmes reviennent le plus souvent dans les recherches des clients. Chacun s’appuie sur les données réelles des articles listés ci-dessus.',
+  topicsH2: (name) => `${name} : prix, choix et livraison`,
+  topicLabels: { range: 'La sélection', price: 'Les prix', brands: 'Les marques', cheapest: 'L’article le moins cher', battery: 'La batterie', motor: 'Les moteurs', delivery: 'Livraison et garantie' },
+  hubLabels: ['La sélection', 'La marque la plus représentée', 'Les prix', 'Les fabricants de moteurs', 'Livraison et garantie'],
   faqH2: (name) => `Questions fréquentes : ${name}`,
   intro: (kind, h1, n, name) => {
     if (kind === 'accessory') return `${h1} : la boutique propose ${n === 1 ? 'l’article disponible' : `les ${n} articles disponibles`} de la rubrique ${name}, avec le prix et la mention des vélos compatibles. Commandez vos accessoires pour vélo électrique directement en ligne.`;
@@ -130,8 +132,9 @@ const EN: L10nStrings = {
   noModels: 'No models are listed at the moment.',
   seeAll: 'See the full range in the shop',
   moreCategories: { category: 'More categories', brand: 'More brands', accessory: 'More accessories' },
-  topicsH2: (name) => `What buyers look at: ${name}`,
-  topicsIntro: 'These topics come up most often in what customers search for. Each one is based on the real data of the items listed above.',
+  topicsH2: (name) => `${name}: prices, range and delivery`,
+  topicLabels: { range: 'The range', price: 'Prices', brands: 'Brands', cheapest: 'Cheapest item', battery: 'Battery', motor: 'Motors', delivery: 'Delivery and warranty' },
+  hubLabels: ['The range', 'Biggest brand', 'Prices', 'Motor makers', 'Delivery and warranty'],
   faqH2: (name) => `Frequently asked questions: ${name}`,
   intro: (kind, h1, n, name) => {
     if (kind === 'accessory') return `${h1}: the shop offers ${n === 1 ? 'the available item' : `the ${n} available items`} in the ${name} range, with the price and the bikes each item fits. Order your e-bike accessories online.`;
