@@ -17770,7 +17770,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-fs-elite-lfc-800-wh-29-zoll",
     "name": "KTM Macina Aera FS Elite LFC",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 5670.51,
     "originalPrice": 5699,
     "inStock": true,
@@ -17786,8 +17786,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/ktm-macina-aera-fs-elite-lfc-800-wh-29-zoll/ktm-macina-aera-fs-elite-lfc-800-wh-29-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX Smart Gen5, 800 Wh Akku, 11-Gang Kettenschaltung.",
-    "description": "Das KTM Macina Aera FS Elite LFC ist ein E-Mountainbike von KTM. Es hat Bosch Performance Line CX Smart Gen5 und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm (mit Update bis zu 120 Nm). Geschaltet wird über 11-Gang Kettenschaltung. Die Bremsanlage: Shimano MT402 (3-F) / MT420 4-Kolben.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX Smart Gen5, 800 Wh Akku, 11-Gang Kettenschaltung.",
+    "description": "Das KTM Macina Aera FS Elite LFC ist ein Trekking E-Bike von KTM. Es hat Bosch Performance Line CX Smart Gen5 und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm (mit Update bis zu 120 Nm). Geschaltet wird über 11-Gang Kettenschaltung. Die Bremsanlage: Shimano MT402 (3-F) / MT420 4-Kolben.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -23092,7 +23092,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "riese-und-mueller-delite5-rohloff-800-wh-27-5-zoll",
     "name": "Riese & Müller Delite5 rohloff",
     "brand": "Riese & Müller",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 9799.56,
     "originalPrice": 9848.8,
     "inStock": true,
@@ -23108,8 +23108,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/riese-und-mueller-delite5-rohloff-800-wh-27-5-zoll/riese-und-mueller-delite5-rohloff-800-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX Smart, 800 Wh Akku, 14-Gang Nabenschaltung mit Riemenantrieb (Freilauf).",
-    "description": "Das Riese & Müller Delite5 rohloff ist ein E-Mountainbike von Riese & Müller. Es hat Bosch Performance Line CX Smart und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm. Geschaltet wird über 14-Gang Nabenschaltung mit Riemenantrieb (Freilauf). Die Bremsanlage: Magura MT C, hydraulische Scheibenbremse mit ABS.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX Smart, 800 Wh Akku, 14-Gang Nabenschaltung mit Riemenantrieb (Freilauf).",
+    "description": "Das Riese & Müller Delite5 rohloff ist ein Trekking E-Bike von Riese & Müller. Es hat Bosch Performance Line CX Smart und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm. Geschaltet wird über 14-Gang Nabenschaltung mit Riemenantrieb (Freilauf). Die Bremsanlage: Magura MT C, hydraulische Scheibenbremse mit ABS.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -25167,7 +25167,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "specialized-turbo-vado-3-x-4-0-840-wh-27-5-zoll",
     "name": "Specialized Turbo Vado 3 X 4.0",
     "brand": "Specialized",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 5571.01,
     "originalPrice": 5599,
     "inStock": true,
@@ -25183,8 +25183,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/specialized-turbo-vado-3-x-4-0-840-wh-27-5-zoll/specialized-turbo-vado-3-x-4-0-840-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Specialized 3.1, 840 Wh Akku, 10-Gang Kettenschaltung.",
-    "description": "Das Specialized Turbo Vado 3 X 4.0 ist ein E-Mountainbike von Specialized. Es hat Specialized 3.1 und einen 840 Wh Akku, das Drehmoment beträgt 105 Nm. Geschaltet wird über 10-Gang Kettenschaltung. Die Bremsanlage: Tektro HD-T5040, 4-Kolben, hydraulische Scheibenbremse.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Specialized 3.1, 840 Wh Akku, 10-Gang Kettenschaltung.",
+    "description": "Das Specialized Turbo Vado 3 X 4.0 ist ein Trekking E-Bike von Specialized. Es hat Specialized 3.1 und einen 840 Wh Akku, das Drehmoment beträgt 105 Nm. Geschaltet wird über 10-Gang Kettenschaltung. Die Bremsanlage: Tektro HD-T5040, 4-Kolben, hydraulische Scheibenbremse.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -25332,7 +25332,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "specialized-turbo-vado-3-x-6-0-840-wh-27-5-zoll",
     "name": "Specialized Turbo Vado 3 X 6.0",
     "brand": "Specialized",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 8357,
     "originalPrice": 8399,
     "inStock": true,
@@ -25348,8 +25348,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/specialized-turbo-vado-3-x-6-0-840-wh-27-5-zoll/specialized-turbo-vado-3-x-6-0-840-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Specialized 3.1, 840 Wh Akku, 12-Gang Kettenschaltung.",
-    "description": "Das Specialized Turbo Vado 3 X 6.0 ist ein E-Mountainbike von Specialized. Es hat Specialized 3.1 und einen 840 Wh Akku, das Drehmoment beträgt 105 Nm. Geschaltet wird über 12-Gang Kettenschaltung. Die Bremsanlage: SRAM DB6, 4-Kolben, hydraulische Scheibenbremse, mit roter Lackierung.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Specialized 3.1, 840 Wh Akku, 12-Gang Kettenschaltung.",
+    "description": "Das Specialized Turbo Vado 3 X 6.0 ist ein Trekking E-Bike von Specialized. Es hat Specialized 3.1 und einen 840 Wh Akku, das Drehmoment beträgt 105 Nm. Geschaltet wird über 12-Gang Kettenschaltung. Die Bremsanlage: SRAM DB6, 4-Kolben, hydraulische Scheibenbremse, mit roter Lackierung.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -25387,7 +25387,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "specialized-turbo-vado-3-x-5-0-840-wh-27-5-zoll",
     "name": "Specialized Turbo Vado 3 X 5.0",
     "brand": "Specialized",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 6864.51,
     "originalPrice": 6899,
     "inStock": true,
@@ -25403,8 +25403,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/specialized-turbo-vado-3-x-5-0-840-wh-27-5-zoll/specialized-turbo-vado-3-x-5-0-840-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Specialized 3.1, 840 Wh Akku, 12-Gang Kettenschaltung.",
-    "description": "Das Specialized Turbo Vado 3 X 5.0 ist ein E-Mountainbike von Specialized. Es hat Specialized 3.1 und einen 840 Wh Akku, das Drehmoment beträgt 105 Nm. Geschaltet wird über 12-Gang Kettenschaltung. Die Bremsanlage: SRAM DB6, 4-Kolben, hydraulische Scheibenbremse, mit silberner Sonderlackierung.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Specialized 3.1, 840 Wh Akku, 12-Gang Kettenschaltung.",
+    "description": "Das Specialized Turbo Vado 3 X 5.0 ist ein Trekking E-Bike von Specialized. Es hat Specialized 3.1 und einen 840 Wh Akku, das Drehmoment beträgt 105 Nm. Geschaltet wird über 12-Gang Kettenschaltung. Die Bremsanlage: SRAM DB6, 4-Kolben, hydraulische Scheibenbremse, mit silberner Sonderlackierung.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -26967,7 +26967,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "trek-allant-plus-fs-6-r10-800-wh-27-5-zoll",
     "name": "Trek Allant+ FS 6 R10",
     "brand": "Trek",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 4974.01,
     "originalPrice": 4999,
     "inStock": true,
@@ -26983,8 +26983,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/trek-allant-plus-fs-6-r10-800-wh-27-5-zoll/trek-allant-plus-fs-6-r10-800-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX Smart Gen5, 800 Wh Akku, 10-Gang Kettenschaltung.",
-    "description": "Das Trek Allant+ FS 6 R10 ist ein E-Mountainbike von Trek. Es hat Bosch Performance Line CX Smart Gen5 und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm (mit Update bis zu 120 Nm). Geschaltet wird über 10-Gang Kettenschaltung. Die Bremsanlage: Magura Louise Elite Leisure hydraulische 4-Kolben-Scheibenbremse.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX Smart Gen5, 800 Wh Akku, 10-Gang Kettenschaltung.",
+    "description": "Das Trek Allant+ FS 6 R10 ist ein Trekking E-Bike von Trek. Es hat Bosch Performance Line CX Smart Gen5 und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm (mit Update bis zu 120 Nm). Geschaltet wird über 10-Gang Kettenschaltung. Die Bremsanlage: Magura Louise Elite Leisure hydraulische 4-Kolben-Scheibenbremse.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -27240,7 +27240,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "trek-charter-plus-4-trail-lowstep-800-wh-27-5-zoll",
     "name": "Trek Charter+ 4 Trail Lowstep",
     "brand": "Trek",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 3680.51,
     "originalPrice": 3699,
     "inStock": true,
@@ -27256,8 +27256,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/trek-charter-plus-4-trail-lowstep-800-wh-27-5-zoll/trek-charter-plus-4-trail-lowstep-800-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line Smart, 800 Wh Akku, 9-Gang Kettenschaltung.",
-    "description": "Das Trek Charter+ 4 Trail Lowstep ist ein E-Mountainbike von Trek. Es hat Bosch Performance Line Smart und einen 800 Wh Akku, das Drehmoment beträgt 75 Nm. Geschaltet wird über 9-Gang Kettenschaltung. Die Bremsanlage: Shimano MT200, hydraulische Scheibenbremse.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line Smart, 800 Wh Akku, 9-Gang Kettenschaltung.",
+    "description": "Das Trek Charter+ 4 Trail Lowstep ist ein Trekking E-Bike von Trek. Es hat Bosch Performance Line Smart und einen 800 Wh Akku, das Drehmoment beträgt 75 Nm. Geschaltet wird über 9-Gang Kettenschaltung. Die Bremsanlage: Shimano MT200, hydraulische Scheibenbremse.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -28008,7 +28008,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "winora-sinus-fs-x12-800-wh-27-5-zoll",
     "name": "Winora Sinus FS X12",
     "brand": "Winora",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 5670.51,
     "originalPrice": 5699,
     "inStock": true,
@@ -28024,8 +28024,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/winora-sinus-fs-x12-800-wh-27-5-zoll/winora-sinus-fs-x12-800-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX Smart, 800 Wh Akku, 12-Gang Kettenschaltung.",
-    "description": "Das Winora Sinus FS X12 ist ein E-Mountainbike von Winora. Es hat Bosch Performance Line CX Smart und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm. Geschaltet wird über 12-Gang Kettenschaltung. Die Bremsanlage: Shimano MT420, 203mm Bremsscheibendurchmesser.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX Smart, 800 Wh Akku, 12-Gang Kettenschaltung.",
+    "description": "Das Winora Sinus FS X12 ist ein Trekking E-Bike von Winora. Es hat Bosch Performance Line CX Smart und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm. Geschaltet wird über 12-Gang Kettenschaltung. Die Bremsanlage: Shimano MT420, 203mm Bremsscheibendurchmesser.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"
@@ -28063,7 +28063,7 @@ export const XXL_PRODUCTS: Product[] = [
     "slug": "winora-sinus-fs-r5f-pro-800-wh-27-5-zoll",
     "name": "Winora Sinus FS R5f Pro",
     "brand": "Winora",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 6267.51,
     "originalPrice": 6299,
     "inStock": true,
@@ -28079,8 +28079,8 @@ export const XXL_PRODUCTS: Product[] = [
     "gallery": [
       "/products/winora-sinus-fs-r5f-pro-800-wh-27-5-zoll/winora-sinus-fs-r5f-pro-800-wh-27-5-zoll-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX Smart, 800 Wh Akku, 5-Gang Nabenschaltung mit Riemenantrieb (Freilauf).",
-    "description": "Das Winora Sinus FS R5f Pro ist ein E-Mountainbike von Winora. Es hat Bosch Performance Line CX Smart und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm. Geschaltet wird über 5-Gang Nabenschaltung mit Riemenantrieb (Freilauf). Die Bremsanlage: Magura, hydraulische Scheibenbremse, MT-C ABS.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX Smart, 800 Wh Akku, 5-Gang Nabenschaltung mit Riemenantrieb (Freilauf).",
+    "description": "Das Winora Sinus FS R5f Pro ist ein Trekking E-Bike von Winora. Es hat Bosch Performance Line CX Smart und einen 800 Wh Akku, das Drehmoment beträgt 85 Nm. Geschaltet wird über 5-Gang Nabenschaltung mit Riemenantrieb (Freilauf). Die Bremsanlage: Magura, hydraulische Scheibenbremse, MT-C ABS.  Rahmenform, Größe und Farbe stimmen wir bei der Bestellbestätigung ab.",
     "options": {
       "frameSizes": [
         "Rahmenform und Größe werden bei der Bestellbestätigung abgestimmt"

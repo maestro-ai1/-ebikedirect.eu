@@ -729,7 +729,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-fs-prime-lfc-di2",
     "name": "KTM Macina Aera FS Prime LFC Di2",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 5969.01,
     "originalPrice": 5999,
     "inStock": true,
@@ -745,8 +745,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/ktm-macina-aera-fs-prime-lfc-di2/ktm-macina-aera-fs-prime-lfc-di2-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues Di2.",
-    "description": "Das KTM Macina Aera FS Prime LFC Di2 ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues Di2. Gabel: FOX 34E FLOAT 27\" AWL 100mm 15x110. Gewicht laut Hersteller: 28,9 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues Di2.",
+    "description": "Das KTM Macina Aera FS Prime LFC Di2 ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues Di2. Gabel: FOX 34E FLOAT 27\" AWL 100mm 15x110. Gewicht laut Hersteller: 28,9 kg.",
     "options": {
       "frameSizes": [
         "40 cm",
@@ -1177,7 +1177,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-871-lfc-di2",
     "name": "KTM Macina Aera 871 LFC Di2",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 4974.01,
     "originalPrice": 4999,
     "inStock": true,
@@ -1194,8 +1194,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
       "/products/ktm-macina-aera-871-lfc-di2/ktm-macina-aera-871-lfc-di2-v1-1.webp",
       "/products/ktm-macina-aera-871-lfc-di2/ktm-macina-aera-871-lfc-di2-v1-2.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues Di2.",
-    "description": "Das KTM Macina Aera 871 LFC Di2 ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues Di2. Gabel: FOX 34E FLOAT 27\" AWL 80mm 15x110. Gewicht laut Hersteller: 27,4 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues Di2.",
+    "description": "Das KTM Macina Aera 871 LFC Di2 ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues Di2. Gabel: FOX 34E FLOAT 27\" AWL 80mm 15x110. Gewicht laut Hersteller: 27,4 kg.",
     "options": {
       "frameSizes": [
         "43 cm",
@@ -1235,7 +1235,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-872-lfc-di2",
     "name": "KTM Macina Aera 872 LFC Di2",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 4277.51,
     "originalPrice": 4299,
     "inStock": true,
@@ -1252,8 +1252,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
       "/products/ktm-macina-aera-872-lfc-di2/ktm-macina-aera-872-lfc-di2-v1-1.webp",
       "/products/ktm-macina-aera-872-lfc-di2/ktm-macina-aera-872-lfc-di2-v1-2.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues Di2.",
-    "description": "Das KTM Macina Aera 872 LFC Di2 ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues Di2. Gabel: RockShox RECON Silver RL 27\" 100mm 15x110. Gewicht laut Hersteller: 28,3 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues Di2.",
+    "description": "Das KTM Macina Aera 872 LFC Di2 ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues Di2. Gabel: RockShox RECON Silver RL 27\" 100mm 15x110. Gewicht laut Hersteller: 28,3 kg.",
     "options": {
       "frameSizes": [
         "43 cm",
@@ -1293,7 +1293,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-873-lfc",
     "name": "KTM Macina Aera 873 LFC",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 3780.01,
     "originalPrice": 3799,
     "inStock": true,
@@ -1309,8 +1309,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/ktm-macina-aera-873-lfc/ktm-macina-aera-873-lfc-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues.",
-    "description": "Das KTM Macina Aera 873 LFC ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues. Gabel: Suntour XCM34 Air 27\" LOR 80mm 15x110. Gewicht laut Hersteller: 28,9 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues.",
+    "description": "Das KTM Macina Aera 873 LFC ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues. Gabel: Suntour XCM34 Air 27\" LOR 80mm 15x110. Gewicht laut Hersteller: 28,9 kg.",
     "options": {
       "frameSizes": [
         "43 cm",
@@ -1350,7 +1350,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-pts-893-lfc",
     "name": "KTM Macina Aera PTS 893 LFC",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 3780.01,
     "originalPrice": 3799,
     "inStock": true,
@@ -1366,8 +1366,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/ktm-macina-aera-pts-893-lfc/ktm-macina-aera-pts-893-lfc-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues.",
-    "description": "Das KTM Macina Aera PTS 893 LFC ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues. Gabel: Suntour MOBIE34-E Air 29\" 2CR 80mm 15x110. Gewicht laut Hersteller: 28,9 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Cues.",
+    "description": "Das KTM Macina Aera PTS 893 LFC ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Cues. Gabel: Suntour MOBIE34-E Air 29\" 2CR 80mm 15x110. Gewicht laut Hersteller: 28,9 kg.",
     "options": {
       "frameSizes": [
         "43 cm",
@@ -1407,7 +1407,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-pts-cx-720-lfc",
     "name": "KTM Macina Aera PTS CX 720 LFC",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 3581.01,
     "originalPrice": 3599,
     "inStock": true,
@@ -1423,8 +1423,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/ktm-macina-aera-pts-cx-720-lfc/ktm-macina-aera-pts-cx-720-lfc-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 720 Wh Akku, 1X11 Shimano Cues.",
-    "description": "Das KTM Macina Aera PTS CX 720 LFC ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 720 Wh Akku. Antrieb: 1X11 Shimano Cues. Gabel: Suntour MOBIE34-D Air 29\" 2CR 80mm 15x110. Gewicht laut Hersteller: 28,7 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 720 Wh Akku, 1X11 Shimano Cues.",
+    "description": "Das KTM Macina Aera PTS CX 720 LFC ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 720 Wh Akku. Antrieb: 1X11 Shimano Cues. Gabel: Suntour MOBIE34-D Air 29\" 2CR 80mm 15x110. Gewicht laut Hersteller: 28,7 kg.",
     "options": {
       "frameSizes": [
         "43 cm",
@@ -1464,7 +1464,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-aera-cx-720-lfc",
     "name": "KTM Macina Aera CX 720 LFC",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 3481.51,
     "originalPrice": 3499,
     "inStock": true,
@@ -1480,8 +1480,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/ktm-macina-aera-cx-720-lfc/ktm-macina-aera-cx-720-lfc-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 720 Wh Akku, 1X10 Shimano Cues.",
-    "description": "Das KTM Macina Aera CX 720 LFC ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 720 Wh Akku. Antrieb: 1X10 Shimano Cues. Gabel: Suntour XCM34 Air 27\" LOR 80mm 15x110. Gewicht laut Hersteller: 28,8 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 720 Wh Akku, 1X10 Shimano Cues.",
+    "description": "Das KTM Macina Aera CX 720 LFC ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 720 Wh Akku. Antrieb: 1X10 Shimano Cues. Gabel: Suntour XCM34 Air 27\" LOR 80mm 15x110. Gewicht laut Hersteller: 28,8 kg.",
     "options": {
       "frameSizes": [
         "43 cm",
@@ -1521,7 +1521,7 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "slug": "ktm-macina-team-892-xl-pts",
     "name": "KTM Macina Team 892 XL PTS",
     "brand": "KTM",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 4277.51,
     "originalPrice": 4299,
     "inStock": true,
@@ -1537,8 +1537,8 @@ export const KTM_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/ktm-macina-team-892-xl-pts/ktm-macina-team-892-xl-pts-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Deore XT LG.",
-    "description": "Das KTM Macina Team 892 XL PTS ist ein E-Mountainbike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Deore XT LG. Gabel: Suntour XCR34X Air 29\" 2CR 80mm 15x110. Gewicht laut Hersteller: 26,6 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line CX, 800 Wh Akku, 1X11 Shimano Deore XT LG.",
+    "description": "Das KTM Macina Team 892 XL PTS ist ein Trekking E-Bike von KTM (Modelljahr 2027). Es hat den Bosch Performance Line CX und einen 800 Wh Akku. Antrieb: 1X11 Shimano Deore XT LG. Gabel: Suntour XCR34X Air 29\" 2CR 80mm 15x110. Gewicht laut Hersteller: 26,6 kg.",
     "options": {
       "frameSizes": [
         "43 cm",

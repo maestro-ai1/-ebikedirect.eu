@@ -22968,7 +22968,7 @@
   "ktm-macina-aera-fs-elite-lfc-800-wh-29-zoll": {
    "name": "KTM Macina Aera FS Elite LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera fs",
     "intent": "T",
@@ -22990,22 +22990,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 5
-    },
-    {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -23022,22 +23022,22 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
@@ -29476,7 +29476,7 @@
   "riese-und-mueller-delite5-rohloff-800-wh-27-5-zoll": {
    "name": "Riese & Müller Delite5 rohloff",
    "brand": "Riese & Müller",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter riese muller delite5 rohloff",
     "intent": "T",
@@ -29486,49 +29486,37 @@
    },
    "secondary": [
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    },
-    {
-     "keyword": "fat bike electrique pas cher",
-     "intent": "C",
-     "volume": 210,
-     "kd": 10
-    },
-    {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
     {
      "keyword": "vélo électrique tout suspendu",
      "intent": "C",
@@ -29536,10 +29524,10 @@
      "kd": 6
     },
     {
-     "keyword": "prix des vtt électriques",
-     "intent": "T",
-     "volume": 110,
-     "kd": 25
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
     }
    ]
   },
@@ -31854,7 +31842,7 @@
   "specialized-turbo-vado-3-x-4-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 4.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "specialized turbo vado 3",
     "intent": "T",
@@ -31864,66 +31852,54 @@
    },
    "secondary": [
     {
-     "keyword": "vtt electriques specialized",
-     "intent": "T",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "vélo specialized électrique",
      "intent": "T",
      "volume": 210,
      "kd": 14
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
     {
-     "keyword": "fat bike electrique pas cher",
+     "keyword": "vélo électrique pour randonnée",
      "intent": "C",
      "volume": 210,
-     "kd": 10
+     "kd": 13
     },
     {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    }
+   ],
+   "faq": [
     {
      "keyword": "vélo électrique tout suspendu",
      "intent": "C",
      "volume": 170,
      "kd": 6
+    },
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
@@ -32064,7 +32040,7 @@
   "specialized-turbo-vado-3-x-6-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 6.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter specialized turbo vado 3 x 6.0",
     "intent": "T",
@@ -32074,73 +32050,61 @@
    },
    "secondary": [
     {
-     "keyword": "vtt electriques specialized",
-     "intent": "T",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "vélo specialized électrique",
      "intent": "T",
      "volume": 210,
      "kd": 14
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
     {
-     "keyword": "fat bike electrique pas cher",
+     "keyword": "vélo électrique pour randonnée",
      "intent": "C",
      "volume": 210,
-     "kd": 10
+     "kd": 13
     },
     {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    }
+   ],
+   "faq": [
     {
      "keyword": "vélo électrique tout suspendu",
      "intent": "C",
      "volume": 170,
      "kd": 6
+    },
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
   "specialized-turbo-vado-3-x-5-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 5.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter specialized turbo vado 3 x 5.0",
     "intent": "T",
@@ -32150,66 +32114,54 @@
    },
    "secondary": [
     {
-     "keyword": "vtt electriques specialized",
-     "intent": "T",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "vélo specialized électrique",
      "intent": "T",
      "volume": 210,
      "kd": 14
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
     {
-     "keyword": "fat bike electrique pas cher",
+     "keyword": "vélo électrique pour randonnée",
      "intent": "C",
      "volume": 210,
-     "kd": 10
+     "kd": 13
     },
     {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    }
+   ],
+   "faq": [
     {
      "keyword": "vélo électrique tout suspendu",
      "intent": "C",
      "volume": 170,
      "kd": 6
+    },
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
@@ -34088,7 +34040,7 @@
   "trek-allant-plus-fs-6-r10-800-wh-27-5-zoll": {
    "name": "Trek Allant+ FS 6 R10",
    "brand": "Trek",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter trek allant+ fs 6 r10",
     "intent": "T",
@@ -34104,49 +34056,31 @@
      "kd": 20
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    },
-    {
-     "keyword": "fat bike electrique pas cher",
-     "intent": "C",
-     "volume": 210,
-     "kd": 10
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
     {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    }
+   ],
+   "faq": [
     {
      "keyword": "vélo électrique tout suspendu",
      "intent": "C",
@@ -34154,10 +34088,16 @@
      "kd": 6
     },
     {
-     "keyword": "prix des vtt électriques",
-     "intent": "T",
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
      "volume": 110,
-     "kd": 25
+     "kd": 15
     }
    ]
   },
@@ -34374,7 +34314,7 @@
   "trek-charter-plus-4-trail-lowstep-800-wh-27-5-zoll": {
    "name": "Trek Charter+ 4 Trail Lowstep",
    "brand": "Trek",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter trek charter+ 4 trail lowstep",
     "intent": "T",
@@ -34390,60 +34330,42 @@
      "kd": 20
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    },
-    {
-     "keyword": "fat bike electrique pas cher",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 210,
-     "kd": 10
-    },
-    {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
     {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
      "volume": 140,
      "kd": 12
     },
     {
-     "keyword": "prix des vtt électriques",
-     "intent": "T",
+     "keyword": "velo electrique voyage",
+     "intent": "C",
      "volume": 110,
-     "kd": 25
+     "kd": 10
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
@@ -35180,7 +35102,7 @@
   "winora-sinus-fs-x12-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS X12",
    "brand": "Winora",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter winora sinus fs x12",
     "intent": "T",
@@ -35190,49 +35112,37 @@
    },
    "secondary": [
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    },
-    {
-     "keyword": "fat bike electrique pas cher",
-     "intent": "C",
-     "volume": 210,
-     "kd": 10
-    },
-    {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
     {
      "keyword": "vélo électrique tout suspendu",
      "intent": "C",
@@ -35240,17 +35150,17 @@
      "kd": 6
     },
     {
-     "keyword": "prix des vtt électriques",
-     "intent": "T",
-     "volume": 110,
-     "kd": 25
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
     }
    ]
   },
   "winora-sinus-fs-r5f-pro-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS R5f Pro",
    "brand": "Winora",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "winora sinus fs r5f",
     "intent": "T",
@@ -35260,49 +35170,37 @@
    },
    "secondary": [
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
-    },
-    {
-     "keyword": "fat bike electrique pas cher",
-     "intent": "C",
-     "volume": 210,
-     "kd": 10
-    },
-    {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "vtt electrique pas cher",
-     "intent": "I",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
      "volume": 260,
      "kd": 8
     },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
     {
      "keyword": "vélo électrique tout suspendu",
      "intent": "C",
@@ -35310,10 +35208,10 @@
      "kd": 6
     },
     {
-     "keyword": "prix des vtt électriques",
-     "intent": "T",
-     "volume": 110,
-     "kd": 25
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
     }
    ]
   },
@@ -47944,7 +47842,7 @@
   "ktm-macina-aera-fs-prime-lfc-di2": {
    "name": "KTM Macina Aera FS Prime LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina aera fs prime lfc di2",
     "intent": "T",
@@ -47966,22 +47864,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 5
-    },
-    {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
-    },
-    {
-     "keyword": "vtt electrique suspendu",
+     "keyword": "velo randonnee electrique",
      "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -47998,22 +47896,22 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
@@ -48552,7 +48450,7 @@
   "ktm-macina-aera-871-lfc-di2": {
    "name": "KTM Macina Aera 871 LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina aera 871 lfc di2",
     "intent": "T",
@@ -48574,22 +48472,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 5
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -48606,29 +48504,29 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
   "ktm-macina-aera-872-lfc-di2": {
    "name": "KTM Macina Aera 872 LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina aera 872 lfc di2",
     "intent": "T",
@@ -48650,22 +48548,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 5
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -48682,29 +48580,29 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
   "ktm-macina-aera-873-lfc": {
    "name": "KTM Macina Aera 873 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina aera 873 lfc",
     "intent": "T",
@@ -48726,22 +48624,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 5
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -48758,29 +48656,29 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
   "ktm-macina-aera-pts-893-lfc": {
    "name": "KTM Macina Aera PTS 893 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina aera pts 893 lfc",
     "intent": "T",
@@ -48802,22 +48700,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 5
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -48834,29 +48732,29 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
   "ktm-macina-aera-pts-cx-720-lfc": {
    "name": "KTM Macina Aera PTS CX 720 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina aera pts cx 720 lfc",
     "intent": "T",
@@ -48878,22 +48776,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 5
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -48910,29 +48808,29 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
   "ktm-macina-aera-cx-720-lfc": {
    "name": "KTM Macina Aera CX 720 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina aera cx 720 lfc",
     "intent": "T",
@@ -48954,22 +48852,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 5
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -48986,29 +48884,29 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
   "ktm-macina-team-892-xl-pts": {
    "name": "KTM Macina Team 892 XL PTS",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter ktm macina team 892 xl pts",
     "intent": "T",
@@ -49030,22 +48928,22 @@
      "kd": 19
     },
     {
-     "keyword": "vtt ktm électrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 5
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "volume": 170,
-     "kd": 11,
-     "intent": "T"
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     }
    ],
    "faq": [
@@ -49062,22 +48960,22 @@
      "kd": 16
     },
     {
-     "keyword": "vtt electrique pas cher",
+     "keyword": "velo trekking electrique",
      "intent": "I",
-     "volume": 720,
-     "kd": 13
+     "volume": 320,
+     "kd": 11
     },
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
-     "volume": 260,
-     "kd": 19
+     "keyword": "velo electrique voyage",
+     "intent": "C",
+     "volume": 110,
+     "kd": 10
     },
     {
-     "keyword": "vélo fat bike électrique",
-     "intent": "I",
-     "volume": 260,
-     "kd": 8
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
@@ -60003,7 +59901,7 @@
   "bulls-sonic-sx-dakar": {
    "name": "Bulls Sonic SX Dakar",
    "brand": "Bulls",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter bulls sonic sx dakar",
     "intent": "T",
@@ -60013,36 +59911,49 @@
    },
    "secondary": [
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 19
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "intent": "T",
-     "volume": 170,
-     "kd": 11
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     },
     {
-     "keyword": "prix des vtt électriques",
-     "intent": "T",
+     "keyword": "velo electrique voyage",
+     "intent": "C",
      "volume": 110,
-     "kd": 25
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-sonic-sx-dakar-low": {
    "name": "Bulls Sonic SX Dakar Low",
    "brand": "Bulls",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "acheter bulls sonic sx dakar low",
     "intent": "T",
@@ -60052,31 +59963,44 @@
    },
    "secondary": [
     {
-     "keyword": "prix vtt electrique",
-     "intent": "T",
+     "keyword": "velo randonnee electrique",
+     "intent": "C",
      "volume": 260,
-     "kd": 19
+     "kd": 8
     },
     {
-     "keyword": "prix d un vtt electrique",
-     "intent": "T",
-     "volume": 170,
-     "kd": 11
+     "keyword": "vélo électrique pour randonnée",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
     },
     {
-     "keyword": "vélos électriques vtt",
-     "intent": "T",
-     "volume": 170,
-     "kd": 16
+     "keyword": "velo electrique de randonnée",
+     "intent": "C",
+     "volume": 140,
+     "kd": 12
     },
     {
-     "keyword": "prix des vtt électriques",
-     "intent": "T",
+     "keyword": "velo electrique voyage",
+     "intent": "C",
      "volume": 110,
-     "kd": 25
+     "kd": 10
+    },
+    {
+     "keyword": "trekking e bike",
+     "intent": "C",
+     "volume": 110,
+     "kd": 15
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "velo trekking electrique",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
   },
   "bulls-sonic-sx-1-low": {
    "name": "Bulls Sonic SX 1 Low",

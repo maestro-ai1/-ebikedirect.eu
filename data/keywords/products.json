@@ -21020,7 +21020,7 @@
   "ktm-macina-aera-fs-elite-lfc-800-wh-29-zoll": {
    "name": "KTM Macina Aera FS Elite LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera fs elite lfc",
     "volume": 140,
@@ -21030,22 +21030,10 @@
    },
    "secondary": [
     {
-     "keyword": "ktm e mountainbike",
-     "volume": 480,
-     "kd": 13,
-     "intent": "T"
-    },
-    {
      "keyword": "ktm e bike",
      "intent": "T",
      "volume": 18100,
      "kd": 17
-    },
-    {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
     },
     {
      "keyword": "ebike fully",
@@ -21054,10 +21042,16 @@
      "kd": 23
     },
     {
-     "keyword": "e mtb fully",
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
      "intent": "C",
-     "volume": 3600,
-     "kd": 23
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -21086,10 +21080,10 @@
      "kd": 12
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
+     "volume": 260,
+     "kd": 10
     }
    ]
   },
@@ -26544,7 +26538,7 @@
   "riese-und-mueller-delite5-rohloff-800-wh-27-5-zoll": {
    "name": "Riese & Müller Delite5 rohloff",
    "brand": "Riese & Müller",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "riese & müller delite5 rohloff kaufen",
     "volume": 0,
@@ -26564,12 +26558,6 @@
      "intent": "C",
      "volume": 4400,
      "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
     }
    ],
    "faq": [
@@ -26580,10 +26568,16 @@
      "kd": 24
     },
     {
-     "keyword": "emtb fully",
+     "keyword": "e bike trekking",
      "intent": "I",
-     "volume": 1300,
-     "kd": 25
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
@@ -28415,7 +28409,7 @@
   "specialized-turbo-vado-3-x-4-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 4.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "specialized turbo vado 3",
     "volume": 90,
@@ -28431,28 +28425,10 @@
      "kd": 23
     },
     {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "specialized ebike",
      "intent": "T",
      "volume": 1900,
      "kd": 23
-    },
-    {
-     "keyword": "specialized e mtb",
-     "intent": "T",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "specialized enduro bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 11
     }
    ],
    "faq": [
@@ -28475,10 +28451,16 @@
      "kd": 24
     },
     {
-     "keyword": "emtb fully",
+     "keyword": "e bike trekking",
      "intent": "I",
-     "volume": 1300,
-     "kd": 25
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
@@ -28595,7 +28577,7 @@
   "specialized-turbo-vado-3-x-6-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 6.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "specialized turbo vado kaufen",
     "volume": 20,
@@ -28611,28 +28593,10 @@
      "kd": 23
     },
     {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "specialized ebike",
      "intent": "T",
      "volume": 1900,
      "kd": 23
-    },
-    {
-     "keyword": "specialized e mtb",
-     "intent": "T",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "specialized enduro bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 11
     }
    ],
    "faq": [
@@ -28655,17 +28619,23 @@
      "kd": 24
     },
     {
-     "keyword": "emtb fully",
+     "keyword": "e bike trekking",
      "intent": "I",
-     "volume": 1300,
-     "kd": 25
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
   "specialized-turbo-vado-3-x-5-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 5.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "specialized turbo vado 3 x 5.0 kaufen",
     "volume": 0,
@@ -28681,28 +28651,10 @@
      "kd": 23
     },
     {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "specialized ebike",
      "intent": "T",
      "volume": 1900,
      "kd": 23
-    },
-    {
-     "keyword": "specialized e mtb",
-     "intent": "T",
-     "volume": 720,
-     "kd": 13
-    },
-    {
-     "keyword": "specialized enduro bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 11
     }
    ],
    "faq": [
@@ -28725,10 +28677,16 @@
      "kd": 24
     },
     {
-     "keyword": "emtb fully",
+     "keyword": "e bike trekking",
      "intent": "I",
-     "volume": 1300,
-     "kd": 25
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
@@ -30475,7 +30433,7 @@
   "trek-allant-plus-fs-6-r10-800-wh-27-5-zoll": {
    "name": "Trek Allant+ FS 6 R10",
    "brand": "Trek",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "trek allant+ fs 6 r10 kaufen",
     "volume": 0,
@@ -30497,37 +30455,13 @@
      "kd": 15
     },
     {
-     "keyword": "trek e mountainbike",
-     "intent": "C",
-     "volume": 210,
-     "kd": 9
-    },
-    {
      "keyword": "ebike fully",
      "intent": "C",
      "volume": 4400,
      "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
     }
    ],
    "faq": [
-    {
-     "keyword": "trek e mtb",
-     "intent": "I",
-     "volume": 320,
-     "kd": 16
-    },
-    {
-     "keyword": "trek e mountainbike fully",
-     "intent": "T",
-     "volume": 110,
-     "kd": 19
-    },
     {
      "keyword": "trek bikes fully",
      "intent": "T",
@@ -30545,6 +30479,18 @@
      "intent": "I",
      "volume": 8100,
      "kd": 24
+    },
+    {
+     "keyword": "e bike trekking",
+     "intent": "I",
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
@@ -30755,7 +30701,7 @@
   "trek-charter-plus-4-trail-lowstep-800-wh-27-5-zoll": {
    "name": "Trek Charter+ 4 Trail Lowstep",
    "brand": "Trek",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "trek charter trail",
     "volume": 10,
@@ -30764,12 +30710,6 @@
     "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "trek e mountain bike",
-     "volume": 210,
-     "kd": 28,
-     "intent": "T"
-    },
     {
      "keyword": "trek bikes e bike",
      "intent": "C",
@@ -30781,12 +30721,6 @@
      "intent": "T",
      "volume": 480,
      "kd": 15
-    },
-    {
-     "keyword": "trek e mountainbike",
-     "intent": "C",
-     "volume": 210,
-     "kd": 9
     }
    ],
    "faq": [
@@ -30803,16 +30737,16 @@
      "kd": 6
     },
     {
-     "keyword": "trek e mtb",
+     "keyword": "e bike trekking",
      "intent": "I",
-     "volume": 320,
-     "kd": 16
+     "volume": 4400,
+     "kd": 29
     },
     {
-     "keyword": "trek bikes hardtail",
+     "keyword": "ebike trekking bike",
      "intent": "I",
-     "volume": 260,
-     "kd": 20
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
@@ -31184,7 +31118,7 @@
   "winora-sinus-fs-x12-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS X12",
    "brand": "Winora",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "winora sinus fs",
     "volume": 70,
@@ -31218,10 +31152,10 @@
      "kd": 23
     },
     {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
+     "keyword": "sinus winora e bike",
+     "intent": "T",
+     "volume": 140,
+     "kd": 10
     }
    ],
    "faq": [
@@ -31232,17 +31166,23 @@
      "kd": 24
     },
     {
-     "keyword": "emtb fully",
+     "keyword": "e bike trekking",
      "intent": "I",
-     "volume": 1300,
-     "kd": 25
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
   "winora-sinus-fs-r5f-pro-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS R5f Pro",
    "brand": "Winora",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "winora sinus r5f",
     "volume": 110,
@@ -31276,10 +31216,10 @@
      "kd": 23
     },
     {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
+     "keyword": "sinus winora e bike",
+     "intent": "T",
+     "volume": 140,
+     "kd": 10
     }
    ],
    "faq": [
@@ -31290,10 +31230,16 @@
      "kd": 24
     },
     {
-     "keyword": "emtb fully",
+     "keyword": "e bike trekking",
      "intent": "I",
-     "volume": 1300,
-     "kd": 25
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
@@ -41962,7 +41908,7 @@
   "ktm-macina-aera-fs-prime-lfc-di2": {
    "name": "KTM Macina Aera FS Prime LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera lfc",
     "volume": 20,
@@ -41978,21 +41924,9 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ebike fully",
      "intent": "C",
      "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
      "kd": 23
     },
     {
@@ -42000,6 +41934,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42022,16 +41962,16 @@
      "kd": 12
     },
     {
-     "keyword": "ktm e mountainbike",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 480,
-     "kd": 11
+     "volume": 260,
+     "kd": 10
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm trekking e bike",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
+     "volume": 590,
+     "kd": 11
     }
    ]
   },
@@ -42570,7 +42510,7 @@
   "ktm-macina-aera-871-lfc-di2": {
    "name": "KTM Macina Aera 871 LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera 871 lfc di2 kaufen",
     "volume": 0,
@@ -42586,16 +42526,16 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42612,29 +42552,29 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e mountainbike",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 480,
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm trekking e bike",
+     "intent": "I",
+     "volume": 590,
      "kd": 11
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm elektro bike",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
   "ktm-macina-aera-872-lfc-di2": {
    "name": "KTM Macina Aera 872 LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera 872 lfc di2 kaufen",
     "volume": 0,
@@ -42650,16 +42590,16 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42676,29 +42616,29 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e mountainbike",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 480,
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm trekking e bike",
+     "intent": "I",
+     "volume": 590,
      "kd": 11
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm elektro bike",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
   "ktm-macina-aera-873-lfc": {
    "name": "KTM Macina Aera 873 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera 873 lfc kaufen",
     "volume": 0,
@@ -42714,16 +42654,16 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42740,29 +42680,29 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e mountainbike",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 480,
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm trekking e bike",
+     "intent": "I",
+     "volume": 590,
      "kd": 11
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm elektro bike",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
   "ktm-macina-aera-pts-893-lfc": {
    "name": "KTM Macina Aera PTS 893 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera pts 893 lfc kaufen",
     "volume": 0,
@@ -42778,16 +42718,16 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42804,29 +42744,29 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e mountainbike",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 480,
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm trekking e bike",
+     "intent": "I",
+     "volume": 590,
      "kd": 11
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm elektro bike",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
   "ktm-macina-aera-pts-cx-720-lfc": {
    "name": "KTM Macina Aera PTS CX 720 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera pts cx 720 lfc kaufen",
     "volume": 0,
@@ -42842,16 +42782,16 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42868,29 +42808,29 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e mountainbike",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 480,
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm trekking e bike",
+     "intent": "I",
+     "volume": 590,
      "kd": 11
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm elektro bike",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
   "ktm-macina-aera-cx-720-lfc": {
    "name": "KTM Macina Aera CX 720 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera cx 720 lfc kaufen",
     "volume": 0,
@@ -42906,16 +42846,16 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42932,29 +42872,29 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e mountainbike",
+     "keyword": "ktm macina tour",
      "intent": "I",
-     "volume": 480,
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm trekking e bike",
+     "intent": "I",
+     "volume": 590,
      "kd": 11
     },
     {
-     "keyword": "ktm e mtb",
+     "keyword": "ktm elektro bike",
      "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
   "ktm-macina-team-892-xl-pts": {
    "name": "KTM Macina Team 892 XL PTS",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina team 892 xl pts kaufen",
     "volume": 0,
@@ -42970,16 +42910,16 @@
      "kd": 17
     },
     {
-     "keyword": "ktm ebike mountainbike",
-     "intent": "C",
-     "volume": 320,
-     "kd": 11
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "ktm trekking bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 7
     }
    ],
    "faq": [
@@ -42990,28 +42930,28 @@
      "kd": 12
     },
     {
-     "keyword": "ktm e mountainbike",
-     "intent": "I",
-     "volume": 480,
-     "kd": 11
-    },
-    {
-     "keyword": "ktm e mtb",
-     "intent": "I",
-     "volume": 390,
-     "kd": 13
-    },
-    {
-     "keyword": "ktm e mtb bike",
-     "intent": "I",
-     "volume": 390,
-     "kd": 17
-    },
-    {
      "keyword": "ktm elektro bike",
      "intent": "I",
      "volume": 320,
      "kd": 24
+    },
+    {
+     "keyword": "ktm macina tour",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "ktm trekking e bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 11
+    },
+    {
+     "keyword": "ktm trekkingrad e bike",
+     "intent": "I",
+     "volume": 90,
+     "kd": 10
     }
    ]
   },
@@ -53030,7 +52970,7 @@
   "bulls-sonic-sx-dakar": {
    "name": "Bulls Sonic SX Dakar",
    "brand": "Bulls",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "bulls sonic sx dakar kaufen",
     "intent": "T",
@@ -53046,28 +52986,28 @@
      "kd": 14
     },
     {
-     "keyword": "bulls mtb bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 13
-    },
-    {
      "keyword": "bulls e bikes",
      "intent": "T",
      "volume": 480,
      "kd": 12
     },
     {
-     "keyword": "bulls e mountainbike",
+     "keyword": "bulls ebikes",
      "intent": "T",
-     "volume": 390,
-     "kd": 12
+     "volume": 260,
+     "kd": 22
     },
     {
-     "keyword": "bulls e mtb",
+     "keyword": "bulls fahrrad e bike",
      "intent": "T",
-     "volume": 320,
+     "volume": 170,
      "kd": 9
+    },
+    {
+     "keyword": "trekking e bike bulls",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
     }
    ],
    "faq": [
@@ -53078,35 +53018,29 @@
      "kd": 12
     },
     {
-     "keyword": "bulls e mountainbike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "bulls e mtb",
-     "intent": "T",
-     "volume": 320,
-     "kd": 9
-    },
-    {
      "keyword": "bulls ebikes",
      "intent": "T",
      "volume": 260,
      "kd": 22
     },
     {
-     "keyword": "bulls e bike mtb",
-     "intent": "T",
-     "volume": 210,
-     "kd": 11
+     "keyword": "e bike trekking",
+     "intent": "I",
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },
   "bulls-sonic-sx-dakar-low": {
    "name": "Bulls Sonic SX Dakar Low",
    "brand": "Bulls",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "bulls sonic sx dakar low kaufen",
     "intent": "T",
@@ -53122,28 +53056,28 @@
      "kd": 14
     },
     {
-     "keyword": "bulls mtb bike",
-     "intent": "T",
-     "volume": 720,
-     "kd": 13
-    },
-    {
      "keyword": "bulls e bikes",
      "intent": "T",
      "volume": 480,
      "kd": 12
     },
     {
-     "keyword": "bulls e mountainbike",
+     "keyword": "bulls ebikes",
      "intent": "T",
-     "volume": 390,
-     "kd": 12
+     "volume": 260,
+     "kd": 22
     },
     {
-     "keyword": "bulls e mtb",
+     "keyword": "bulls fahrrad e bike",
      "intent": "T",
-     "volume": 320,
+     "volume": 170,
      "kd": 9
+    },
+    {
+     "keyword": "trekking e bike bulls",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
     }
    ],
    "faq": [
@@ -53154,28 +53088,22 @@
      "kd": 12
     },
     {
-     "keyword": "bulls e mountainbike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "bulls e mtb",
-     "intent": "T",
-     "volume": 320,
-     "kd": 9
-    },
-    {
      "keyword": "bulls ebikes",
      "intent": "T",
      "volume": 260,
      "kd": 22
     },
     {
-     "keyword": "bulls e bike mtb",
-     "intent": "T",
-     "volume": 210,
-     "kd": 11
+     "keyword": "e bike trekking",
+     "intent": "I",
+     "volume": 4400,
+     "kd": 29
+    },
+    {
+     "keyword": "ebike trekking bike",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
     }
    ]
   },

@@ -969,7 +969,7 @@ export const BULLS_NEW_PRODUCTS: Product[] = [
     "slug": "bulls-sonic-sx-dakar",
     "name": "Bulls Sonic SX Dakar",
     "brand": "Bulls",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 5770.01,
     "originalPrice": 5799,
     "inStock": true,
@@ -985,8 +985,8 @@ export const BULLS_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/bulls-sonic-sx-dakar/bulls-sonic-sx-dakar-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line SX, 400 Wh Akku, SHIMANO Deore XT RD-M8100 shadow+.",
-    "description": "Das Bulls Sonic SX Dakar ist ein E-Mountainbike von Bulls. Es hat den Bosch Performance Line SX mit 55 Nm Drehmoment und einen 400 Wh Akku. Geschaltet wird mit SHIMANO Deore XT RD-M8100 shadow+. Gebremst wird mit SHIMANO BR-MT420. Die Gabel ist eine RockShox Psylo Gold Air 29”. Gewicht laut Hersteller: 20.5 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line SX, 400 Wh Akku, SHIMANO Deore XT RD-M8100 shadow+.",
+    "description": "Das Bulls Sonic SX Dakar ist ein Trekking E-Bike von Bulls. Es hat den Bosch Performance Line SX mit 55 Nm Drehmoment und einen 400 Wh Akku. Geschaltet wird mit SHIMANO Deore XT RD-M8100 shadow+. Gebremst wird mit SHIMANO BR-MT420. Die Gabel ist eine RockShox Psylo Gold Air 29”. Gewicht laut Hersteller: 20.5 kg.",
     "options": {
       "frameSizes": [
         "Rahmenhöhe S",
@@ -1026,7 +1026,7 @@ export const BULLS_NEW_PRODUCTS: Product[] = [
     "slug": "bulls-sonic-sx-dakar-low",
     "name": "Bulls Sonic SX Dakar Low",
     "brand": "Bulls",
-    "category": "E-MTB",
+    "category": "E-Trekking",
     "price": 5770.01,
     "originalPrice": 5799,
     "inStock": true,
@@ -1042,8 +1042,8 @@ export const BULLS_NEW_PRODUCTS: Product[] = [
     "gallery": [
       "/products/bulls-sonic-sx-dakar-low/bulls-sonic-sx-dakar-low-v1-1.webp"
     ],
-    "shortDescription": "E-Mountainbike mit Bosch Performance Line SX, 400 Wh Akku, SHIMANO Deore XT RD-M8100 shadow+.",
-    "description": "Das Bulls Sonic SX Dakar Low ist ein E-Mountainbike von Bulls. Es hat den Bosch Performance Line SX mit 55 Nm Drehmoment und einen 400 Wh Akku. Geschaltet wird mit SHIMANO Deore XT RD-M8100 shadow+. Gebremst wird mit SHIMANO BR-MT420. Die Gabel ist eine RockShox PSYLO Gold RC. Gewicht laut Hersteller: 20.5 kg.",
+    "shortDescription": "Trekking E-Bike mit Bosch Performance Line SX, 400 Wh Akku, SHIMANO Deore XT RD-M8100 shadow+.",
+    "description": "Das Bulls Sonic SX Dakar Low ist ein Trekking E-Bike von Bulls. Es hat den Bosch Performance Line SX mit 55 Nm Drehmoment und einen 400 Wh Akku. Geschaltet wird mit SHIMANO Deore XT RD-M8100 shadow+. Gebremst wird mit SHIMANO BR-MT420. Die Gabel ist eine RockShox PSYLO Gold RC. Gewicht laut Hersteller: 20.5 kg.",
     "options": {
       "frameSizes": [
         "Rahmenhöhe S",

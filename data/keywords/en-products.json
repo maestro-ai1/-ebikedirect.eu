@@ -25464,7 +25464,7 @@
   "ktm-macina-aera-fs-elite-lfc-800-wh-29-zoll": {
    "name": "KTM Macina Aera FS Elite LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "ktm macina aera fs",
     "intent": "T",
@@ -25474,34 +25474,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -32674,7 +32674,7 @@
   "riese-und-mueller-delite5-rohloff-800-wh-27-5-zoll": {
    "name": "Riese & Müller Delite5 rohloff",
    "brand": "Riese & Müller",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy riese muller delite5 rohloff",
     "intent": "T",
@@ -35562,7 +35562,7 @@
   "specialized-turbo-vado-3-x-4-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 4.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "specialized turbo vado 4.0",
     "intent": "C",
@@ -35596,10 +35596,10 @@
      "kd": 15
     },
     {
-     "keyword": "specialized full suspension mountain bike",
-     "intent": "T",
-     "volume": 590,
-     "kd": 10
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
     }
    ],
    "faq": [
@@ -35610,28 +35610,28 @@
      "kd": 18
     },
     {
-     "keyword": "specialized electric mountain bike",
-     "intent": "I",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "specialized full suspension bike",
      "intent": "I",
      "volume": 720,
      "kd": 14
     },
     {
-     "keyword": "specialized full suspension mountain bike",
-     "intent": "T",
-     "volume": 590,
-     "kd": 10
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
     },
     {
-     "keyword": "mountain electric cycle",
+     "keyword": "electric touring bike",
      "intent": "I",
-     "volume": 8100,
-     "kd": 26
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
     }
    ]
   },
@@ -35790,7 +35790,7 @@
   "specialized-turbo-vado-3-x-6-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 6.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "specialized turbo bike",
     "intent": "T",
@@ -35824,10 +35824,10 @@
      "kd": 15
     },
     {
-     "keyword": "specialized full suspension mountain bike",
-     "intent": "T",
-     "volume": 590,
-     "kd": 10
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
     }
    ],
    "faq": [
@@ -35838,35 +35838,35 @@
      "kd": 18
     },
     {
-     "keyword": "specialized electric mountain bike",
-     "intent": "I",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "specialized full suspension bike",
      "intent": "I",
      "volume": 720,
      "kd": 14
     },
     {
-     "keyword": "specialized full suspension mountain bike",
-     "intent": "T",
-     "volume": 590,
-     "kd": 10
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
     },
     {
-     "keyword": "mountain electric cycle",
+     "keyword": "electric touring bike",
      "intent": "I",
-     "volume": 8100,
-     "kd": 26
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
     }
    ]
   },
   "specialized-turbo-vado-3-x-5-0-840-wh-27-5-zoll": {
    "name": "Specialized Turbo Vado 3 X 5.0",
    "brand": "Specialized",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "specialized turbo bicycle",
     "intent": "T",
@@ -35900,10 +35900,10 @@
      "kd": 15
     },
     {
-     "keyword": "specialized full suspension mountain bike",
-     "intent": "T",
-     "volume": 590,
-     "kd": 10
+     "keyword": "long distance electric bike",
+     "intent": "C",
+     "volume": 480,
+     "kd": 17
     }
    ],
    "faq": [
@@ -35914,28 +35914,28 @@
      "kd": 18
     },
     {
-     "keyword": "specialized electric mountain bike",
-     "intent": "I",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "specialized full suspension bike",
      "intent": "I",
      "volume": 720,
      "kd": 14
     },
     {
-     "keyword": "specialized full suspension mountain bike",
-     "intent": "T",
-     "volume": 590,
-     "kd": 10
+     "keyword": "e bike long distance",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
     },
     {
-     "keyword": "mountain electric cycle",
+     "keyword": "electric touring bike",
      "intent": "I",
-     "volume": 8100,
-     "kd": 26
+     "volume": 320,
+     "kd": 16
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
     }
    ]
   },
@@ -37994,7 +37994,7 @@
   "trek-allant-plus-fs-6-r10-800-wh-27-5-zoll": {
    "name": "Trek Allant+ FS 6 R10",
    "brand": "Trek",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy trek allant+ fs 6 r10",
     "intent": "T",
@@ -38028,10 +38028,10 @@
      "kd": 17
     },
     {
-     "keyword": "trek electric mountain bike",
-     "intent": "C",
-     "volume": 1300,
-     "kd": 16
+     "keyword": "trek electric bikes",
+     "intent": "T",
+     "volume": 720,
+     "kd": 14
     }
    ],
    "faq": [
@@ -38040,18 +38040,6 @@
      "intent": "I",
      "volume": 140,
      "kd": 9
-    },
-    {
-     "keyword": "trek full suspension mountain bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 26
-    },
-    {
-     "keyword": "trek e mountain bike",
-     "intent": "I",
-     "volume": 720,
-     "kd": 22
     },
     {
      "keyword": "trek electric bikes",
@@ -38064,6 +38052,18 @@
      "intent": "T",
      "volume": 590,
      "kd": 22
+    },
+    {
+     "keyword": "trek bike for sale",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
+    },
+    {
+     "keyword": "trek electric bike uk",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
     }
    ]
   },
@@ -38298,13 +38298,13 @@
   "trek-charter-plus-4-trail-lowstep-800-wh-27-5-zoll": {
    "name": "Trek Charter+ 4 Trail Lowstep",
    "brand": "Trek",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
-    "keyword": "trek trail bike",
+    "keyword": "buy trek charter+ 4 trail lowstep",
     "intent": "T",
-    "volume": 170,
-    "kd": 17,
-    "source": "bank"
+    "volume": 0,
+    "kd": null,
+    "source": "name"
    },
    "secondary": [
     {
@@ -38330,21 +38330,9 @@
      "intent": "C",
      "volume": 1300,
      "kd": 17
-    },
-    {
-     "keyword": "trek electric mountain bike",
-     "intent": "C",
-     "volume": 1300,
-     "kd": 16
     }
    ],
    "faq": [
-    {
-     "keyword": "trek e mountain bike",
-     "intent": "I",
-     "volume": 720,
-     "kd": 22
-    },
     {
      "keyword": "trek electric bikes",
      "intent": "T",
@@ -38364,10 +38352,16 @@
      "kd": 14
     },
     {
-     "keyword": "trek mountain bike for sale",
-     "intent": "T",
+     "keyword": "trek electric bike uk",
+     "intent": "C",
      "volume": 140,
-     "kd": 12
+     "kd": 17
+    },
+    {
+     "keyword": "trek bike price",
+     "intent": "T",
+     "volume": 70,
+     "kd": 9
     }
    ]
   },
@@ -39362,7 +39356,7 @@
   "winora-sinus-fs-x12-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS X12",
    "brand": "Winora",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "winora sinus",
     "intent": "T",
@@ -39422,23 +39416,23 @@
      "kd": 15
     },
     {
-     "keyword": "mountain electric cycle",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 26
+     "keyword": "winora trekking bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 7
     },
     {
-     "keyword": "e mtb",
+     "keyword": "e bike long distance",
      "intent": "I",
-     "volume": 2400,
-     "kd": 24
+     "volume": 720,
+     "kd": 21
     }
    ]
   },
   "winora-sinus-fs-r5f-pro-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS R5f Pro",
    "brand": "Winora",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy winora sinus fs r5f pro",
     "intent": "T",
@@ -39498,16 +39492,16 @@
      "kd": 15
     },
     {
-     "keyword": "mountain electric cycle",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 26
+     "keyword": "winora trekking bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 7
     },
     {
-     "keyword": "e mtb",
+     "keyword": "e bike long distance",
      "intent": "I",
-     "volume": 2400,
-     "kd": 24
+     "volume": 720,
+     "kd": 21
     }
    ]
   },
@@ -53194,7 +53188,7 @@
   "ktm-macina-aera-fs-prime-lfc-di2": {
    "name": "KTM Macina Aera FS Prime LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina aera fs prime lfc di2",
     "intent": "T",
@@ -53204,34 +53198,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -53802,7 +53796,7 @@
   "ktm-macina-aera-871-lfc-di2": {
    "name": "KTM Macina Aera 871 LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina aera 871 lfc di2",
     "intent": "T",
@@ -53812,34 +53806,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -53878,7 +53872,7 @@
   "ktm-macina-aera-872-lfc-di2": {
    "name": "KTM Macina Aera 872 LFC Di2",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina aera 872 lfc di2",
     "intent": "T",
@@ -53888,34 +53882,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -53954,7 +53948,7 @@
   "ktm-macina-aera-873-lfc": {
    "name": "KTM Macina Aera 873 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina aera 873 lfc",
     "intent": "T",
@@ -53964,34 +53958,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -54030,7 +54024,7 @@
   "ktm-macina-aera-pts-893-lfc": {
    "name": "KTM Macina Aera PTS 893 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina aera pts 893 lfc",
     "intent": "T",
@@ -54040,34 +54034,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -54106,7 +54100,7 @@
   "ktm-macina-aera-pts-cx-720-lfc": {
    "name": "KTM Macina Aera PTS CX 720 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina aera pts cx 720 lfc",
     "intent": "T",
@@ -54116,34 +54110,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -54182,7 +54176,7 @@
   "ktm-macina-aera-cx-720-lfc": {
    "name": "KTM Macina Aera CX 720 LFC",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina aera cx 720 lfc",
     "intent": "T",
@@ -54192,34 +54186,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -54258,7 +54252,7 @@
   "ktm-macina-team-892-xl-pts": {
    "name": "KTM Macina Team 892 XL PTS",
    "brand": "KTM",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy ktm macina team 892 xl pts",
     "intent": "T",
@@ -54268,34 +54262,34 @@
    },
    "secondary": [
     {
-     "keyword": "ktm mountain bike",
-     "intent": "T",
-     "volume": 390,
-     "kd": 19
-    },
-    {
-     "keyword": "ktm bikes mountain",
-     "intent": "T",
-     "volume": 320,
-     "kd": 15
-    },
-    {
-     "keyword": "ktm mtb bikes",
-     "intent": "T",
-     "volume": 210,
-     "kd": 20
-    },
-    {
      "keyword": "ktm bikes for sale",
      "intent": "T",
      "volume": 170,
      "kd": 12
     },
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
+    },
+    {
+     "keyword": "trekking ebike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "touring ebike",
+     "intent": "C",
+     "volume": 170,
+     "kd": 16
+    },
+    {
+     "keyword": "electric touring bikes",
+     "intent": "C",
+     "volume": 140,
+     "kd": 24
     }
    ],
    "faq": [
@@ -67506,7 +67500,7 @@
   "bulls-sonic-sx-dakar": {
    "name": "Bulls Sonic SX Dakar",
    "brand": "Bulls",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy bulls sonic sx dakar",
     "intent": "T",
@@ -67516,67 +67510,73 @@
    },
    "secondary": [
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
     },
     {
-     "keyword": "electric bikes mountain bike",
+     "keyword": "trekking ebike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 210,
+     "kd": 12
     },
     {
-     "keyword": "electric mountain bikes",
+     "keyword": "touring ebike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 28
+     "volume": 170,
+     "kd": 16
     },
     {
-     "keyword": "e bike mountain bike",
+     "keyword": "electric touring bikes",
      "intent": "C",
-     "volume": 880,
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
      "kd": 11
-    },
-    {
-     "keyword": "mountain e bike",
-     "intent": "C",
-     "volume": 880,
-     "kd": 25
     }
    ],
    "faq": [
     {
-     "keyword": "mountain electric cycle",
+     "keyword": "e bike long distance",
      "intent": "I",
-     "volume": 8100,
-     "kd": 26
+     "volume": 720,
+     "kd": 21
     },
     {
-     "keyword": "e mtb",
+     "keyword": "electric touring bike",
      "intent": "I",
-     "volume": 2400,
-     "kd": 24
+     "volume": 320,
+     "kd": 16
     },
     {
-     "keyword": "ebike mtb",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
     },
     {
-     "keyword": "e bike mtb",
+     "keyword": "trekking e bike",
      "intent": "I",
-     "volume": 1000,
-     "kd": 22
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
     }
    ]
   },
   "bulls-sonic-sx-dakar-low": {
    "name": "Bulls Sonic SX Dakar Low",
    "brand": "Bulls",
-   "category": "E-MTB",
+   "category": "E-Trekking",
    "primary": {
     "keyword": "buy bulls sonic sx dakar low",
     "intent": "T",
@@ -67586,60 +67586,66 @@
    },
    "secondary": [
     {
-     "keyword": "electric mountain bike uk",
+     "keyword": "long distance electric bike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 480,
+     "kd": 17
     },
     {
-     "keyword": "electric bikes mountain bike",
+     "keyword": "trekking ebike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 22
+     "volume": 210,
+     "kd": 12
     },
     {
-     "keyword": "electric mountain bikes",
+     "keyword": "touring ebike",
      "intent": "C",
-     "volume": 1900,
-     "kd": 28
+     "volume": 170,
+     "kd": 16
     },
     {
-     "keyword": "e bike mountain bike",
+     "keyword": "electric touring bikes",
      "intent": "C",
-     "volume": 880,
+     "volume": 140,
+     "kd": 24
+    },
+    {
+     "keyword": "touring electric bicycle",
+     "intent": "C",
+     "volume": 140,
      "kd": 11
-    },
-    {
-     "keyword": "mountain e bike",
-     "intent": "C",
-     "volume": 880,
-     "kd": 25
     }
    ],
    "faq": [
     {
-     "keyword": "mountain electric cycle",
+     "keyword": "e bike long distance",
      "intent": "I",
-     "volume": 8100,
-     "kd": 26
+     "volume": 720,
+     "kd": 21
     },
     {
-     "keyword": "e mtb",
+     "keyword": "electric touring bike",
      "intent": "I",
-     "volume": 2400,
-     "kd": 24
+     "volume": 320,
+     "kd": 16
     },
     {
-     "keyword": "ebike mtb",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 23
+     "keyword": "touring e bike",
+     "intent": "C",
+     "volume": 140,
+     "kd": 17
     },
     {
-     "keyword": "e bike mtb",
+     "keyword": "trekking e bike",
      "intent": "I",
-     "volume": 1000,
-     "kd": 22
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "electric trekking bike",
+     "intent": "C",
+     "volume": 70,
+     "kd": 15
     }
    ]
   },

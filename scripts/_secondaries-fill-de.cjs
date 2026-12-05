@@ -79,7 +79,7 @@ for (const [slug, e] of Object.entries(D.products)) {
   const numOk2 = (kw) => (kw.match(/(?<![\w.])\d[\d.,]*(?![\w])/g) || []).every((n) => slugNum2.includes(' ' + n.replace(',', '.') + ' ') || slugNum2.includes(' ' + n.replace(',', ' ') + ' '));
   const blob = blockFor(slug) + ' ' + e.name.toLowerCase() + ' ' + slug;
   const claimOk = (kw) => CLAIMS.every(([re, proof]) => !re.test(kw) || proof.test(blob));
-  const ok = (k) => numOk2(k.keyword) && claimOk(k.keyword) && !mains.has(nk(k.keyword));
+  const ok = (k) => (e.category === 'E-MTB' || !k.keyword.includes('trail bike')) && numOk2(k.keyword) && claimOk(k.keyword) && !mains.has(nk(k.keyword));
   const seenK = new Set(have.map((k) => nk(k.keyword)));
   const add = [];
   for (const k of poolAll) { if (have.length + add.length >= 5) break; if ((k.intent !== 'T' && k.intent !== 'C') || !ok(k) || seenK.has(nk(k.keyword))) continue; seenK.add(nk(k.keyword)); add.push(k); }
