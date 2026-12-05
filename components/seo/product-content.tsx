@@ -67,7 +67,7 @@ export function ProductContent({ product }: { product: Product }) {
         </div>
 
         <div className="space-y-3">
-          <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Schlagwörter und passende Seiten</h2>
+          <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Passende Seiten</h2>
           <ul className="flex flex-wrap gap-2">
             {tags.map((t) => (
               <li key={t.href}>

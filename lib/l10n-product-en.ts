@@ -3,6 +3,7 @@ import { PRODUCTS } from '@/lib/products';
 import type { Product } from '@/lib/types';
 import { optLabel } from '@/lib/l10n-opts';
 import { frRelated } from '@/lib/l10n-product';
+import { topicBlocks } from '@/lib/topics';
 
 // English (UK database) product pages: keywords (data/keywords/en-products.json), title, description, specs and copy, all built from catalogue data.
 // Nothing is invented: every sentence comes from a spec value, the price, or shop terms the owner confirmed. No VAT wording.
@@ -159,7 +160,9 @@ export function buildEnContent(p: Product): { lead: string; sections: EnSection[
     const facts = isAcc
       ? [`${p.name} costs ${price}.`, `The item is made by ${p.brand}.`, `Payment is by bank transfer, credit card, Apple Pay, Google Pay or crypto; with crypto the price is ${crypto} (10% discount).`, '2-year warranty and 30-day returns.', 'Delivery is by freight carrier; the cost and the lead time are shown at checkout.']
       : [`It costs ${price}; payment is by bank transfer, card, Apple Pay, Google Pay or crypto (${crypto} with a 10% discount).`, `The motor is a ${motor}${p.torqueNm > 0 ? ` with up to ${p.torqueNm} Nm of torque` : ''}.`, wh ? `The battery has a capacity of ${wh} Wh${p.rangeKm > 0 ? `, and the manufacturer states a range of up to ${p.rangeKm} km` : ''}.` : 'The battery capacity is shown in the spec sheet above.', frames(p), 'Delivery by freight carrier with a lift gate, 2-year warranty and 30-day returns.'];
-    sections.push({ h2: 'Price, motor, battery and delivery', blocks: secs.map((s, i) => ({ h3: enDisplay(s), text: facts[i] })) });
+    const keys = isAcc ? (['price', 'brands', 'range', 'cheapest', 'delivery'] as const) : (['price', 'motor', 'battery', 'frame', 'delivery'] as const);
+    const labels = isAcc ? ['Price', 'Brand', 'Payment', 'Warranty and returns', 'Delivery'] : ['Price', 'Motor', 'Battery', 'Frame sizes', 'Delivery and warranty'];
+    sections.push({ h2: 'Price, motor, battery and delivery', blocks: topicBlocks(secs, facts.map((text, i) => ({ key: keys[i], label: labels[i], text })), 'en', isAcc ? [p.brand] : [p.brand, p.name]) });
   }
   if (!isAcc && peers.length >= 3) {
     const diff = ((p.price - avg) / avg) * 100;

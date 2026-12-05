@@ -3833,6 +3833,12 @@
      "intent": "T",
      "volume": 30,
      "kd": 21
+    },
+    {
+     "keyword": "bike lights for sale",
+     "intent": "T",
+     "volume": 20,
+     "kd": 21
     }
    ],
    "faq": [

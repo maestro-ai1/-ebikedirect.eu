@@ -27,7 +27,9 @@ export function prettyKeyword(keyword: string, lang: TopicLang, names: string[])
     if (lang === 'de' && (w.toLowerCase() === 'e' || DE_NOUN.test(w))) return w.charAt(0).toUpperCase() + w.slice(1);
     return w;
   });
-  const s = words.join(' ').replace(/\bE (MTB|Mountainbike|Rennrad)\b/g, 'E-$1');
+  let joined = words.join(' ');
+  if (lang === 'fr') joined = joined.replace(/\b([dl]) (?=[aeiouyhé])/gi, '$1’').replace(/\bvelo(s?)\b/g, 'vélo$1').replace(/\bVelo(s?)\b/g, 'Vélo$1').replace(/\belectrique(s?)\b/gi, 'électrique$1');
+  const s = joined.replace(/\bE (MTB|Mountainbike|Rennrad)\b/g, 'E-$1');
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
 

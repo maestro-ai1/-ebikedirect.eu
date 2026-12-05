@@ -1,6 +1,7 @@
 import type { Product } from '@/lib/types';
 import { PRODUCTS } from '@/lib/products';
 import { productKeywords } from '@/lib/product-keywords';
+import { topicBlocks, prettyKeyword } from '@/lib/topics';
 
 // On-page SEO helpers for product pages (Product Rule): power-word title, 110-158 character description, 400+ word structured copy.
 // Every sentence is built from the product's own data or from owner-confirmed shop terms; nothing is invented.
@@ -168,7 +169,9 @@ export function buildProductContent(p: Product, focus: string): ProductContentDa
       frameInfo,
       'Lieferung per Spedition mit Hebebühne, 2 Jahre Garantie und 30 Tage Rückgaberecht.'
     ];
-    sections.push({ h2: 'Preis, Antrieb, Akku und Lieferung im Überblick', blocks: secondary.map((s, i) => ({ h3: titleCase(s), text: facts[i] })) });
+    const keys = ['price', 'motor', 'battery', 'frame', 'delivery'] as const;
+    const labels = ['Preis', 'Motor', 'Akku', 'Rahmengröße', 'Lieferung und Garantie'];
+    sections.push({ h2: 'Preis, Antrieb, Akku und Lieferung im Überblick', blocks: topicBlocks(secondary, facts.map((text, i) => ({ key: keys[i], label: labels[i], text })), 'de', [p.brand, p.name]) });
   }
   if (position.length) sections.push({ h2: 'Preis und Akku im Vergleich', blocks: [{ text: position.join(' ') }] });
   sections.push({ h2: 'Preis, Zahlung, Lieferung und Garantie', blocks: [{ text: `Der Preis liegt bei ${price} inklusive 19 % Mehrwertsteuer. Sie zahlen diesen Betrag per Banküberweisung, Kreditkarte, Apple Pay oder Google Pay; die Zahlungsdaten erhalten Sie nach der Bestellung per E-Mail. Bei Zahlung in Kryptowährung gilt der Preis von ${eur(p.price * 0.9)} (10 % Rabatt). ${p.price < 1000 ? 'Zum Preis kommt die Speditionspauschale von 49 € hinzu, ab 1.000 € Bestellwert ist der Versand kostenfrei.' : 'Der Versand ist bei diesem Bestellwert kostenfrei.'} Das Rad wird per Spedition mit Hebebühne nach Terminabsprache geliefert. Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht. Einzelheiten stehen in den Bedingungen zu Lieferung, Rückgabe und Garantie.` }] });
@@ -183,7 +186,7 @@ export function buildProductContent(p: Product, focus: string): ProductContentDa
   // Each FAQ carries one mapped FAQ keyword as its topic; without a keyword the plain question stays.
   const shortQ = ['Was kostet das Modell?', 'Welchen Motor hat es?', 'Wie groß ist der Akku?', 'In welchen Größen gibt es das Rad?', 'Ist es sofort lieferbar?'];
   const faqKeywords = (kw?.faq || []).slice(0, 5).map((f) => f.keyword);
-  const faqs = defaultFaqs.map((f, i) => (faqKeywords[i] ? { q: `${titleCase(faqKeywords[i])}: ${shortQ[i]}`, a: f.a } : f));
+  const faqs = defaultFaqs.map((f, i) => (faqKeywords[i] ? { q: `${prettyKeyword(faqKeywords[i], 'de', [p.brand, p.name])}: ${shortQ[i]}`, a: f.a } : f));
 
   const words = sections.reduce((t, sec) => t + wc(sec.h2) + sec.blocks.reduce((b, bl) => b + wc(bl.text) + (bl.h3 ? wc(bl.h3) : 0), 0), 0) + faqs.reduce((t, f2) => t + wc(f2.q) + wc(f2.a), 0);
   return { focus, sections, faqs, words };

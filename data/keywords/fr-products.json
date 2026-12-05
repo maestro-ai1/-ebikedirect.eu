@@ -1348,12 +1348,6 @@
      "kd": 25
     },
     {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
-    {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
      "kd": 20,
@@ -1404,12 +1398,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 25
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     },
     {
      "keyword": "meilleur velo electrique pliable",
@@ -1464,12 +1452,6 @@
      "kd": 25
     },
     {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
-    {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
      "kd": 20,
@@ -1520,12 +1502,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 25
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     },
     {
      "keyword": "meilleur velo electrique pliable",
@@ -1580,12 +1556,6 @@
      "kd": 25
     },
     {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
-    {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
      "kd": 20,
@@ -1636,12 +1606,6 @@
      "intent": "T",
      "volume": 140,
      "kd": 25
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     },
     {
      "keyword": "meilleur velo electrique pliable",
@@ -17260,12 +17224,6 @@
    },
    "secondary": [
     {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
-    {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
      "kd": 20,
@@ -17543,12 +17501,6 @@
     "source": "name"
    },
    "secondary": [
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
     {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
@@ -17828,12 +17780,6 @@
    },
    "secondary": [
     {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
-    {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
      "kd": 20,
@@ -17885,12 +17831,6 @@
     "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
     {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
@@ -18188,12 +18128,6 @@
    },
    "secondary": [
     {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
-    {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
      "kd": 20,
@@ -18245,12 +18179,6 @@
     "source": "name"
    },
    "secondary": [
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
     {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
@@ -18355,12 +18283,6 @@
     "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
-    },
     {
      "keyword": "meilleur velo electrique pliable",
      "volume": 90,
@@ -23140,12 +23062,6 @@
      "intent": "C",
      "volume": 480,
      "kd": 19
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     },
     {
      "keyword": "meilleur velo electrique pliable",
@@ -45626,12 +45542,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 19
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     }
    ]
   },
@@ -45702,12 +45612,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 19
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     }
    ]
   },
@@ -45778,12 +45682,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 19
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     }
    ]
   },
@@ -45854,12 +45752,6 @@
      "intent": "I",
      "volume": 90,
      "kd": 19
-    },
-    {
-     "keyword": "vélo électrique pliant français",
-     "volume": 90,
-     "kd": 20,
-     "intent": "C"
     }
    ]
   },

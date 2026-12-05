@@ -2,6 +2,7 @@ import frProducts from '@/data/keywords/fr-products.json';
 import { PRODUCTS } from '@/lib/products';
 import type { Product } from '@/lib/types';
 import { optLabel } from '@/lib/l10n-opts';
+import { topicBlocks } from '@/lib/topics';
 
 // French product pages: keywords (data/keywords/fr-products.json), title, description, specs and copy, all built from catalogue data.
 // Nothing is invented: every sentence comes from a spec value, the price, or shop terms the owner confirmed. No VAT wording.
@@ -169,7 +170,9 @@ export function buildFrContent(p: Product): { lead: string; sections: FrSection[
     const facts = isAcc
       ? [`${p.name} coûte ${price}.`, `L’article vient de ${p.brand}.`, `Le paiement se fait par virement, carte bancaire, Apple Pay, Google Pay ou en crypto ; en crypto, le prix est de ${crypto} (10 % de remise).`, 'Garantie de 2 ans et droit de retour de 30 jours.', 'La livraison se fait par transporteur ; les frais et le délai sont indiqués lors de la commande.']
       : [`Il coûte ${price} ; le paiement se fait par virement, carte, Apple Pay, Google Pay ou en crypto (${crypto} avec 10 % de remise).`, `Le moteur est un ${motor}${p.torqueNm > 0 ? ` avec jusqu’à ${p.torqueNm} Nm de couple` : ''}.`, wh ? `La batterie a une capacité de ${wh} Wh${p.rangeKm > 0 ? `, le fabricant annonce jusqu’à ${p.rangeKm} km d’autonomie` : ''}.` : `La capacité de la batterie figure dans la fiche technique ci-dessus.`, frames(p), 'Livraison par transporteur avec hayon élévateur, garantie de 2 ans et droit de retour de 30 jours.'];
-    sections.push({ h2: 'Prix, moteur, batterie et livraison', blocks: secs.map((s, i) => ({ h3: frDisplay(s), text: facts[i] })) });
+    const keys = isAcc ? (['price', 'brands', 'range', 'cheapest', 'delivery'] as const) : (['price', 'motor', 'battery', 'frame', 'delivery'] as const);
+    const labels = isAcc ? ['Le prix', 'La marque', 'Le paiement', 'Garantie et retour', 'La livraison'] : ['Le prix', 'Le moteur', 'La batterie', 'Les tailles de cadre', 'Livraison et garantie'];
+    sections.push({ h2: 'Prix, moteur, batterie et livraison', blocks: topicBlocks(secs, facts.map((text, i) => ({ key: keys[i], label: labels[i], text })), 'fr', isAcc ? [p.brand] : [p.brand, p.name]) });
   }
   if (!isAcc && peers.length >= 3) {
     const diff = ((p.price - avg) / avg) * 100;

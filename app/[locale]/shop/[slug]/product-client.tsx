@@ -47,6 +47,7 @@ const EN_PC: Record<string, string> = {
   'Ajouter au panier': 'Add to basket',
   'Acheter maintenant': 'Buy now',
   'Commande minimum dans la boutique : 500,00 €. Cet article atteint le seuil.': 'Minimum order in the shop: 500.00 €. This item meets the minimum.',
+  'Commande minimum dans la boutique : 500,00 €. Cet article seul est en dessous ; ajoutez-le à une commande, par exemple avec un vélo électrique.': 'Minimum order in the shop: 500.00 €. This item alone is below it; order it together with an e-bike, for example.',
   'Caractéristiques techniques complètes': 'Full technical specifications',
   'Poids :': 'Weight:',
 };
@@ -359,7 +360,7 @@ export function ProductDetailClient({ product, focusKeyword, frView }: { product
 
                 <div className="text-[11px] text-gray-500 text-center flex items-center justify-center gap-2">
                   <Info className="w-3.5 h-3.5 text-gray-400" />
-                  <span>{fr ? tr('Commande minimum dans la boutique : 500,00 €. Cet article atteint le seuil.') : 'Mindestbestellwert im Shop: 500,00 €. Dieser Artikel erfüllt den Schwellenwert.'}</span>
+                  <span>{product.price >= 500 ? (fr ? tr('Commande minimum dans la boutique : 500,00 €. Cet article atteint le seuil.') : 'Mindestbestellwert im Shop: 500,00 €. Dieser Artikel erfüllt den Schwellenwert.') : (fr ? tr('Commande minimum dans la boutique : 500,00 €. Cet article seul est en dessous ; ajoutez-le à une commande, par exemple avec un vélo électrique.') : 'Mindestbestellwert im Shop: 500,00 €. Dieser Artikel allein liegt darunter; bestellen Sie ihn zum Beispiel zusammen mit einem E-Bike.')}</span>
                 </div>
               </div>
             </div>

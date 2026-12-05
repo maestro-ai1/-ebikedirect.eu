@@ -2929,6 +2929,12 @@
      "volume": 260,
      "kd": 10,
      "intent": "T"
+    },
+    {
+     "keyword": "elektrofahrräder victoria",
+     "intent": "T",
+     "volume": 110,
+     "kd": 10
     }
    ],
    "faq": [

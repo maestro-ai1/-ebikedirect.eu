@@ -38,6 +38,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ],
    "faq": [

@@ -4,7 +4,7 @@ import type { Product } from '@/lib/types';
 import { PRODUCTS } from '@/lib/products';
 import { FaqAccordion } from '@/components/ui/faq-accordion';
 import { productKeywords, productFocusKeyword } from '@/lib/product-keywords';
-import { titleCase } from '@/lib/product-seo';
+import { topicBlocks, prettyKeyword } from '@/lib/topics';
 
 const eur = (n: number) => n.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' });
 
@@ -143,6 +143,9 @@ export function AccessoryContent({ product }: { product: Product }) {
     'Es gelten 2 Jahre Garantie und 30 Tage Rückgaberecht.',
     `Passform: ${product.shortDescription} Prüfen Sie vor der Bestellung die Maße an Ihrem Rad.`
   ];
+  const secKeys = ['price', 'brands', 'range', 'delivery', 'frame'] as const;
+  const secLabels = ['Preis', 'Marke', 'Zahlung', 'Garantie und Rückgabe', 'Passform'];
+  const secBlocks = topicBlocks(secondary, secFacts.map((text, i) => ({ key: secKeys[i], label: secLabels[i], text })), 'de', [product.brand, product.name]);
   const faqs = [
     { q: `Was kostet ${product.name}?`, a: `${product.name} kostet ${price} inklusive 19 % Mehrwertsteuer. Bei Zahlung in Kryptowährung gilt der Preis von ${eur(product.price * 0.9)} (10 % Rabatt).` },
     { q: 'Passt der Artikel an jedes E-Bike?', a: `Das hängt von den Einbaumaßen ab. ${product.shortDescription} Prüfen Sie Durchmesser, Befestigung und Platz an Ihrem Rad vor der Bestellung; bei Fragen hilft sales@ebikedirect.eu.` },
@@ -151,7 +154,7 @@ export function AccessoryContent({ product }: { product: Product }) {
     { q: 'Wie bezahle ich den Artikel?', a: `Sie zahlen per Banküberweisung, Kreditkarte, Apple Pay, Google Pay oder in Kryptowährung. Die Zahlungsdaten erhalten Sie nach der Bestellung per E-Mail. Bei Kryptowährung sparen Sie 10 %, das sind bei diesem Artikel ${eur(product.price * 0.1)}.` }
   ];
   const faqKw = (kw?.faq || []).slice(0, 5).map((f) => f.keyword);
-  const faqsK = faqs.map((f, i) => (faqKw[i] ? { q: `${titleCase(faqKw[i])}: ${f.q}`, a: f.a } : f));
+  const faqsK = faqs.map((f, i) => (faqKw[i] ? { q: `${prettyKeyword(faqKw[i], 'de', [product.brand, product.name])}: ${f.q}`, a: f.a } : f));
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqsK.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 
   return (
@@ -190,10 +193,10 @@ export function AccessoryContent({ product }: { product: Product }) {
         {secondary.length > 0 && (
           <div className="space-y-3">
             <h2 className="text-xl sm:text-2xl font-black text-[#131A22]">Preis, Marke, Zahlung und Passform im Überblick</h2>
-            {secondary.map((s, i) => (
-              <div key={s} className="space-y-1">
-                <h3 className="text-base sm:text-lg font-bold text-[#131A22]">{titleCase(s)}</h3>
-                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">{secFacts[i]}</p>
+            {secBlocks.map((b) => (
+              <div key={b.h3} className="space-y-1">
+                <h3 className="text-base sm:text-lg font-bold text-[#131A22]">{b.h3}</h3>
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">{b.text}</p>
               </div>
             ))}
           </div>
