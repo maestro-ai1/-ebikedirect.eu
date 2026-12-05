@@ -5,6 +5,8 @@
 // Tiers: A brand + own model word, B brand only (brand-level), C category/type only (no brand).
 // usage: node scripts/_product-secondaries.cjs [--dry]   PEEK=slug,slug prints samples.
 const fs = require('fs');
+const { conflicts, unproven } = require('./_suspension.cjs');
+const susOk = (slug, k) => !conflicts(slug, k.keyword) && !unproven(slug, k.keyword);
 const dry = process.argv.includes('--dry');
 const lang = 'de';
 const bd = 'de';
@@ -61,7 +63,7 @@ for (const [slug, e] of Object.entries(D.products)) {
     for (const arr of [A, B, C]) for (const b of arr) { const k = nk(b.keyword); if (seen.has(k)) continue; seen.add(k); pool.push({ keyword: b.keyword, intent: b.intent, volume: b.volume, kd: b.kd }); }
     cache.set(fam, pool);
   }
-  const poolAll = cache.get(fam);
+  const poolAll = cache.get(fam).filter((k) => susOk(slug, k));
   const slugNum = ' ' + slug.replace(/-/g, ' ').replace(/(\d) (\d)/g, '$1.$2') + ' ' + slug.replace(/-/g, ' ') + ' '; /* a secondary naming a number that is not in this product slug points at another trim (giant stance 1 on stance e+ 2) */ const numOk = (kw) => (kw.match(/(?<![\w.])\d[\d.,]*(?![\w])/g) || []).every((n) => slugNum.includes(' ' + n.replace(',', '.') + ' ') || slugNum.includes(' ' + n.replace(',', ' ') + ' '));
   const poolTC = poolAll.filter((k) => (k.intent === 'T' || k.intent === 'C') && numOk(k.keyword));
   { const keep = (e.secondary || []).filter((k) => (k.intent === 'T' || k.intent === 'C') && (+k.volume || 0) >= 10 && numOk(k.keyword) && !mains.has(nk(k.keyword))); const seenK = new Set(); e.secondary = [...keep, ...poolTC].filter((k) => { const n = nk(k.keyword); if (seenK.has(n)) return false; seenK.add(n); return true; }).slice(0, 5); }

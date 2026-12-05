@@ -5,6 +5,10 @@
 // Tiers: A brand + own model word, B brand only (brand-level), C category/type only (no brand).
 // usage: node scripts/_product-secondaries.cjs [--dry]   PEEK=slug,slug prints samples.
 const fs = require('fs');
+const { conflicts, unproven } = require('./_suspension.cjs');
+const susOk = (slug, k) => !conflicts(slug, k.keyword) && !unproven(slug, k.keyword);
+let REFAQ = new Set();
+try { const l = process.argv.includes('de') ? 'de' : null; REFAQ = new Set(require('../.image-work/sus-changes.json').map((x) => x.lang + ' ' + x.slug)); } catch { /* no removal to repair */ }
 const dry = process.argv.includes('--dry');
 const lang = 'de';
 const bd = 'de';
@@ -28,7 +32,7 @@ const changes = [];
 const catSrc = fs.readdirSync('lib').filter((f) => /^catalog.*\.ts$/.test(f)).map((f) => fs.readFileSync('lib/' + f, 'utf8')).join('\n');
 const blockFor = (slug) => { const i = catSrc.search(new RegExp('["\']?slug["\']?\\s*:\\s*["\']' + slug + '["\']')); if (i < 0) return ''; const rest = catSrc.slice(i + 10); const j = rest.search(/["']?slug["']?\s*:/); return rest.slice(0, j < 0 ? 4000 : j).toLowerCase(); };
 // a keyword that states a bike property is only allowed when the catalogue entry of that bike states it too
-const CLAIMS = [[/pas cher|cheap|g(ü|u)nstig|billig/, /(?!)/], [/(fully|full ?suspension|suspendu)/, /(fully|full.?suspension|vollfeder|d[aä]mpfer|federbein)/], [/(hardtail|semi rigide)/, /hardtail/], [/enduro/, /enduro/], [/\bfat\b/, /\bfat/], [/belt|riemen|courroie/, /belt|riemen|carbon drive/], [/carbon/, /carbon/]];
+const CLAIMS = [[/pas cher|cheap|g(ü|u)nstig|billig/, /(?!)/], [/enduro/, /enduro/], [/\bfat\b/, /\bfat/], [/belt|riemen|courroie/, /belt|riemen|carbon drive/], [/carbon/, /carbon/]];
 const bank = [];
 for (const l of fs.readFileSync(root + '/03-keywords/by-market/' + bd + '/' + bd + '_master_merged.csv', 'utf8').split(/\r?\n/).slice(1)) {
   if (!l) continue; const p = pl(l); const k = p[0].toLowerCase(); if (!REF.has(k)) continue;
@@ -66,10 +70,11 @@ for (const [slug, e] of Object.entries(D.products)) {
     for (const arr of [A, B, C]) for (const b of arr) { const k = nk(b.keyword); if (seen.has(k)) continue; seen.add(k); pool.push({ keyword: b.keyword, intent: b.intent, volume: b.volume, kd: b.kd }); }
     cache.set(fam, pool);
   }
-  const poolAll = cache.get(fam);
+  const poolAll = cache.get(fam).filter((k) => susOk(slug, k));
   const slugNum = ' ' + slug.replace(/-/g, ' ').replace(/(\d) (\d)/g, '$1.$2') + ' ' + slug.replace(/-/g, ' ') + ' '; /* a secondary naming a number that is not in this product slug points at another trim (giant stance 1 on stance e+ 2) */ const numOk = (kw) => (kw.match(/(?<![\w.])\d[\d.,]*(?![\w])/g) || []).every((n) => slugNum.includes(' ' + n.replace(',', '.') + ' ') || slugNum.includes(' ' + n.replace(',', ' ') + ' '));
   const have = e.secondary || [];
-  if (have.length >= 5) { report.full++; continue; }
+  const refaq = REFAQ.has(lang + ' ' + slug) && (e.faq || []).length < 5;
+  if (have.length >= 5 && !refaq) { report.full++; continue; }
   const slugNum2 = ' ' + slug.replace(/-/g, ' ').replace(/(\d) (\d)/g, '$1.$2') + ' ' + slug.replace(/-/g, ' ') + ' ';
   const numOk2 = (kw) => (kw.match(/(?<![\w.])\d[\d.,]*(?![\w])/g) || []).every((n) => slugNum2.includes(' ' + n.replace(',', '.') + ' ') || slugNum2.includes(' ' + n.replace(',', ' ') + ' '));
   const blob = blockFor(slug) + ' ' + e.name.toLowerCase() + ' ' + slug;
@@ -79,7 +84,7 @@ for (const [slug, e] of Object.entries(D.products)) {
   const add = [];
   for (const k of poolAll) { if (have.length + add.length >= 5) break; if ((k.intent !== 'T' && k.intent !== 'C') || !ok(k) || seenK.has(nk(k.keyword))) continue; seenK.add(nk(k.keyword)); add.push(k); }
   if (add.length) { e.secondary = [...have, ...add]; changes.push({ slug, name: e.name, category: e.category, primary: e.primary.keyword, before: have.length, added: add }); }
-  if (add.length && !(e.faq || []).length) { const brandFirst = (k) => !brand.some((x) => k.keyword.split(' ').includes(x)) || k.keyword.startsWith(brand[0] + ' '); e.faq = poolAll.filter((k) => !seenK.has(nk(k.keyword)) && ok(k) && brandFirst(k)).slice(0, 5); }
+  if (refaq || (add.length && !(e.faq || []).length)) { for (const k of e.secondary) seenK.add(nk(k.keyword)); const keepF = e.faq || []; for (const k of keepF) seenK.add(nk(k.keyword)); const brandFirst = (k) => !brand.some((x) => k.keyword.split(' ').includes(x)) || k.keyword.startsWith(brand[0] + ' '); e.faq = [...keepF, ...poolAll.filter((k) => !seenK.has(nk(k.keyword)) && ok(k) && brandFirst(k))].slice(0, 5); }
   if ((e.secondary || []).length >= 5) report.full++; else report.short.push(slug + ' ' + (e.secondary || []).length);
 }
 console.log('FAQ keywords short (<5):', faqShort);

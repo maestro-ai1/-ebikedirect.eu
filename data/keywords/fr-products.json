@@ -3904,12 +3904,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -3978,12 +3972,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -4184,12 +4172,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -4260,12 +4242,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -4334,12 +4310,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -4464,12 +4434,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -4590,12 +4554,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -5040,12 +4998,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -5062,6 +5014,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -5116,12 +5074,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -5138,6 +5090,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -5192,12 +5150,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -5214,6 +5166,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -5496,12 +5454,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -5518,6 +5470,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -5800,12 +5758,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -5822,6 +5774,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -6256,12 +6214,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -6278,6 +6230,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -6332,12 +6290,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -6354,6 +6306,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -6484,12 +6442,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -6506,6 +6458,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -6560,12 +6518,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -6582,6 +6534,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -7016,12 +6974,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -7038,6 +6990,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -7168,12 +7126,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -7190,6 +7142,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -7472,12 +7430,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -7494,6 +7446,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -7852,12 +7810,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -7874,6 +7826,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -8080,12 +8038,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -8102,6 +8054,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -8156,12 +8114,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -8178,6 +8130,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -10310,10 +10268,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -10386,10 +10344,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -10462,10 +10420,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -10690,10 +10648,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -10766,10 +10724,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -10842,10 +10800,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -10918,10 +10876,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -11146,10 +11104,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -11222,10 +11180,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -11298,10 +11256,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -13556,12 +13514,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -13630,12 +13582,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -13708,12 +13654,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -13782,12 +13722,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -13860,12 +13794,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -13904,16 +13832,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -13942,10 +13870,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -13980,16 +13908,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -14018,10 +13946,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -14260,16 +14188,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -14298,10 +14226,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -14762,16 +14690,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -14800,10 +14728,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -15556,16 +15484,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -15574,12 +15502,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -15598,6 +15520,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -15632,16 +15560,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -15650,12 +15578,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -15674,6 +15596,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -15708,16 +15636,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -15726,12 +15654,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -15750,6 +15672,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -15784,16 +15712,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -15802,12 +15730,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -15826,6 +15748,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -16544,16 +16472,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -16562,12 +16490,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -16586,6 +16508,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -17064,16 +16992,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -17082,12 +17010,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -17106,6 +17028,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -17140,16 +17068,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -17158,12 +17086,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -17182,6 +17104,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -17722,12 +17650,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -23530,10 +23452,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -23986,10 +23908,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24290,10 +24212,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24544,12 +24466,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -24734,12 +24650,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -24750,6 +24660,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -24854,10 +24770,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -24886,12 +24802,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -24902,6 +24812,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -25140,10 +25056,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -25216,10 +25132,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -25368,10 +25284,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -25444,10 +25360,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -25864,10 +25780,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -26244,10 +26160,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -26320,10 +26236,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -26472,10 +26388,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -27016,12 +26932,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -27090,12 +27000,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -27272,12 +27176,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -27348,12 +27246,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -27422,12 +27314,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -27506,10 +27392,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -27574,12 +27460,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -27650,12 +27530,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -27832,12 +27706,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -27864,12 +27732,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -27886,6 +27748,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ],
    "faq": [
@@ -27900,12 +27768,6 @@
      "intent": "I",
      "volume": 260,
      "kd": 8
-    },
-    {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
     },
     {
      "keyword": "vtt électrique semi rigide",
@@ -27984,12 +27846,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -28058,12 +27914,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -28136,12 +27986,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -28210,12 +28054,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -28288,12 +28126,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -28320,12 +28152,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -28342,6 +28168,12 @@
      "intent": "T",
      "volume": 170,
      "kd": 16
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ],
    "faq": [
@@ -28356,12 +28188,6 @@
      "intent": "I",
      "volume": 260,
      "kd": 8
-    },
-    {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
     },
     {
      "keyword": "vtt électrique semi rigide",
@@ -29708,12 +29534,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -33096,10 +32916,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33172,10 +32992,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33248,10 +33068,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33280,12 +33100,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -33296,6 +33110,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -33318,16 +33138,16 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
-    },
-    {
      "keyword": "vtt électrique semi rigide",
      "intent": "I",
      "volume": 140,
      "kd": 12
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33356,12 +33176,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -33372,6 +33186,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -33394,16 +33214,16 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
-    },
-    {
      "keyword": "vtt électrique semi rigide",
      "intent": "I",
      "volume": 140,
      "kd": 12
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33476,10 +33296,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33552,10 +33372,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33820,10 +33640,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33896,10 +33716,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -33928,12 +33748,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -33944,6 +33758,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -33966,16 +33786,16 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
-    },
-    {
      "keyword": "vtt électrique semi rigide",
      "intent": "I",
      "volume": 140,
      "kd": 12
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34004,12 +33824,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -34020,6 +33834,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -34042,16 +33862,16 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
-    },
-    {
      "keyword": "vtt électrique semi rigide",
      "intent": "I",
      "volume": 140,
      "kd": 12
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34124,10 +33944,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34200,10 +34020,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34334,10 +34154,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34410,10 +34230,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34544,10 +34364,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34576,12 +34396,6 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -34592,6 +34406,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -34614,16 +34434,16 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
-    },
-    {
      "keyword": "vtt électrique semi rigide",
      "intent": "I",
      "volume": 140,
      "kd": 12
+    },
+    {
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -34754,10 +34574,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -35420,12 +35240,6 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
-    },
-    {
      "keyword": "prix des vtt électriques",
      "intent": "T",
      "volume": 110,
@@ -35494,12 +35308,6 @@
      "intent": "C",
      "volume": 170,
      "kd": 6
-    },
-    {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
     },
     {
      "keyword": "prix des vtt électriques",
@@ -41482,16 +41290,16 @@
      "kd": 15
     },
     {
-     "keyword": "vtt electrique tout suspendu haibike",
-     "intent": "T",
-     "volume": 90,
-     "kd": 13
-    },
-    {
      "keyword": "prix d un vtt electrique",
      "volume": 170,
      "kd": 11,
      "intent": "T"
+    },
+    {
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -41500,12 +41308,6 @@
      "intent": "I",
      "volume": 720,
      "kd": 13
-    },
-    {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
     },
     {
      "keyword": "prix vtt electrique",
@@ -41524,6 +41326,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -41882,12 +41690,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -41904,6 +41706,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -41958,12 +41766,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -41980,6 +41782,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -42034,12 +41842,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -42056,6 +41858,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -42110,12 +41918,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -42132,6 +41934,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -42186,12 +41994,6 @@
      "kd": 13
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
@@ -42208,6 +42010,12 @@
      "intent": "C",
      "volume": 210,
      "kd": 10
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ]
   },
@@ -48778,10 +48586,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -48854,10 +48662,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -48930,10 +48738,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49006,10 +48814,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49082,10 +48890,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49158,10 +48966,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49234,10 +49042,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49310,10 +49118,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49386,10 +49194,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49462,10 +49270,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49538,10 +49346,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49614,10 +49422,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49690,10 +49498,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -49766,10 +49574,10 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
+     "keyword": "prix vtt electrique",
+     "intent": "T",
+     "volume": 260,
+     "kd": 19
     }
    ],
    "faq": [
@@ -53052,16 +52860,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -53090,10 +52898,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -53128,16 +52936,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -53166,10 +52974,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -53204,16 +53012,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -53242,10 +53050,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -53280,16 +53088,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -53318,10 +53126,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -53356,16 +53164,16 @@
      "intent": "T"
     },
     {
-     "keyword": "vtt electrique suspendu",
-     "intent": "C",
-     "volume": 320,
-     "kd": 6
-    },
-    {
      "keyword": "prix vtt electrique",
      "intent": "T",
      "volume": 260,
      "kd": 19
+    },
+    {
+     "keyword": "vélos électriques vtt",
+     "intent": "T",
+     "volume": 170,
+     "kd": 16
     }
    ],
    "faq": [
@@ -53394,10 +53202,10 @@
      "kd": 16
     },
     {
-     "keyword": "vélo électrique tout suspendu",
-     "intent": "C",
-     "volume": 170,
-     "kd": 6
+     "keyword": "vtt électrique semi rigide",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
     }
    ]
   },
@@ -56064,10 +55872,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -56140,10 +55948,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -56216,10 +56024,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -56292,10 +56100,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -56444,10 +56252,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -56596,10 +56404,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -56672,10 +56480,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -56748,10 +56556,10 @@
      "kd": 6
     },
     {
-     "keyword": "vtt électrique semi rigide",
-     "intent": "I",
-     "volume": 140,
-     "kd": 12
+     "keyword": "prix des vtt électriques",
+     "intent": "T",
+     "volume": 110,
+     "kd": 25
     }
    ]
   },
@@ -59356,9 +59164,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-am-sx-i": {
    "name": "Bulls Sonic AM-SX I",
@@ -59395,9 +59216,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-vuca-evo-am-3": {
    "name": "Bulls Vuca EVO AM 3",
@@ -59434,9 +59268,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-vuca-evo-am-2": {
    "name": "Bulls Vuca EVO AM 2",
@@ -59473,9 +59320,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-en-r-2": {
    "name": "Bulls Sonic EN-R 2",
@@ -59512,9 +59372,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-am-sx-2": {
    "name": "Bulls Sonic AM-SX 2",
@@ -59551,9 +59424,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-am-4-abs": {
    "name": "Bulls Sonic AM 4 ABS",
@@ -59590,9 +59476,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-copperhead-evo-am-4": {
    "name": "Bulls Copperhead EVO AM 4",
@@ -59629,9 +59528,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-vuca-evo-am-1": {
    "name": "Bulls Vuca EVO AM 1",
@@ -59668,9 +59580,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-am-3": {
    "name": "Bulls Sonic AM 3",
@@ -59707,9 +59632,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-en-r-1": {
    "name": "Bulls Sonic EN-R 1",
@@ -59746,9 +59684,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-sx-2": {
    "name": "Bulls Sonic SX 2",
@@ -59824,9 +59775,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-copperhead-evo-am-3": {
    "name": "Bulls Copperhead EVO AM 3",
@@ -59863,9 +59827,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-eva-am-sx-1": {
    "name": "Bulls Sonic EVA AM SX 1",
@@ -59902,9 +59879,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-am-2-abs": {
    "name": "Bulls Sonic AM 2 ABS",
@@ -59941,9 +59931,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-am-1": {
    "name": "Bulls Sonic AM 1",
@@ -59980,9 +59983,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-sx-dakar": {
    "name": "Bulls Sonic SX Dakar",
@@ -60136,9 +60152,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-sonic-eva-sx-1": {
    "name": "Bulls Sonic EVA SX 1",
@@ -60253,9 +60282,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-evo-cx-am-2": {
    "name": "Bulls EVO CX AM 2",
@@ -60292,9 +60334,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-copperhead-evo-1-wave": {
    "name": "Bulls Copperhead EVO 1 Wave",
@@ -60370,9 +60425,22 @@
      "intent": "T",
      "volume": 110,
      "kd": 25
+    },
+    {
+     "keyword": "vtt electrique suspendu",
+     "intent": "C",
+     "volume": 320,
+     "kd": 6
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "vélo électrique tout suspendu",
+     "intent": "C",
+     "volume": 170,
+     "kd": 6
+    }
+   ]
   },
   "bulls-evo-cx-2": {
    "name": "Bulls EVO CX 2",

@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
+const sus = require('./_suspension.cjs');
 const base = (process.argv[2] || 'https://ebikedirect.eu').replace(/\/$/, '');
 const host = new URL(base).host;
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/&amp;/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -156,6 +157,7 @@ for (const pg of pages.values()) {
     const sec = kw.secondary || [];
     const m6e = m6x[m6k(pg.url)]; rec(pg, 'M6 five secondary keywords stored', sec.length >= 5 || (!!m6e && sec.length >= m6e.available), sec.length + ' stored' + (m6e && sec.length < 5 ? ' (all ' + m6e.available + ' eligible keywords stored)' : ''));
     rec(pg, 'M6b stored secondaries are all T or C', sec.every((k) => /^(T|C)$/.test(k.intent)));
+    if (pg.type === 'product') { const slug = pg.url.split('/').pop(); const wrong = [kw.primary, ...sec, ...(kw.faq || [])].filter((k) => sus.conflicts(slug, k.keyword) || sus.unproven(slug, k.keyword)); rec(pg, 'M7 no stored keyword contradicts the bike suspension type', !wrong.length, wrong.map((k) => k.keyword).join('; ')); }
     const vis = sec.filter((k) => bodyN.includes(norm(k.keyword))).length;
     rec(pg, 'M6c at least half of the stored secondaries are visible on the page', sec.length === 0 ? (m6x[m6k(pg.url)] ? true : null) : vis >= Math.ceil(sec.length / 2), vis + ' of ' + sec.length);
     // headings that carry keywords

@@ -4630,22 +4630,16 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
+     "volume": 140,
+     "kd": 15
     },
     {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ]
   },
@@ -4706,22 +4700,16 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
+     "volume": 140,
+     "kd": 15
     },
     {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ]
   },
@@ -4750,22 +4738,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -4782,22 +4764,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -4838,10 +4808,10 @@
      "kd": 23
     },
     {
-     "keyword": "cube ebike hardtail",
-     "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "keyword": "e mtb fully",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 23
     }
    ],
    "faq": [
@@ -4990,10 +4960,10 @@
      "kd": 15
     },
     {
-     "keyword": "cube ebike hardtail",
-     "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "keyword": "ebike fully",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 23
     }
    ],
    "faq": [
@@ -5066,10 +5036,10 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
+     "keyword": "cube ebike hardtail",
      "intent": "T",
-     "volume": 590,
-     "kd": 15
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -5086,22 +5056,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -5370,10 +5328,10 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
+     "keyword": "cube ebike hardtail",
      "intent": "T",
-     "volume": 590,
-     "kd": 15
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -5390,22 +5348,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -5814,22 +5760,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -5846,22 +5786,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -5922,22 +5850,16 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
+     "volume": 140,
+     "kd": 15
     },
     {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ]
   },
@@ -6042,22 +5964,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -6074,22 +5990,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -6118,22 +6022,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -6150,22 +6048,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -6574,22 +6460,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -6606,22 +6486,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -6726,22 +6594,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -6758,22 +6620,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -7030,22 +6880,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -7062,22 +6906,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -7410,22 +7242,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -7442,22 +7268,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -7574,10 +7388,10 @@
      "kd": 15
     },
     {
-     "keyword": "cube ebike hardtail",
-     "intent": "T",
-     "volume": 90,
-     "kd": 7
+     "keyword": "ebike fully",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 23
     }
    ],
    "faq": [
@@ -7638,22 +7452,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -7670,22 +7478,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -7714,22 +7510,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -7746,22 +7536,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -12989,12 +12767,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -13007,16 +12779,10 @@
      "kd": 21
     },
     {
-     "keyword": "giant e fully",
+     "keyword": "giant bikes hardtail",
      "intent": "T",
-     "volume": 70,
-     "kd": 12
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -13031,24 +12797,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
     }
    ]
   },
@@ -13071,12 +12819,6 @@
      "intent": "T"
     },
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -13093,6 +12835,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 13
+    },
+    {
+     "keyword": "giant bikes hardtail",
+     "intent": "T",
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -13113,18 +12861,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant e fully",
-     "intent": "T",
-     "volume": 70,
-     "kd": 12
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
     }
    ]
   },
@@ -13321,12 +13057,6 @@
      "intent": "T"
     },
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -13339,10 +13069,10 @@
      "kd": 21
     },
     {
-     "keyword": "giant e fully",
+     "keyword": "giant bikes hardtail",
      "intent": "T",
-     "volume": 70,
-     "kd": 12
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -13357,24 +13087,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
     }
    ]
   },
@@ -13435,12 +13147,6 @@
      "kd": 21
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -13451,6 +13157,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 12
+    },
+    {
+     "keyword": "giant ebike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 14
     }
    ]
   },
@@ -13637,12 +13349,6 @@
      "kd": 15
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -13659,6 +13365,12 @@
      "intent": "I",
      "volume": 70,
      "kd": 14
+    },
+    {
+     "keyword": "e bike fully",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 24
     }
    ]
   },
@@ -13727,12 +13439,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -13745,16 +13451,16 @@
      "kd": 21
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "bike giant talon 2",
      "intent": "T",
      "volume": 140,
      "kd": 19
+    },
+    {
+     "keyword": "giant bikes hardtail",
+     "intent": "T",
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -13775,18 +13481,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant e fully",
-     "intent": "T",
-     "volume": 70,
-     "kd": 12
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
     }
    ]
   },
@@ -14455,28 +14149,22 @@
      "intent": "T"
     },
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
      "kd": 15
+    },
+    {
+     "keyword": "haibike e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -14531,28 +14219,22 @@
      "intent": "T"
     },
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
      "kd": 15
+    },
+    {
+     "keyword": "haibike e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -14579,12 +14261,6 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
-    },
-    {
-     "keyword": "haibike e mtb fully",
-     "intent": "T",
-     "volume": 170,
-     "kd": 12
     }
    ]
   },
@@ -14601,24 +14277,6 @@
    },
    "secondary": [
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
@@ -14629,6 +14287,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -14655,12 +14319,6 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
-    },
-    {
-     "keyword": "haibike e mtb fully",
-     "intent": "T",
-     "volume": 170,
-     "kd": 12
     }
    ]
   },
@@ -14677,24 +14335,6 @@
    },
    "secondary": [
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
@@ -14705,6 +14345,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -14730,12 +14376,6 @@
      "keyword": "haibike mtb e bike",
      "intent": "T",
      "volume": 210,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e mtb fully",
-     "intent": "T",
-     "volume": 170,
      "kd": 12
     }
    ]
@@ -15437,24 +15077,6 @@
    },
    "secondary": [
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
@@ -15465,6 +15087,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -15490,12 +15118,6 @@
      "keyword": "haibike mtb e bike",
      "intent": "T",
      "volume": 210,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e mtb fully",
-     "intent": "T",
-     "volume": 170,
      "kd": 12
     }
    ]
@@ -15891,24 +15513,6 @@
    },
    "secondary": [
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
@@ -15919,6 +15523,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -15944,12 +15554,6 @@
      "keyword": "haibike mtb e bike",
      "intent": "T",
      "volume": 210,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e mtb fully",
-     "intent": "T",
-     "volume": 170,
      "kd": 12
     }
    ]
@@ -15967,24 +15571,6 @@
    },
    "secondary": [
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
@@ -15995,6 +15581,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -16020,12 +15612,6 @@
      "keyword": "haibike mtb e bike",
      "intent": "T",
      "volume": 210,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e mtb fully",
-     "intent": "T",
-     "volume": 170,
      "kd": 12
     }
    ]
@@ -21894,16 +21480,10 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -21920,12 +21500,6 @@
      "kd": 12
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -21936,6 +21510,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -22302,16 +21882,10 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
+     "keyword": "ktm macina kaufen",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -22328,12 +21902,6 @@
      "kd": 12
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -22344,6 +21912,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm e mtb bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 17
     }
    ]
   },
@@ -22582,18 +22156,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -22605,12 +22167,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -22630,6 +22186,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -23020,10 +22582,10 @@
      "kd": 12
     },
     {
-     "keyword": "orbea e bike fully",
+     "keyword": "orbea e mtb",
      "intent": "T",
      "volume": 590,
-     "kd": 19
+     "kd": 15
     }
    ],
    "faq": [
@@ -23032,30 +22594,6 @@
      "intent": "T",
      "volume": 590,
      "kd": 15
-    },
-    {
-     "keyword": "orbea bikes fully",
-     "intent": "I",
-     "volume": 140,
-     "kd": 13
-    },
-    {
-     "keyword": "orbea e mtb fully",
-     "intent": "I",
-     "volume": 110,
-     "kd": 11
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
     }
    ]
   },
@@ -23160,22 +22698,10 @@
      "kd": 12
     },
     {
-     "keyword": "orbea e bike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 19
-    },
-    {
      "keyword": "orbea e mtb",
      "intent": "T",
      "volume": 590,
      "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
     }
    ],
    "faq": [
@@ -23184,30 +22710,6 @@
      "intent": "T",
      "volume": 260,
      "kd": 9
-    },
-    {
-     "keyword": "orbea bikes fully",
-     "intent": "I",
-     "volume": 140,
-     "kd": 13
-    },
-    {
-     "keyword": "orbea e mtb fully",
-     "intent": "I",
-     "volume": 110,
-     "kd": 11
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
     }
    ]
   },
@@ -25711,24 +25213,6 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
-     "keyword": "raymon fully e bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 8
     }
    ],
    "faq": [
@@ -25743,18 +25227,6 @@
      "intent": "I",
      "volume": 2900,
      "kd": 4
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "emtb fully",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 25
     }
    ]
   },
@@ -26107,24 +25579,6 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
-     "keyword": "raymon fully e bike",
-     "intent": "T",
-     "volume": 110,
-     "kd": 8
     }
    ],
    "faq": [
@@ -26139,18 +25593,6 @@
      "intent": "I",
      "volume": 2900,
      "kd": 4
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "emtb fully",
-     "intent": "I",
-     "volume": 1300,
-     "kd": 25
     }
    ]
   },
@@ -29937,12 +29379,6 @@
      "kd": 16
     },
     {
-     "keyword": "trek bikes hardtail",
-     "intent": "I",
-     "volume": 260,
-     "kd": 20
-    },
-    {
      "keyword": "trek e mountainbike",
      "intent": "C",
      "volume": 210,
@@ -29953,6 +29389,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 19
+    },
+    {
+     "keyword": "trek bikes fully",
+     "intent": "T",
+     "volume": 110,
+     "kd": 15
     }
    ]
   },
@@ -30069,10 +29511,10 @@
      "kd": 10
     },
     {
-     "keyword": "trek powerfly 4 fully",
+     "keyword": "trek powerfly e mountainbike",
      "intent": "T",
      "volume": 20,
-     "kd": 8
+     "kd": 22
     }
    ],
    "faq": [
@@ -30095,16 +29537,16 @@
      "kd": 6
     },
     {
-     "keyword": "trek powerfly fully",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
-    },
-    {
      "keyword": "trek bikes powerfly 4",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "trek bikes e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 22
     }
    ]
   },
@@ -30127,12 +29569,6 @@
      "kd": 10
     },
     {
-     "keyword": "trek powerfly 4 fully",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "trek powerfly 5 e bike",
      "intent": "T",
      "volume": 20,
@@ -30149,6 +29585,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 22
+    },
+    {
+     "keyword": "trek powerfly 4 equipped",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
     }
    ],
    "faq": [
@@ -30253,10 +29695,10 @@
      "kd": 16
     },
     {
-     "keyword": "trek bikes hardtail",
-     "intent": "I",
-     "volume": 260,
-     "kd": 20
+     "keyword": "trek e mountainbike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 9
     }
    ]
   },
@@ -30643,12 +30085,6 @@
      "kd": 16
     },
     {
-     "keyword": "trek bikes hardtail",
-     "intent": "I",
-     "volume": 260,
-     "kd": 20
-    },
-    {
      "keyword": "trek e mountainbike",
      "intent": "C",
      "volume": 210,
@@ -30663,6 +30099,12 @@
     {
      "keyword": "trek bikes fully",
      "intent": "T",
+     "volume": 110,
+     "kd": 15
+    },
+    {
+     "keyword": "trek bike fully",
+     "intent": "I",
      "volume": 110,
      "kd": 15
     }
@@ -30705,10 +30147,10 @@
      "kd": 6
     },
     {
-     "keyword": "trek powerfly fully",
-     "intent": "T",
-     "volume": 20,
-     "kd": 10
+     "keyword": "trek bikes e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 22
     }
    ],
    "faq": [
@@ -30725,12 +30167,6 @@
      "kd": 10
     },
     {
-     "keyword": "trek powerfly 4 fully",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "trek bikes powerfly 4",
      "intent": "T",
      "volume": 20,
@@ -30741,6 +30177,12 @@
      "intent": "C",
      "volume": 590,
      "kd": 22
+    },
+    {
+     "keyword": "trek e mtb",
+     "intent": "I",
+     "volume": 320,
+     "kd": 16
     }
    ]
   },
@@ -30775,16 +30217,16 @@
      "kd": 9
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
+     "keyword": "trek powerfly 4 e mtb",
+     "intent": "T",
+     "volume": 30,
+     "kd": 10
     },
     {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
+     "keyword": "trek powerfly e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
    "faq": [
@@ -30801,12 +30243,6 @@
      "kd": 10
     },
     {
-     "keyword": "trek powerfly 4 fully",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "trek powerfly e bike",
      "intent": "T",
      "volume": 20,
@@ -30817,6 +30253,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 22
+    },
+    {
+     "keyword": "trek powerfly e mtb",
+     "intent": "T",
+     "volume": 20,
+     "kd": 6
     }
    ]
   },
@@ -30947,12 +30389,6 @@
      "kd": 16
     },
     {
-     "keyword": "trek bikes hardtail",
-     "intent": "I",
-     "volume": 260,
-     "kd": 20
-    },
-    {
      "keyword": "trek e mountainbike",
      "intent": "C",
      "volume": 210,
@@ -30967,6 +30403,12 @@
     {
      "keyword": "trek bikes fully",
      "intent": "T",
+     "volume": 110,
+     "kd": 15
+    },
+    {
+     "keyword": "trek bike fully",
+     "intent": "I",
      "volume": 110,
      "kd": 15
     }
@@ -31081,12 +30523,6 @@
      "kd": 16
     },
     {
-     "keyword": "trek bikes hardtail",
-     "intent": "I",
-     "volume": 260,
-     "kd": 20
-    },
-    {
      "keyword": "trek e mountainbike fully",
      "intent": "T",
      "volume": 110,
@@ -31103,6 +30539,12 @@
      "intent": "I",
      "volume": 110,
      "kd": 15
+    },
+    {
+     "keyword": "e bike fully",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 24
     }
    ]
   },
@@ -31175,10 +30617,10 @@
      "kd": 16
     },
     {
-     "keyword": "trek bikes hardtail",
-     "intent": "I",
-     "volume": 260,
-     "kd": 20
+     "keyword": "trek e mountainbike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 9
     }
    ]
   },
@@ -31345,12 +30787,6 @@
      "intent": "C",
      "volume": 210,
      "kd": 9
-    },
-    {
-     "keyword": "trek e mountainbike fully",
-     "intent": "T",
-     "volume": 110,
-     "kd": 19
     }
    ],
    "faq": [
@@ -31377,12 +30813,6 @@
      "intent": "I",
      "volume": 260,
      "kd": 20
-    },
-    {
-     "keyword": "trek bikes fully",
-     "intent": "T",
-     "volume": 110,
-     "kd": 15
     }
    ]
   },
@@ -37092,24 +36522,6 @@
    },
    "secondary": [
     {
-     "keyword": "fully ebike haibike",
-     "intent": "T",
-     "volume": 1900,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e bike fully",
-     "intent": "T",
-     "volume": 1600,
-     "kd": 14
-    },
-    {
-     "keyword": "haibike e fully",
-     "intent": "T",
-     "volume": 1000,
-     "kd": 22
-    },
-    {
      "keyword": "haibike e mtb",
      "intent": "T",
      "volume": 390,
@@ -37120,6 +36532,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 16
+    },
+    {
+     "keyword": "haibike mtb e bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 12
     }
    ],
    "faq": [
@@ -37145,12 +36563,6 @@
      "keyword": "haibike mtb e bike",
      "intent": "T",
      "volume": 210,
-     "kd": 12
-    },
-    {
-     "keyword": "haibike e mtb fully",
-     "intent": "T",
-     "volume": 170,
      "kd": 12
     }
    ]
@@ -37490,16 +36902,10 @@
      "kd": 11
     },
     {
-     "keyword": "cube e mountainbike fully",
+     "keyword": "cube ebike hardtail",
      "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -37516,22 +36922,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -37560,22 +36954,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -37592,22 +36980,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -37636,22 +37012,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -37668,22 +37038,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -37712,22 +37070,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -37744,22 +37096,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -37788,22 +37128,16 @@
      "kd": 30
     },
     {
-     "keyword": "cube e mountainbike fully",
-     "intent": "T",
-     "volume": 590,
-     "kd": 15
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "cube reaction preis",
      "intent": "T",
      "volume": 20,
      "kd": 11
+    },
+    {
+     "keyword": "cube ebike hardtail",
+     "intent": "T",
+     "volume": 90,
+     "kd": 7
     }
    ],
    "faq": [
@@ -37820,22 +37154,10 @@
      "kd": 16
     },
     {
-     "keyword": "cube e bike fully",
+     "keyword": "cube e mountainbike hardtail",
      "intent": "I",
-     "volume": 5400,
-     "kd": 17
-    },
-    {
-     "keyword": "cube ebike fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 9
-    },
-    {
-     "keyword": "cube e mtb fully",
-     "intent": "I",
-     "volume": 720,
-     "kd": 10
+     "volume": 140,
+     "kd": 15
     }
    ]
   },
@@ -43270,18 +42592,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43302,12 +42612,6 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -43318,6 +42622,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm e mtb bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 17
     }
    ]
   },
@@ -43346,18 +42656,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43378,12 +42676,6 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -43394,6 +42686,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm e mtb bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 17
     }
    ]
   },
@@ -43422,18 +42720,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43454,12 +42740,6 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -43470,6 +42750,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm e mtb bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 17
     }
    ]
   },
@@ -43498,18 +42784,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43530,12 +42804,6 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -43546,6 +42814,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm e mtb bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 17
     }
    ]
   },
@@ -43574,18 +42848,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43606,12 +42868,6 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -43622,6 +42878,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm e mtb bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 17
     }
    ]
   },
@@ -43650,18 +42912,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43682,12 +42932,6 @@
      "kd": 10
     },
     {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
-     "kd": 12
-    },
-    {
      "keyword": "ktm e mountainbike",
      "intent": "I",
      "volume": 480,
@@ -43698,6 +42942,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 13
+    },
+    {
+     "keyword": "ktm e mtb bike",
+     "intent": "I",
+     "volume": 390,
+     "kd": 17
     }
    ]
   },
@@ -43726,18 +42976,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43749,12 +42987,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -43774,6 +43006,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -43802,18 +43040,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43825,12 +43051,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -43850,6 +43070,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -43878,18 +43104,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43901,12 +43115,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -43926,6 +43134,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -43954,18 +43168,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -43977,12 +43179,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -44002,6 +43198,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -44030,18 +43232,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -44053,12 +43243,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -44078,6 +43262,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -44106,18 +43296,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -44129,12 +43307,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -44154,6 +43326,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -44182,18 +43360,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -44205,12 +43371,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -44230,6 +43390,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -44258,18 +43424,6 @@
      "kd": 11
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "ktm macina kaufen",
      "intent": "T",
      "volume": 20,
@@ -44281,12 +43435,6 @@
      "keyword": "ktm macina e bike",
      "intent": "I",
      "volume": 390,
-     "kd": 12
-    },
-    {
-     "keyword": "ktm e bike fully",
-     "intent": "I",
-     "volume": 1000,
      "kd": 12
     },
     {
@@ -44306,6 +43454,12 @@
      "intent": "I",
      "volume": 390,
      "kd": 17
+    },
+    {
+     "keyword": "ktm elektro bike",
+     "intent": "I",
+     "volume": 320,
+     "kd": 24
     }
    ]
   },
@@ -46430,12 +45584,6 @@
      "kd": 9
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -46446,6 +45594,12 @@
      "intent": "I",
      "volume": 70,
      "kd": 14
+    },
+    {
+     "keyword": "e bike fully",
+     "intent": "I",
+     "volume": 8100,
+     "kd": 24
     }
    ]
   },
@@ -46512,16 +45666,16 @@
      "kd": 9
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
      "kd": 20
+    },
+    {
+     "keyword": "giant ebike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 14
     }
    ]
   },
@@ -46588,16 +45742,16 @@
      "kd": 9
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
      "kd": 20
+    },
+    {
+     "keyword": "giant e fully",
+     "intent": "T",
+     "volume": 70,
+     "kd": 12
     }
    ]
   },
@@ -46658,12 +45812,6 @@
      "kd": 21
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -46674,6 +45822,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 12
+    },
+    {
+     "keyword": "giant ebike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 14
     }
    ]
   },
@@ -46734,12 +45888,6 @@
      "kd": 15
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -46750,6 +45898,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 12
+    },
+    {
+     "keyword": "giant ebike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 14
     }
    ]
   },
@@ -46810,12 +45964,6 @@
      "kd": 15
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -46826,6 +45974,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 12
+    },
+    {
+     "keyword": "giant ebike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 14
     }
    ]
   },
@@ -46886,12 +46040,6 @@
      "kd": 15
     },
     {
-     "keyword": "giant bikes hardtail",
-     "intent": "T",
-     "volume": 140,
-     "kd": 17
-    },
-    {
      "keyword": "giant e bike mountainbike",
      "intent": "I",
      "volume": 110,
@@ -46902,6 +46050,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 12
+    },
+    {
+     "keyword": "giant ebike fully",
+     "intent": "I",
+     "volume": 70,
+     "kd": 14
     }
    ]
   },
@@ -47202,12 +46356,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -47220,16 +46368,16 @@
      "kd": 21
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "giant fathom kaufen",
      "intent": "T",
      "volume": 20,
      "kd": 13
+    },
+    {
+     "keyword": "giant bikes hardtail",
+     "intent": "T",
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -47250,18 +46398,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant e fully",
-     "intent": "T",
-     "volume": 70,
-     "kd": 12
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
     }
    ]
   },
@@ -47278,12 +46414,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -47302,10 +46432,10 @@
      "kd": 13
     },
     {
-     "keyword": "giant e fully",
+     "keyword": "giant bikes hardtail",
      "intent": "T",
-     "volume": 70,
-     "kd": 12
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -47326,18 +46456,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -47354,12 +46472,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -47378,10 +46490,10 @@
      "kd": 13
     },
     {
-     "keyword": "giant e fully",
+     "keyword": "giant bikes hardtail",
      "intent": "T",
-     "volume": 70,
-     "kd": 12
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -47402,18 +46514,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
     }
    ]
   },
@@ -47430,12 +46530,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -47446,12 +46540,6 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
-    },
-    {
-     "keyword": "giant e fully",
-     "intent": "T",
-     "volume": 70,
-     "kd": 12
     },
     {
      "keyword": "giant bikes hardtail",
@@ -47472,24 +46560,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
-    },
-    {
-     "keyword": "e bike fully",
-     "intent": "I",
-     "volume": 8100,
-     "kd": 24
-    },
-    {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
     }
    ]
   },
@@ -47506,12 +46576,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 24
-    },
-    {
      "keyword": "giant e mtb",
      "intent": "T",
      "volume": 390,
@@ -47524,16 +46588,16 @@
      "kd": 21
     },
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
      "keyword": "bike giant talon 2",
      "intent": "T",
      "volume": 140,
      "kd": 19
+    },
+    {
+     "keyword": "giant bikes hardtail",
+     "intent": "T",
+     "volume": 140,
+     "kd": 17
     }
    ],
    "faq": [
@@ -47554,18 +46618,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 20
-    },
-    {
-     "keyword": "giant e fully",
-     "intent": "T",
-     "volume": 70,
-     "kd": 12
-    },
-    {
-     "keyword": "giant ebike fully",
-     "intent": "I",
-     "volume": 70,
-     "kd": 14
     }
    ]
   },
@@ -47606,10 +46658,10 @@
      "kd": 15
     },
     {
-     "keyword": "giant bikes hardtail",
+     "keyword": "giant e fully",
      "intent": "T",
-     "volume": 140,
-     "kd": 17
+     "volume": 70,
+     "kd": 12
     }
    ],
    "faq": [
@@ -53532,34 +52584,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -53988,34 +53040,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -54064,34 +53116,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -54140,34 +53192,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -54292,34 +53344,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -54368,34 +53420,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -54596,34 +53648,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -54748,34 +53800,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
@@ -54824,34 +53876,34 @@
    },
    "secondary": [
     {
-     "keyword": "ebike fully",
-     "intent": "C",
-     "volume": 4400,
-     "kd": 23
-    },
-    {
-     "keyword": "e mtb fully",
-     "intent": "C",
-     "volume": 3600,
-     "kd": 23
-    },
-    {
      "keyword": "bulls ebike",
      "intent": "T",
      "volume": 1600,
      "kd": 14
     },
     {
-     "keyword": "bulls e bike fully",
-     "intent": "T",
-     "volume": 880,
-     "kd": 16
-    },
-    {
      "keyword": "bulls mtb bike",
      "intent": "T",
      "volume": 720,
      "kd": 13
+    },
+    {
+     "keyword": "bulls e bikes",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mountainbike",
+     "intent": "T",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "bulls e mtb",
+     "intent": "T",
+     "volume": 320,
+     "kd": 9
     }
    ],
    "faq": [
