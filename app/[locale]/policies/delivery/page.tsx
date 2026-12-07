@@ -6,7 +6,7 @@ import { Truck, ShieldCheck, CheckCircle2, Clock, Phone, AlertCircle } from '@/c
 
 export const metadata: Metadata = {
   title: 'Versand und Lieferbedingungen',
-  description: 'Informationen zu Speditionsversand mit Hebebühne, 1.000 € Frei-Haus-Grenze, 500 € Mindestbestellwert und telefonischer Avisierung.'
+  description: 'Informationen zu Speditionsversand mit Hebebühne, 1.000 € Frei-Haus-Grenze, ohne Mindestbestellwert und mit telefonischer Avisierung.'
 };
 
 export default async function DeliveryPolicyPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -39,10 +39,10 @@ export default async function DeliveryPolicyPage({ params }: { params: Promise<{
           {/* Key Rule Badges Strip */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-gray-100 pt-6">
             <div className="p-4 rounded-xl bg-orange-50 border border-orange-200 text-xs">
-              <div className="font-extrabold text-[#FF5722] text-sm mb-1">500,00 €</div>
+              <div className="font-extrabold text-[#FF5722] text-sm mb-1">0,00 €</div>
               <div className="font-bold text-gray-900">Mindestbestellwert</div>
               <p className="text-gray-600 text-[11px] mt-1">
-                Gilt für alle Bestellungen im Shop zur Gewährleistung sicherer Palettenlogistik.
+                Sie können jeden Artikel einzeln bestellen, auch kleines Zubehör.
               </p>
             </div>
 

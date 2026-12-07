@@ -12,7 +12,6 @@ import { readSource } from '@/components/layout/source-tracker';
 import { COUNTRY_VALUES, countryLabel, allCountries } from '@/lib/ui';
 import type { PayMethod } from '@/lib/payment';
 
-const MIN_ORDER = 500;
 const FREE_SHIPPING = 1000;
 const SHIPPING = 49;
 const inputCls = 'w-full px-3 py-2.5 text-sm bg-white border border-gray-300 rounded-md focus:ring-2 focus:ring-[#FF5722]/40 focus:border-[#FF5722] focus:outline-none';
@@ -40,13 +39,12 @@ export default function CheckoutPage() {
   const shipping = items.length === 0 ? 0 : subtotal >= FREE_SHIPPING ? 0 : SHIPPING;
   const total = subtotal - discount + shipping;
   const vat = total > 0 ? total - total / 1.19 : 0;
-  const minMet = subtotal >= MIN_ORDER;
   const count = items.reduce((s, i) => s + i.quantity, 0);
   const change = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => setForm({ ...form, [e.target.name]: e.target.value });
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!minMet || busy) return;
+    if (busy) return;
     setBusy(true);
     setError('');
     try {
@@ -112,12 +110,6 @@ export default function CheckoutPage() {
               <div className="mb-6 p-4 bg-amber-50 rounded-xl border border-amber-300 text-amber-900 text-sm flex items-start gap-2">
                 <AlertCircle className="w-5 h-5 text-[#FF5722] shrink-0 mt-0.5" />
                 <span><strong>{u('co.disabledB')}</strong> {u('co.disabledT')}</span>
-              </div>
-            )}
-            {!minMet && (
-              <div className="mb-6 p-4 bg-amber-50 rounded-xl border border-amber-300 text-amber-900 text-sm flex items-start gap-2">
-                <AlertCircle className="w-5 h-5 text-[#FF5722] shrink-0 mt-0.5" />
-                <span><strong>{u('co.minB', { min: formatCurrency(MIN_ORDER) })}</strong> {u('co.minT', { missing: formatCurrency(MIN_ORDER - subtotal) })} <Link href={getLocalizedHref('/shop')} className="font-bold text-[#FF5722] underline">{u('co.toShop')}</Link></span>
               </div>
             )}
 
@@ -214,7 +206,7 @@ export default function CheckoutPage() {
                   </dl>
                   <p className="text-xs text-gray-600">{shipping === 0 ? u('co.shipFree') : u('co.shipLeft', { left: formatCurrency(FREE_SHIPPING - subtotal), limit: formatCurrency(FREE_SHIPPING) })}</p>
                   {error && <p role="alert" className="p-3 rounded-lg bg-red-50 border border-red-200 text-sm text-red-800">{error}</p>}
-                  <button type="submit" disabled={!minMet || busy || enabled === false} className="w-full min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF5722] hover:bg-[#E64A19] disabled:bg-gray-300 disabled:text-gray-600 disabled:cursor-not-allowed text-white text-sm font-black transition-colors">
+                  <button type="submit" disabled={busy || enabled === false} className="w-full min-h-12 inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF5722] hover:bg-[#E64A19] disabled:bg-gray-300 disabled:text-gray-600 disabled:cursor-not-allowed text-white text-sm font-black transition-colors">
                     <Lock className="w-4 h-4" /> {busy ? u('co.sending') : u('co.order')}
                   </button>
                   <ul className="text-xs text-gray-600 space-y-1.5">

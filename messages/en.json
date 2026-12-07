@@ -17,7 +17,7 @@
     "brands": "Brands"
   },
   "announcements": {
-    "minOrder": "Minimum order value €500 · Professional pallet delivery",
+    "minOrder": "No minimum order · Professional pallet delivery",
     "freeShipping": "Free pallet shipping across Europe from €1,000",
     "cryptoDiscount": "10% Extra Discount on crypto payments (USDT / BTC)",
     "trustpilot": "Trustpilot 4.9/5 · Over 5,000 verified European reviews"
@@ -30,7 +30,7 @@
     "warrantyTitle": "2-Year Warranty",
     "warrantySub": "Certified Bosch & Shimano guarantee",
     "returnsTitle": "30-Day Money-Back",
-    "returnsSub": "Minimum order €500",
+    "returnsSub": "No minimum order",
     "assemblyTitle": "95% Pre-Assembled",
     "assemblySub": "Tuned & verified ready-to-ride"
   },
@@ -82,9 +82,6 @@
     "emptyTitle": "Your shopping cart is empty",
     "emptyDesc": "Discover our award-winning e-bikes from Cube, Specialized, and Riese & Müller.",
     "exploreBikes": "Explore E-Bikes",
-    "minOrderNotice": "Please note minimum order threshold:",
-    "minOrderShort": "Still missing",
-    "minOrderMet": "Minimum order value of €500 reached!",
     "freeShippingActive": "Free freight shipping active!",
     "stillMissing": "Still",
     "untilFreeShipping": "until free shipping",
@@ -104,8 +101,7 @@
     "vatIncluded": "",
     "total": "Total Amount:",
     "toCheckout": "Proceed to Checkout",
-    "payCrypto": "Pay with Crypto & Save 10%",
-    "minOrderNotMetBtn": "Minimum order of €500 not reached"
+    "payCrypto": "Pay with Crypto & Save 10%"
   },
   "checkout": {
     "heading": "Checkout & Freight Delivery",
@@ -155,7 +151,7 @@
     "service": "Service & Shop",
     "legal": "Legal & Policies",
     "allRights": "All rights reserved.",
-    "priceNote": "Minimum order €500.00 · Free shipping over €1,000.00"
+    "priceNote": "No minimum order · Free shipping over €1,000.00"
   },
   "seo": {
     "titleTail": "order online",

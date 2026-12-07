@@ -17,7 +17,7 @@
     "brands": "Marken"
   },
   "announcements": {
-    "minOrder": "Mindestbestellwert 500 € · Fachgerechte Palettenzustellung",
+    "minOrder": "Kein Mindestbestellwert · Fachgerechte Palettenzustellung",
     "freeShipping": "Kostenloser Speditionsversand Frei Haus ab 1.000 €",
     "cryptoDiscount": "10% Extra-Rabatt bei Zahlung mit Kryptowährungen (USDT / BTC)",
     "trustpilot": "Trustpilot 4.9/5 · Über 5.000 verifizierte Kundenbewertungen"
@@ -30,7 +30,7 @@
     "warrantyTitle": "2 Jahre Gewährleistung",
     "warrantySub": "Bosch & Shimano Fach-Garantie",
     "returnsTitle": "30 Tage Rückgaberecht",
-    "returnsSub": "Mindestbestellwert 500 €",
+    "returnsSub": "Kein Mindestbestellwert",
     "assemblyTitle": "Meister-Montage 95%",
     "assemblySub": "Fahrbereit justiert & geprüft"
   },
@@ -82,9 +82,6 @@
     "emptyTitle": "Ihr Warenkorb ist leer",
     "emptyDesc": "Entdecken Sie unsere Premium E-Bikes von Cube, Specialized, Riese & Müller.",
     "exploreBikes": "Zum E-Bike Sortiment",
-    "minOrderNotice": "Mindestbestellwert beachten:",
-    "minOrderShort": "Es fehlen noch",
-    "minOrderMet": "Mindestbestellwert von 500 € ist erreicht!",
     "freeShippingActive": "Kostenloser Speditionsversand aktiv!",
     "stillMissing": "Noch",
     "untilFreeShipping": "bis Frei Haus",
@@ -104,8 +101,7 @@
     "vatIncluded": "Darin enthaltene 19% MwSt.:",
     "total": "Gesamtbetrag:",
     "toCheckout": "Zur Kasse gehen",
-    "payCrypto": "Mit Krypto zahlen & 10% sparen",
-    "minOrderNotMetBtn": "Mindestbestellwert von 500 € nicht erreicht"
+    "payCrypto": "Mit Krypto zahlen & 10% sparen"
   },
   "checkout": {
     "heading": "Kasse & Versandabwicklung",
@@ -155,7 +151,7 @@
     "service": "Service & Shop",
     "legal": "Rechtliches & Richtlinien",
     "allRights": "Alle Rechte vorbehalten.",
-    "priceNote": "Preise inkl. gesetzl. 19% MwSt. · Mindestbestellwert 500,00 € · Kostenloser Versand ab 1.000,00 €"
+    "priceNote": "Preise inkl. gesetzl. 19% MwSt. · Kein Mindestbestellwert · Kostenloser Versand ab 1.000,00 €"
   },
   "seo": {
     "titleTail": "online bestellen",

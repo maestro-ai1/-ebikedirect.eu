@@ -17,7 +17,7 @@
     "brands": "Marchi"
   },
   "announcements": {
-    "minOrder": "Valore minimo d'ordine 500 € · Consegna professionale su bancale",
+    "minOrder": "Nessun ordine minimo · Consegna professionale su bancale",
     "freeShipping": "Spedizione gratuita in Europa oltre 1.000 €",
     "cryptoDiscount": "Sconto Extra del 10% per pagamenti in crypto (USDT / BTC)",
     "trustpilot": "Trustpilot 4.9/5 · Oltre 5.000 recensioni verificate in Europa"
@@ -30,7 +30,7 @@
     "warrantyTitle": "2 Anni di Garanzia",
     "warrantySub": "Garanzia ufficiale Bosch e Shimano",
     "returnsTitle": "Reso entro 30 Giorni",
-    "returnsSub": "Ordine minimo 500 €",
+    "returnsSub": "Nessun ordine minimo",
     "assemblyTitle": "Premontata al 95%",
     "assemblySub": "Regolata e pronta all'uso"
   },
@@ -82,9 +82,6 @@
     "emptyTitle": "Il carrello è vuoto",
     "emptyDesc": "Scopri le nostre e-bike pluripremiate di Cube, Specialized e Riese & Müller.",
     "exploreBikes": "Scopri le E-Bike",
-    "minOrderNotice": "Attenzione all'ordine minimo:",
-    "minOrderShort": "Mancano ancora",
-    "minOrderMet": "Ordine minimo di 500 € raggiunto!",
     "freeShippingActive": "Spedizione gratuita attiva!",
     "stillMissing": "Ancora",
     "untilFreeShipping": "per la spedizione gratuita",
@@ -104,8 +101,7 @@
     "vatIncluded": "",
     "total": "Importo Totale:",
     "toCheckout": "Procedi alla Cassa",
-    "payCrypto": "Paga con Crypto & Risparmia il 10%",
-    "minOrderNotMetBtn": "Ordine minimo di 500 € non raggiunto"
+    "payCrypto": "Paga con Crypto & Risparmia il 10%"
   },
   "checkout": {
     "heading": "Cassa & Spedizione",
@@ -155,7 +151,7 @@
     "service": "Servizio & Negozio",
     "legal": "Note Legali & Termini",
     "allRights": "Tutti i diritti riservati.",
-    "priceNote": "Ordine minimo 500,00 € · Spedizione gratuita da 1.000,00 €"
+    "priceNote": "Nessun ordine minimo · Spedizione gratuita da 1.000,00 €"
   },
   "seo": {
     "titleTail": "ordina online",

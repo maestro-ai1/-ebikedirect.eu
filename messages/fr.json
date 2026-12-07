@@ -17,7 +17,7 @@
     "brands": "Marques"
   },
   "announcements": {
-    "minOrder": "Commande minimum 500 € · Livraison sur palette",
+    "minOrder": "Pas de commande minimum · Livraison sur palette",
     "freeShipping": "Livraison gratuite par transporteur dès 1 000 €",
     "cryptoDiscount": "10 % de remise supplémentaire en cas de paiement en crypto (USDT / BTC)",
     "trustpilot": "Trustpilot 4,9/5 · Plus de 5 000 avis clients européens vérifiés"
@@ -30,7 +30,7 @@
     "warrantyTitle": "Garantie de 2 ans",
     "warrantySub": "Garantie spécialisée Bosch et Shimano",
     "returnsTitle": "Droit de retour",
-    "returnsSub": "Commande minimum 500 €",
+    "returnsSub": "Pas de commande minimum",
     "assemblyTitle": "Pré-assemblé",
     "assemblySub": "Réglé et contrôlé, prêt à rouler"
   },
@@ -82,9 +82,6 @@
     "emptyTitle": "Votre panier est vide",
     "emptyDesc": "Découvrez nos vélos électriques premium de Cube, Specialized, Riese & Müller.",
     "exploreBikes": "Voir les vélos électriques",
-    "minOrderNotice": "Commande minimum :",
-    "minOrderShort": "Il manque encore",
-    "minOrderMet": "Le minimum de commande de 500 € est atteint !",
     "freeShippingActive": "Livraison gratuite activée !",
     "stillMissing": "Encore",
     "untilFreeShipping": "pour la livraison gratuite",
@@ -104,8 +101,7 @@
     "vatIncluded": "",
     "total": "Total :",
     "toCheckout": "Passer la commande",
-    "payCrypto": "Payer en crypto et économiser 10 %",
-    "minOrderNotMetBtn": "Minimum de commande de 500 € non atteint"
+    "payCrypto": "Payer en crypto et économiser 10 %"
   },
   "checkout": {
     "heading": "Paiement et expédition",
@@ -155,7 +151,7 @@
     "service": "Service et boutique",
     "legal": "Mentions légales et politiques",
     "allRights": "Tous droits réservés.",
-    "priceNote": "Commande minimum 500,00 € · Livraison gratuite dès 1 000,00 €"
+    "priceNote": "Pas de commande minimum · Livraison gratuite dès 1 000,00 €"
   },
   "seo": {
     "titleTail": "commander en ligne",

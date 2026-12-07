@@ -17,7 +17,7 @@
     "brands": "Merken"
   },
   "announcements": {
-    "minOrder": "Minimale bestelwaarde €500 · Professionele palletlevering",
+    "minOrder": "Geen minimale bestelwaarde · Professionele palletlevering",
     "freeShipping": "Gratis verzending in Europa vanaf €1.000",
     "cryptoDiscount": "10% Extra Korting bij betaling met crypto (USDT / BTC)",
     "trustpilot": "Trustpilot 4.9/5 · Meer dan 5.000 geverifieerde Europese reviews"
@@ -30,7 +30,7 @@
     "warrantyTitle": "2 Jaar Fabrieksgarantie",
     "warrantySub": "Bosch & Shimano vakgarantie",
     "returnsTitle": "30 Dagen Bedenktijd",
-    "returnsSub": "Minimale bestelling €500",
+    "returnsSub": "Geen minimale bestelwaarde",
     "assemblyTitle": "95% Rijklaar gemonteerd",
     "assemblySub": "Afgesteld & getest"
   },
@@ -82,9 +82,6 @@
     "emptyTitle": "Uw winkelwagen is leeg",
     "emptyDesc": "Ontdek onze hoogwaardige e-bikes van Cube, Specialized en Riese & Müller.",
     "exploreBikes": "E-Bikes bekijken",
-    "minOrderNotice": "Let op de minimale bestelwaarde:",
-    "minOrderShort": "Nog nodig:",
-    "minOrderMet": "Minimale bestelwaarde van €500 bereikt!",
     "freeShippingActive": "Gratis verzending actief!",
     "stillMissing": "Nog",
     "untilFreeShipping": "tot gratis verzending",
@@ -104,8 +101,7 @@
     "vatIncluded": "",
     "total": "Totaalbedrag:",
     "toCheckout": "Naar de Kassa",
-    "payCrypto": "Betaal met Crypto & Bespaar 10%",
-    "minOrderNotMetBtn": "Minimale bestelwaarde van €500 niet bereikt"
+    "payCrypto": "Betaal met Crypto & Bespaar 10%"
   },
   "checkout": {
     "heading": "Kassa & Levering",
@@ -155,7 +151,7 @@
     "service": "Service & Winkel",
     "legal": "Juridisch & Beleid",
     "allRights": "Alle rechten voorbehouden.",
-    "priceNote": "Minimale bestelling €500,00 · Gratis verzending vanaf €1.000,00"
+    "priceNote": "Geen minimale bestelwaarde · Gratis verzending vanaf €1.000,00"
   },
   "seo": {
     "titleTail": "online bestellen",

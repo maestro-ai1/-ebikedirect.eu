@@ -12,7 +12,6 @@ import { backup } from '@/lib/backup';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-const MIN_ORDER = 500;
 const FREE_SHIPPING = 1000;
 const SHIPPING = 49;
 
@@ -72,7 +71,6 @@ export async function POST(req: Request) {
   if (!lines.length) return NextResponse.json({ error: orderError(lang, 'empty') }, { status: 400 });
 
   const subtotal = lines.reduce((s, l) => s + l.unit * l.qty, 0);
-  if (subtotal < MIN_ORDER) return NextResponse.json({ error: orderError(lang, 'min', new Intl.NumberFormat(({ de: 'de-DE', fr: 'fr-FR', nl: 'nl-NL', it: 'it-IT', es: 'es-ES', pt: 'pt-PT', en: 'en-IE' } as Record<string, string>)[lang], { style: 'currency', currency: 'EUR' }).format(MIN_ORDER)) }, { status: 400 });
   const discount = payment === 'crypto' ? Math.round(subtotal * 10) / 100 : 0; // 10 % on goods, only when crypto is chosen
   const shipping = subtotal >= FREE_SHIPPING ? 0 : SHIPPING;
   const total = Math.round((subtotal - discount + shipping) * 100) / 100;

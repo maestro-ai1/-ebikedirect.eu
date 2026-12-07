@@ -17,7 +17,7 @@
     "brands": "Marcas"
   },
   "announcements": {
-    "minOrder": "Encomenda mínima de 500 € · Entrega em palete",
+    "minOrder": "Sem encomenda mínima · Entrega em palete",
     "freeShipping": "Transporte gratuito em paletes a partir de 1 000 €",
     "cryptoDiscount": "10% de desconto extra em pagamentos com cripto (USDT / BTC)",
     "trustpilot": "Trustpilot 4,9/5 · Mais de 5 000 avaliações europeias verificadas"
@@ -30,7 +30,7 @@
     "warrantyTitle": "Garantia de 2 anos",
     "warrantySub": "Garantia especializada Bosch e Shimano",
     "returnsTitle": "Direito de devolução",
-    "returnsSub": "Encomenda mínima de 500 €",
+    "returnsSub": "Sem encomenda mínima",
     "assemblyTitle": "Pré-montada",
     "assemblySub": "Afinada e verificada, pronta a pedalar"
   },
@@ -82,9 +82,6 @@
     "emptyTitle": "O seu carrinho está vazio",
     "emptyDesc": "Descubra as nossas bicicletas elétricas premium da Cube, Specialized, Riese & Müller.",
     "exploreBikes": "Ver bicicletas elétricas",
-    "minOrderNotice": "Encomenda mínima:",
-    "minOrderShort": "Faltam ainda",
-    "minOrderMet": "O valor mínimo de encomenda de 500 € foi atingido!",
     "freeShippingActive": "Transporte gratuito ativo!",
     "stillMissing": "Faltam",
     "untilFreeShipping": "para transporte gratuito",
@@ -104,8 +101,7 @@
     "vatIncluded": "",
     "total": "Total:",
     "toCheckout": "Finalizar compra",
-    "payCrypto": "Pagar com cripto e poupar 10%",
-    "minOrderNotMetBtn": "Encomenda mínima de 500 € não atingida"
+    "payCrypto": "Pagar com cripto e poupar 10%"
   },
   "checkout": {
     "heading": "Pagamento e envio",
@@ -155,7 +151,7 @@
     "service": "Serviço e loja",
     "legal": "Informação legal e políticas",
     "allRights": "Todos os direitos reservados.",
-    "priceNote": "Encomenda mínima 500,00 € · Transporte gratuito a partir de 1 000,00 €"
+    "priceNote": "Sem encomenda mínima · Transporte gratuito a partir de 1 000,00 €"
   },
   "seo": {
     "titleTail": "encomendar online",

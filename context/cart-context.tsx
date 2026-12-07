@@ -33,15 +33,11 @@ interface CartContextType {
   shippingFee: number;
   vatAmount: number; // 19% German MwSt included
   finalTotal: number;
-  isMinOrderMet: boolean;
-  minOrderThreshold: number;
-  minOrderRemaining: number;
   freeShippingThreshold: number;
   freeShippingRemaining: number;
   isFreeShipping: boolean;
 }
 
-const MIN_ORDER_THRESHOLD = 500; // 500 Euro
 const FREE_SHIPPING_THRESHOLD = 1000; // 1,000 Euro
 const STANDARD_SHIPPING_FEE = 49; // Insured heavy freight
 
@@ -150,9 +146,6 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const totalItemsCount = items.reduce((sum, item) => sum + item.quantity, 0);
   const subtotal = items.reduce((sum, item) => sum + item.unitPrice * item.quantity, 0);
 
-  const isMinOrderMet = subtotal >= MIN_ORDER_THRESHOLD;
-  const minOrderRemaining = Math.max(0, MIN_ORDER_THRESHOLD - subtotal);
-
   const isFreeShipping = subtotal >= FREE_SHIPPING_THRESHOLD;
   const freeShippingRemaining = Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal);
   const shippingFee = items.length === 0 ? 0 : isFreeShipping ? 0 : STANDARD_SHIPPING_FEE;
@@ -190,9 +183,6 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         shippingFee,
         vatAmount,
         finalTotal,
-        isMinOrderMet,
-        minOrderThreshold: MIN_ORDER_THRESHOLD,
-        minOrderRemaining,
         freeShippingThreshold: FREE_SHIPPING_THRESHOLD,
         freeShippingRemaining,
         isFreeShipping
