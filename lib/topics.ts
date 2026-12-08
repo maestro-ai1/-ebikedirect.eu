@@ -21,6 +21,7 @@ export function prettyKeyword(keyword: string, lang: TopicLang, names: string[])
     if (/^e-bikes?$/i.test(w)) return lang === 'de' ? `E-Bike${/s$/i.test(w) ? 's' : ''}` : w.toLowerCase();
     if (ACRONYM.test(w)) return w.toUpperCase();
     if (/^emtb$/i.test(w)) return 'eMTB';
+    if (lang === 'de' && w.toLowerCase() === 'electric') return 'Electric';
     if (lang === 'de' && /^e-mountain/i.test(w)) return 'E-M' + w.slice(3);
     const p = proper.get(w.toLowerCase());
     if (p) return p;
