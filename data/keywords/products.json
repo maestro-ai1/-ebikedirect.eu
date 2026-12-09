@@ -31,6 +31,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -165,6 +177,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -205,6 +223,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -269,6 +299,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "leichtes e bike",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 24
     }
    ],
    "faq": [
@@ -309,6 +345,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -361,6 +409,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -425,6 +479,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -477,6 +537,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 27
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -523,6 +589,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 27
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -715,6 +787,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "leichtes e bike",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 24
     }
    ],
    "faq": [
@@ -825,6 +903,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -864,6 +954,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": []
@@ -885,6 +981,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -982,6 +1090,18 @@
      "intent": "T",
      "volume": 140,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -1110,6 +1230,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 10
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
     }
    ],
    "faq": [
@@ -1162,6 +1288,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 10
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
     }
    ],
    "faq": [
@@ -1214,6 +1346,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 10
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
     }
    ],
    "faq": [
@@ -1324,6 +1462,12 @@
      "intent": "T",
      "volume": 70,
      "kd": 10
+    },
+    {
+     "keyword": "e bike faltbar",
+     "intent": "C",
+     "volume": 260,
+     "kd": 25
     }
    ],
    "faq": [
@@ -1644,6 +1788,12 @@
      "intent": "T",
      "volume": 1000,
      "kd": 16
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -1988,6 +2138,12 @@
      "intent": "T",
      "volume": 1000,
      "kd": 16
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -2344,6 +2500,12 @@
      "intent": "T",
      "volume": 720,
      "kd": 9
+    },
+    {
+     "keyword": "leichtes e bike",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 24
     }
    ],
    "faq": [
@@ -2804,6 +2966,12 @@
      "intent": "T",
      "volume": 210,
      "kd": 15
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -3112,6 +3280,12 @@
      "intent": "T",
      "volume": 590,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -3176,6 +3350,12 @@
      "intent": "T",
      "volume": 590,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -3386,6 +3566,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -3432,6 +3624,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -3636,6 +3840,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -3706,6 +3922,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -3980,6 +4202,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -4096,6 +4330,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -4224,6 +4470,24 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -4276,6 +4540,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -4316,6 +4592,24 @@
      "intent": "T",
      "volume": 1300,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -4380,6 +4674,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -4742,6 +5048,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -5764,6 +6076,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -5968,6 +6286,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -6026,6 +6350,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -6452,6 +6782,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -6586,6 +6922,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -6872,6 +7214,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -7228,6 +7576,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -7438,6 +7792,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -7496,6 +7856,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -8582,6 +8948,18 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -8628,6 +9006,18 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -8680,6 +9070,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -8726,6 +9122,18 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -8842,6 +9250,24 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "leichtes e bike",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 24
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike leicht",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 17
     }
    ],
    "faq": [
@@ -9040,6 +9466,24 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -9238,6 +9682,24 @@
      "intent": "T",
      "volume": 880,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -10576,6 +11038,18 @@
      "intent": "T",
      "volume": 1600,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -10902,6 +11376,24 @@
      "intent": "T",
      "volume": 1900,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "shimano e bike",
+     "intent": "T",
+     "volume": 480,
+     "kd": 22
+    },
+    {
+     "keyword": "shimano motoren e bike",
+     "intent": "C",
+     "volume": 210,
+     "kd": 11
     }
    ],
    "faq": [
@@ -10960,6 +11452,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11024,6 +11522,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11088,6 +11592,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11152,6 +11662,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11210,6 +11726,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11356,6 +11878,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11420,6 +11948,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11472,6 +12006,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -11511,6 +12063,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11651,6 +12209,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11697,6 +12261,18 @@
      "intent": "T",
      "volume": 1900,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -11743,6 +12319,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -11789,6 +12383,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11853,6 +12453,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -11923,6 +12529,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -12045,6 +12657,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -12125,6 +12755,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -12223,6 +12859,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -12287,6 +12929,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -12351,6 +12999,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -12705,6 +13359,18 @@
      "intent": "T",
      "volume": 140,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -12821,6 +13487,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -12872,6 +13544,18 @@
      "keyword": "giant trekking e bike",
      "intent": "T",
      "volume": 260,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
      "kd": 22
     }
    ],
@@ -12925,6 +13609,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -12995,6 +13691,12 @@
      "intent": "T",
      "volume": 140,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -13111,6 +13813,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -13157,6 +13871,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -13197,6 +13923,12 @@
      "intent": "T",
      "volume": 260,
      "kd": 22
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -13325,6 +14057,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -13383,6 +14127,12 @@
      "intent": "T",
      "volume": 140,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -13423,6 +14173,12 @@
      "intent": "T",
      "volume": 260,
      "kd": 22
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -13539,6 +14295,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -14029,6 +14797,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -14081,6 +14861,12 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -14151,6 +14937,12 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -14209,6 +15001,18 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -14267,6 +15071,18 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -14985,6 +15801,18 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -15037,6 +15865,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -15071,6 +15911,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -15403,6 +16255,18 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -15461,6 +16325,18 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -15589,6 +16465,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -15699,6 +16587,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -15821,6 +16721,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -15873,6 +16785,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16047,6 +16971,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16099,6 +17035,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16151,6 +17099,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16413,6 +17373,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": []
@@ -16446,6 +17412,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16696,6 +17674,18 @@
      "intent": "C",
      "volume": 720,
      "kd": 25
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16812,6 +17802,18 @@
      "intent": "T",
      "volume": 480,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16864,6 +17866,18 @@
      "intent": "C",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -16922,6 +17936,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -16974,6 +17994,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -17038,6 +18070,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -17078,6 +18122,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -17124,6 +18186,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -17170,6 +18244,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -17222,6 +18308,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -17262,6 +18360,24 @@
      "intent": "C",
      "volume": 30,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -17302,6 +18418,24 @@
      "intent": "C",
      "volume": 30,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -17342,6 +18476,24 @@
      "intent": "C",
      "volume": 30,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -17388,6 +18540,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -17428,6 +18592,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -17474,6 +18656,24 @@
      "intent": "C",
      "volume": 30,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -17526,6 +18726,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -17724,6 +18930,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -17788,6 +19000,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
     }
    ],
    "faq": [
@@ -17846,6 +19064,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -17904,6 +19128,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -17968,6 +19210,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -18014,6 +19262,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -18066,6 +19332,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -18118,6 +19396,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -18164,6 +19448,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -18222,6 +19518,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -18292,6 +19606,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -18338,6 +19658,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -18402,6 +19740,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -18460,6 +19804,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -18512,6 +19862,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -18552,6 +19914,24 @@
      "intent": "C",
      "volume": 30,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -18598,6 +19978,18 @@
      "intent": "C",
      "volume": 20,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -18644,6 +20036,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 20
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -18696,6 +20100,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -18806,6 +20222,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -18858,6 +20286,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -18910,6 +20344,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -18962,6 +20408,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -19020,6 +20472,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -19066,6 +20524,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19106,6 +20582,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19146,6 +20640,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19186,6 +20698,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19232,6 +20756,24 @@
      "intent": "C",
      "volume": 2400,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -19278,6 +20820,24 @@
      "intent": "C",
      "volume": 2400,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19406,6 +20966,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19476,6 +21048,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -19540,6 +21118,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19592,6 +21182,24 @@
      "intent": "C",
      "volume": 2400,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -19644,6 +21252,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19690,6 +21316,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19742,6 +21380,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 5
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19800,6 +21456,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 5
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19858,6 +21526,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 5
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -19998,6 +21678,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20068,6 +21760,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -20132,6 +21830,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20196,6 +21906,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20336,6 +22058,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20400,6 +22134,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20464,6 +22210,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20528,6 +22286,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20668,6 +22438,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -20814,6 +22596,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -20884,6 +22672,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -21024,6 +22818,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -21088,6 +22894,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -21310,6 +23122,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "leichtes e bike",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 24
     }
    ],
    "faq": [
@@ -21456,6 +23274,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -21526,6 +23350,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -21590,6 +23420,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -21642,6 +23484,12 @@
      "intent": "T",
      "volume": 10,
      "kd": 4
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -21712,6 +23560,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -21782,6 +23636,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -21846,6 +23706,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -21986,6 +23858,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -22132,6 +24016,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -22202,6 +24092,12 @@
      "intent": "T",
      "volume": 210,
      "kd": 22
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -22528,6 +24424,18 @@
      "intent": "T",
      "volume": 590,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -22562,6 +24470,24 @@
      "intent": "C",
      "volume": 880,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
+    },
+    {
+     "keyword": "shimano e bike",
+     "intent": "T",
+     "volume": 480,
+     "kd": 22
     }
    ],
    "faq": [
@@ -23058,6 +24984,24 @@
      "intent": "C",
      "volume": 880,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
+    },
+    {
+     "keyword": "shimano e bike",
+     "intent": "T",
+     "volume": 480,
+     "kd": 22
     }
    ],
    "faq": [
@@ -23098,6 +25042,24 @@
      "intent": "C",
      "volume": 880,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
+    },
+    {
+     "keyword": "shimano e bike",
+     "intent": "T",
+     "volume": 480,
+     "kd": 22
     }
    ],
    "faq": [
@@ -23606,6 +25568,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -23664,6 +25632,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24008,6 +25982,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -24029,6 +26027,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24057,6 +26079,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24085,6 +26131,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24113,6 +26183,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -24134,6 +26228,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -24155,6 +26273,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -24176,6 +26318,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -24197,6 +26363,30 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24243,6 +26433,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24313,6 +26509,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24365,6 +26567,12 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24417,6 +26625,12 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24487,6 +26701,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24633,6 +26853,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24697,6 +26923,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24837,6 +27069,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -24883,6 +27121,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -24929,6 +27179,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -24993,6 +27255,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25039,6 +27307,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -25091,6 +27371,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25155,6 +27441,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25295,6 +27587,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25359,6 +27657,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25405,6 +27709,12 @@
      "intent": "T",
      "volume": 320,
      "kd": 13
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25451,6 +27761,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25503,6 +27825,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25543,6 +27877,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25589,6 +27935,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25629,6 +27987,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25675,6 +28045,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25715,6 +28097,12 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25761,6 +28149,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25813,6 +28207,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25865,6 +28271,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25905,6 +28323,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25939,6 +28369,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -25979,6 +28421,24 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26013,6 +28473,24 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26059,6 +28537,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26111,6 +28601,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26151,6 +28653,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26185,6 +28699,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26219,6 +28745,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26259,6 +28797,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike 20 zoll",
+     "intent": "T",
+     "volume": 2400,
+     "kd": 16
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -26292,6 +28848,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26344,6 +28912,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26390,6 +28970,18 @@
      "intent": "C",
      "volume": 4400,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26442,6 +29034,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -26482,6 +29080,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26528,6 +29138,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26580,6 +29202,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26620,6 +29254,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26654,6 +29300,24 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26688,6 +29352,24 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26722,6 +29404,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26756,6 +29450,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26790,6 +29496,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26836,6 +29554,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26876,6 +29606,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26910,6 +29652,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -26956,6 +29710,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -27002,6 +29768,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -27029,6 +29813,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -27056,6 +29858,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -27089,6 +29909,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -27129,6 +29961,18 @@
      "intent": "T",
      "volume": 320,
      "kd": 21
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -27175,6 +30019,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -27565,6 +30421,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -27809,6 +30671,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -28023,6 +30891,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike 29 zoll",
+     "intent": "C",
+     "volume": 880,
+     "kd": 10
     }
    ],
    "faq": [
@@ -28261,6 +31135,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28313,6 +31193,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28429,6 +31315,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28487,6 +31379,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28539,6 +31437,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28585,6 +31489,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28631,6 +31541,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28805,6 +31721,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28851,6 +31773,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -28897,6 +31825,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -29007,6 +31941,12 @@
      "intent": "T",
      "volume": 1900,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -29603,6 +32543,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
     }
    ],
    "faq": [
@@ -29725,6 +32671,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
     }
    ],
    "faq": [
@@ -30291,6 +33243,18 @@
      "intent": "C",
      "volume": 4400,
      "kd": 23
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -30425,6 +33389,24 @@
      "intent": "T",
      "volume": 480,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -30553,6 +33535,24 @@
      "intent": "T",
      "volume": 480,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -30605,6 +33605,24 @@
      "intent": "T",
      "volume": 480,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -30727,6 +33745,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30748,6 +33784,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30769,6 +33823,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30790,6 +33862,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30811,6 +33901,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30838,6 +33946,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30859,6 +33985,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30880,6 +34024,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30901,6 +34063,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30922,6 +34102,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -30943,6 +34141,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -31098,6 +34314,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -31226,6 +34454,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -31266,6 +34506,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -31312,6 +34564,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -31358,6 +34622,24 @@
      "intent": "T",
      "volume": 1300,
      "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike 28 zoll",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 22
     }
    ],
    "faq": [
@@ -31398,6 +34680,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -31438,6 +34732,18 @@
      "intent": "T",
      "volume": 1300,
      "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -31566,6 +34872,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -31630,6 +34942,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -32684,6 +36002,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -32699,7 +36035,38 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "damen e bike kaufen",
+     "intent": "T",
+     "volume": 590,
+     "kd": 24
+    },
+    {
+     "keyword": "damen ebike mit mittelmotor",
+     "intent": "T",
+     "volume": 480,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -32726,7 +36093,20 @@
     "intent": "T",
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -32856,6 +36236,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -32902,6 +36294,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -32929,6 +36339,24 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -33002,7 +36430,38 @@
     "intent": "T",
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "damen e bike kaufen",
+     "intent": "T",
+     "volume": 590,
+     "kd": 24
+    },
+    {
+     "keyword": "damen ebike mit mittelmotor",
+     "intent": "T",
+     "volume": 480,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33047,6 +36506,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -33105,6 +36576,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -33145,7 +36628,20 @@
     "intent": "T",
     "source": "product name, no bank keyword"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33172,7 +36668,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33205,6 +36714,18 @@
      "intent": "T",
      "volume": 30,
      "kd": 9
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -33355,6 +36876,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -33428,7 +36967,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33455,7 +37007,38 @@
     "intent": "T",
     "source": "product name, no bank keyword"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "damen e bike kaufen",
+     "intent": "T",
+     "volume": 590,
+     "kd": 24
+    },
+    {
+     "keyword": "damen ebike mit mittelmotor",
+     "intent": "T",
+     "volume": 480,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33552,6 +37135,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -33732,6 +37327,18 @@
      "intent": "T",
      "volume": 30,
      "kd": 9
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -33760,7 +37367,38 @@
     "intent": "T",
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "damen e bike kaufen",
+     "intent": "T",
+     "volume": 590,
+     "kd": 24
+    },
+    {
+     "keyword": "damen ebike mit mittelmotor",
+     "intent": "T",
+     "volume": 480,
+     "kd": 16
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33787,7 +37425,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "e bike trekking",
@@ -33832,6 +37483,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -33896,6 +37559,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -33954,6 +37623,12 @@
      "intent": "T",
      "volume": 590,
      "kd": 14
+    },
+    {
+     "keyword": "e bike 45 kmh",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34018,6 +37693,12 @@
      "intent": "T",
      "volume": 590,
      "kd": 14
+    },
+    {
+     "keyword": "e bike 45 kmh",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34158,6 +37839,12 @@
      "intent": "T",
      "volume": 590,
      "kd": 14
+    },
+    {
+     "keyword": "e bike 45 kmh",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34228,6 +37915,12 @@
      "intent": "T",
      "volume": 30,
      "kd": 13
+    },
+    {
+     "keyword": "e bike 45 kmh",
+     "intent": "C",
+     "volume": 720,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34298,6 +37991,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34356,6 +38055,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34414,6 +38119,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34472,6 +38183,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34542,6 +38259,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34676,6 +38399,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34798,6 +38527,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34862,6 +38597,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -34908,6 +38649,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -34935,6 +38694,24 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": []
@@ -35038,6 +38815,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -35102,6 +38885,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -35166,6 +38955,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -35230,6 +39025,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 15
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -35276,6 +39077,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -35310,6 +39117,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -36268,6 +40087,18 @@
      "intent": "T",
      "volume": 210,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -36624,6 +40455,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -36682,6 +40519,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -36740,6 +40583,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -36798,6 +40647,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -36856,6 +40711,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -38568,6 +42429,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -38620,6 +42487,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -38672,6 +42545,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -40034,6 +43913,24 @@
      "intent": "C",
      "volume": 5400,
      "kd": 30
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike faltbar",
+     "intent": "C",
+     "volume": 260,
+     "kd": 25
     }
    ],
    "faq": [
@@ -40080,6 +43977,24 @@
      "intent": "C",
      "volume": 5400,
      "kd": 30
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike faltbar",
+     "intent": "C",
+     "volume": 260,
+     "kd": 25
     }
    ],
    "faq": [
@@ -40126,6 +44041,24 @@
      "intent": "C",
      "volume": 5400,
      "kd": 30
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike faltbar",
+     "intent": "C",
+     "volume": 260,
+     "kd": 25
     }
    ],
    "faq": [
@@ -40172,6 +44105,24 @@
      "intent": "C",
      "volume": 5400,
      "kd": 30
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    },
+    {
+     "keyword": "e bike faltbar",
+     "intent": "C",
+     "volume": 260,
+     "kd": 25
     }
    ],
    "faq": [
@@ -40224,6 +44175,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40257,6 +44220,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40290,6 +44265,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40323,6 +44310,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40356,6 +44355,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40389,6 +44400,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40422,6 +44445,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40455,6 +44490,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": []
@@ -40494,6 +44541,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -40534,6 +44587,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -40574,6 +44639,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -40614,6 +44691,18 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -40654,6 +44743,12 @@
      "intent": "C",
      "volume": 1600,
      "kd": 17
+    },
+    {
+     "keyword": "e-bike lastenräder",
+     "intent": "T",
+     "volume": 880,
+     "kd": 14
     }
    ],
    "faq": [
@@ -41688,6 +45783,12 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -42284,6 +46385,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42348,6 +46461,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42412,6 +46537,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42476,6 +46613,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42540,6 +46689,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42604,6 +46765,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42668,6 +46841,18 @@
      "intent": "C",
      "volume": 140,
      "kd": 7
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42732,6 +46917,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42796,6 +46993,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42860,6 +47069,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42924,6 +47145,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -42988,6 +47221,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43052,6 +47297,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43116,6 +47373,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43180,6 +47449,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43244,6 +47525,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43308,6 +47601,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43372,6 +47677,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43436,6 +47753,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43500,6 +47829,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43564,6 +47905,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43628,6 +47981,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43698,6 +48063,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43768,6 +48139,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43832,6 +48209,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -43896,6 +48285,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -44042,6 +48443,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44112,6 +48519,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44182,6 +48595,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44252,6 +48671,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44322,6 +48747,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44772,6 +49203,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "leichtes e bike",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 24
     }
    ],
    "faq": [
@@ -44836,6 +49273,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -44900,6 +49349,18 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
     }
    ],
    "faq": [
@@ -45122,6 +49583,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 12
+    },
+    {
+     "keyword": "leichtes e bike",
+     "intent": "C",
+     "volume": 3600,
+     "kd": 24
     }
    ],
    "faq": [
@@ -54736,7 +59203,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "diamant ebike",
@@ -54781,7 +59261,20 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "diamant ebike",
@@ -54826,7 +59319,20 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "diamant ebike",
@@ -54871,7 +59377,20 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "ebike bosch mittelmotor",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 22
+    }
+   ],
    "faq": [
     {
      "keyword": "diamant ebike",
@@ -54940,6 +59459,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -54998,6 +59523,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55056,6 +59587,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55114,6 +59651,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55172,6 +59715,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55230,6 +59779,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55288,6 +59843,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55346,6 +59907,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55404,6 +59971,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55462,6 +60035,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55520,6 +60099,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55578,6 +60163,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55630,6 +60221,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55682,6 +60279,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55734,6 +60337,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55792,6 +60401,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "ebike damen",
+     "intent": "C",
+     "volume": 4400,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55850,6 +60465,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55908,6 +60529,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -55966,6 +60593,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56024,6 +60657,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56082,6 +60721,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56140,6 +60785,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56198,6 +60849,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56256,6 +60913,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56314,6 +60977,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56372,6 +61041,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56430,6 +61105,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [
@@ -56488,6 +61169,12 @@
      "intent": "T",
      "volume": 1300,
      "kd": 18
+    },
+    {
+     "keyword": "e bike mittelmotor",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 19
     }
    ],
    "faq": [

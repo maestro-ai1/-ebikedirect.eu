@@ -11,7 +11,7 @@ const PRICE_WORD = /preis|price|prix/i;
 const BUY = /kaufen|\bbuy\b|acheter|achat|bestellen|\bshop\b/i;
 
 const ACRONYM = /^(ktm|mtb|vtt|vae|uk|bmx|abs|bh|gps|usb|led|co2|xxl|suv)$/i;
-const DE_NOUN = /^(fahrr[aä]d.*|.*rad|.*r[aä]der|.*bikes?|damen|herren|kinder|jugend|trekking|city|gravel|preise?|set|multitool|flickzeug|werkzeug|.*pumpe|.*klingel|.*helm|.*schloss|.*tasche|.*taschen|.*korb|.*licht|sattel|lenker|griffe|pedale|akku|motor|zoll|angebote?|händler|modelle|mountain|fully|hardtail|ebike|ebikes)$/i;
+const DE_NOUN = /^(fahrr[aä]d.*|.*rad|.*r[aä]der|.*bikes?|damen|herren|kinder|jugend|trekking|city|gravel|preise?|set|multitool|flickzeug|werkzeug|.*pumpe|.*klingel|.*helm|.*schloss|.*tasche|.*taschen|.*korb|.*licht|sattel|lenker|griffe|pedale|akku|.*motor|.*motoren|bosch|shimano|zoll|angebote?|händler|modelle|mountain|fully|hardtail|ebike|ebikes)$/i;
 
 export function prettyKeyword(keyword: string, lang: TopicLang, names: string[]): string {
   const proper = new Map<string, string>();
@@ -39,7 +39,7 @@ export function buildTopics(keywords: string[], aspects: Aspect[], lang: TopicLa
   const taken = new Map<number, string>();
   const rest: string[] = [];
   for (const k of keywords.slice(0, list.length)) {
-    const want: AspectKey | null = PRICE.test(k) ? 'price' : BUY.test(k) ? 'delivery' : null;
+    const want: AspectKey | null = PRICE.test(k) ? 'price' : BUY.test(k) ? 'delivery' : lang === 'de' && /motor|shimano|bosch/i.test(k) ? 'motor' : lang === 'de' && /damen|herren|zoll|faltbar|klapp/i.test(k) ? 'frame' : null;
     const i = want ? list.findIndex((a, n) => a.key === want && !taken.has(n)) : -1;
     if (i >= 0) taken.set(i, k);
     else rest.push(k);
