@@ -318,12 +318,6 @@
    },
    "secondary": [
     {
-     "keyword": "tenways cgo600 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "tenways ebike",
      "intent": "T",
      "volume": 590,
@@ -346,6 +340,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 16
+    },
+    {
+     "keyword": "tenways electric bikes",
+     "intent": "T",
+     "volume": 40,
+     "kd": 10
     }
    ],
    "faq": [
@@ -614,11 +614,11 @@
    "brand": "Tenways",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "buy tenways ago x",
+    "keyword": "tenways ago x price",
+    "volume": 20,
+    "kd": 3,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -918,19 +918,13 @@
    "brand": "Tenways",
    "category": "E-City",
    "primary": {
-    "keyword": "buy tenways cgo600",
+    "keyword": "tenways cgo600 price",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "tenways cgo600 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
     {
      "keyword": "tenways ebike",
      "intent": "T",
@@ -954,6 +948,12 @@
      "intent": "T",
      "volume": 90,
      "kd": 16
+    },
+    {
+     "keyword": "tenways electric bikes",
+     "intent": "T",
+     "volume": 40,
+     "kd": 10
     }
    ],
    "faq": [
@@ -994,19 +994,13 @@
    "brand": "Tenways",
    "category": "E-City",
    "primary": {
-    "keyword": "buy tenways cgo800s",
+    "keyword": "tenways cgo800s price",
+    "volume": 10,
+    "kd": 3,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "tenways cgo800s price",
-     "intent": "T",
-     "volume": 10,
-     "kd": 3
-    },
     {
      "keyword": "tenways ebike",
      "intent": "T",
@@ -1030,15 +1024,15 @@
      "intent": "T",
      "volume": 90,
      "kd": 16
+    },
+    {
+     "keyword": "tenways electric bikes",
+     "intent": "T",
+     "volume": 40,
+     "kd": 10
     }
    ],
    "faq": [
-    {
-     "keyword": "tenways cgo800s",
-     "intent": "I",
-     "volume": 260,
-     "kd": 18
-    },
     {
      "keyword": "tenways electric bikes",
      "intent": "T",
@@ -1572,22 +1566,10 @@
      "kd": 14
     },
     {
-     "keyword": "brompton electric bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 27
-    },
-    {
      "keyword": "brompton ebike",
      "intent": "I",
      "volume": 720,
      "kd": 20
-    },
-    {
-     "keyword": "brompton electric bikes",
-     "intent": "I",
-     "volume": 590,
-     "kd": 13
     },
     {
      "keyword": "brompton bike price",
@@ -1648,22 +1630,10 @@
      "kd": 14
     },
     {
-     "keyword": "brompton electric bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 27
-    },
-    {
      "keyword": "brompton ebike",
      "intent": "I",
      "volume": 720,
      "kd": 20
-    },
-    {
-     "keyword": "brompton electric bikes",
-     "intent": "I",
-     "volume": 590,
-     "kd": 13
     },
     {
      "keyword": "brompton bike price",
@@ -1724,22 +1694,10 @@
      "kd": 14
     },
     {
-     "keyword": "brompton electric bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 27
-    },
-    {
      "keyword": "brompton ebike",
      "intent": "I",
      "volume": 720,
      "kd": 20
-    },
-    {
-     "keyword": "brompton electric bikes",
-     "intent": "I",
-     "volume": 590,
-     "kd": 13
     },
     {
      "keyword": "brompton bike price",
@@ -1800,22 +1758,10 @@
      "kd": 14
     },
     {
-     "keyword": "brompton electric bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 27
-    },
-    {
      "keyword": "brompton ebike",
      "intent": "I",
      "volume": 720,
      "kd": 20
-    },
-    {
-     "keyword": "brompton electric bikes",
-     "intent": "I",
-     "volume": 590,
-     "kd": 13
     },
     {
      "keyword": "brompton bike price",
@@ -1876,22 +1822,10 @@
      "kd": 14
     },
     {
-     "keyword": "brompton electric bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 27
-    },
-    {
      "keyword": "brompton ebike",
      "intent": "I",
      "volume": 720,
      "kd": 20
-    },
-    {
-     "keyword": "brompton electric bikes",
-     "intent": "I",
-     "volume": 590,
-     "kd": 13
     },
     {
      "keyword": "brompton bike price",
@@ -1952,22 +1886,10 @@
      "kd": 14
     },
     {
-     "keyword": "brompton electric bike",
-     "intent": "I",
-     "volume": 1600,
-     "kd": 27
-    },
-    {
      "keyword": "brompton ebike",
      "intent": "I",
      "volume": 720,
      "kd": 20
-    },
-    {
-     "keyword": "brompton electric bikes",
-     "intent": "I",
-     "volume": 590,
-     "kd": 13
     },
     {
      "keyword": "brompton bike price",
@@ -2940,12 +2862,6 @@
      "kd": 9
     },
     {
-     "keyword": "orbea denna h40",
-     "intent": "I",
-     "volume": 110,
-     "kd": 5
-    },
-    {
      "keyword": "orbea ebike",
      "intent": "I",
      "volume": 1300,
@@ -3350,19 +3266,13 @@
    "brand": "Scott",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "buy scott fastlane 20",
+    "keyword": "scott fastlane price",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "scott fastlane price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 7
-    },
     {
      "keyword": "scott gravel bike",
      "intent": "C",
@@ -3386,15 +3296,15 @@
      "intent": "C",
      "volume": 390,
      "kd": 14
+    },
+    {
+     "keyword": "scott ebikes",
+     "intent": "T",
+     "volume": 320,
+     "kd": 15
     }
    ],
    "faq": [
-    {
-     "keyword": "scott fastlane",
-     "intent": "I",
-     "volume": 140,
-     "kd": 7
-    },
     {
      "keyword": "scott fastlane e bike",
      "intent": "I",
@@ -3534,19 +3444,13 @@
      "kd": 19
     },
     {
-     "keyword": "giant defy advanced price",
-     "intent": "T",
-     "volume": 10,
-     "kd": 5
+     "keyword": "giant electric bicycles",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 16
     }
    ],
    "faq": [
-    {
-     "keyword": "giant defy advanced",
-     "intent": "I",
-     "volume": 880,
-     "kd": 18
-    },
     {
      "keyword": "giant bikes uk",
      "intent": "I",
@@ -5478,11 +5382,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy cube stereo hybrid one44 hpc race 800 800 wh 29 inch",
+    "keyword": "cube stereo hybrid price",
+    "volume": 10,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -13194,12 +13098,6 @@
    ],
    "faq": [
     {
-     "keyword": "gazelle makki load",
-     "intent": "I",
-     "volume": 20,
-     "kd": 6
-    },
-    {
      "keyword": "gazelle bikes",
      "intent": "I",
      "volume": 1000,
@@ -13497,12 +13395,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "gazelle eclipse t11",
-     "intent": "I",
-     "volume": 20,
-     "kd": 6
-    },
     {
      "keyword": "gazelle bikes",
      "intent": "I",
@@ -14902,19 +14794,13 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy giant fathom e+ ex",
+    "keyword": "giant fathom e+",
+    "volume": 140,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "giant fathom e+",
-     "intent": "T",
-     "volume": 140,
-     "kd": 5
-    },
     {
      "keyword": "giant electric bicycles",
      "intent": "C",
@@ -14935,6 +14821,12 @@
     },
     {
      "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
      "intent": "C",
      "volume": 1900,
      "kd": 22
@@ -16316,12 +16208,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike alltrail 6",
-     "intent": "I",
-     "volume": 50,
-     "kd": 7
-    },
-    {
      "keyword": "haibike ebike",
      "intent": "T",
      "volume": 390,
@@ -16390,12 +16276,6 @@
      "intent": "I",
      "volume": 170,
      "kd": 10
-    },
-    {
-     "keyword": "haibike alltrail 6",
-     "intent": "I",
-     "volume": 50,
-     "kd": 7
     },
     {
      "keyword": "haibike ebike",
@@ -16537,12 +16417,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike trekking 6.5",
-     "intent": "I",
-     "volume": 50,
-     "kd": 6
-    },
     {
      "keyword": "haibike electric",
      "intent": "T",
@@ -17152,12 +17026,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike alltrail 6",
-     "intent": "I",
-     "volume": 50,
-     "kd": 7
-    },
-    {
      "keyword": "haibike ebike",
      "intent": "T",
      "volume": 390,
@@ -17532,12 +17400,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike alltrail 6",
-     "intent": "I",
-     "volume": 50,
-     "kd": 7
-    },
-    {
      "keyword": "haibike ebike",
      "intent": "T",
      "volume": 390,
@@ -17678,12 +17540,6 @@
    ],
    "faq": [
     {
-     "keyword": "haibike trekking 6.5",
-     "intent": "I",
-     "volume": 50,
-     "kd": 6
-    },
-    {
      "keyword": "haibike electric",
      "intent": "T",
      "volume": 480,
@@ -17753,12 +17609,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike trekking 6.5",
-     "intent": "I",
-     "volume": 50,
-     "kd": 6
-    },
     {
      "keyword": "haibike electric",
      "intent": "T",
@@ -23414,11 +23264,11 @@
    "brand": "Kettler",
    "category": "E-City",
    "primary": {
-    "keyword": "buy kettler quadriga px5 rt 800 wh 28 inch",
+    "keyword": "kettler quadriga",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -28090,12 +27940,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 390,
-     "kd": 10
-    },
-    {
      "keyword": "orbea wild e bike",
      "intent": "I",
      "volume": 110,
@@ -28241,12 +28085,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 390,
-     "kd": 10
-    },
     {
      "keyword": "orbea wild e bike",
      "intent": "I",
@@ -28469,12 +28307,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 390,
-     "kd": 10
-    },
     {
      "keyword": "orbea wild e bike",
      "intent": "I",
@@ -28849,12 +28681,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild m10",
-     "intent": "I",
-     "volume": 590,
-     "kd": 14
-    },
     {
      "keyword": "orbea wild e bike",
      "intent": "I",
@@ -30708,12 +30534,6 @@
    },
    "secondary": [
     {
-     "keyword": "raymon tarok ultra price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 6
-    },
-    {
      "keyword": "raymon electric bike",
      "intent": "T",
      "volume": 260,
@@ -30736,6 +30556,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "raymon tarok ultra price",
+     "intent": "T",
+     "volume": 20,
+     "kd": 6
     }
    ],
    "faq": [
@@ -36856,11 +36682,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy trek powerfly+ fs 6 gen 4",
+    "keyword": "trek powerfly plus 6",
+    "volume": 10,
+    "kd": 2,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -37312,11 +37138,11 @@
    "brand": "Trek",
    "category": "E-City",
    "primary": {
-    "keyword": "buy trek district+ 2 lowstep",
+    "keyword": "trek district plus",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -37996,11 +37822,11 @@
    "brand": "Trek",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "buy trek allant+ fs 6 r10",
+    "keyword": "trek allant plus",
+    "volume": 20,
+    "kd": 22,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38072,11 +37898,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy trek rail+ 5 gen 5",
+    "keyword": "trek rail plus",
+    "volume": 50,
+    "kd": 19,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38330,6 +38156,12 @@
      "intent": "C",
      "volume": 1300,
      "kd": 17
+    },
+    {
+     "keyword": "trek electric bikes",
+     "intent": "T",
+     "volume": 720,
+     "kd": 14
     }
    ],
    "faq": [
@@ -39130,11 +38962,11 @@
    "brand": "Urban Arrow",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "buy urban arrow breeze 545 wh 26 inch",
+    "keyword": "urban arrow breeze price",
+    "volume": 20,
+    "kd": 16,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -39191,12 +39023,6 @@
      "keyword": "urban arrow ebike",
      "volume": 20,
      "kd": 10,
-     "intent": "T"
-    },
-    {
-     "keyword": "urban arrow breeze price",
-     "volume": 20,
-     "kd": 16,
      "intent": "T"
     }
    ]
@@ -39267,12 +39093,6 @@
      "keyword": "urban arrow ebike",
      "volume": 20,
      "kd": 10,
-     "intent": "T"
-    },
-    {
-     "keyword": "urban arrow breeze price",
-     "volume": 20,
-     "kd": 16,
      "intent": "T"
     }
    ]
@@ -43766,19 +43586,13 @@
    "brand": "Stromer",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "buy stromer st1",
+    "keyword": "stromer st1 price",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "stromer st1 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 9
-    },
     {
      "keyword": "stromer bike for sale",
      "intent": "T",
@@ -43802,15 +43616,15 @@
      "intent": "T",
      "volume": 20,
      "kd": 22
+    },
+    {
+     "keyword": "stromer ebikes",
+     "intent": "C",
+     "volume": 20,
+     "kd": 16
     }
    ],
    "faq": [
-    {
-     "keyword": "stromer st1",
-     "intent": "I",
-     "volume": 30,
-     "kd": 15
-    },
     {
      "keyword": "stromer bikes uk",
      "intent": "I",
@@ -43842,19 +43656,13 @@
    "brand": "Stromer",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "buy stromer st2",
+    "keyword": "stromer st2 price",
+    "volume": 20,
+    "kd": 19,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "stromer st2 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 19
-    },
     {
      "keyword": "stromer bike for sale",
      "intent": "T",
@@ -43878,15 +43686,15 @@
      "intent": "T",
      "volume": 20,
      "kd": 22
+    },
+    {
+     "keyword": "stromer ebikes",
+     "intent": "C",
+     "volume": 20,
+     "kd": 16
     }
    ],
    "faq": [
-    {
-     "keyword": "stromer st2",
-     "intent": "I",
-     "volume": 20,
-     "kd": 9
-    },
     {
      "keyword": "stromer bikes uk",
      "intent": "I",
@@ -43918,19 +43726,13 @@
    "brand": "Stromer",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "buy stromer st3",
+    "keyword": "stromer st3 price",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "stromer st3 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 5
-    },
     {
      "keyword": "stromer bike for sale",
      "intent": "T",
@@ -43954,15 +43756,15 @@
      "intent": "T",
      "volume": 20,
      "kd": 22
+    },
+    {
+     "keyword": "stromer ebikes",
+     "intent": "C",
+     "volume": 20,
+     "kd": 16
     }
    ],
    "faq": [
-    {
-     "keyword": "stromer st3",
-     "intent": "I",
-     "volume": 20,
-     "kd": 16
-    },
     {
      "keyword": "stromer bikes uk",
      "intent": "I",
@@ -44002,12 +43804,6 @@
    },
    "secondary": [
     {
-     "keyword": "stromer st5 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 16
-    },
-    {
      "keyword": "stromer bike for sale",
      "intent": "T",
      "volume": 20,
@@ -44030,6 +43826,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 22
+    },
+    {
+     "keyword": "stromer st5 price",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
     }
    ],
    "faq": [
@@ -44078,12 +43880,6 @@
    },
    "secondary": [
     {
-     "keyword": "stromer st7 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 3
-    },
-    {
      "keyword": "stromer bike for sale",
      "intent": "T",
      "volume": 20,
@@ -44106,6 +43902,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 22
+    },
+    {
+     "keyword": "stromer st7 price",
+     "intent": "T",
+     "volume": 20,
+     "kd": 3
     }
    ],
    "faq": [
@@ -44489,12 +44291,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "gazelle ultimate t11",
-     "intent": "I",
-     "volume": 20,
-     "kd": 6
-    },
     {
      "keyword": "gazelle bikes",
      "intent": "I",
@@ -44946,12 +44742,6 @@
    ],
    "faq": [
     {
-     "keyword": "gazelle makki load",
-     "intent": "I",
-     "volume": 20,
-     "kd": 6
-    },
-    {
      "keyword": "gazelle bikes",
      "intent": "I",
      "volume": 1000,
@@ -45021,12 +44811,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "gazelle makki load",
-     "intent": "I",
-     "volume": 20,
-     "kd": 6
-    },
     {
      "keyword": "gazelle bikes",
      "intent": "I",
@@ -45478,12 +45262,6 @@
    ],
    "faq": [
     {
-     "keyword": "haibike trekking 6.5",
-     "intent": "I",
-     "volume": 50,
-     "kd": 6
-    },
-    {
      "keyword": "haibike electric",
      "intent": "T",
      "volume": 480,
@@ -45553,12 +45331,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike trekking 6.5",
-     "intent": "I",
-     "volume": 50,
-     "kd": 6
-    },
     {
      "keyword": "haibike electric",
      "intent": "T",
@@ -45642,12 +45414,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike nduro 8 freeride",
-     "intent": "I",
-     "volume": 70,
-     "kd": 7
-    },
-    {
      "keyword": "haibike ebike",
      "intent": "T",
      "volume": 390,
@@ -45705,12 +45471,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike nduro 7",
-     "intent": "I",
-     "volume": 140,
-     "kd": 9
-    },
     {
      "keyword": "haibike nduro",
      "intent": "I",
@@ -45781,12 +45541,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike nduro 7",
-     "intent": "I",
-     "volume": 140,
-     "kd": 9
-    },
     {
      "keyword": "haibike nduro",
      "intent": "I",
@@ -46046,11 +45800,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy haibike hybe cf 11",
+    "keyword": "haibike hybe cf",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -46244,12 +45998,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike alltrail 6",
-     "intent": "I",
-     "volume": 50,
-     "kd": 7
-    },
-    {
      "keyword": "haibike ebike",
      "intent": "T",
      "volume": 390,
@@ -46318,12 +46066,6 @@
      "intent": "I",
      "volume": 170,
      "kd": 10
-    },
-    {
-     "keyword": "haibike alltrail 6",
-     "intent": "I",
-     "volume": 50,
-     "kd": 7
     },
     {
      "keyword": "haibike ebike",
@@ -46396,12 +46138,6 @@
      "kd": 10
     },
     {
-     "keyword": "haibike alltrail 6",
-     "intent": "I",
-     "volume": 50,
-     "kd": 7
-    },
-    {
      "keyword": "haibike ebike",
      "intent": "T",
      "volume": 390,
@@ -46470,12 +46206,6 @@
      "intent": "I",
      "volume": 170,
      "kd": 10
-    },
-    {
-     "keyword": "haibike alltrail 10.5 abs",
-     "intent": "I",
-     "volume": 10,
-     "kd": 5
     },
     {
      "keyword": "haibike ebike",
@@ -51898,11 +51628,11 @@
    "brand": "Cube",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "buy cube trike cargo hybrid 1500",
+    "keyword": "cube trike cargo",
+    "volume": 20,
+    "kd": 16,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -52126,11 +51856,11 @@
    "brand": "Cube",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "buy cube trike flatbed hybrid 750",
+    "keyword": "cube trike flatbed",
+    "volume": 10,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -57066,11 +56796,11 @@
    "brand": "KTM",
    "category": "E-Kinder",
    "primary": {
-    "keyword": "buy ktm macina mini me sx 26",
+    "keyword": "ktm macina mini me",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -57142,19 +56872,13 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy giant reign advanced e+ 0",
+    "keyword": "giant reign advanced e",
+    "volume": 10,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "giant reign advanced e",
-     "intent": "T",
-     "volume": 10,
-     "kd": 5
-    },
     {
      "keyword": "giant electric bicycles",
      "intent": "C",
@@ -57178,6 +56902,12 @@
      "intent": "T",
      "volume": 1000,
      "kd": 21
+    },
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
     }
    ],
    "faq": [
@@ -57226,12 +56956,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant reign advanced e",
-     "intent": "T",
-     "volume": 10,
-     "kd": 5
-    },
-    {
      "keyword": "giant electric bicycles",
      "intent": "C",
      "volume": 2400,
@@ -57254,6 +56978,12 @@
      "intent": "T",
      "volume": 1000,
      "kd": 21
+    },
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
     }
    ],
    "faq": [
@@ -57302,12 +57032,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant reign advanced e",
-     "intent": "T",
-     "volume": 10,
-     "kd": 5
-    },
-    {
      "keyword": "giant electric bicycles",
      "intent": "C",
      "volume": 2400,
@@ -57330,6 +57054,12 @@
      "intent": "T",
      "volume": 1000,
      "kd": 21
+    },
+    {
+     "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
     }
    ],
    "faq": [
@@ -58290,12 +58020,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant fathom e+",
-     "intent": "T",
-     "volume": 140,
-     "kd": 5
-    },
-    {
      "keyword": "giant electric bicycles",
      "intent": "C",
      "volume": 2400,
@@ -58315,6 +58039,12 @@
     },
     {
      "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
      "intent": "C",
      "volume": 1900,
      "kd": 22
@@ -58366,12 +58096,6 @@
    },
    "secondary": [
     {
-     "keyword": "giant fathom e+",
-     "intent": "T",
-     "volume": 140,
-     "kd": 5
-    },
-    {
      "keyword": "giant electric bicycles",
      "intent": "C",
      "volume": 2400,
@@ -58391,6 +58115,12 @@
     },
     {
      "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
      "intent": "C",
      "volume": 1900,
      "kd": 22
@@ -58434,19 +58164,13 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy giant fathom e+ 2",
+    "keyword": "giant fathom e plus 2",
+    "volume": 20,
+    "kd": 3,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "giant fathom e+",
-     "intent": "T",
-     "volume": 140,
-     "kd": 5
-    },
     {
      "keyword": "giant electric bicycles",
      "intent": "C",
@@ -58467,6 +58191,12 @@
     },
     {
      "keyword": "electric mountain bike uk",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 22
+    },
+    {
+     "keyword": "electric bikes mountain bike",
      "intent": "C",
      "volume": 1900,
      "kd": 22
@@ -58738,11 +58468,11 @@
    "brand": "Giant",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "buy giant defy advanced e+ elite 0",
+    "keyword": "giant defy advanced price",
+    "volume": 10,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -58770,19 +58500,13 @@
      "kd": 19
     },
     {
-     "keyword": "giant defy advanced price",
-     "intent": "T",
-     "volume": 10,
-     "kd": 5
+     "keyword": "giant electric bicycles",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 16
     }
    ],
    "faq": [
-    {
-     "keyword": "giant defy advanced",
-     "intent": "I",
-     "volume": 880,
-     "kd": 18
-    },
     {
      "keyword": "giant bikes uk",
      "intent": "I",
@@ -58846,19 +58570,13 @@
      "kd": 19
     },
     {
-     "keyword": "giant defy advanced price",
-     "intent": "T",
-     "volume": 10,
-     "kd": 5
+     "keyword": "giant electric bicycles",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 16
     }
    ],
    "faq": [
-    {
-     "keyword": "giant defy advanced",
-     "intent": "I",
-     "volume": 880,
-     "kd": 18
-    },
     {
      "keyword": "giant bikes uk",
      "intent": "I",
@@ -62122,12 +61840,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 390,
-     "kd": 10
-    },
-    {
      "keyword": "orbea wild e bike",
      "intent": "I",
      "volume": 110,
@@ -62273,12 +61985,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild m10",
-     "intent": "I",
-     "volume": 590,
-     "kd": 14
-    },
     {
      "keyword": "orbea wild e bike",
      "intent": "I",
@@ -63736,12 +63442,6 @@
    },
    "secondary": [
     {
-     "keyword": "tenways cgo600 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "bicycle rack",
      "intent": "T",
      "volume": 1300,
@@ -63761,6 +63461,12 @@
     },
     {
      "keyword": "bike carrier for sale",
+     "intent": "T",
+     "volume": 40,
+     "kd": 16
+    },
+    {
+     "keyword": "bike rack for sale",
      "intent": "T",
      "volume": 40,
      "kd": 16
@@ -63812,12 +63518,6 @@
    },
    "secondary": [
     {
-     "keyword": "tenways cgo600 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "bike mudguards",
      "intent": "C",
      "volume": 1900,
@@ -63840,6 +63540,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 10
+    },
+    {
+     "keyword": "buy bike mudguards",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -64016,12 +63722,6 @@
      "intent": "I",
      "volume": 20,
      "kd": 2
-    },
-    {
-     "keyword": "tenways ago x price",
-     "volume": 20,
-     "kd": 3,
-     "intent": "T"
     }
    ]
   },
@@ -64037,12 +63737,6 @@
     "source": "name"
    },
    "secondary": [
-    {
-     "keyword": "tenways cgo600 price",
-     "intent": "T",
-     "volume": 20,
-     "kd": 8
-    },
     {
      "keyword": "bike stand",
      "intent": "T",
@@ -64066,6 +63760,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 5
+    },
+    {
+     "keyword": "kickstand for bike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 14
     }
    ],
    "faq": [
@@ -66452,11 +66152,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy bulls vuca evo am 3",
+    "keyword": "bulls vuca evo am",
+    "volume": 20,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -67934,11 +67634,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy bulls copperhead evo am 1",
+    "keyword": "bulls copperhead evo 1",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -68506,11 +68206,11 @@
    "brand": "Bulls",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "buy bulls iconic evo fs",
+    "keyword": "bulls iconic evo",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {

@@ -91,6 +91,8 @@ const nz = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '
 export function enH1(p: Product): string {
   const e = enEntry(p);
   if (e.primary.source !== 'bank') return p.name;
+  // "stromer st1 price" on the Stromer ST1: add the word after the name instead of writing the name twice
+  if (/ price$/.test(e.primary.keyword) && nz(p.name).endsWith(nz(e.primary.keyword.replace(/ price$/, '')))) return `${p.name} price`;
   return nz(p.name).includes(nz(e.primary.keyword)) ? p.name : `${enDisplay(e.primary.keyword)}: ${p.name}`;
 }
 

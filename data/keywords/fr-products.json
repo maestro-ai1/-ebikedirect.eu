@@ -314,12 +314,6 @@
    ],
    "faq": [
     {
-     "keyword": "tenways cgo600",
-     "intent": "I",
-     "volume": 590,
-     "kd": 18
-    },
-    {
      "keyword": "velo electrique ville",
      "intent": "I",
      "volume": 1300,
@@ -518,12 +512,6 @@
    ],
    "faq": [
     {
-     "keyword": "tenways ago air",
-     "intent": "I",
-     "volume": 110,
-     "kd": 13
-    },
-    {
      "keyword": "velo electrique ville",
      "intent": "I",
      "volume": 1300,
@@ -698,12 +686,6 @@
    ],
    "faq": [
     {
-     "keyword": "tenways cgo009",
-     "intent": "I",
-     "volume": 170,
-     "kd": 13
-    },
-    {
      "keyword": "velo electrique ville",
      "intent": "I",
      "volume": 1300,
@@ -850,12 +832,6 @@
    ],
    "faq": [
     {
-     "keyword": "tenways cgo600",
-     "intent": "I",
-     "volume": 590,
-     "kd": 18
-    },
-    {
      "keyword": "velo electrique ville",
      "intent": "I",
      "volume": 1300,
@@ -925,12 +901,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "tenways cgo800s",
-     "intent": "I",
-     "volume": 260,
-     "kd": 15
-    },
     {
      "keyword": "velo electrique ville",
      "intent": "I",
@@ -1014,11 +984,11 @@
    "brand": "Babboe",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "acheter babboe curve mountain",
+    "keyword": "babboe curve mountain",
+    "volume": 170,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -1685,12 +1655,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "cannondale moterra 2",
-     "intent": "I",
-     "volume": 50,
-     "kd": 13
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -2522,12 +2486,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea denna h50",
-     "intent": "I",
-     "volume": 110,
-     "kd": 6
-    },
-    {
      "keyword": "velo electrique pour route",
      "intent": "I",
      "volume": 2400,
@@ -2710,11 +2668,11 @@
    "brand": "Specialized",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "acheter specialized turbo creo 2 comp",
+    "keyword": "specialized turbo creo 2",
+    "volume": 110,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2786,11 +2744,11 @@
    "brand": "Trek",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "acheter trek checkpoint+ sl 5",
+    "keyword": "trek checkpoint plus",
+    "volume": 20,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2938,11 +2896,11 @@
    "brand": "Scott",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "acheter scott solace gravel 20",
+    "keyword": "scott solace gravel",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3054,12 +3012,6 @@
    ],
    "faq": [
     {
-     "keyword": "scott fastlane",
-     "intent": "I",
-     "volume": 320,
-     "kd": 10
-    },
-    {
      "keyword": "velo electrique pour route",
      "intent": "I",
      "volume": 2400,
@@ -3090,11 +3042,11 @@
    "brand": "Trek",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "acheter trek domane+ alr 5",
+    "keyword": "trek domane plus",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3166,11 +3118,11 @@
    "brand": "Giant",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "acheter giant defy advanced e+ elite 2",
+    "keyword": "giant defy advanced prix",
+    "volume": 20,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10168,11 +10120,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter focus jam2 6.9",
+    "keyword": "focus jam2 6.9",
+    "volume": 40,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -12276,12 +12228,6 @@
    ],
    "faq": [
     {
-     "keyword": "gazelle makki load",
-     "intent": "I",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "velo electrique longtail",
      "intent": "I",
      "volume": 260,
@@ -13846,11 +13792,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter giant fathom e+ ex",
+    "keyword": "giant fathom e",
+    "volume": 20,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14126,11 +14072,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter giant talon e+ ex gen2",
+    "keyword": "giant talon e plus",
+    "volume": 10,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14972,11 +14918,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter haibike adventr 8.5 low",
+    "keyword": "haibike adventr 8.5 low",
+    "volume": 20,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -15011,12 +14957,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -15918,12 +15858,6 @@
    ],
    "faq": [
     {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -16070,12 +16004,6 @@
    ],
    "faq": [
     {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -16145,12 +16073,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike adventr 11 abs",
-     "intent": "I",
-     "volume": 20,
-     "kd": 6
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -16742,12 +16664,6 @@
    ],
    "faq": [
     {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -16818,12 +16734,6 @@
    ],
    "faq": [
     {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -16893,12 +16803,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -17121,12 +17025,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -18419,12 +18317,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "kalkhoff entice 5 season",
-     "intent": "I",
-     "volume": 110,
-     "kd": 9
-    },
     {
      "keyword": "velo trekking electrique",
      "intent": "I",
@@ -20381,12 +20273,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "kalkhoff entice 5 season",
-     "intent": "I",
-     "volume": 110,
-     "kd": 9
-    },
     {
      "keyword": "velo trekking electrique",
      "intent": "I",
@@ -23756,12 +23642,6 @@
    ],
    "faq": [
     {
-     "keyword": "ktm macina joy",
-     "intent": "I",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "ktm vélos électriques",
      "intent": "I",
      "volume": 1300,
@@ -24510,12 +24390,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild h20",
-     "intent": "I",
-     "volume": 140,
-     "kd": 6
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -24590,12 +24464,6 @@
      "intent": "I",
      "volume": 110,
      "kd": 10
-    },
-    {
-     "keyword": "orbea urrun 30",
-     "intent": "I",
-     "volume": 70,
-     "kd": 7
     },
     {
      "keyword": "vtt electrique pas cher",
@@ -24744,12 +24612,6 @@
      "kd": 10
     },
     {
-     "keyword": "orbea urrun 30",
-     "intent": "I",
-     "volume": 70,
-     "kd": 7
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -24871,12 +24733,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild h20",
-     "intent": "I",
-     "volume": 140,
-     "kd": 6
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -25444,12 +25300,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 110,
-     "kd": 8
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -25520,12 +25370,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild h20",
-     "intent": "I",
-     "volume": 140,
-     "kd": 6
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -25595,12 +25439,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 110,
-     "kd": 8
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -25748,12 +25586,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild h20",
-     "intent": "I",
-     "volume": 140,
-     "kd": 6
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -25823,12 +25655,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 110,
-     "kd": 8
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -26204,12 +26030,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild m10",
-     "intent": "I",
-     "volume": 170,
-     "kd": 7
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -26493,12 +26313,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "qio long cla",
-     "intent": "I",
-     "volume": 10,
-     "kd": 9
-    },
     {
      "keyword": "velo electrique longtail",
      "intent": "I",
@@ -27283,12 +27097,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "raymon durok ultra",
-     "intent": "I",
-     "volume": 10,
-     "kd": 6
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -31416,11 +31224,11 @@
    "brand": "Specialized",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter specialized turbo como 4.0",
+    "keyword": "specialized turbo como",
+    "volume": 30,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32586,11 +32394,11 @@
    "brand": "Specialized",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter specialized s-works turbo levo r",
+    "keyword": "specialized s works turbo",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32720,11 +32528,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter trek rail+ 9.7 gen 5",
+    "keyword": "trek rail plus",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32796,11 +32604,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter trek fuel+ ex 5 gen 2",
+    "keyword": "trek fuel plus",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -33176,11 +32984,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter trek rail+ 8 gen 5",
+    "keyword": "trek rail plus 8",
+    "volume": 10,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -33824,11 +33632,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter trek fuel+ lx 9.9 x0 axs gen 2",
+    "keyword": "trek fuel plus lx",
+    "volume": 10,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -33900,11 +33708,11 @@
    "brand": "Trek",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter trek charter+ 4",
+    "keyword": "trek charter plus",
+    "volume": 10,
+    "kd": 16,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -35136,11 +34944,11 @@
    "brand": "Winora",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter winora yucatan x10",
+    "keyword": "winora yucatan x10",
+    "volume": 70,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -35337,12 +35145,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "winora yakun x10",
-     "intent": "I",
-     "volume": 30,
-     "kd": 5
-    },
     {
      "keyword": "velo trekking electrique",
      "intent": "I",
@@ -35551,12 +35353,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "winora yakun x10e",
-     "intent": "I",
-     "volume": 20,
-     "kd": 9
-    },
     {
      "keyword": "velo trekking electrique",
      "intent": "I",
@@ -36018,12 +35814,6 @@
      "kd": 8
     },
     {
-     "keyword": "cannondale habit neo 1",
-     "intent": "I",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -36048,11 +35838,11 @@
    "brand": "Cannondale",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter cannondale habit neo 2",
+    "keyword": "cannondale habit neo 2",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -36091,12 +35881,6 @@
      "keyword": "cannondale habit neo",
      "intent": "I",
      "volume": 30,
-     "kd": 8
-    },
-    {
-     "keyword": "cannondale habit neo 1",
-     "intent": "I",
-     "volume": 20,
      "kd": 8
     },
     {
@@ -36626,12 +36410,6 @@
      "kd": 8
     },
     {
-     "keyword": "cannondale habit neo 1",
-     "intent": "I",
-     "volume": 20,
-     "kd": 8
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -36656,11 +36434,11 @@
    "brand": "Cannondale",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "acheter cannondale synapse neo allroad 1",
+    "keyword": "cannondale synapse neo allroad",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -37884,11 +37662,11 @@
    "brand": "Cannondale",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter cannondale moterra 3",
+    "keyword": "cannondale moterra 3",
+    "volume": 70,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38572,11 +38350,11 @@
    "brand": "Cannondale",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter cannondale tesoro 3+ low stepthru",
+    "keyword": "cannondale tesoro 3 plus",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38832,12 +38610,6 @@
    ],
    "faq": [
     {
-     "keyword": "stromer st1",
-     "intent": "I",
-     "volume": 170,
-     "kd": 6
-    },
-    {
      "keyword": "speed bike electrique",
      "intent": "I",
      "volume": 590,
@@ -38877,12 +38649,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "stromer st2",
-     "intent": "I",
-     "volume": 90,
-     "kd": 11
-    },
     {
      "keyword": "speed bike electrique",
      "intent": "I",
@@ -38924,12 +38690,6 @@
    ],
    "faq": [
     {
-     "keyword": "stromer st3",
-     "intent": "I",
-     "volume": 210,
-     "kd": 14
-    },
-    {
      "keyword": "speed bike electrique",
      "intent": "I",
      "volume": 590,
@@ -38970,12 +38730,6 @@
    ],
    "faq": [
     {
-     "keyword": "stromer st5",
-     "intent": "I",
-     "volume": 170,
-     "kd": 19
-    },
-    {
      "keyword": "speed bike electrique",
      "intent": "I",
      "volume": 590,
@@ -39000,11 +38754,11 @@
    "brand": "Stromer",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "acheter stromer st7",
+    "keyword": "stromer st7 prix",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -39098,11 +38852,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "acheter gazelle paris c7 plus",
+    "keyword": "gazelle paris c7 plus",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -39156,11 +38910,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "acheter gazelle paris c8",
+    "keyword": "gazelle paris c8",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -39642,12 +39396,6 @@
    ],
    "faq": [
     {
-     "keyword": "gazelle makki travel",
-     "intent": "I",
-     "volume": 20,
-     "kd": 9
-    },
-    {
      "keyword": "velo electrique longtail",
      "intent": "I",
      "volume": 260,
@@ -39699,12 +39447,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "gazelle makki urban",
-     "intent": "I",
-     "volume": 10,
-     "kd": 7
-    },
     {
      "keyword": "velo electrique longtail",
      "intent": "I",
@@ -40096,11 +39838,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter haibike trekking 3",
+    "keyword": "haibike trekking 3",
+    "volume": 70,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -40242,11 +39984,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter haibike nduro 7",
+    "keyword": "haibike nduro 7",
+    "volume": 40,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -40850,11 +40592,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter haibike alltrail 4",
+    "keyword": "haibike alltrail 4",
+    "volume": 210,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -41046,12 +40788,6 @@
      "intent": "I",
      "volume": 20,
      "kd": 10
-    },
-    {
-     "keyword": "haibike alltrail 10.5 abs",
-     "intent": "I",
-     "volume": 20,
-     "kd": 9
     },
     {
      "keyword": "vtt electrique pas cher",
@@ -41346,12 +41082,6 @@
    ],
    "faq": [
     {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -41421,12 +41151,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "haibike adventr 8.5",
-     "intent": "I",
-     "volume": 20,
-     "kd": 7
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -42446,11 +42170,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter cube touring hybrid pro 800",
+    "keyword": "cube touring hybrid pro",
+    "volume": 110,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42522,11 +42246,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter cube touring hybrid one 600",
+    "keyword": "cube touring hybrid one",
+    "volume": 320,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42902,11 +42626,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter cube kathmandu hybrid slt 800",
+    "keyword": "cube kathmandu hybrid slt",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -43586,11 +43310,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter cube kathmandu hybrid one 800",
+    "keyword": "cube kathmandu hybrid one",
+    "volume": 90,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -43738,11 +43462,11 @@
    "brand": "Cube",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter cube nuride hybrid exc 800",
+    "keyword": "cube nuride hybrid exc",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -44270,11 +43994,11 @@
    "brand": "Cube",
    "category": "E-City",
    "primary": {
-    "keyword": "acheter cube nulane hybrid c:62 slx 400x fe",
+    "keyword": "cube nulane hybrid",
+    "volume": 90,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -55674,11 +55398,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter orbea rise lt h10",
+    "keyword": "orbea rise lt h10",
+    "volume": 90,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -55942,12 +55666,6 @@
    ],
    "faq": [
     {
-     "keyword": "orbea wild h10",
-     "intent": "I",
-     "volume": 110,
-     "kd": 8
-    },
-    {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
      "volume": 720,
@@ -56093,12 +55811,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "orbea wild m10",
-     "intent": "I",
-     "volume": 170,
-     "kd": 7
-    },
     {
      "keyword": "vtt electrique pas cher",
      "intent": "I",
@@ -57069,12 +56781,6 @@
    ],
    "faq": [
     {
-     "keyword": "tenways cgo009",
-     "intent": "I",
-     "volume": 170,
-     "kd": 13
-    },
-    {
      "keyword": "remorque pour velo",
      "intent": "I",
      "volume": 1300,
@@ -57120,12 +56826,6 @@
     }
    ],
    "faq": [
-    {
-     "keyword": "tenways cgo009",
-     "intent": "I",
-     "volume": 170,
-     "kd": 13
-    },
     {
      "keyword": "remorque pour velo",
      "intent": "I",
@@ -57219,12 +56919,6 @@
    ],
    "faq": [
     {
-     "keyword": "tenways ago air",
-     "intent": "I",
-     "volume": 110,
-     "kd": 13
-    },
-    {
      "keyword": "remorque pour velo",
      "intent": "I",
      "volume": 1300,
@@ -57317,12 +57011,6 @@
    ],
    "faq": [
     {
-     "keyword": "tenways cgo600",
-     "intent": "I",
-     "volume": 590,
-     "kd": 18
-    },
-    {
      "keyword": "remorque pour velo",
      "intent": "I",
      "volume": 1300,
@@ -57361,14 +57049,7 @@
      "kd": 12
     }
    ],
-   "faq": [
-    {
-     "keyword": "tenways cgo600",
-     "intent": "I",
-     "volume": 590,
-     "kd": 18
-    }
-   ]
+   "faq": []
   },
   "tenways-ago-air-schutzbleche": {
    "name": "Tenways AGO AIR Garde-boue",
@@ -57395,14 +57076,7 @@
      "kd": 12
     }
    ],
-   "faq": [
-    {
-     "keyword": "tenways ago air",
-     "intent": "I",
-     "volume": 110,
-     "kd": 13
-    }
-   ]
+   "faq": []
   },
   "tenways-cgo009-schutzbleche": {
    "name": "Tenways CGO009 Garde-boue",
@@ -57429,14 +57103,7 @@
      "kd": 12
     }
    ],
-   "faq": [
-    {
-     "keyword": "tenways cgo009",
-     "intent": "I",
-     "volume": 170,
-     "kd": 13
-    }
-   ]
+   "faq": []
   },
   "tenways-ago-x-schutzbleche": {
    "name": "Tenways AGO X Garde-boue",
@@ -57477,14 +57144,7 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": [
-    {
-     "keyword": "tenways cgo600",
-     "intent": "I",
-     "volume": 590,
-     "kd": 18
-    }
-   ]
+   "faq": []
   },
   "tenways-ago-air-seitenstaender": {
    "name": "Tenways AGO AIR Béquille latérale",
@@ -57498,14 +57158,7 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": [
-    {
-     "keyword": "tenways ago air",
-     "intent": "I",
-     "volume": 110,
-     "kd": 13
-    }
-   ]
+   "faq": []
   },
   "tenways-cgo009-seitenstaender": {
    "name": "Tenways CGO009 Béquille latérale",
@@ -57519,14 +57172,7 @@
     "source": "name"
    },
    "secondary": [],
-   "faq": [
-    {
-     "keyword": "tenways cgo009",
-     "intent": "I",
-     "volume": 170,
-     "kd": 13
-    }
-   ]
+   "faq": []
   },
   "reelight-stadium-bike-licht": {
    "name": "Reelight STADIUM Éclairage vélo",
@@ -58976,11 +58622,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter bulls sonic am-sx i",
+    "keyword": "bulls sonic am",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -59028,11 +58674,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter bulls vuca evo am 3",
+    "keyword": "bulls vuca evo am",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -59184,11 +58830,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter bulls sonic am-sx 2",
+    "keyword": "bulls sonic am 2",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -59288,11 +58934,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter bulls copperhead evo am 4",
+    "keyword": "bulls copperhead evo am",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -59535,11 +59181,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "acheter bulls sonic am-sx 1",
+    "keyword": "bulls sonic sx 1",
+    "volume": 10,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -60445,11 +60091,11 @@
    "brand": "Bulls",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter bulls iconic evo fs",
+    "keyword": "bulls iconic evo",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -60549,11 +60195,11 @@
    "brand": "Bulls",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter bulls iconic evo 2 wave",
+    "keyword": "bulls iconic evo 2",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -60805,11 +60451,11 @@
    "brand": "Bulls",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "acheter bulls trail grinder evo sx",
+    "keyword": "bulls grinder evo",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -61293,11 +60939,11 @@
    "brand": "Bulls",
    "category": "E-City",
    "primary": {
-    "keyword": "acheter bulls sturmvogel evo",
+    "keyword": "bulls sturmvogel evo",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -61449,11 +61095,11 @@
    "brand": "Diamant",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter diamant zing trip plus",
+    "keyword": "diamant zing trip plus",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -61553,11 +61199,11 @@
    "brand": "Diamant",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter diamant suvea style",
+    "keyword": "diamant suvea style",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -61761,11 +61407,11 @@
    "brand": "Victoria",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter victoria avyon 5",
+    "keyword": "victoria avyon 5",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -62271,11 +61917,11 @@
    "brand": "Victoria",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter victoria cysalo 3 wave",
+    "keyword": "victoria cysalo 3 wave",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -62427,11 +62073,11 @@
    "brand": "Victoria",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter victoria manoc 6",
+    "keyword": "victoria manoc 6",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -62531,11 +62177,11 @@
    "brand": "Victoria",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter victoria manoc 5",
+    "keyword": "victoria manoc 5",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -62687,11 +62333,11 @@
    "brand": "Victoria",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter victoria tresalo 4",
+    "keyword": "victoria tresalo 4",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -62791,11 +62437,11 @@
    "brand": "Victoria",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "acheter victoria tresalo 6",
+    "keyword": "victoria tresalo 6",
+    "volume": 30,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {

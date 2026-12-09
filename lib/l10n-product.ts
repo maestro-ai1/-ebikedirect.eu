@@ -101,6 +101,8 @@ const nz = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 export function frH1(p: Product): string {
   const e = frEntry(p);
   if (e.primary.source !== 'bank') return p.name;
+  // "stromer st1 prix" on the Stromer ST1: add the word after the name instead of writing the name twice
+  if (/ prix$/.test(e.primary.keyword) && nz(p.name).endsWith(nz(e.primary.keyword.replace(/ prix$/, '')))) return `${p.name} prix`;
   return nz(p.name).includes(nz(e.primary.keyword)) ? p.name : `${frDisplay(e.primary.keyword)} : ${p.name}`;
 }
 
