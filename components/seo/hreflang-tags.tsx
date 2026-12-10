@@ -12,12 +12,11 @@ export function HreflangTags({ locale }: { locale: Locale }) {
   const baseUrl = process.env.NEXT_PUBLIC_APP_URL || process.env.APP_URL || 'https://ebikedirect.eu';
   const { strippedPath } = extractLocaleFromPath(pathname);
   const translated = locale === 'de' || localesForPath(strippedPath).some((l) => l.code === locale) || isL10nPath(locale, strippedPath);
-  // German variant without its own keyword: canonical = family page, no hreflang from this page; other languages stop pointing at the variant URL.
+  // Variant without its own keyword (all languages): canonical = family page in the same language, no hreflang from this page. The family pages keep their own hreflang set.
   const variant = variantSlugOfPath(strippedPath);
-  const deVariantUrl = variant ? `${baseUrl}/shop/${variant}` : '';
-  const canonical = variant && locale === 'de' ? `${baseUrl}/shop/${variantFamily(variant)}` : `${baseUrl}${getLocalizedPath(strippedPath, translated ? locale : 'de')}`;
-  const allAlts = l10nAlternates(strippedPath, locale, baseUrl) || getHreflangAlternates(strippedPath, baseUrl);
-  const alts = variant ? (locale === 'de' ? [] : allAlts.filter((a) => a.url !== deVariantUrl)) : allAlts;
+  const lang = translated ? locale : 'de';
+  const canonical = variant ? `${baseUrl}${getLocalizedPath(`/shop/${variantFamily(variant)}`, lang)}` : `${baseUrl}${getLocalizedPath(strippedPath, lang)}`;
+  const alts = variant ? [] : (l10nAlternates(strippedPath, locale, baseUrl) || getHreflangAlternates(strippedPath, baseUrl));
 
   return (
     <>

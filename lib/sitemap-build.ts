@@ -43,7 +43,7 @@ export function buildSitemap(): MetadataRoute.Sitemap {
     { path: '/policies/privacy', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/policies/imprint', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/sitemap', priority: 0.6, changeFrequency: 'weekly' },
-    // German variants grouped under a family page (canonical points there) are left out of the sitemap
+    // variants grouped under a family page (canonical points there) are left out of every language's sitemap
     ...PRODUCTS.filter((p) => !variantFamily(p.slug)).map((p): Entry => ({ path: `/shop/${p.slug}`, priority: 0.9, changeFrequency: 'weekly' })),
     ...getAllPosts().map((p): Entry => ({ path: `/blog/${p.slug}`, priority: 0.8, changeFrequency: 'monthly' })),
     ...Array.from({ length: Math.min(DEEP_PAGES, Math.max(0, Math.ceil(getAllPosts().length / 12) - 1)) }, (_, i): Entry => ({ path: `/blog/page/${i + 2}`, priority: 0.5, changeFrequency: 'weekly' })),
@@ -66,7 +66,7 @@ export function buildSitemap(): MetadataRoute.Sitemap {
     priority: p.type === 'category' ? 0.8 : 0.7,
     alternates: { languages: Object.fromEntries((l10nAlternates(p.url, l, baseUrl) || []).map((a) => [a.hreflang, a.url])) },
   })));
-  const frProducts = Array.from(PRODUCT_LANGS).flatMap((lg) => PRODUCTS.map((p) => ({ url: `${baseUrl}/${lg}/shop/${p.slug}`, lastModified: currentDate, changeFrequency: 'weekly' as const, priority: 0.8, alternates: { languages: Object.fromEntries((l10nAlternates(`/shop/${p.slug}`, lg, baseUrl) || []).filter((a) => !(variantFamily(p.slug) && a.url === `${baseUrl}/shop/${p.slug}`)).map((a) => [a.hreflang, a.url])) } })));
+  const frProducts = Array.from(PRODUCT_LANGS).flatMap((lg) => PRODUCTS.filter((p) => !variantFamily(p.slug)).map((p) => ({ url: `${baseUrl}/${lg}/shop/${p.slug}`, lastModified: currentDate, changeFrequency: 'weekly' as const, priority: 0.8, alternates: { languages: Object.fromEntries((l10nAlternates(`/shop/${p.slug}`, lg, baseUrl) || []).map((a) => [a.hreflang, a.url])) } })));
   const servicePages = SERVICE_LANGS.flatMap((lg) => SERVICE_PATHS.map((sp) => ({ url: `${baseUrl}/${lg}${sp}`, lastModified: currentDate, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: Object.fromEntries((l10nAlternates(sp, lg, baseUrl) || []).map((a) => [a.hreflang, a.url])) } })));
   const base = routes.flatMap((route) => {
     const languages = Object.fromEntries(
