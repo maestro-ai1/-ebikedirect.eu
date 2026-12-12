@@ -37746,11 +37746,11 @@
    "brand": "Trek",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "buy trek charter+ 4",
+    "keyword": "trek charter",
+    "volume": 10,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38126,11 +38126,11 @@
    "brand": "Trek",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "buy trek charter+ 4 trail lowstep",
+    "keyword": "trek charter 4",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -44100,11 +44100,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "buy gazelle paris c8",
+    "keyword": "gazelle paris c8",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -50716,11 +50716,11 @@
    "brand": "Cube",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "buy cube compact hybrid 540",
+    "keyword": "cube compact",
+    "volume": 30,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -64357,11 +64357,11 @@
    "brand": "Finish Line",
    "category": "Zubehör",
    "primary": {
-    "keyword": "buy finish line dry lube 120 ml",
+    "keyword": "finish line dry lube",
+    "volume": 70,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -66502,11 +66502,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy bulls copperhead evo am 4",
+    "keyword": "bulls copperhead",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -66922,11 +66922,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy bulls copperhead evo am 3",
+    "keyword": "bulls copperhead evo",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -67914,11 +67914,11 @@
    "brand": "Bulls",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy bulls evo cx 2",
+    "keyword": "bulls evo",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -68510,11 +68510,11 @@
    "brand": "Bulls",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "buy bulls machete evo sx 2",
+    "keyword": "bulls machete evo",
+    "volume": 10,
+    "kd": 3,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -68702,11 +68702,11 @@
    "brand": "Bulls",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "buy bulls grinder evo sx",
+    "keyword": "bulls grinder",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
