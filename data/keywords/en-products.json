@@ -82,11 +82,11 @@
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "buy kalkhoff entice 5+ advance belt",
+    "keyword": "kalkhoff entice",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2816,11 +2816,11 @@
    "brand": "Orbea",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "buy orbea denna h40",
+    "keyword": "orbea denna h40",
+    "volume": 110,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -5534,11 +5534,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy cube reaction hybrid one 800 800 wh 29 inch",
+    "keyword": "cube reaction 29 e bike",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -6826,11 +6826,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy cube reaction hybrid one 800 800 wh 27.5 inch",
+    "keyword": "cube reaction 27.5",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -7282,11 +7282,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy cube ams hybrid one77 c:62 tm 600x",
+    "keyword": "cube ams one77",
+    "volume": 20,
+    "kd": 3,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -12754,11 +12754,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "buy gazelle avignon c380 600 wh 28 inch",
+    "keyword": "gazelle avignon",
+    "volume": 30,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -16378,11 +16378,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "buy haibike trekking 6.5",
+    "keyword": "haibike trekking 6.5",
+    "volume": 50,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -30374,11 +30374,11 @@
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy raymon durok comp 800 wh 29 inch",
+    "keyword": "raymon durok comp",
+    "volume": 10,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -45070,11 +45070,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "buy gazelle arroyo c5+ elite",
+    "keyword": "gazelle arroyo",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -46536,11 +46536,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "buy haibike adventr 9",
+    "keyword": "haibike adventr",
+    "volume": 50,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -59824,11 +59824,11 @@
    "brand": "Specialized",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "buy specialized turbo vado 2 4.0",
+    "keyword": "specialized turbo vado",
+    "volume": 590,
+    "kd": 19,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
