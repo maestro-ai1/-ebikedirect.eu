@@ -17,9 +17,9 @@
    "ratio": 11.4
   },
   "/e-bikes": {
-   "primary": "e bike fahrrad",
+   "primary": "welches sind die 10 besten e-bikes",
    "intent": "C",
-   "volume": 1000,
+   "volume": 1300,
    "bestT": null,
    "tVolume": 0,
    "ratio": null
@@ -97,12 +97,12 @@
    "ratio": null
   },
   "/marken/cannondale": {
-   "primary": "cannondale",
+   "primary": "cannondale e bike",
    "intent": "N",
-   "volume": 33100,
+   "volume": 2400,
    "bestT": "cannondale hardtail",
    "tVolume": 320,
-   "ratio": 103.4
+   "ratio": 7.5
   },
   "/marken/flyer": {
    "primary": "flyer e bike",
@@ -145,12 +145,12 @@
    "ratio": null
   },
   "/marken/cube": {
-   "primary": "cube bikes",
-   "intent": "N",
-   "volume": 27100,
-   "bestT": "e bike cube",
-   "tVolume": 6600,
-   "ratio": 4.1
+   "primary": "cube fahrräder",
+   "intent": "C",
+   "volume": 2900,
+   "bestT": "cube e bike kaufen",
+   "tVolume": 320,
+   "ratio": 9
   },
   "/marken/diamant": {
    "primary": "diamant e bike",
@@ -406,6 +406,14 @@
    "bestT": null,
    "tVolume": 0,
    "exception": "no Transactional keyword for this exact model in the refreshed bank; the brand-level T keywords belong to the brand page"
+  },
+  "/marken/bergamont": {
+   "primary": "bergamont",
+   "intent": "I",
+   "volume": 8100,
+   "bestT": "bergamont grandurance 4",
+   "tVolume": 590,
+   "ratio": 13.7
   }
  },
  "rejected": {}

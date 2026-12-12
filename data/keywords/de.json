@@ -56,28 +56,28 @@
    "type": "category",
    "name": "E-Bikes (Hauptkategorie)",
    "primary": {
-    "keyword": "e bike fahrrad",
-    "volume": 1000,
-    "kd": 25,
+    "keyword": "welches sind die 10 besten e-bikes",
+    "volume": 1300,
+    "kd": 22,
     "intent": "C"
    },
    "secondary": [
     {
      "keyword": "e bike unter 20 kg",
      "volume": 1000,
-     "kd": 15,
+     "kd": 10,
      "intent": "C"
     },
     {
      "keyword": "herkules ebike",
      "volume": 1000,
-     "kd": 25,
+     "kd": 10,
      "intent": "C"
     },
     {
-     "keyword": "e bike unter 1000 euro",
+     "keyword": "e bike damen leicht",
      "volume": 880,
-     "kd": 19,
+     "kd": 18,
      "intent": "C"
     }
    ],
@@ -85,32 +85,32 @@
     {
      "keyword": "elektrische luftpumpe",
      "volume": 6600,
-     "kd": 29,
+     "kd": 27,
      "intent": "I"
     },
     {
-     "keyword": "pedelec was ist das",
-     "volume": 2900,
-     "kd": 29,
-     "intent": "I"
+     "keyword": "e bikes mit gepäckträger",
+     "volume": 260,
+     "kd": 13,
+     "intent": "C"
     },
     {
      "keyword": "suv e bike",
      "volume": 2400,
-     "kd": 21,
+     "kd": 25,
      "intent": "I"
     },
     {
      "keyword": "mini e bike",
      "volume": 2400,
-     "kd": 17,
+     "kd": 26,
      "intent": "I"
     },
     {
-     "keyword": "e bike verkaufen",
-     "volume": 2400,
+     "keyword": "e bike fahrradhalter",
+     "volume": 5400,
      "kd": 14,
-     "intent": "I"
+     "intent": "T"
     }
    ]
   },
@@ -121,14 +121,14 @@
    "primary": {
     "keyword": "downhill e bike",
     "volume": 1000,
-    "kd": 19,
+    "kd": 23,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "mountainbike mtb fully",
      "volume": 1600,
-     "kd": 18,
+     "kd": 17,
      "intent": "C"
     },
     {
@@ -140,45 +140,45 @@
     {
      "keyword": "e bike fully sale",
      "volume": 1000,
-     "kd": 12,
+     "kd": 15,
      "intent": "C"
     },
     {
      "keyword": "e bikes mountainbike herren",
      "volume": 720,
-     "kd": 28,
+     "kd": 22,
      "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "e mtb",
-     "volume": 8100,
-     "kd": 28,
-     "intent": "I"
+     "keyword": "hardtail mtb bikes",
+     "volume": 3600,
+     "kd": 13,
+     "intent": "T"
     },
     {
      "keyword": "e bike fully",
      "volume": 8100,
-     "kd": 24,
+     "kd": 19,
      "intent": "I"
     },
     {
-     "keyword": "emtb",
-     "volume": 6600,
-     "kd": 29,
-     "intent": "I"
+     "keyword": "light emtb",
+     "volume": 1300,
+     "kd": 20,
+     "intent": "C"
     },
     {
      "keyword": "ebike fully",
      "volume": 4400,
-     "kd": 23,
+     "kd": 28,
      "intent": "I"
     },
     {
      "keyword": "e mtb fully",
      "volume": 3600,
-     "kd": 20,
+     "kd": 23,
      "intent": "I"
     }
    ]
@@ -190,38 +190,38 @@
    "primary": {
     "keyword": "e bike gebraucht kaufen",
     "volume": 6600,
-    "kd": 18,
+    "kd": 26,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "ebike gebraucht",
-     "volume": 4400,
-     "kd": 24,
+     "volume": 2900,
+     "kd": 27,
      "intent": "C"
     },
     {
      "keyword": "gebrauchte e bikes kaufen",
      "volume": 3600,
-     "kd": 28,
+     "kd": 24,
      "intent": "T"
     },
     {
      "keyword": "gebrauchte e-bikes vom händler in der nähe",
      "volume": 2400,
-     "kd": 21,
+     "kd": 20,
      "intent": "C"
     },
     {
-     "keyword": "gebrauchte e-bikes",
-     "volume": 1900,
-     "kd": 26,
-     "intent": "C"
+     "keyword": "gebrauchtes e bike kaufen",
+     "volume": 1600,
+     "kd": 22,
+     "intent": "T"
     },
     {
      "keyword": "e-bike damen gebraucht",
      "volume": 1300,
-     "kd": 22,
+     "kd": 18,
      "intent": "C"
     }
    ],
@@ -229,25 +229,25 @@
     {
      "keyword": "e bike gebraucht",
      "volume": 14800,
-     "kd": 22,
+     "kd": 26,
      "intent": "-"
     },
     {
      "keyword": "elektrofahrrad gebraucht",
      "volume": 720,
-     "kd": 20,
+     "kd": 23,
      "intent": "I"
     },
     {
      "keyword": "gebrauchtes elektrofahrrad",
      "volume": 390,
-     "kd": 28,
+     "kd": 23,
      "intent": "I"
     },
     {
      "keyword": "e-bike gebraucht verkaufen rechner",
-     "volume": 210,
-     "kd": 10,
+     "volume": 260,
+     "kd": 9,
      "intent": "I"
     },
     {
@@ -265,7 +265,7 @@
    "primary": {
     "keyword": "e bike damen",
     "volume": 27100,
-    "kd": 20,
+    "kd": 21,
     "intent": "C",
     "source": "bank"
    },
@@ -273,19 +273,19 @@
     {
      "keyword": "damen e bike kaufen",
      "volume": 590,
-     "kd": 26,
+     "kd": 24,
      "intent": "T"
     },
     {
      "keyword": "e fahrrad damen",
      "volume": 2400,
-     "kd": 28,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "e bike frauen",
      "volume": 1300,
-     "kd": 17,
+     "kd": 19,
      "intent": "C"
     },
     {
@@ -297,39 +297,39 @@
     {
      "keyword": "elektrofahrrad für damen",
      "volume": 880,
-     "kd": 24,
+     "kd": 15,
      "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "ebike damen",
-     "volume": 4400,
-     "kd": 24,
-     "intent": "I"
+     "keyword": "hollandrad damen",
+     "volume": 2900,
+     "kd": 19,
+     "intent": "C"
     },
     {
-     "keyword": "elektrofahrrad damen",
-     "volume": 2400,
-     "kd": 22,
-     "intent": "I"
+     "keyword": "leichte e bike damen",
+     "volume": 590,
+     "kd": 20,
+     "intent": "C"
     },
     {
      "keyword": "retro e bike damen",
      "volume": 590,
-     "kd": 12,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "holland e bike damen",
      "volume": 320,
-     "kd": 11,
+     "kd": 9,
      "intent": "I"
     },
     {
      "keyword": "e bike hollandrad damen",
      "volume": 320,
-     "kd": 11,
+     "kd": 15,
      "intent": "I"
     }
    ],
@@ -342,7 +342,7 @@
    "primary": {
     "keyword": "e bike bis 45 km h",
     "volume": 1600,
-    "kd": 16,
+    "kd": 22,
     "intent": "C",
     "source": "bank"
    },
@@ -350,63 +350,63 @@
     {
      "keyword": "s pedelec kaufen",
      "volume": 720,
-     "kd": 18,
+     "kd": 26,
      "intent": "T"
     },
     {
      "keyword": "pedelec über 45 km h",
      "volume": 720,
-     "kd": 18,
+     "kd": 22,
      "intent": "C"
     },
     {
      "keyword": "e bike 45 kmh",
      "volume": 720,
-     "kd": 13,
+     "kd": 19,
      "intent": "C"
     },
     {
      "keyword": "speed pedelec kaufen",
      "volume": 590,
-     "kd": 19,
+     "kd": 14,
      "intent": "T"
     },
     {
      "keyword": "abus pedelec 2.0",
      "volume": 590,
-     "kd": 23,
+     "kd": 20,
      "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "s pedelec",
-     "volume": 9900,
-     "kd": 17,
-     "intent": "I"
+     "keyword": "e bike 45 km h kaufen",
+     "volume": 170,
+     "kd": 25,
+     "intent": "T"
     },
     {
-     "keyword": "s-pedelecs",
-     "volume": 3600,
-     "kd": 30,
-     "intent": "N"
+     "keyword": "e bikes bis 45 km h",
+     "volume": 590,
+     "kd": 20,
+     "intent": "C"
     },
     {
      "keyword": "e bike 45 km h",
      "volume": 2400,
-     "kd": 15,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "speed pedelec",
      "volume": 1900,
-     "kd": 24,
+     "kd": 28,
      "intent": "I"
     },
     {
      "keyword": "s-pedelec 70 km h",
      "volume": 1300,
-     "kd": 17,
+     "kd": 10,
      "intent": "I"
     }
    ],
@@ -426,31 +426,31 @@
     {
      "keyword": "light e mtb",
      "volume": 1900,
-     "kd": 17,
+     "kd": 19,
      "intent": "C"
     },
     {
      "keyword": "carbon e bike",
      "volume": 1600,
-     "kd": 13,
+     "kd": 17,
      "intent": "C"
     },
     {
      "keyword": "leichtes e bike damen",
      "volume": 1600,
-     "kd": 16,
+     "kd": 23,
      "intent": "C"
     },
     {
      "keyword": "e bike leicht",
      "volume": 1300,
-     "kd": 20,
+     "kd": 17,
      "intent": "C"
     },
     {
      "keyword": "leichtes e-bike damen unter 20 kg",
      "volume": 1300,
-     "kd": 12,
+     "kd": 17,
      "intent": "C"
     }
    ],
@@ -458,31 +458,31 @@
     {
      "keyword": "leichtes e bike",
      "volume": 3600,
-     "kd": 22,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "carbon elektro bike",
-     "volume": 1900,
-     "kd": 14,
+     "volume": 1600,
+     "kd": 26,
      "intent": "I"
     },
     {
      "keyword": "leichtestes e bike",
      "volume": 1600,
-     "kd": 15,
+     "kd": 25,
      "intent": "I"
     },
     {
      "keyword": "leichtes ebike",
      "volume": 1300,
-     "kd": 21,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "leichteste e bike damen",
      "volume": 1000,
-     "kd": 20,
+     "kd": 17,
      "intent": "I"
     }
    ]
@@ -493,71 +493,71 @@
    "name": "E-Bike Testsieger & Vergleich",
    "primary": {
     "keyword": "e-bike preis leistung testsieger",
-    "volume": 390,
-    "kd": 28,
+    "volume": 720,
+    "kd": 26,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "e bike damen testsieger",
      "volume": 1600,
-     "kd": 27,
+     "kd": 26,
      "intent": "C"
     },
     {
      "keyword": "welches e bike passt zu mir",
      "volume": 1000,
-     "kd": 27,
+     "kd": 17,
      "intent": "C"
     },
     {
-     "keyword": "besten e bike",
-     "volume": 720,
-     "kd": 26,
+     "keyword": "merida fahrrad e bike",
+     "volume": 880,
+     "kd": 15,
      "intent": "C"
     },
     {
      "keyword": "e-bike 20 zoll testsieger",
      "volume": 720,
-     "kd": 17,
+     "kd": 19,
      "intent": "C"
     },
     {
      "keyword": "e bike testsieger 2026",
-     "volume": 590,
-     "kd": 21,
+     "volume": 1000,
+     "kd": 23,
      "intent": "C"
     }
    ],
    "faq": [
     {
      "keyword": "e-bike mit riemenantrieb testsieger",
-     "volume": 880,
-     "kd": 19,
+     "volume": 720,
+     "kd": 23,
      "intent": "I"
     },
     {
-     "keyword": "e bike kaufberatung",
-     "volume": 480,
+     "keyword": "e bike kaufberatung online",
+     "volume": 70,
+     "kd": 13,
+     "intent": "C"
+    },
+    {
+     "keyword": "e bike tiefeinsteiger testsieger",
+     "volume": 390,
      "kd": 25,
      "intent": "I"
     },
     {
-     "keyword": "e bike tiefeinsteiger testsieger",
-     "volume": 480,
-     "kd": 26,
-     "intent": "I"
-    },
-    {
      "keyword": "e-bike motor testsieger",
-     "volume": 210,
-     "kd": 20,
+     "volume": 320,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "welches e bike",
      "volume": 170,
-     "kd": 27,
+     "kd": 11,
      "intent": "I"
     }
    ]
@@ -569,26 +569,26 @@
    "primary": {
     "keyword": "24 e bike",
     "volume": 590,
-    "kd": 13,
+    "kd": 14,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "e bike 20 zoll",
      "volume": 2400,
-     "kd": 13,
+     "kd": 14,
      "intent": "C"
     },
     {
      "keyword": "e bike 24 zoll",
      "volume": 1600,
-     "kd": 15,
+     "kd": 11,
      "intent": "C"
     },
     {
      "keyword": "e bike 26 zoll damen",
      "volume": 1000,
-     "kd": 15,
+     "kd": 12,
      "intent": "C"
     },
     {
@@ -600,7 +600,7 @@
     {
      "keyword": "e bike klapprad 20 zoll",
      "volume": 880,
-     "kd": 27,
+     "kd": 24,
      "intent": "C"
     }
    ],
@@ -608,31 +608,31 @@
     {
      "keyword": "e bike 26 zoll",
      "volume": 2400,
-     "kd": 22,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "e bike damen 28 zoll",
      "volume": 1300,
-     "kd": 21,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "e bike 28 zoll",
      "volume": 1000,
-     "kd": 21,
+     "kd": 22,
      "intent": "I"
     },
     {
      "keyword": "e bike 29 zoll",
      "volume": 880,
-     "kd": 13,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "ebike 26 zoll",
      "volume": 880,
-     "kd": 17,
+     "kd": 14,
      "intent": "I"
     }
    ]
@@ -644,7 +644,7 @@
    "primary": {
     "keyword": "e bike herren",
     "volume": 22200,
-    "kd": 22,
+    "kd": 26,
     "intent": "C",
     "source": "bank"
    },
@@ -652,31 +652,31 @@
     {
      "keyword": "herren e bike kaufen",
      "volume": 480,
-     "kd": 28,
+     "kd": 21,
      "intent": "T"
     },
     {
      "keyword": "ebike herren",
      "volume": 1900,
-     "kd": 24,
+     "kd": 17,
      "intent": "C"
     },
     {
      "keyword": "e fahrrad herren",
      "volume": 1900,
-     "kd": 21,
+     "kd": 24,
      "intent": "C"
     },
     {
      "keyword": "elektro bike herren",
      "volume": 720,
-     "kd": 21,
+     "kd": 17,
      "intent": "C"
     },
     {
      "keyword": "elektro fahrrad herren",
      "volume": 590,
-     "kd": 24,
+     "kd": 20,
      "intent": "C"
     }
    ],
@@ -684,7 +684,7 @@
     {
      "keyword": "elektrofahrrad herren",
      "volume": 1600,
-     "kd": 23,
+     "kd": 18,
      "intent": "I"
     },
     {
@@ -696,19 +696,19 @@
     {
      "keyword": "e-bike herren 750 watt",
      "volume": 320,
-     "kd": 14,
+     "kd": 16,
      "intent": "I"
     },
     {
      "keyword": "e-bike 200 kg belastbar herren",
      "volume": 170,
-     "kd": 23,
+     "kd": 11,
      "intent": "I"
     },
     {
      "keyword": "e-bike unter 20 kg herren",
      "volume": 140,
-     "kd": 10,
+     "kd": 9,
      "intent": "I"
     }
    ],
@@ -720,21 +720,21 @@
    "name": "Finanzierung & Leasing",
    "primary": {
     "keyword": "e bike auf raten kaufen",
-    "volume": 590,
-    "kd": 11,
+    "volume": 720,
+    "kd": 23,
     "intent": "T"
    },
    "secondary": [
     {
-     "keyword": "e bike leasing",
-     "volume": 9900,
-     "kd": 28,
+     "keyword": "fahrrad 0 finanzierung",
+     "volume": 590,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "ebike leasing privat",
      "volume": 880,
-     "kd": 11,
+     "kd": 17,
      "intent": "C"
     },
     {
@@ -746,13 +746,13 @@
     {
      "keyword": "e bike 0 finanzierung 36 monate",
      "volume": 390,
-     "kd": 14,
+     "kd": 18,
      "intent": "C"
     },
     {
      "keyword": "e bikes mieten",
      "volume": 390,
-     "kd": 22,
+     "kd": 19,
      "intent": "C"
     }
    ],
@@ -766,25 +766,25 @@
     {
      "keyword": "e bike finanzieren",
      "volume": 1600,
-     "kd": 20,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "e bike auf raten",
      "volume": 1300,
-     "kd": 15,
+     "kd": 23,
      "intent": "I"
     },
     {
-     "keyword": "e bike leasing rechner",
-     "volume": 1300,
-     "kd": 20,
-     "intent": "I"
+     "keyword": "business bike rechner",
+     "volume": 480,
+     "kd": 10,
+     "intent": "T"
     },
     {
      "keyword": "e-bike leasing privatperson",
-     "volume": 1300,
-     "kd": 13,
+     "volume": 1600,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -796,32 +796,32 @@
    "primary": {
     "keyword": "elektro lastenräder",
     "volume": 880,
-    "kd": 27,
+    "kd": 28,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "elektro lastenfahrrad",
      "volume": 1300,
-     "kd": 17,
+     "kd": 12,
      "intent": "C"
     },
     {
      "keyword": "e-bike lastenräder",
      "volume": 880,
-     "kd": 20,
+     "kd": 14,
      "intent": "C"
     },
     {
-     "keyword": "lasten ebike",
-     "volume": 720,
-     "kd": 26,
-     "intent": "C"
+     "keyword": "cube lastenräder",
+     "volume": 320,
+     "kd": 10,
+     "intent": "T"
     },
     {
-     "keyword": "lastenrad kaufen",
-     "volume": 720,
-     "kd": 25,
+     "keyword": "lastenrad cube",
+     "volume": 390,
+     "kd": 18,
      "intent": "T"
     }
    ],
@@ -829,26 +829,26 @@
     {
      "keyword": "lastenrad elektro",
      "volume": 2400,
-     "kd": 24,
+     "kd": 26,
      "intent": "I"
     },
     {
      "keyword": "longtail lastenrad",
      "volume": 1900,
-     "kd": 11,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "lastenfahrrad e bike",
      "volume": 1600,
-     "kd": 28,
+     "kd": 17,
      "intent": "I"
     },
     {
-     "keyword": "e bike lastenrad",
-     "volume": 1300,
-     "kd": 26,
-     "intent": "I"
+     "keyword": "cargo bike elektro",
+     "volume": 260,
+     "kd": 25,
+     "intent": "C"
     }
    ]
   },
@@ -865,20 +865,20 @@
    "secondary": [
     {
      "keyword": "angebot e bike",
-     "volume": 1000,
-     "kd": 25,
+     "volume": 1300,
+     "kd": 19,
      "intent": "C"
     },
     {
-     "keyword": "günstiges damen e bike",
-     "volume": 720,
-     "kd": 27,
+     "keyword": "e bike damen leicht",
+     "volume": 880,
+     "kd": 18,
      "intent": "C"
     },
     {
      "keyword": "e bikes günstiger",
-     "volume": 390,
-     "kd": 19,
+     "volume": 480,
+     "kd": 24,
      "intent": "C"
     },
     {
@@ -888,41 +888,41 @@
      "intent": "C"
     },
     {
-     "keyword": "günstige und gute e bikes",
-     "volume": 320,
+     "keyword": "rose bikes sale",
+     "volume": 260,
      "kd": 28,
-     "intent": "C"
+     "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "e bike sale",
-     "volume": 2400,
-     "kd": 25,
-     "intent": "I"
-    },
-    {
-     "keyword": "e bike stark reduziert",
-     "volume": 2400,
-     "kd": 23,
-     "intent": "I"
-    },
-    {
-     "keyword": "elektro bike sale",
-     "volume": 1900,
+     "keyword": "rose bikes outlet",
+     "volume": 90,
      "kd": 26,
+     "intent": "T"
+    },
+    {
+     "keyword": "e bike reduziert",
+     "volume": 260,
+     "kd": 22,
      "intent": "I"
     },
     {
-     "keyword": "ebike angebote",
-     "volume": 1000,
-     "kd": 26,
-     "intent": "I"
+     "keyword": "e bike rabatt",
+     "volume": 140,
+     "kd": 13,
+     "intent": "T"
+    },
+    {
+     "keyword": "cube e bike angebot",
+     "volume": 110,
+     "kd": 17,
+     "intent": "T"
     },
     {
      "keyword": "e-bike angebote",
      "volume": 880,
-     "kd": 18,
+     "kd": 27,
      "intent": "I"
     }
    ]
@@ -939,15 +939,15 @@
    },
    "secondary": [
     {
-     "keyword": "klappbare e bike",
-     "volume": 260,
-     "kd": 26,
+     "keyword": "e faltrad 20 zoll",
+     "volume": 210,
+     "kd": 23,
      "intent": "C"
     },
     {
      "keyword": "e bike faltbar",
      "volume": 260,
-     "kd": 26,
+     "kd": 25,
      "intent": "C"
     }
    ],
@@ -955,31 +955,31 @@
     {
      "keyword": "klapp e bike",
      "volume": 3600,
-     "kd": 24,
+     "kd": 15,
      "intent": "I"
     },
     {
-     "keyword": "ebike klapprad",
-     "volume": 2400,
-     "kd": 30,
-     "intent": "I"
+     "keyword": "ebike klapprad 20 zoll",
+     "volume": 210,
+     "kd": 14,
+     "intent": "T"
     },
     {
-     "keyword": "faltrad e bike",
-     "volume": 1900,
-     "kd": 27,
+     "keyword": "e bike klapprad",
+     "volume": 4400,
+     "kd": 23,
      "intent": "I"
     },
     {
      "keyword": "kompakt e bike",
      "volume": 1000,
-     "kd": 14,
+     "kd": 13,
      "intent": "I"
     },
     {
      "keyword": "e bike klappbar",
      "volume": 1000,
-     "kd": 19,
+     "kd": 23,
      "intent": "I"
     }
    ]
@@ -991,14 +991,14 @@
    "primary": {
     "keyword": "motor for e bike",
     "volume": 320,
-    "kd": 16,
+    "kd": 10,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "electric motor for e bike",
-     "volume": 590,
-     "kd": 24,
+     "volume": 720,
+     "kd": 22,
      "intent": "C"
     },
     {
@@ -1010,19 +1010,19 @@
     {
      "keyword": "damen ebike mit mittelmotor",
      "volume": 480,
-     "kd": 12,
+     "kd": 16,
      "intent": "C"
     },
     {
      "keyword": "e-bike mit riemenantrieb und automatik",
      "volume": 480,
-     "kd": 12,
+     "kd": 10,
      "intent": "C"
     },
     {
      "keyword": "e bike damen mit mittelmotor",
      "volume": 320,
-     "kd": 11,
+     "kd": 16,
      "intent": "C"
     }
    ],
@@ -1030,13 +1030,13 @@
     {
      "keyword": "elektro bike mit riemenantrieb",
      "volume": 3600,
-     "kd": 19,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "e bike mit riemenantrieb",
      "volume": 2900,
-     "kd": 19,
+     "kd": 17,
      "intent": "I"
     },
     {
@@ -1048,7 +1048,7 @@
     {
      "keyword": "e bike mittelmotor",
      "volume": 1600,
-     "kd": 21,
+     "kd": 19,
      "intent": "I"
     },
     {
@@ -1066,35 +1066,35 @@
    "primary": {
     "keyword": "trekking e bike damen",
     "volume": 1300,
-    "kd": 19,
+    "kd": 20,
     "intent": "C"
    },
    "secondary": [
     {
      "keyword": "trekkingrad damen e bike",
      "volume": 1000,
-     "kd": 13,
+     "kd": 11,
      "intent": "C"
     },
     {
      "keyword": "trekking ebike damen",
      "volume": 210,
-     "kd": 11,
+     "kd": 7,
      "intent": "C"
     },
     {
      "keyword": "trekking e-bike 750 watt",
-     "volume": 170,
+     "volume": 110,
      "kd": 10,
      "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "e bike trekking",
-     "volume": 4400,
-     "kd": 27,
-     "intent": "I"
+     "keyword": "trekking rad",
+     "volume": 1600,
+     "kd": 26,
+     "intent": "C"
     },
     {
      "keyword": "e bike herren trekking",
@@ -1104,20 +1104,20 @@
     },
     {
      "keyword": "ebike trekking bike",
-     "volume": 880,
-     "kd": 25,
+     "volume": 590,
+     "kd": 27,
      "intent": "I"
     },
     {
-     "keyword": "e bike trekking bike",
-     "volume": 880,
-     "kd": 26,
-     "intent": "I"
+     "keyword": "trekking bike",
+     "volume": 5400,
+     "kd": 24,
+     "intent": "C"
     },
     {
      "keyword": "herren trekkingrad e bike",
      "volume": 880,
-     "kd": 17,
+     "kd": 26,
      "intent": "I"
     }
    ]
@@ -1129,7 +1129,7 @@
    "primary": {
     "keyword": "kinder e bike",
     "volume": 4400,
-    "kd": 14,
+    "kd": 16,
     "intent": "C",
     "source": "bank"
    },
@@ -1137,31 +1137,31 @@
     {
      "keyword": "e-bike kinder 10 jahre",
      "volume": 590,
-     "kd": 21,
+     "kd": 19,
      "intent": "T"
     },
     {
      "keyword": "e bike kinderen",
      "volume": 2900,
-     "kd": 12,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "lastenrad kinder",
      "volume": 1900,
-     "kd": 20,
+     "kd": 25,
      "intent": "C"
     },
     {
      "keyword": "e bike für kinder",
-     "volume": 1300,
-     "kd": 11,
+     "volume": 1000,
+     "kd": 10,
      "intent": "C"
     },
     {
      "keyword": "kinder ebike",
      "volume": 1000,
-     "kd": 10,
+     "kd": 13,
      "intent": "C"
     }
    ],
@@ -1169,31 +1169,31 @@
     {
      "keyword": "lastenrad 2 kinder",
      "volume": 320,
-     "kd": 19,
+     "kd": 8,
      "intent": "I"
     },
     {
      "keyword": "lastenrad 3 kinder",
      "volume": 320,
-     "kd": 12,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "e bike für jugendliche",
      "volume": 260,
-     "kd": 15,
+     "kd": 12,
      "intent": "I"
     },
     {
      "keyword": "e lastenrad kinder",
      "volume": 260,
-     "kd": 20,
+     "kd": 26,
      "intent": "I"
     },
     {
      "keyword": "lastenrad für kinder",
      "volume": 260,
-     "kd": 11,
+     "kd": 23,
      "intent": "I"
     }
    ],
@@ -1206,20 +1206,20 @@
    "primary": {
     "keyword": "centurion e bike tiefeinsteiger",
     "volume": 110,
-    "kd": 24,
+    "kd": 10,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "e bike tiefer einstieg",
      "volume": 1600,
-     "kd": 13,
+     "kd": 12,
      "intent": "C"
     },
     {
      "keyword": "e bike für senioren",
      "volume": 480,
-     "kd": 14,
+     "kd": 12,
      "intent": "C"
     },
     {
@@ -1231,13 +1231,13 @@
     {
      "keyword": "e-bike tiefeinsteiger 750 watt",
      "volume": 210,
-     "kd": 12,
+     "kd": 10,
      "intent": "C"
     },
     {
      "keyword": "damen e bike mit tiefem einstieg",
      "volume": 170,
-     "kd": 10,
+     "kd": 9,
      "intent": "C"
     }
    ],
@@ -1245,25 +1245,25 @@
     {
      "keyword": "e bike tiefeinsteiger",
      "volume": 1900,
-     "kd": 13,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "e bike mit tiefem einstieg",
-     "volume": 1300,
-     "kd": 12,
+     "volume": 1000,
+     "kd": 11,
      "intent": "I"
     },
     {
      "keyword": "ebike tiefeinsteiger",
      "volume": 1000,
-     "kd": 16,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "e bike damen tiefeinsteiger",
      "volume": 590,
-     "kd": 12,
+     "kd": 11,
      "intent": "I"
     }
    ]
@@ -1275,32 +1275,32 @@
    "primary": {
     "keyword": "elektro rennrad",
     "volume": 720,
-    "kd": 17,
+    "kd": 23,
     "intent": "C"
    },
    "secondary": [
     {
      "keyword": "gravelbike e bike",
      "volume": 720,
-     "kd": 16,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "ebike gravel",
      "volume": 720,
-     "kd": 18,
+     "kd": 9,
      "intent": "C"
     },
     {
      "keyword": "gravel e bike damen",
      "volume": 480,
-     "kd": 15,
+     "kd": 24,
      "intent": "C"
     },
     {
      "keyword": "gravel e-bike unter 15 kg",
      "volume": 480,
-     "kd": 17,
+     "kd": 10,
      "intent": "C"
     }
    ],
@@ -1308,31 +1308,31 @@
     {
      "keyword": "gravel e bike",
      "volume": 5400,
-     "kd": 15,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "rennrad e bike",
      "volume": 1300,
-     "kd": 16,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "gravel e bike herren",
      "volume": 1300,
-     "kd": 15,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "e gravel",
      "volume": 1300,
-     "kd": 20,
+     "kd": 18,
      "intent": "N"
     },
     {
      "keyword": "gravel bike e bike",
      "volume": 1000,
-     "kd": 17,
+     "kd": 18,
      "intent": "I"
     }
    ]
@@ -1344,38 +1344,38 @@
    "primary": {
     "keyword": "urban ebike",
     "volume": 1300,
-    "kd": 12,
+    "kd": 13,
     "intent": "C"
    },
    "secondary": [
     {
      "keyword": "ebike citybike",
      "volume": 320,
-     "kd": 25,
+     "kd": 22,
      "intent": "C"
     },
     {
      "keyword": "urban e bike herren",
-     "volume": 210,
-     "kd": 14,
+     "volume": 260,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "urban e-bikes riemenantrieb",
-     "volume": 170,
-     "kd": 16,
+     "volume": 140,
+     "kd": 14,
      "intent": "C"
     },
     {
      "keyword": "stadt e bike",
      "volume": 140,
-     "kd": 22,
+     "kd": 15,
      "intent": "C"
     },
     {
      "keyword": "elektro bike city",
-     "volume": 140,
-     "kd": 28,
+     "volume": 90,
+     "kd": 25,
      "intent": "C"
     }
    ],
@@ -1383,31 +1383,31 @@
     {
      "keyword": "city e bike",
      "volume": 2400,
-     "kd": 22,
+     "kd": 25,
      "intent": "I"
     },
     {
      "keyword": "city ebike",
      "volume": 1300,
-     "kd": 25,
+     "kd": 23,
      "intent": "I"
     },
     {
      "keyword": "urban e bike",
      "volume": 1300,
-     "kd": 19,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "city e bike damen",
      "volume": 880,
-     "kd": 12,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "city e bike herren",
      "volume": 390,
-     "kd": 18,
+     "kd": 19,
      "intent": "I"
     }
    ]
@@ -1417,72 +1417,72 @@
    "type": "brand",
    "name": "Cube",
    "primary": {
-    "keyword": "cube bikes",
-    "volume": 27100,
-    "kd": 24,
-    "intent": "N"
+    "keyword": "cube fahrräder",
+    "volume": 2900,
+    "kd": 16,
+    "intent": "C"
    },
    "secondary": [
     {
-     "keyword": "e bike cube",
-     "volume": 6600,
-     "kd": 28,
-     "intent": "T"
+     "keyword": "damen cube fahrräder",
+     "volume": 1300,
+     "kd": 20,
+     "intent": "C"
     },
     {
-     "keyword": "ebike cube",
+     "keyword": "cube nuroad c62",
      "volume": 5400,
-     "kd": 28,
-     "intent": "C"
+     "kd": 19,
+     "intent": "T"
     },
     {
      "keyword": "cube e bike herren",
      "volume": 4400,
-     "kd": 22,
+     "kd": 17,
      "intent": "T"
     },
     {
      "keyword": "e bike cube damen",
      "volume": 2900,
-     "kd": 28,
+     "kd": 23,
      "intent": "T"
     },
     {
      "keyword": "fahrrad cube damen",
      "volume": 1900,
-     "kd": 25,
+     "kd": 18,
      "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "cube fahrrad",
-     "volume": 33100,
-     "kd": 29,
-     "intent": "N"
+     "keyword": "cube nulane pro",
+     "volume": 2900,
+     "kd": 19,
+     "intent": "T"
     },
     {
-     "keyword": "cube bike",
-     "volume": 6600,
-     "kd": 25,
-     "intent": "N"
+     "keyword": "cube gravel bike damen",
+     "volume": 2400,
+     "kd": 19,
+     "intent": "T"
     },
     {
      "keyword": "cube e bike fully",
      "volume": 5400,
-     "kd": 27,
+     "kd": 17,
      "intent": "I"
     },
     {
-     "keyword": "cube fahrräder",
-     "volume": 2900,
-     "kd": 26,
-     "intent": "N"
+     "keyword": "cube e bike kaufen",
+     "volume": 320,
+     "kd": 20,
+     "intent": "T"
     },
     {
      "keyword": "cube mtb",
      "volume": 2900,
-     "kd": 24,
+     "kd": 13,
      "intent": "N"
     }
    ]
@@ -1494,14 +1494,14 @@
    "primary": {
     "keyword": "bosch e bike entdrosseln",
     "volume": 1300,
-    "kd": 11,
+    "kd": 7,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "accu für bosch e-bike",
      "volume": 1600,
-     "kd": 22,
+     "kd": 24,
      "intent": "C"
     },
     {
@@ -1513,13 +1513,13 @@
     {
      "keyword": "bosch fahrrad",
      "volume": 720,
-     "kd": 21,
+     "kd": 11,
      "intent": "T"
     },
     {
      "keyword": "bosch fahrrad motor",
      "volume": 720,
-     "kd": 24,
+     "kd": 21,
      "intent": "C"
     }
    ],
@@ -1533,19 +1533,19 @@
     {
      "keyword": "bosch e bike",
      "volume": 2400,
-     "kd": 26,
+     "kd": 25,
      "intent": "N"
     },
     {
      "keyword": "bosch ebike update",
      "volume": 2400,
-     "kd": 24,
+     "kd": 18,
      "intent": "I"
     },
     {
      "keyword": "ebike bosch motor",
      "volume": 1900,
-     "kd": 17,
+     "kd": 23,
      "intent": "I"
     },
     {
@@ -1562,39 +1562,39 @@
    "name": "KTM",
    "primary": {
     "keyword": "ktm ebike",
-    "volume": 4400,
-    "kd": 27,
+    "volume": 5400,
+    "kd": 18,
     "intent": "N"
    },
    "secondary": [
     {
      "keyword": "e bikes ktm damen",
      "volume": 1900,
-     "kd": 18,
+     "kd": 13,
      "intent": "C"
     },
     {
      "keyword": "ktm e bike herren",
      "volume": 1600,
-     "kd": 12,
+     "kd": 19,
      "intent": "T"
     },
     {
      "keyword": "ktm e-bikes für damen",
      "volume": 1600,
-     "kd": 13,
+     "kd": 12,
      "intent": "C"
     },
     {
      "keyword": "ktm e bike fully",
      "volume": 1000,
-     "kd": 14,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "ktm fahrrad damen",
      "volume": 880,
-     "kd": 28,
+     "kd": 25,
      "intent": "C"
     }
    ],
@@ -1602,25 +1602,25 @@
     {
      "keyword": "ktm e bike",
      "volume": 18100,
-     "kd": 21,
+     "kd": 17,
      "intent": "I"
     },
     {
      "keyword": "ktm e bike damenrad",
      "volume": 720,
-     "kd": 15,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "ktm trekking e bike",
      "volume": 590,
-     "kd": 18,
+     "kd": 11,
      "intent": "I"
     },
     {
      "keyword": "ktm elektro bike",
      "volume": 320,
-     "kd": 23,
+     "kd": 24,
      "intent": "I"
     }
    ]
@@ -1630,8 +1630,8 @@
    "type": "brand",
    "name": "Haibike",
    "primary": {
-    "keyword": "haibike elektro bike",
-    "volume": 2900,
+    "keyword": "haibike ebike",
+    "volume": 1300,
     "kd": 28,
     "intent": "T"
    },
@@ -1639,31 +1639,31 @@
     {
      "keyword": "electric bikes haibike",
      "volume": 2900,
-     "kd": 26,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "haibike trekking",
      "volume": 2900,
-     "kd": 22,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "fully ebike haibike",
      "volume": 1900,
-     "kd": 21,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "haibike fully",
      "volume": 1900,
-     "kd": 22,
+     "kd": 19,
      "intent": "T"
     },
     {
      "keyword": "haibike e bike fully",
      "volume": 1600,
-     "kd": 20,
+     "kd": 14,
      "intent": "T"
     }
    ],
@@ -1677,13 +1677,13 @@
     {
      "keyword": "haibike e bike damen",
      "volume": 390,
-     "kd": 26,
+     "kd": 13,
      "intent": "I"
     },
     {
      "keyword": "haibike damen",
-     "volume": 140,
-     "kd": 19,
+     "volume": 110,
+     "kd": 13,
      "intent": "I"
     }
    ]
@@ -1695,26 +1695,26 @@
    "primary": {
     "keyword": "e bike riese müller",
     "volume": 1300,
-    "kd": 22,
+    "kd": 16,
     "intent": "N"
    },
    "secondary": [
     {
      "keyword": "riese und müller e bike damen",
      "volume": 590,
-     "kd": 27,
+     "kd": 20,
      "intent": "T"
     },
     {
-     "keyword": "e-bike riese und müller",
+     "keyword": "riese und müller multicharger",
      "volume": 480,
-     "kd": 28,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "riese müller ebike",
      "volume": 320,
-     "kd": 27,
+     "kd": 21,
      "intent": "T"
     }
    ],
@@ -1722,13 +1722,13 @@
     {
      "keyword": "riese und müller fahrräder",
      "volume": 1000,
-     "kd": 30,
+     "kd": 24,
      "intent": "N"
     },
     {
      "keyword": "riese&müller",
      "volume": 390,
-     "kd": 23,
+     "kd": 17,
      "intent": "N"
     }
    ]
@@ -1738,9 +1738,9 @@
    "type": "brand",
    "name": "Cannondale",
    "primary": {
-    "keyword": "cannondale",
-    "volume": 33100,
-    "kd": 27,
+    "keyword": "cannondale e bike",
+    "volume": 2400,
+    "kd": 18,
     "intent": "N"
    },
    "secondary": [
@@ -1753,57 +1753,57 @@
     {
      "keyword": "gravel bike cannondale",
      "volume": 480,
-     "kd": 24,
+     "kd": 20,
      "intent": "T"
     },
     {
      "keyword": "mountain cannondale bikes",
      "volume": 390,
-     "kd": 26,
+     "kd": 8,
      "intent": "T"
     },
     {
      "keyword": "cannondale trail",
      "volume": 390,
-     "kd": 24,
+     "kd": 15,
      "intent": "T"
     },
     {
      "keyword": "cannondale hardtail",
      "volume": 320,
-     "kd": 26,
+     "kd": 18,
      "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "cannondale e bike",
+     "keyword": "cannondale synapse",
      "volume": 2400,
-     "kd": 25,
-     "intent": "N"
+     "kd": 18,
+     "intent": "T"
     },
     {
      "keyword": "cannondale ebike",
      "volume": 880,
-     "kd": 25,
+     "kd": 19,
      "intent": "N"
     },
     {
      "keyword": "cannondale mountainbike",
      "volume": 720,
-     "kd": 24,
+     "kd": 18,
      "intent": "N"
     },
     {
      "keyword": "cannondale fully",
      "volume": 480,
-     "kd": 20,
+     "kd": 18,
      "intent": "N"
     },
     {
      "keyword": "cannondale mtb bike",
      "volume": 390,
-     "kd": 26,
+     "kd": 23,
      "intent": "N"
     }
    ]
@@ -1813,40 +1813,40 @@
    "type": "brand",
    "name": "Puky",
    "primary": {
-    "keyword": "puky fahrrad",
-    "volume": 12100,
-    "kd": 24,
+    "keyword": "puky 20 zoll",
+    "volume": 1900,
+    "kd": 18,
     "intent": "T"
    },
    "secondary": [
     {
-     "keyword": "puky",
-     "volume": 22200,
-     "kd": 25,
-     "intent": "C"
+     "keyword": "fahrrad 12 zoll puky",
+     "volume": 1900,
+     "kd": 15,
+     "intent": "T"
     },
     {
-     "keyword": "bike puky",
-     "volume": 320,
-     "kd": 24,
+     "keyword": "kinderfahrrad puky",
+     "volume": 1600,
+     "kd": 21,
      "intent": "T"
     },
     {
      "keyword": "puky ebike",
      "volume": 210,
-     "kd": 20,
+     "kd": 17,
      "intent": "T"
     },
     {
      "keyword": "puky mountainbike",
      "volume": 140,
-     "kd": 23,
+     "kd": 26,
      "intent": "T"
     },
     {
      "keyword": "fahrrad puky gebraucht",
      "volume": 110,
-     "kd": 21,
+     "kd": 20,
      "intent": "C"
     }
    ],
@@ -1854,13 +1854,13 @@
     {
      "keyword": "puky de",
      "volume": 320,
-     "kd": 28,
+     "kd": 11,
      "intent": "N"
     },
     {
      "keyword": "puky räder",
      "volume": 140,
-     "kd": 23,
+     "kd": 13,
      "intent": "N"
     }
    ]
@@ -1872,38 +1872,38 @@
    "primary": {
     "keyword": "orbea bikes",
     "volume": 12100,
-    "kd": 23,
+    "kd": 28,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "orbea e bike",
      "volume": 1900,
-     "kd": 20,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "orbea ebike",
      "volume": 880,
-     "kd": 21,
+     "kd": 12,
      "intent": "C"
     },
     {
      "keyword": "orbea mtb",
      "volume": 720,
-     "kd": 27,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "orbea mountainbike",
      "volume": 590,
-     "kd": 23,
+     "kd": 16,
      "intent": "C"
     },
     {
      "keyword": "orbea electric mountain bikes",
      "volume": 480,
-     "kd": 15,
+     "kd": 14,
      "intent": "C"
     }
    ],
@@ -1911,31 +1911,31 @@
     {
      "keyword": "orbea fahrrad",
      "volume": 1600,
-     "kd": 30,
+     "kd": 27,
      "intent": "N"
     },
     {
      "keyword": "orbea e bike fully",
      "volume": 590,
-     "kd": 18,
+     "kd": 19,
      "intent": "N"
     },
     {
      "keyword": "orbea e mtb",
      "volume": 590,
-     "kd": 22,
+     "kd": 15,
      "intent": "N"
     },
     {
      "keyword": "orbea fully",
      "volume": 480,
-     "kd": 18,
+     "kd": 15,
      "intent": "N"
     },
     {
      "keyword": "orbea händler",
      "volume": 480,
-     "kd": 12,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -1947,26 +1947,26 @@
    "primary": {
     "keyword": "kalkhoff e bikes",
     "volume": 590,
-    "kd": 28,
+    "kd": 23,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "kalkhoff damenrad",
      "volume": 260,
-     "kd": 14,
+     "kd": 17,
      "intent": "C"
     },
     {
      "keyword": "kalkhoff händler",
      "volume": 210,
-     "kd": 18,
+     "kd": 11,
      "intent": "T"
     },
     {
      "keyword": "e bike kaufen kalkhoff",
      "volume": 140,
-     "kd": 28,
+     "kd": 23,
      "intent": "T"
     }
    ],
@@ -1974,25 +1974,25 @@
     {
      "keyword": "kalkhoff e bike damen",
      "volume": 2900,
-     "kd": 17,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "kalkhoff fahrrad",
      "volume": 2900,
-     "kd": 28,
+     "kd": 26,
      "intent": "N"
     },
     {
      "keyword": "kalkhoff e bike herren",
      "volume": 720,
-     "kd": 20,
+     "kd": 17,
      "intent": "I"
     },
     {
      "keyword": "kalkhoff damen fahrräder",
      "volume": 720,
-     "kd": 21,
+     "kd": 15,
      "intent": "I"
     }
    ]
@@ -2004,38 +2004,38 @@
    "primary": {
     "keyword": "gazelle e bike damen",
     "volume": 2400,
-    "kd": 20,
+    "kd": 25,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "gazelle ebike",
      "volume": 1900,
-     "kd": 23,
+     "kd": 14,
      "intent": "T"
     },
     {
      "keyword": "damen gazelle fahrrad",
      "volume": 1600,
-     "kd": 21,
+     "kd": 26,
      "intent": "T"
     },
     {
      "keyword": "e bike gazelle",
      "volume": 1300,
-     "kd": 26,
+     "kd": 13,
      "intent": "C"
     },
     {
-     "keyword": "gazelle bike",
-     "volume": 590,
-     "kd": 27,
+     "keyword": "gazelle lastenrad",
+     "volume": 480,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "gazelle damenrad",
      "volume": 590,
-     "kd": 21,
+     "kd": 16,
      "intent": "C"
     }
    ],
@@ -2043,25 +2043,25 @@
     {
      "keyword": "gazelle e bike herren",
      "volume": 480,
-     "kd": 21,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "gazelle damen",
      "volume": 260,
-     "kd": 23,
+     "kd": 26,
      "intent": "I"
     },
     {
      "keyword": "gazelle kinder",
-     "volume": 140,
-     "kd": 18,
+     "volume": 110,
+     "kd": 13,
      "intent": "I"
     },
     {
      "keyword": "ebike gazelle herren",
      "volume": 110,
-     "kd": 17,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -2080,31 +2080,31 @@
     {
      "keyword": "diamant damen fahrräder",
      "volume": 1000,
-     "kd": 15,
+     "kd": 12,
      "intent": "C"
     },
     {
      "keyword": "diamant fahrrad herren",
      "volume": 390,
-     "kd": 11,
+     "kd": 25,
      "intent": "C"
     },
     {
      "keyword": "diamant fahrrad kaufen",
-     "volume": 210,
-     "kd": 14,
+     "volume": 260,
+     "kd": 21,
      "intent": "T"
     },
     {
      "keyword": "diamant damenrad",
      "volume": 170,
-     "kd": 20,
+     "kd": 14,
      "intent": "C"
     },
     {
      "keyword": "diamant fahrrad händler",
      "volume": 110,
-     "kd": 10,
+     "kd": 17,
      "intent": "T"
     }
    ],
@@ -2112,25 +2112,25 @@
     {
      "keyword": "diamant fahrrad",
      "volume": 8100,
-     "kd": 17,
+     "kd": 27,
      "intent": "-"
     },
     {
      "keyword": "diamant fahrrad damen",
      "volume": 1300,
-     "kd": 12,
+     "kd": 13,
      "intent": "I"
     },
     {
-     "keyword": "diamant fahrräder",
+     "keyword": "diamant electric bike",
      "volume": 1300,
-     "kd": 29,
+     "kd": 12,
      "intent": "I"
     },
     {
      "keyword": "diamant ebike",
      "volume": 880,
-     "kd": 20,
+     "kd": 13,
      "intent": "I"
     },
     {
@@ -2148,70 +2148,70 @@
    "primary": {
     "keyword": "specialized e bike",
     "volume": 6600,
-    "kd": 28,
+    "kd": 24,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "fahrrad specialised",
      "volume": 2400,
-     "kd": 21,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "specialized ebike",
      "volume": 1900,
-     "kd": 26,
+     "kd": 23,
      "intent": "T"
     },
     {
      "keyword": "specialised e bike",
      "volume": 1300,
-     "kd": 24,
+     "kd": 21,
      "intent": "T"
     },
     {
      "keyword": "specialized e bike fully",
      "volume": 1000,
-     "kd": 26,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "specialized e mtb",
      "volume": 720,
-     "kd": 18,
+     "kd": 13,
      "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "specialized bikes e bike",
-     "volume": 1300,
-     "kd": 18,
-     "intent": "I"
+     "keyword": "specialized turbo levo bike",
+     "volume": 2900,
+     "kd": 12,
+     "intent": "N"
     },
     {
      "keyword": "specialized e bike damen",
      "volume": 390,
-     "kd": 20,
+     "kd": 11,
      "intent": "I"
     },
     {
      "keyword": "specialized e mtb fully",
-     "volume": 170,
-     "kd": 16,
+     "volume": 260,
+     "kd": 15,
      "intent": "N"
     },
     {
      "keyword": "fahrräder specialized",
      "volume": 140,
-     "kd": 10,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "e bike specialized mountain bike",
      "volume": 140,
-     "kd": 16,
+     "kd": 10,
      "intent": "N"
     }
    ]
@@ -2223,14 +2223,14 @@
    "primary": {
     "keyword": "conway e bike",
     "volume": 3600,
-    "kd": 27,
+    "kd": 14,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "conway e bike fully",
      "volume": 720,
-     "kd": 17,
+     "kd": 18,
      "intent": "T"
     },
     {
@@ -2242,19 +2242,19 @@
     {
      "keyword": "conway mtb",
      "volume": 170,
-     "kd": 16,
+     "kd": 23,
      "intent": "T"
     },
     {
      "keyword": "conway e mountainbike",
      "volume": 140,
-     "kd": 15,
+     "kd": 20,
      "intent": "T"
     },
     {
      "keyword": "mountain bike conway",
      "volume": 140,
-     "kd": 27,
+     "kd": 19,
      "intent": "T"
     }
    ],
@@ -2262,31 +2262,31 @@
     {
      "keyword": "conway",
      "volume": 6600,
-     "kd": 23,
+     "kd": 17,
      "intent": "N"
     },
     {
      "keyword": "conway bikes",
      "volume": 2900,
-     "kd": 20,
+     "kd": 13,
      "intent": "N"
     },
     {
      "keyword": "conway fahrrad",
      "volume": 2400,
-     "kd": 23,
+     "kd": 14,
      "intent": "N"
     },
     {
      "keyword": "conway ebike",
      "volume": 1300,
-     "kd": 23,
+     "kd": 13,
      "intent": "N"
     },
     {
      "keyword": "conway fahrräder",
      "volume": 880,
-     "kd": 19,
+     "kd": 23,
      "intent": "N"
     }
    ]
@@ -2298,32 +2298,32 @@
    "primary": {
     "keyword": "flyer e bike",
     "volume": 8100,
-    "kd": 21,
+    "kd": 23,
     "intent": "N"
    },
    "secondary": [
     {
      "keyword": "flyer ebike",
      "volume": 2400,
-     "kd": 22,
+     "kd": 23,
      "intent": "C"
     },
     {
      "keyword": "flyer pedelec",
      "volume": 170,
-     "kd": 17,
+     "kd": 19,
      "intent": "T"
     },
     {
      "keyword": "flyer e bike herren",
-     "volume": 140,
-     "kd": 16,
+     "volume": 170,
+     "kd": 17,
      "intent": "T"
     },
     {
      "keyword": "flyer electric bike",
      "volume": 1000,
-     "kd": 15,
+     "kd": 20,
      "intent": "C"
     }
    ],
@@ -2331,14 +2331,14 @@
     {
      "keyword": "flyer fahrrad",
      "volume": 1300,
-     "kd": 22,
+     "kd": 12,
      "intent": "N"
     },
     {
-     "keyword": "flyer bikes",
-     "volume": 1000,
-     "kd": 30,
-     "intent": "N"
+     "keyword": "flyer upstreet 5",
+     "volume": 260,
+     "kd": 10,
+     "intent": "I"
     },
     {
      "keyword": "damen ebike flyer",
@@ -2349,7 +2349,7 @@
     {
      "keyword": "e fahrrad flyer",
      "volume": 880,
-     "kd": 12,
+     "kd": 20,
      "intent": "I"
     },
     {
@@ -2374,25 +2374,25 @@
     {
      "keyword": "e bike fischer herren",
      "volume": 720,
-     "kd": 28,
+     "kd": 24,
      "intent": "C"
     },
     {
-     "keyword": "ebike fischer",
-     "volume": 590,
-     "kd": 19,
+     "keyword": "fischer skipakke",
+     "volume": 3600,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "fischer trekking e bike",
-     "volume": 260,
+     "volume": 210,
      "kd": 22,
      "intent": "T"
     },
     {
-     "keyword": "fischer e bikes",
-     "volume": 210,
-     "kd": 16,
+     "keyword": "fahrradcomputer fischer",
+     "volume": 110,
+     "kd": 18,
      "intent": "T"
     },
     {
@@ -2406,7 +2406,7 @@
     {
      "keyword": "fischer e bike mountainbike",
      "volume": 170,
-     "kd": 30,
+     "kd": 19,
      "intent": "I"
     },
     {
@@ -2418,19 +2418,19 @@
     {
      "keyword": "erfahrungen mit fischer e bike",
      "volume": 170,
-     "kd": 16,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "fischer klapprad",
      "volume": 110,
-     "kd": 13,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "fischer e bike test",
-     "volume": 110,
-     "kd": 18,
+     "volume": 90,
+     "kd": 11,
      "intent": "I"
     }
    ]
@@ -2440,40 +2440,40 @@
    "type": "brand",
    "name": "Focus",
    "primary": {
-    "keyword": "focus fahrrad",
-    "volume": 2900,
-    "kd": 19,
+    "keyword": "bike focus",
+    "volume": 1000,
+    "kd": 17,
     "intent": "T"
    },
    "secondary": [
     {
-     "keyword": "focus räder",
+     "keyword": "focus e mountainbikes",
      "volume": 260,
-     "kd": 27,
+     "kd": 15,
      "intent": "T"
     },
     {
      "keyword": "focus e bike damen",
      "volume": 260,
-     "kd": 23,
+     "kd": 10,
      "intent": "T"
     },
     {
      "keyword": "focus e mtb fully",
      "volume": 110,
-     "kd": 16,
+     "kd": 9,
      "intent": "T"
     },
     {
      "keyword": "focus light e mtb",
-     "volume": 110,
-     "kd": 17,
+     "volume": 90,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "focus ebike fully",
      "volume": 90,
-     "kd": 11,
+     "kd": 18,
      "intent": "T"
     }
    ],
@@ -2481,31 +2481,31 @@
     {
      "keyword": "focus e bike",
      "volume": 3600,
-     "kd": 28,
+     "kd": 14,
      "intent": "N"
     },
     {
      "keyword": "focus ebike",
      "volume": 1600,
-     "kd": 24,
+     "kd": 23,
      "intent": "N"
     },
     {
      "keyword": "focus e bike fully",
      "volume": 1300,
-     "kd": 19,
+     "kd": 13,
      "intent": "N"
     },
     {
-     "keyword": "focus fahrräder",
-     "volume": 590,
-     "kd": 27,
-     "intent": "N"
+     "keyword": "focus atlas 6.8",
+     "volume": 2400,
+     "kd": 10,
+     "intent": "T"
     },
     {
      "keyword": "focus fahrrad mtb",
      "volume": 390,
-     "kd": 21,
+     "kd": 20,
      "intent": "N"
     }
    ]
@@ -2516,8 +2516,8 @@
    "name": "Zündapp",
    "primary": {
     "keyword": "zuendapp e bike",
-    "volume": 880,
-    "kd": 10,
+    "volume": 1600,
+    "kd": 15,
     "intent": "T"
    },
    "secondary": [],
@@ -2525,19 +2525,19 @@
     {
      "keyword": "zündapp e bike",
      "volume": 6600,
-     "kd": 22,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "zündapp ebike",
      "volume": 590,
-     "kd": 15,
+     "kd": 25,
      "intent": "I"
     },
     {
      "keyword": "zündapp e bike damen",
      "volume": 390,
-     "kd": 17,
+     "kd": 24,
      "intent": "I"
     },
     {
@@ -2548,8 +2548,8 @@
     },
     {
      "keyword": "zündapp mountainbike",
-     "volume": 260,
-     "kd": 24,
+     "volume": 210,
+     "kd": 26,
      "intent": "I"
     }
    ]
@@ -2569,25 +2569,25 @@
     {
      "keyword": "tenways ebike",
      "volume": 1300,
-     "kd": 26,
+     "kd": 27,
      "intent": "C"
     },
     {
      "keyword": "tenways fahrrad",
      "volume": 1000,
-     "kd": 28,
+     "kd": 18,
      "intent": "C"
     },
     {
      "keyword": "tenways electric bike",
      "volume": 880,
-     "kd": 22,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "tenways bike",
      "volume": 320,
-     "kd": 26,
+     "kd": 20,
      "intent": "C"
     }
    ],
@@ -2595,19 +2595,19 @@
     {
      "keyword": "tenways e bike",
      "volume": 2900,
-     "kd": 28,
+     "kd": 22,
      "intent": "N"
     },
     {
      "keyword": "e bike tenways",
      "volume": 390,
-     "kd": 18,
+     "kd": 20,
      "intent": "N"
     },
     {
      "keyword": "tenways bikes",
      "volume": 260,
-     "kd": 27,
+     "kd": 12,
      "intent": "N"
     }
    ]
@@ -2619,7 +2619,7 @@
    "primary": {
     "keyword": "winora fahrrad",
     "volume": 2900,
-    "kd": 23,
+    "kd": 25,
     "intent": "T"
    },
    "secondary": [
@@ -2632,25 +2632,25 @@
     {
      "keyword": "winora e bike damen",
      "volume": 480,
-     "kd": 21,
+     "kd": 15,
      "intent": "T"
     },
     {
      "keyword": "winora fahrrad damen",
      "volume": 260,
-     "kd": 19,
+     "kd": 24,
      "intent": "T"
     },
     {
      "keyword": "winora e bike herren",
      "volume": 110,
-     "kd": 20,
+     "kd": 22,
      "intent": "T"
     },
     {
      "keyword": "winora händler",
      "volume": 110,
-     "kd": 16,
+     "kd": 10,
      "intent": "T"
     }
    ],
@@ -2662,27 +2662,27 @@
      "intent": "N"
     },
     {
-     "keyword": "winora",
-     "volume": 3600,
-     "kd": 25,
-     "intent": "N"
+     "keyword": "winora fahrradmarke",
+     "volume": 590,
+     "kd": 23,
+     "intent": "T"
     },
     {
      "keyword": "winora ebike",
      "volume": 1300,
-     "kd": 25,
+     "kd": 19,
      "intent": "N"
     },
     {
      "keyword": "winora e bikes",
      "volume": 590,
-     "kd": 19,
+     "kd": 14,
      "intent": "N"
     },
     {
      "keyword": "winora fahrräder",
      "volume": 390,
-     "kd": 27,
+     "kd": 25,
      "intent": "N"
     }
    ]
@@ -2702,25 +2702,25 @@
     {
      "keyword": "scott e mtb",
      "volume": 590,
-     "kd": 24,
+     "kd": 17,
      "intent": "T"
     },
     {
      "keyword": "scott trekking e bike",
      "volume": 260,
-     "kd": 22,
+     "kd": 13,
      "intent": "C"
     },
     {
      "keyword": "e bike scott herren",
      "volume": 110,
-     "kd": 28,
+     "kd": 21,
      "intent": "T"
     },
     {
      "keyword": "e bike scott",
      "volume": 1600,
-     "kd": 30,
+     "kd": 23,
      "intent": "C"
     },
     {
@@ -2734,31 +2734,31 @@
     {
      "keyword": "scott bike e bike",
      "volume": 1300,
-     "kd": 29,
+     "kd": 9,
      "intent": "N"
     },
     {
      "keyword": "scott bike mtb",
      "volume": 1000,
-     "kd": 27,
+     "kd": 18,
      "intent": "N"
     },
     {
      "keyword": "scott e bike fully",
      "volume": 880,
-     "kd": 24,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "scott e bike damen",
      "volume": 590,
-     "kd": 23,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "scott ebike",
      "volume": 2400,
-     "kd": 27,
+     "kd": 26,
      "intent": "N"
     }
    ]
@@ -2770,38 +2770,38 @@
    "primary": {
     "keyword": "bulls e bike",
     "volume": 5400,
-    "kd": 24,
+    "kd": 15,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "bulls ebike",
-     "volume": 1300,
-     "kd": 23,
+     "volume": 1600,
+     "kd": 22,
      "intent": "T"
     },
     {
      "keyword": "bulls e bike fully",
      "volume": 880,
-     "kd": 19,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "bulls e bike damen",
      "volume": 480,
-     "kd": 18,
+     "kd": 12,
      "intent": "C"
     },
     {
      "keyword": "bulls e mtb",
-     "volume": 260,
-     "kd": 18,
+     "volume": 320,
+     "kd": 9,
      "intent": "T"
     },
     {
      "keyword": "bulls e bike mtb",
      "volume": 210,
-     "kd": 17,
+     "kd": 11,
      "intent": "T"
     }
    ],
@@ -2809,31 +2809,31 @@
     {
      "keyword": "fahrrad bulls",
      "volume": 880,
-     "kd": 22,
+     "kd": 19,
      "intent": "N"
     },
     {
      "keyword": "bulls fahrräder",
      "volume": 480,
-     "kd": 27,
+     "kd": 23,
      "intent": "N"
     },
     {
      "keyword": "bulls e bike herren",
      "volume": 260,
-     "kd": 17,
+     "kd": 16,
      "intent": "I"
     },
     {
      "keyword": "bulls e mtb fully",
      "volume": 110,
-     "kd": 16,
+     "kd": 10,
      "intent": "N"
     },
     {
      "keyword": "bulls rad",
      "volume": 110,
-     "kd": 25,
+     "kd": 10,
      "intent": "N"
     }
    ]
@@ -2845,26 +2845,26 @@
    "primary": {
     "keyword": "trek ebike",
     "volume": 1900,
-    "kd": 24,
+    "kd": 28,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "trek e bike damen",
      "volume": 1000,
-     "kd": 27,
+     "kd": 17,
      "intent": "C"
     },
     {
      "keyword": "trek bikes e bike",
      "volume": 590,
-     "kd": 27,
+     "kd": 22,
      "intent": "C"
     },
     {
      "keyword": "e bike trek",
      "volume": 480,
-     "kd": 22,
+     "kd": 15,
      "intent": "C"
     },
     {
@@ -2882,33 +2882,33 @@
    ],
    "faq": [
     {
-     "keyword": "trek fahrrad",
-     "volume": 2900,
-     "kd": 25,
-     "intent": "N"
+     "keyword": "trek e bicycle",
+     "volume": 3600,
+     "kd": 22,
+     "intent": "T"
     },
     {
      "keyword": "fully e bike trek",
      "volume": 1000,
-     "kd": 25,
+     "kd": 17,
      "intent": "I"
     },
     {
      "keyword": "e bike mountainbike trek",
      "volume": 390,
-     "kd": 26,
+     "kd": 16,
      "intent": "I"
     },
     {
      "keyword": "trek e mtb",
      "volume": 320,
-     "kd": 20,
+     "kd": 16,
      "intent": "I"
     },
     {
      "keyword": "e bike mtb trek",
      "volume": 260,
-     "kd": 26,
+     "kd": 13,
      "intent": "I"
     }
    ]
@@ -2919,33 +2919,33 @@
    "name": "Victoria",
    "primary": {
     "keyword": "victoria fahrrad",
-    "volume": 1900,
-    "kd": 16,
+    "volume": 1600,
+    "kd": 13,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "victoria e bike",
      "volume": 2900,
-     "kd": 16,
+     "kd": 13,
      "intent": "C"
     },
     {
      "keyword": "victoria e bike damen",
      "volume": 720,
-     "kd": 18,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "victoria fahrräder",
      "volume": 480,
-     "kd": 15,
+     "kd": 19,
      "intent": "T"
     },
     {
      "keyword": "victoria fahrrad damen",
      "volume": 260,
-     "kd": 10,
+     "kd": 24,
      "intent": "T"
     },
     {
@@ -2959,31 +2959,31 @@
     {
      "keyword": "e victoria fahrrad",
      "volume": 1600,
-     "kd": 18,
+     "kd": 19,
      "intent": "N"
     },
     {
      "keyword": "victoria ebike",
      "volume": 1300,
-     "kd": 19,
+     "kd": 10,
      "intent": "N"
     },
     {
      "keyword": "fahrrad victoria e bike",
-     "volume": 1000,
-     "kd": 11,
+     "volume": 1300,
+     "kd": 18,
      "intent": "I"
     },
     {
      "keyword": "victoria fahrräder damen",
      "volume": 260,
-     "kd": 10,
+     "kd": 11,
      "intent": "I"
     },
     {
      "keyword": "victoria e bike trekking",
      "volume": 210,
-     "kd": 16,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -2993,72 +2993,72 @@
    "type": "brand",
    "name": "Bergamont",
    "primary": {
-    "keyword": "bergamont fahrrad",
-    "volume": 4400,
-    "kd": 25,
+    "keyword": "bergamont",
+    "volume": 8100,
+    "kd": 16,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "bergamont fahrräder",
      "volume": 590,
-     "kd": 19,
+     "kd": 27,
      "intent": "C"
     },
     {
      "keyword": "bergamonte fahrräder",
      "volume": 390,
-     "kd": 18,
+     "kd": 19,
      "intent": "T"
     },
     {
      "keyword": "bergamont fahrrad damen",
      "volume": 320,
-     "kd": 20,
+     "kd": 11,
      "intent": "T"
     },
     {
      "keyword": "bergamont fahrrad e bike",
      "volume": 140,
-     "kd": 17,
+     "kd": 10,
      "intent": "T"
     },
     {
      "keyword": "bergamont e bike herren",
      "volume": 110,
-     "kd": 17,
+     "kd": 10,
      "intent": "T"
     }
    ],
    "faq": [
     {
-     "keyword": "bergamont e bike",
-     "volume": 2900,
-     "kd": 23,
-     "intent": "N"
+     "keyword": "bergamont grandurance 4",
+     "volume": 590,
+     "kd": 13,
+     "intent": "T"
     },
     {
      "keyword": "bergamonte fahrrad",
-     "volume": 2900,
-     "kd": 21,
+     "volume": 2400,
+     "kd": 12,
      "intent": "N"
     },
     {
      "keyword": "bergamont ebike",
      "volume": 880,
-     "kd": 27,
+     "kd": 10,
      "intent": "N"
     },
     {
      "keyword": "bergamont e bike damen",
      "volume": 480,
-     "kd": 19,
+     "kd": 11,
      "intent": "I"
     },
     {
      "keyword": "bergamonte bike",
      "volume": 140,
-     "kd": 17,
+     "kd": 21,
      "intent": "N"
     }
    ]
@@ -3077,32 +3077,32 @@
    "secondary": [
     {
      "keyword": "damen fahrrad kettler",
-     "volume": 210,
-     "kd": 20,
+     "volume": 170,
+     "kd": 13,
      "intent": "C"
     },
     {
      "keyword": "kettler damenrad",
      "volume": 140,
-     "kd": 13,
+     "kd": 10,
      "intent": "C"
     },
     {
      "keyword": "e-bikes von kettler",
-     "volume": 2400,
-     "kd": 21,
+     "volume": 1900,
+     "kd": 20,
      "intent": "C"
     },
     {
      "keyword": "e bike kettler",
      "volume": 1600,
-     "kd": 17,
+     "kd": 11,
      "intent": "C"
     },
     {
      "keyword": "e bike von kettler",
      "volume": 880,
-     "kd": 12,
+     "kd": 16,
      "intent": "C"
     }
    ],
@@ -3110,13 +3110,13 @@
     {
      "keyword": "kettler fahrrad",
      "volume": 3600,
-     "kd": 20,
+     "kd": 28,
      "intent": "N"
     },
     {
      "keyword": "kettler ebike",
      "volume": 1600,
-     "kd": 21,
+     "kd": 13,
      "intent": "I"
     },
     {
@@ -3146,38 +3146,38 @@
    "primary": {
     "keyword": "shimano pedale rennrad",
     "volume": 720,
-    "kd": 26,
+    "kd": 21,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "shimano pedalen rennrad",
      "volume": 720,
-     "kd": 19,
+     "kd": 25,
      "intent": "C"
     },
     {
      "keyword": "rennrad pedal shimano",
      "volume": 720,
-     "kd": 23,
+     "kd": 6,
      "intent": "T"
     },
     {
      "keyword": "shimano e bike",
      "volume": 480,
-     "kd": 26,
+     "kd": 22,
      "intent": "T"
     },
     {
      "keyword": "shimano e bike motor",
      "volume": 390,
-     "kd": 15,
+     "kd": 17,
      "intent": "T"
     },
     {
      "keyword": "shimano motoren e bike",
      "volume": 210,
-     "kd": 20,
+     "kd": 11,
      "intent": "C"
     }
    ],
@@ -3191,7 +3191,7 @@
     {
      "keyword": "elektrische schaltung shimano",
      "volume": 480,
-     "kd": 25,
+     "kd": 18,
      "intent": "I"
     },
     {
@@ -3203,13 +3203,13 @@
     {
      "keyword": "fahrrad bremsbeläge shimano",
      "volume": 320,
-     "kd": 13,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "shimano rennrad schaltgruppen",
      "volume": 260,
-     "kd": 25,
+     "kd": 17,
      "intent": "I"
     }
    ]
@@ -3221,38 +3221,38 @@
    "primary": {
     "keyword": "raymon fahrrad",
     "volume": 1600,
-    "kd": 21,
+    "kd": 20,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "raymon gravel",
-     "volume": 110,
-     "kd": 14,
+     "volume": 140,
+     "kd": 10,
      "intent": "T"
     },
     {
      "keyword": "raymon gravel bike",
      "volume": 480,
-     "kd": 15,
+     "kd": 10,
      "intent": "T"
     },
     {
      "keyword": "e bikes raymon",
      "volume": 320,
-     "kd": 20,
+     "kd": 13,
      "intent": "T"
     },
     {
      "keyword": "raymon fully e bike",
      "volume": 110,
-     "kd": 14,
+     "kd": 8,
      "intent": "T"
     },
     {
      "keyword": "raymon e mountainbike",
      "volume": 90,
-     "kd": 15,
+     "kd": 9,
      "intent": "C"
     }
    ],
@@ -3260,31 +3260,31 @@
     {
      "keyword": "raymon e bike",
      "volume": 2900,
-     "kd": 20,
+     "kd": 13,
      "intent": "N"
     },
     {
      "keyword": "raymon",
      "volume": 2900,
-     "kd": 29,
+     "kd": 26,
      "intent": "N"
     },
     {
      "keyword": "raymon bikes",
      "volume": 2900,
-     "kd": 28,
+     "kd": 4,
      "intent": "N"
     },
     {
      "keyword": "raymon ebike",
      "volume": 1300,
-     "kd": 21,
+     "kd": 12,
      "intent": "N"
     },
     {
      "keyword": "raymon e bike fully",
      "volume": 590,
-     "kd": 18,
+     "kd": 12,
      "intent": "N"
     }
    ]
@@ -3296,46 +3296,46 @@
    "primary": {
     "keyword": "qio e bike",
     "volume": 1900,
-    "kd": 24,
+    "kd": 21,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "qio fahrräder",
      "volume": 210,
-     "kd": 22,
+     "kd": 16,
      "intent": "C"
     },
     {
      "keyword": "ebike qio",
-     "volume": 170,
-     "kd": 22,
+     "volume": 210,
+     "kd": 10,
      "intent": "C"
     }
    ],
    "faq": [
     {
      "keyword": "qio bike",
-     "volume": 3600,
-     "kd": 23,
+     "volume": 2900,
+     "kd": 18,
      "intent": "N"
     },
     {
      "keyword": "qio",
      "volume": 1900,
-     "kd": 24,
+     "kd": 13,
      "intent": "N"
     },
     {
      "keyword": "qio electric bike",
      "volume": 1600,
-     "kd": 29,
+     "kd": 22,
      "intent": "N"
     },
     {
      "keyword": "qio fahrrad",
      "volume": 880,
-     "kd": 21,
+     "kd": 11,
      "intent": "N"
     }
    ]
@@ -3347,38 +3347,38 @@
    "primary": {
     "keyword": "giant e-bike",
     "volume": 480,
-    "kd": 23,
+    "kd": 26,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "giant e mtb",
      "volume": 390,
-     "kd": 25,
+     "kd": 26,
      "intent": "T"
     },
     {
      "keyword": "giant fahrräder damen",
      "volume": 170,
-     "kd": 23,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "mountain e bike giant",
      "volume": 110,
-     "kd": 27,
+     "kd": 24,
      "intent": "T"
     },
     {
-     "keyword": "bike giant mtb",
-     "volume": 480,
-     "kd": 27,
-     "intent": "T"
+     "keyword": "giant bikes revolt",
+     "volume": 2900,
+     "kd": 23,
+     "intent": "C"
     },
     {
      "keyword": "giant händler",
      "volume": 480,
-     "kd": 28,
+     "kd": 11,
      "intent": "C"
     }
    ],
@@ -3386,31 +3386,31 @@
     {
      "keyword": "giant e bike fully",
      "volume": 880,
-     "kd": 22,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "giant e bikes fully",
      "volume": 590,
-     "kd": 20,
+     "kd": 16,
      "intent": "N"
     },
     {
-     "keyword": "fahrrad giant",
-     "volume": 480,
-     "kd": 28,
-     "intent": "N"
+     "keyword": "giant bike revolt",
+     "volume": 2400,
+     "kd": 15,
+     "intent": "C"
     },
     {
      "keyword": "giant e bike damen",
      "volume": 480,
-     "kd": 28,
+     "kd": 26,
      "intent": "I"
     },
     {
      "keyword": "giant trekking e bike",
      "volume": 260,
-     "kd": 27,
+     "kd": 22,
      "intent": "I"
     }
    ]
@@ -3422,38 +3422,38 @@
    "primary": {
     "keyword": "husqvarna ebike",
     "volume": 1000,
-    "kd": 20,
+    "kd": 19,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "husqvarna fahrrad",
      "volume": 880,
-     "kd": 16,
+     "kd": 18,
      "intent": "T"
     },
     {
      "keyword": "husqvarna e-bike",
      "volume": 320,
-     "kd": 20,
+     "kd": 24,
      "intent": "T"
     },
     {
      "keyword": "ebike husqvarna",
      "volume": 210,
-     "kd": 14,
+     "kd": 13,
      "intent": "C"
     },
     {
      "keyword": "husqvarna online shop",
      "volume": 210,
-     "kd": 28,
+     "kd": 7,
      "intent": "T"
     },
     {
      "keyword": "husqvarna e-bike fully",
-     "volume": 140,
-     "kd": 14,
+     "volume": 110,
+     "kd": 13,
      "intent": "C"
     }
    ],
@@ -3461,31 +3461,31 @@
     {
      "keyword": "husqvarna e bike",
      "volume": 2900,
-     "kd": 22,
+     "kd": 17,
      "intent": "I"
     },
     {
      "keyword": "husqvarna elektro bike",
-     "volume": 1900,
-     "kd": 16,
+     "volume": 1600,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "husqvarna electric bike",
      "volume": 720,
-     "kd": 13,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "husqvarna e bike fully",
      "volume": 480,
-     "kd": 11,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "bike husqvarna",
      "volume": 480,
-     "kd": 15,
+     "kd": 18,
      "intent": "I"
     }
    ]
@@ -3496,15 +3496,15 @@
    "name": "Hepha",
    "primary": {
     "keyword": "hepha",
-    "volume": 3600,
+    "volume": 4400,
     "kd": 20,
     "intent": "N"
    },
    "secondary": [
     {
      "keyword": "hepha ebike",
-     "volume": 210,
-     "kd": 15,
+     "volume": 260,
+     "kd": 10,
      "intent": "T"
     }
    ],
@@ -3512,31 +3512,31 @@
     {
      "keyword": "hepha bikes",
      "volume": 2400,
-     "kd": 21,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "hepha e bike",
      "volume": 1600,
-     "kd": 16,
+     "kd": 11,
      "intent": "I"
     },
     {
      "keyword": "hepha fahrrad",
-     "volume": 260,
-     "kd": 25,
+     "volume": 390,
+     "kd": 10,
      "intent": "N"
     },
     {
      "keyword": "hepha fahrräder",
      "volume": 260,
-     "kd": 18,
+     "kd": 12,
      "intent": "I"
     },
     {
      "keyword": "hepha e bike erfahrungen",
-     "volume": 140,
-     "kd": 17,
+     "volume": 170,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -3548,38 +3548,38 @@
    "primary": {
     "keyword": "hercules e bike damen",
     "volume": 480,
-    "kd": 10,
+    "kd": 24,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "hercules damenrad",
      "volume": 210,
-     "kd": 23,
+     "kd": 24,
      "intent": "C"
     },
     {
      "keyword": "hercules e bike herren",
      "volume": 140,
-     "kd": 25,
+     "kd": 15,
      "intent": "T"
     },
     {
      "keyword": "e bike hercules",
      "volume": 720,
-     "kd": 15,
+     "kd": 23,
      "intent": "C"
     },
     {
      "keyword": "hercules e bikes",
      "volume": 720,
-     "kd": 22,
+     "kd": 25,
      "intent": "C"
     },
     {
      "keyword": "fahrrad damen hercules",
      "volume": 390,
-     "kd": 12,
+     "kd": 15,
      "intent": "C"
     }
    ],
@@ -3587,25 +3587,25 @@
     {
      "keyword": "hercules e bike",
      "volume": 2900,
-     "kd": 16,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "hercules elektro bike",
      "volume": 1000,
-     "kd": 23,
+     "kd": 25,
      "intent": "I"
     },
     {
      "keyword": "hercules ebike",
      "volume": 590,
-     "kd": 28,
+     "kd": 23,
      "intent": "N"
     },
     {
      "keyword": "hercules fahrrad damen",
      "volume": 480,
-     "kd": 23,
+     "kd": 17,
      "intent": "I"
     }
    ]
@@ -3616,39 +3616,39 @@
    "name": "Ghost",
    "primary": {
     "keyword": "ghost e bike fully",
-    "volume": 880,
-    "kd": 19,
+    "volume": 720,
+    "kd": 13,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "ghost e bike damen",
-     "volume": 140,
-     "kd": 19,
+     "volume": 110,
+     "kd": 13,
      "intent": "C"
     },
     {
      "keyword": "e bike ghost",
      "volume": 590,
-     "kd": 26,
+     "kd": 10,
      "intent": "T"
     },
     {
      "keyword": "ghost electric bike",
      "volume": 480,
-     "kd": 23,
+     "kd": 11,
      "intent": "T"
     },
     {
      "keyword": "mountainbike ghost fully",
      "volume": 390,
-     "kd": 17,
+     "kd": 13,
      "intent": "T"
     },
     {
      "keyword": "ghost e-bike",
      "volume": 320,
-     "kd": 24,
+     "kd": 13,
      "intent": "T"
     }
    ],
@@ -3656,25 +3656,25 @@
     {
      "keyword": "ghost e bike",
      "volume": 2900,
-     "kd": 16,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "ghost ebike",
      "volume": 1300,
-     "kd": 27,
+     "kd": 19,
      "intent": "N"
     },
     {
-     "keyword": "fahrrad ghost",
-     "volume": 480,
-     "kd": 27,
-     "intent": "N"
+     "keyword": "e mountainbike fully",
+     "volume": 2900,
+     "kd": 10,
+     "intent": "C"
     },
     {
      "keyword": "ghost e mtb",
      "volume": 260,
-     "kd": 13,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -3686,21 +3686,21 @@
    "primary": {
     "keyword": "isy e bike",
     "volume": 2400,
-    "kd": 13,
+    "kd": 16,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "isy ebike",
      "volume": 1000,
-     "kd": 12,
+     "kd": 16,
      "intent": "T"
     },
     {
-     "keyword": "isy fahrräder",
-     "volume": 720,
-     "kd": 16,
-     "intent": "C"
+     "keyword": "isy electric bike",
+     "volume": 2900,
+     "kd": 19,
+     "intent": "T"
     },
     {
      "keyword": "isy e bike gebraucht",
@@ -3710,7 +3710,7 @@
     },
     {
      "keyword": "isy fahrrad gebraucht",
-     "volume": 110,
+     "volume": 90,
      "kd": 10,
      "intent": "C"
     }
@@ -3719,13 +3719,13 @@
     {
      "keyword": "isy fahrrad",
      "volume": 1600,
-     "kd": 16,
+     "kd": 20,
      "intent": "N"
     },
     {
      "keyword": "isy rad",
      "volume": 210,
-     "kd": 18,
+     "kd": 24,
      "intent": "I"
     },
     {
@@ -3765,31 +3765,31 @@
     {
      "keyword": "yamaha e bike motoren",
      "volume": 720,
-     "kd": 17,
+     "kd": 12,
      "intent": "N"
     },
     {
      "keyword": "yamaha ebike",
      "volume": 1000,
-     "kd": 13,
+     "kd": 18,
      "intent": "I"
     },
     {
      "keyword": "yamaha e bike motor",
      "volume": 720,
-     "kd": 25,
+     "kd": 20,
      "intent": "N"
     },
     {
      "keyword": "yamaha e-bike tuning ohne chip",
      "volume": 390,
-     "kd": 12,
+     "kd": 5,
      "intent": "I"
     },
     {
      "keyword": "yamaha fahrradantrieb",
      "volume": 210,
-     "kd": 14,
+     "kd": 10,
      "intent": "I"
     }
    ]
@@ -3800,39 +3800,39 @@
    "name": "Canyon",
    "primary": {
     "keyword": "canyon e bikes",
-    "volume": 2400,
-    "kd": 25,
+    "volume": 2900,
+    "kd": 21,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "canyon e bike fully",
      "volume": 1300,
-     "kd": 23,
+     "kd": 20,
      "intent": "T"
     },
     {
      "keyword": "canyon e bike damen",
      "volume": 390,
-     "kd": 24,
+     "kd": 14,
      "intent": "T"
     },
     {
      "keyword": "canyon e bike gebraucht",
      "volume": 140,
-     "kd": 22,
+     "kd": 13,
      "intent": "C"
     },
     {
      "keyword": "canyon damenrad",
-     "volume": 140,
-     "kd": 25,
+     "volume": 110,
+     "kd": 18,
      "intent": "T"
     },
     {
      "keyword": "canyon e bike mtb",
      "volume": 90,
-     "kd": 23,
+     "kd": 19,
      "intent": "T"
     }
    ],
@@ -3840,20 +3840,20 @@
     {
      "keyword": "canyon e mtb",
      "volume": 590,
-     "kd": 26,
+     "kd": 19,
      "intent": "N"
     },
     {
      "keyword": "canyon e bike herren",
-     "volume": 170,
-     "kd": 21,
+     "volume": 210,
+     "kd": 18,
      "intent": "N"
     },
     {
-     "keyword": "canyon fahrräder händler",
-     "volume": 140,
-     "kd": 26,
-     "intent": "N"
+     "keyword": "e bike canyon",
+     "volume": 880,
+     "kd": 20,
+     "intent": "T"
     }
    ]
   },
@@ -3864,20 +3864,20 @@
    "primary": {
     "keyword": "prophete e-bike",
     "volume": 1300,
-    "kd": 28,
+    "kd": 27,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "prophete e bike damen",
-     "volume": 480,
-     "kd": 28,
+     "volume": 590,
+     "kd": 24,
      "intent": "T"
     },
     {
      "keyword": "prophete bike",
      "volume": 170,
-     "kd": 25,
+     "kd": 16,
      "intent": "T"
     },
     {
@@ -3889,45 +3889,45 @@
     {
      "keyword": "ebikes prophete",
      "volume": 110,
-     "kd": 24,
+     "kd": 28,
      "intent": "T"
     },
     {
      "keyword": "prophete trekking e bike",
      "volume": 110,
-     "kd": 26,
+     "kd": 12,
      "intent": "T"
     }
    ],
    "faq": [
     {
      "keyword": "fahrräder prophete",
-     "volume": 590,
-     "kd": 29,
+     "volume": 1000,
+     "kd": 23,
      "intent": "N"
     },
     {
      "keyword": "prophete klapprad",
-     "volume": 260,
-     "kd": 25,
+     "volume": 210,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "prophete e bike test",
-     "volume": 210,
+     "volume": 170,
      "kd": 16,
      "intent": "I"
     },
     {
      "keyword": "erfahrungen prophete e bike",
      "volume": 170,
-     "kd": 14,
+     "kd": 20,
      "intent": "I"
     },
     {
      "keyword": "e bike prophete herren",
      "volume": 170,
-     "kd": 27,
+     "kd": 12,
      "intent": "I"
     }
    ]
@@ -3938,35 +3938,35 @@
    "name": "Porsche eBike",
    "primary": {
     "keyword": "porsche elektro bike",
-    "volume": 260,
-    "kd": 19,
+    "volume": 320,
+    "kd": 24,
     "intent": "N"
    },
    "secondary": [
     {
      "keyword": "porsche fahrrad",
-     "volume": 1900,
-     "kd": 30,
+     "volume": 1600,
+     "kd": 13,
      "intent": "T"
     }
    ],
    "faq": [
     {
      "keyword": "porsche ebike",
-     "volume": 1600,
-     "kd": 19,
+     "volume": 1300,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "porsche e bike",
      "volume": 1600,
-     "kd": 21,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "porsche fahrräder",
-     "volume": 590,
-     "kd": 26,
+     "volume": 720,
+     "kd": 25,
      "intent": "I"
     }
    ]
@@ -3978,38 +3978,38 @@
    "primary": {
     "keyword": "liv e bike",
     "volume": 1000,
-    "kd": 22,
+    "kd": 21,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "liv fahrrad",
      "volume": 1600,
-     "kd": 21,
+     "kd": 11,
      "intent": "C"
     },
     {
      "keyword": "liv e-bike damen",
      "volume": 320,
-     "kd": 18,
+     "kd": 10,
      "intent": "T"
     },
     {
      "keyword": "liv fahrräder",
      "volume": 320,
-     "kd": 25,
+     "kd": 10,
      "intent": "C"
     },
     {
      "keyword": "liv fahrrad damen",
      "volume": 260,
-     "kd": 16,
+     "kd": 17,
      "intent": "C"
     },
     {
      "keyword": "liv rad",
      "volume": 140,
-     "kd": 18,
+     "kd": 23,
      "intent": "C"
     }
    ],
@@ -4017,31 +4017,31 @@
     {
      "keyword": "liv ebike",
      "volume": 390,
-     "kd": 22,
+     "kd": 13,
      "intent": "N"
     },
     {
      "keyword": "liv fahrrad gravel",
      "volume": 110,
-     "kd": 20,
+     "kd": 12,
      "intent": "I"
     },
     {
      "keyword": "liv rennrad",
      "volume": 1600,
-     "kd": 25,
+     "kd": 19,
      "intent": "N"
     },
     {
      "keyword": "liv city",
      "volume": 880,
-     "kd": 18,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "rennrad liv",
      "volume": 480,
-     "kd": 21,
+     "kd": 14,
      "intent": "N"
     }
    ]
@@ -4052,8 +4052,8 @@
    "name": "Raleigh",
    "primary": {
     "keyword": "raleigh e bike",
-    "volume": 1900,
-    "kd": 14,
+    "volume": 1600,
+    "kd": 13,
     "intent": "I"
    },
    "secondary": [],
@@ -4061,13 +4061,13 @@
     {
      "keyword": "raleigh ebike",
      "volume": 880,
-     "kd": 19,
+     "kd": 16,
      "intent": "I"
     },
     {
      "keyword": "raleigh fahrrad e-bike",
      "volume": 210,
-     "kd": 16,
+     "kd": 14,
      "intent": "I"
     }
    ]
@@ -4079,7 +4079,7 @@
    "primary": {
     "keyword": "bmw fahrrad",
     "volume": 1600,
-    "kd": 15,
+    "kd": 17,
     "intent": "T"
    },
    "secondary": [
@@ -4093,14 +4093,14 @@
    "faq": [
     {
      "keyword": "bmw e bike",
-     "volume": 1000,
-     "kd": 14,
+     "volume": 880,
+     "kd": 13,
      "intent": "I"
     },
     {
      "keyword": "bmw mountainbike",
      "volume": 110,
-     "kd": 14,
+     "kd": 20,
      "intent": "I"
     },
     {
@@ -4118,7 +4118,7 @@
    "primary": {
     "keyword": "telefunken fahrrad",
     "volume": 210,
-    "kd": 24,
+    "kd": 25,
     "intent": "C"
    },
    "secondary": [],
@@ -4132,7 +4132,7 @@
     {
      "keyword": "telefunken ebike",
      "volume": 590,
-     "kd": 25,
+     "kd": 26,
      "intent": "I"
     },
     {
@@ -4150,26 +4150,26 @@
    "primary": {
     "keyword": "brose e bike motor",
     "volume": 590,
-    "kd": 13,
+    "kd": 10,
     "intent": "I"
    },
    "secondary": [],
    "faq": [
     {
      "keyword": "brose e bike",
-     "volume": 480,
-     "kd": 11,
+     "volume": 390,
+     "kd": 12,
      "intent": "I"
     },
     {
      "keyword": "brose ebike",
-     "volume": 320,
+     "volume": 260,
      "kd": 12,
      "intent": "I"
     },
     {
      "keyword": "brose ebike motor",
-     "volume": 320,
+     "volume": 390,
      "kd": 16,
      "intent": "I"
     },
@@ -4194,28 +4194,28 @@
    "primary": {
     "keyword": "radon e bike",
     "volume": 1000,
-    "kd": 25,
+    "kd": 18,
     "intent": "N"
    },
    "secondary": [
     {
      "keyword": "radon e bike fully",
      "volume": 210,
-     "kd": 21,
+     "kd": 12,
      "intent": "T"
     }
    ],
    "faq": [
     {
      "keyword": "radon fahrrad",
-     "volume": 720,
-     "kd": 26,
+     "volume": 590,
+     "kd": 22,
      "intent": "N"
     },
     {
      "keyword": "radon fahrräder",
      "volume": 480,
-     "kd": 26,
+     "kd": 18,
      "intent": "N"
     }
    ]
@@ -4227,27 +4227,27 @@
    "primary": {
     "keyword": "jeep ebike",
     "volume": 720,
-    "kd": 15,
+    "kd": 21,
     "intent": "T"
    },
    "secondary": [],
    "faq": [
     {
      "keyword": "jeep e bike",
-     "volume": 1000,
-     "kd": 21,
+     "volume": 880,
+     "kd": 25,
      "intent": "I"
     },
     {
      "keyword": "jeep fahrrad",
-     "volume": 320,
-     "kd": 19,
+     "volume": 260,
+     "kd": 23,
      "intent": "I"
     },
     {
      "keyword": "jeep fahrräder",
      "volume": 140,
-     "kd": 13,
+     "kd": 15,
      "intent": "I"
     }
    ]
@@ -4267,19 +4267,19 @@
     {
      "keyword": "stromere",
      "volume": 320,
-     "kd": 21,
+     "kd": 20,
      "intent": "C"
     },
     {
      "keyword": "stromer e-bike",
-     "volume": 70,
-     "kd": 26,
+     "volume": 90,
+     "kd": 23,
      "intent": "N"
     },
     {
      "keyword": "citystromer",
-     "volume": 70,
-     "kd": 8,
+     "volume": 90,
+     "kd": 12,
      "intent": "I"
     }
    ]
@@ -4289,21 +4289,21 @@
    "type": "brand",
    "name": "Rose",
    "primary": {
-    "keyword": "rose bike shop",
+    "keyword": "fahrrad rose",
     "volume": 1300,
-    "kd": 27,
-    "intent": "N"
+    "kd": 28,
+    "intent": "T"
    },
    "secondary": [
     {
      "keyword": "rose bike gebraucht",
      "volume": 110,
-     "kd": 19,
+     "kd": 12,
      "intent": "C"
     },
     {
      "keyword": "rose e bike gebraucht",
-     "volume": 70,
+     "volume": 50,
      "kd": 11,
      "intent": "C"
     }
@@ -4311,8 +4311,8 @@
    "faq": [
     {
      "keyword": "rose e-bike",
-     "volume": 170,
-     "kd": 14,
+     "volume": 480,
+     "kd": 16,
      "intent": "I"
     }
    ]
@@ -4324,15 +4324,15 @@
    "primary": {
     "keyword": "elops fahrrad",
     "volume": 1300,
-    "kd": 25,
+    "kd": 24,
     "intent": "I"
    },
    "secondary": [],
    "faq": [
     {
      "keyword": "elops e bike",
-     "volume": 110,
-     "kd": 20,
+     "volume": 90,
+     "kd": 21,
      "intent": "I"
     }
    ]
@@ -4344,46 +4344,46 @@
    "primary": {
     "keyword": "babboe fahrrad",
     "volume": 480,
-    "kd": 18,
+    "kd": 10,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "babboe cargo bike",
      "volume": 170,
-     "kd": 16,
+     "kd": 15,
      "intent": "T"
     },
     {
      "keyword": "babboe fahrräder",
      "volume": 70,
-     "kd": 23,
+     "kd": 28,
      "intent": "T"
     },
     {
      "keyword": "lastenrad babboe",
      "volume": 880,
-     "kd": 26,
+     "kd": 25,
      "intent": "T"
     }
    ],
    "faq": [
     {
      "keyword": "babboe bike",
-     "volume": 170,
-     "kd": 15,
+     "volume": 140,
+     "kd": 17,
      "intent": "N"
     },
     {
      "keyword": "babboe-lastenrad",
      "volume": 140,
-     "kd": 25,
+     "kd": 26,
      "intent": "N"
     },
     {
      "keyword": "cargo bike babboe",
      "volume": 110,
-     "kd": 19,
+     "kd": 7,
      "intent": "N"
     }
    ]
@@ -4395,7 +4395,7 @@
    "primary": {
     "keyword": "stevens fahrrad gebraucht",
     "volume": 70,
-    "kd": 11,
+    "kd": 22,
     "intent": "C"
    },
    "secondary": [],
@@ -4403,19 +4403,19 @@
     {
      "keyword": "stevens fahrräder e bike",
      "volume": 320,
-     "kd": 17,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "stevens e-bike",
      "volume": 170,
-     "kd": 17,
+     "kd": 12,
      "intent": "I"
     },
     {
      "keyword": "test e bike stevens",
      "volume": 140,
-     "kd": 18,
+     "kd": 11,
      "intent": "I"
     }
    ]
@@ -4427,38 +4427,38 @@
    "primary": {
     "keyword": "brompton e bike",
     "volume": 720,
-    "kd": 25,
+    "kd": 24,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "e brompton bike",
      "volume": 880,
-     "kd": 28,
+     "kd": 19,
      "intent": "T"
     },
     {
      "keyword": "brompton bikes",
      "volume": 590,
-     "kd": 22,
+     "kd": 17,
      "intent": "C"
     },
     {
-     "keyword": "e brompton",
-     "volume": 480,
-     "kd": 25,
+     "keyword": "brompton electric bicycle",
+     "volume": 170,
+     "kd": 11,
      "intent": "T"
     },
     {
      "keyword": "brompton ebike",
      "volume": 210,
-     "kd": 28,
+     "kd": 23,
      "intent": "C"
     },
     {
      "keyword": "e bike brompton",
      "volume": 140,
-     "kd": 28,
+     "kd": 25,
      "intent": "T"
     }
    ],
@@ -4470,10 +4470,10 @@
      "intent": "N"
     },
     {
-     "keyword": "faltrad brompton",
-     "volume": 1600,
-     "kd": 28,
-     "intent": "N"
+     "keyword": "brompton t line",
+     "volume": 590,
+     "kd": 20,
+     "intent": "T"
     }
    ]
   },
@@ -4484,7 +4484,7 @@
    "primary": {
     "keyword": "mondraker e bike fully",
     "volume": 390,
-    "kd": 17,
+    "kd": 11,
     "intent": "I"
    },
    "secondary": [],
@@ -4497,14 +4497,14 @@
    "primary": {
     "keyword": "bh e bike",
     "volume": 260,
-    "kd": 14,
+    "kd": 12,
     "intent": "C"
    },
    "secondary": [
     {
      "keyword": "bh ebike",
      "volume": 110,
-     "kd": 15,
+     "kd": 12,
      "intent": "T"
     }
    ],
@@ -4525,7 +4525,7 @@
     {
      "keyword": "pegasus klapprad",
      "volume": 210,
-     "kd": 10,
+     "kd": 24,
      "intent": "I"
     }
    ]
@@ -4537,7 +4537,7 @@
    "primary": {
     "keyword": "rennrad merida",
     "volume": 1300,
-    "kd": 23,
+    "kd": 12,
     "intent": "T",
     "source": "bank"
    },
@@ -4545,25 +4545,25 @@
     {
      "keyword": "merida e bike",
      "volume": 1000,
-     "kd": 22,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "merida gravel bike",
      "volume": 1000,
-     "kd": 22,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "electric bike merida",
      "volume": 880,
-     "kd": 22,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "merida city",
      "volume": 880,
-     "kd": 27,
+     "kd": 22,
      "intent": "T"
     }
    ],
@@ -4571,31 +4571,31 @@
     {
      "keyword": "merida rennrad",
      "volume": 2400,
-     "kd": 28,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "e bike merida",
      "volume": 720,
-     "kd": 22,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "fahrräder merida",
      "volume": 720,
-     "kd": 27,
+     "kd": 24,
      "intent": "N"
     },
     {
-     "keyword": "merida fahrräder",
-     "volume": 590,
-     "kd": 21,
-     "intent": "N"
+     "keyword": "merida fahrrad e bike",
+     "volume": 880,
+     "kd": 15,
+     "intent": "C"
     },
     {
      "keyword": "merida gravel",
      "volume": 320,
-     "kd": 22,
+     "kd": 15,
      "intent": "N"
     }
    ]
@@ -4607,7 +4607,7 @@
    "primary": {
     "keyword": "coboc e bike damen",
     "volume": 110,
-    "kd": 25,
+    "kd": 20,
     "intent": "T"
    },
    "secondary": [],
@@ -4620,7 +4620,7 @@
    "primary": {
     "keyword": "urban arrow",
     "volume": 5400,
-    "kd": 18,
+    "kd": 27,
     "intent": "T",
     "source": "bank"
    },
@@ -4628,31 +4628,31 @@
     {
      "keyword": "fahrrad urban arrow",
      "volume": 70,
-     "kd": 20,
+     "kd": 13,
      "intent": "T"
     },
     {
      "keyword": "urban arrow lastenrad",
      "volume": 1900,
-     "kd": 23,
+     "kd": 16,
      "intent": "T"
     },
     {
      "keyword": "urban arrow lastenräder",
      "volume": 1000,
-     "kd": 22,
+     "kd": 13,
      "intent": "T"
     },
     {
      "keyword": "urban bike electric",
      "volume": 390,
-     "kd": 18,
+     "kd": 21,
      "intent": "C"
     },
     {
      "keyword": "lastenrad urban arrow",
      "volume": 390,
-     "kd": 24,
+     "kd": 15,
      "intent": "T"
     }
    ],
@@ -4660,31 +4660,31 @@
     {
      "keyword": "urban bike",
      "volume": 1900,
-     "kd": 17,
+     "kd": 23,
      "intent": "I"
     },
     {
      "keyword": "urban bikes",
      "volume": 1000,
-     "kd": 19,
+     "kd": 9,
      "intent": "I"
     },
     {
      "keyword": "bike urban",
      "volume": 880,
-     "kd": 17,
+     "kd": 20,
      "intent": "I"
     },
     {
      "keyword": "urban bike herren",
      "volume": 480,
-     "kd": 12,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "electric bike urban",
      "volume": 390,
-     "kd": 12,
+     "kd": 11,
      "intent": "I"
     }
    ],
@@ -4863,9 +4863,9 @@
      "intent": "I"
     },
     {
-     "keyword": "fahrrad tasche",
-     "volume": 4400,
-     "kd": 29,
+     "keyword": "fahrradtasche gepäckträger",
+     "volume": 12100,
+     "kd": 24,
      "intent": "I"
     },
     {
@@ -4889,38 +4889,38 @@
    "primary": {
     "keyword": "fahrradkette kaufen",
     "volume": 1900,
-    "kd": 18,
+    "kd": 20,
     "intent": "T"
    },
    "secondary": [
     {
-     "keyword": "fahrradkette",
-     "volume": 8100,
-     "kd": 26,
-     "intent": "C"
+     "keyword": "shimano kette",
+     "volume": 1000,
+     "kd": 21,
+     "intent": "T"
     },
     {
-     "keyword": "fahrrad kette",
-     "volume": 4400,
-     "kd": 22,
+     "keyword": "kmc kette",
+     "volume": 1300,
+     "kd": 16,
      "intent": "C"
     },
     {
      "keyword": "hydraulische bremse fahrrad",
-     "volume": 1600,
-     "kd": 15,
+     "volume": 1300,
+     "kd": 17,
      "intent": "T"
     },
     {
      "keyword": "fahrradbremse entlüften",
-     "volume": 1600,
-     "kd": 11,
+     "volume": 1900,
+     "kd": 12,
      "intent": "T"
     },
     {
      "keyword": "ketten für fahrräder",
      "volume": 1300,
-     "kd": 10,
+     "kd": 19,
      "intent": "T"
     }
    ],
@@ -4928,32 +4928,32 @@
     {
      "keyword": "fahrradpedale",
      "volume": 3600,
-     "kd": 22,
+     "kd": 26,
      "intent": "I"
     },
     {
      "keyword": "fahrrad pedale",
      "volume": 3600,
-     "kd": 17,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "pedale für rennräder",
      "volume": 2400,
-     "kd": 14,
+     "kd": 19,
      "intent": "I"
     },
     {
      "keyword": "rennrad pedale",
      "volume": 2400,
-     "kd": 20,
+     "kd": 21,
      "intent": "I"
     },
     {
-     "keyword": "gangschaltung fahrrad",
-     "volume": 1900,
-     "kd": 30,
-     "intent": "I"
+     "keyword": "kette für fahrrad",
+     "volume": 590,
+     "kd": 20,
+     "intent": "C"
     }
    ]
   },
@@ -4984,10 +4984,10 @@
    ],
    "faq": [
     {
-     "keyword": "fahrradlicht",
-     "volume": 6600,
-     "kd": 32,
-     "intent": "I"
+     "keyword": "rücklicht e bike",
+     "volume": 210,
+     "kd": 11,
+     "intent": "T"
     },
     {
      "keyword": "fahrradbeleuchtung",
@@ -4996,15 +4996,15 @@
      "intent": "I"
     },
     {
-     "keyword": "fahrrad licht",
-     "volume": 4400,
-     "kd": 29,
+     "keyword": "fahrradlicht set",
+     "volume": 1600,
+     "kd": 22,
      "intent": "I"
     },
     {
-     "keyword": "fahrrad rücklicht",
-     "volume": 3600,
-     "kd": 29,
+     "keyword": "fahrradlicht vorne",
+     "volume": 1600,
+     "kd": 14,
      "intent": "I"
     },
     {
@@ -5021,15 +5021,15 @@
    "name": "Akkus",
    "primary": {
     "keyword": "e bike umbausatz mit akku",
-    "volume": 480,
-    "kd": 9,
+    "volume": 390,
+    "kd": 15,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "akku für e-bike von bosch",
-     "volume": 1600,
-     "kd": 21,
+     "volume": 1900,
+     "kd": 19,
      "intent": "C"
     },
     {
@@ -5041,39 +5041,39 @@
     {
      "keyword": "ebike akku reparatur",
      "volume": 1000,
-     "kd": 23,
+     "kd": 26,
      "intent": "C"
     },
     {
      "keyword": "e bike mit bosch akku",
      "volume": 720,
-     "kd": 22,
+     "kd": 24,
      "intent": "C"
     },
     {
-     "keyword": "akku für e bike",
-     "volume": 590,
-     "kd": 27,
-     "intent": "C"
+     "keyword": "fahrrad akku kaufen",
+     "volume": 390,
+     "kd": 22,
+     "intent": "T"
     }
    ],
    "faq": [
     {
      "keyword": "bosch fahrrad akku",
      "volume": 2400,
-     "kd": 27,
+     "kd": 18,
      "intent": "I"
     },
     {
      "keyword": "bosch akku ebike",
-     "volume": 1900,
-     "kd": 23,
+     "volume": 1600,
+     "kd": 24,
      "intent": "I"
     },
     {
      "keyword": "ebike akku von bosch",
      "volume": 1900,
-     "kd": 20,
+     "kd": 21,
      "intent": "I"
     },
     {
@@ -5085,7 +5085,7 @@
     {
      "keyword": "fahrrad akku",
      "volume": 1600,
-     "kd": 26,
+     "kd": 27,
      "intent": "I"
     }
    ]
@@ -5194,10 +5194,10 @@
    ],
    "faq": [
     {
-     "keyword": "abus fahrradschloss",
-     "volume": 12100,
-     "kd": 33,
-     "intent": "N"
+     "keyword": "trelock fahrradschloss",
+     "volume": 1300,
+     "kd": 21,
+     "intent": "T"
     },
     {
      "keyword": "fahrrad schloss",
@@ -5232,14 +5232,14 @@
    "primary": {
     "keyword": "fahrradschlauch flicken",
     "volume": 1300,
-    "kd": 20,
+    "kd": 19,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "fahrradreifen",
      "volume": 6600,
-     "kd": 28,
+     "kd": 27,
      "intent": "C"
     },
     {
@@ -5250,20 +5250,20 @@
     },
     {
      "keyword": "fahrradreifen 28 zoll",
-     "volume": 2400,
-     "kd": 17,
+     "volume": 2900,
+     "kd": 16,
      "intent": "C"
     },
     {
      "keyword": "fahrrad mantel",
      "volume": 1300,
-     "kd": 28,
+     "kd": 26,
      "intent": "C"
     },
     {
      "keyword": "fahrräder mit dicke reifen",
-     "volume": 1000,
-     "kd": 17,
+     "volume": 880,
+     "kd": 27,
      "intent": "T"
     }
    ],
@@ -5271,19 +5271,19 @@
     {
      "keyword": "fahrradschlauch 28 zoll",
      "volume": 3600,
-     "kd": 12,
+     "kd": 10,
      "intent": "-"
     },
     {
      "keyword": "fahrradkette spannen",
      "volume": 1600,
-     "kd": 24,
+     "kd": 22,
      "intent": "I"
     },
     {
      "keyword": "reifen fürs fahrrad",
      "volume": 1300,
-     "kd": 25,
+     "kd": 23,
      "intent": "I"
     },
     {
@@ -5295,7 +5295,7 @@
     {
      "keyword": "dicke reifen für fahrrad",
      "volume": 1000,
-     "kd": 20,
+     "kd": 21,
      "intent": "I"
     }
    ]
@@ -5307,38 +5307,38 @@
    "primary": {
     "keyword": "e motor für fahrräder zum nachrüsten",
     "volume": 480,
-    "kd": 20,
+    "kd": 17,
     "intent": "T"
    },
    "secondary": [
     {
      "keyword": "kabellose fahrradtachos",
      "volume": 720,
-     "kd": 18,
+     "kd": 14,
      "intent": "C"
     },
     {
      "keyword": "yamaha e bike display",
-     "volume": 480,
-     "kd": 12,
+     "volume": 390,
+     "kd": 18,
      "intent": "T"
     },
     {
      "keyword": "e motor für fahrrad nachrüsten",
      "volume": 390,
-     "kd": 21,
+     "kd": 17,
      "intent": "T"
     },
     {
      "keyword": "fahrradtacho sigma",
      "volume": 390,
-     "kd": 16,
+     "kd": 18,
      "intent": "C"
     },
     {
      "keyword": "e antriebe für fahrräder zum nachrüsten",
      "volume": 260,
-     "kd": 26,
+     "kd": 17,
      "intent": "T"
     }
    ],
@@ -5346,31 +5346,31 @@
     {
      "keyword": "bosch ebike display",
      "volume": 5400,
-     "kd": 24,
+     "kd": 16,
      "intent": "I"
     },
     {
      "keyword": "fahrradtacho",
-     "volume": 2400,
-     "kd": 23,
+     "volume": 1900,
+     "kd": 21,
      "intent": "I"
     },
     {
      "keyword": "bosch e bike display",
      "volume": 1900,
-     "kd": 22,
+     "kd": 15,
      "intent": "I"
     },
     {
      "keyword": "fahrrad tacho",
      "volume": 1900,
-     "kd": 25,
+     "kd": 22,
      "intent": "I"
     },
     {
      "keyword": "bosch display für e-bike",
      "volume": 1000,
-     "kd": 13,
+     "kd": 11,
      "intent": "I"
     }
    ]
@@ -5417,7 +5417,7 @@
    "primary": {
     "keyword": "bike computer",
     "volume": 720,
-    "kd": 21,
+    "kd": 24,
     "intent": "T",
     "source": "bank"
    },
@@ -5493,7 +5493,7 @@
    "primary": {
     "keyword": "trinkflaschen und flaschenhalter",
     "volume": 0,
-    "kd": null,
+    "kd": 12,
     "intent": "T",
     "source": "name"
    },
@@ -5527,9 +5527,9 @@
      "intent": "I"
     },
     {
-     "keyword": "pedale",
-     "volume": 2900,
-     "kd": 30,
+     "keyword": "klick pedale",
+     "volume": 1300,
+     "kd": 24,
      "intent": "I"
     },
     {
@@ -5687,15 +5687,15 @@
    "primary": {
     "keyword": "e bike ladestation in meiner nähe",
     "volume": 1300,
-    "kd": 26,
+    "kd": 6,
     "intent": "T"
    },
    "secondary": [
     {
-     "keyword": "ladestation e bike",
-     "volume": 1900,
-     "kd": 26,
-     "intent": "C"
+     "keyword": "e bike ladestation kaufen",
+     "volume": 110,
+     "kd": 7,
+     "intent": "T"
     },
     {
      "keyword": "e bike ladestationen",
@@ -5706,51 +5706,51 @@
     {
      "keyword": "e bike ladestation in der nähe",
      "volume": 880,
-     "kd": 21,
+     "kd": 24,
      "intent": "C"
     },
     {
      "keyword": "ladegerät für e bike",
      "volume": 590,
-     "kd": 16,
+     "kd": 18,
      "intent": "C"
     },
     {
-     "keyword": "ladestation fahrrad",
-     "volume": 480,
-     "kd": 24,
-     "intent": "T"
+     "keyword": "ladegerät für bosch ebike",
+     "volume": 880,
+     "kd": 13,
+     "intent": "I"
     }
    ],
    "faq": [
     {
      "keyword": "bosch ladegerät ebike",
-     "volume": 1600,
-     "kd": 17,
+     "volume": 1900,
+     "kd": 9,
      "intent": "I"
     },
     {
      "keyword": "bosch e bike ladegerät",
      "volume": 1300,
-     "kd": 18,
+     "kd": 8,
      "intent": "I"
     },
     {
-     "keyword": "ebike ladestation",
+     "keyword": "bosch ladegerät ebike",
+     "volume": 1900,
+     "kd": 9,
+     "intent": "I"
+    },
+    {
+     "keyword": "bosch e bike ladegerät",
      "volume": 1300,
-     "kd": 26,
-     "intent": "I"
-    },
-    {
-     "keyword": "e-bike ladestationen karte",
-     "volume": 1000,
-     "kd": 25,
+     "kd": 8,
      "intent": "I"
     },
     {
      "keyword": "ladegerät für bosch ebike",
      "volume": 880,
-     "kd": 20,
+     "kd": 13,
      "intent": "I"
     }
    ]
@@ -5814,7 +5814,7 @@
     {
      "keyword": "regenjacke fahrrad",
      "volume": 1900,
-     "kd": 24,
+     "kd": 16,
      "intent": "N"
     },
     {
@@ -5872,8 +5872,8 @@
    "name": "Handyhalter",
    "primary": {
     "keyword": "handyhalter",
-    "volume": 0,
-    "kd": null,
+    "volume": 2900,
+    "kd": 21,
     "intent": "T",
     "source": "name"
    },
@@ -5882,19 +5882,19 @@
     {
      "keyword": "handy am ebike laden",
      "volume": 90,
-     "kd": 16,
+     "kd": 14,
      "intent": "I"
     },
     {
      "keyword": "handy laden am e bike",
      "volume": 70,
-     "kd": 9,
+     "kd": 10,
      "intent": "I"
     },
     {
      "keyword": "sks handyhalter fahrrad",
      "volume": 70,
-     "kd": 18,
+     "kd": 10,
      "intent": "-"
     }
    ]
