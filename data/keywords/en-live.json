@@ -3991,56 +3991,62 @@
    ]
   },
   {
-   "display": "Electric bike brands",
+   "display": "Ebike manufacturer",
    "url": "/brands/",
    "dePath": "/marken",
    "name": "Brands",
    "type": "hub",
    "source": "bank",
    "primary": {
-    "keyword": "electric bike brands",
-    "volume": 390,
-    "kd": 27,
-    "intent": "C",
+    "keyword": "ebike manufacturer",
+    "volume": 110,
+    "kd": 4,
+    "intent": "T",
     "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "best electric bike brands",
-     "intent": "C",
-     "volume": 140,
-     "kd": 28
+     "keyword": "e bike brands",
+     "volume": 170,
+     "kd": 21,
+     "intent": "C"
     },
     {
-     "keyword": "ebike manufacturer",
-     "intent": "T",
-     "volume": 110,
-     "kd": 4
+     "keyword": "e bike manufacturers",
+     "volume": 70,
+     "kd": 9,
+     "intent": "C"
     },
     {
-     "keyword": "electric bike brands uk",
-     "intent": "C",
-     "volume": 40,
-     "kd": 10
-    },
-    {
-     "keyword": "e bike brands uk",
-     "intent": "C",
+     "keyword": "top ebike brands",
      "volume": 20,
-     "kd": 9
+     "kd": 7,
+     "intent": "C"
     },
     {
-     "keyword": "best e bike brands uk",
-     "intent": "C",
-     "volume": 10,
-     "kd": 17
+     "keyword": "electric bike brands list",
+     "volume": 20,
+     "kd": 6,
+     "intent": "C"
+    },
+    {
+     "keyword": "european e bike brands",
+     "volume": 20,
+     "kd": 16,
+     "intent": "C"
     }
    ],
    "faq": [
     {
-     "keyword": "e bike brands",
-     "volume": 170,
-     "kd": 21,
+     "keyword": "best e bike brands uk",
+     "volume": 10,
+     "kd": 17,
+     "intent": "C"
+    },
+    {
+     "keyword": "dutch e bike brands",
+     "volume": 20,
+     "kd": 5,
      "intent": "C"
     }
    ]
