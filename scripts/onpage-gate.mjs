@@ -16,7 +16,7 @@ const pathOf = (u) => { try { const x = new URL(u, base); if (x.host !== host &&
 const prods = require('../data/keywords/products.json').products;
 const m6k = (u) => (u.length > 1 && u.endsWith('/') ? u.slice(0, -1) : u);
 let m6x = {}; try { m6x = require('../data/keywords/m6-exhausted.json'); } catch {} // products that store every eligible T/C keyword of the refreshed bank although fewer than five exist (measured by scripts/map-rain.cjs)
-const m2Fallbacks = {}; for (const lg of ['en', 'fr', 'de']) { try { Object.assign(m2Fallbacks, require('../data/keywords/m2-' + lg + '.json').accepted); } catch {} }
+const m2Fallbacks = {}; for (const lg of ['en', 'fr', 'nl', 'de']) { try { Object.assign(m2Fallbacks, require('../data/keywords/m2-' + lg + '.json').accepted); } catch {} }
 const dePages = require('../data/keywords/de.json').pages;
 const families = require('../data/keywords/families.json').families || [];
 const pageByPath = new Map();
@@ -24,12 +24,12 @@ for (const p of Array.isArray(dePages) ? dePages : Object.values(dePages)) pageB
 // translated pages (data/keywords/<lang>-live.json): keyed by their full public path, e.g. /fr/velos-electriques/vtt-electrique
 const l10nByPath = new Map();
 for (const lang of ['fr', 'en', 'nl', 'it', 'es', 'pt']) { try { for (const p of require('../data/keywords/' + lang + '-live.json').pages) l10nByPath.set('/' + lang + p.url.replace(/\/$/, ''), p); } catch { /* language not built yet */ } }
-const langProds = {}; for (const lg of ['fr', 'en']) { try { langProds[lg] = require('../data/keywords/' + lg + '-products.json').products; } catch { langProds[lg] = {}; } }
-const frSlugOf = (p) => { const m = p.match(/^\/(fr|en)\/shop\/(.+)$/); return m ? m[2] : null; };
-const prodLangOf = (p) => { const m = p.match(/^\/(fr|en)\/shop\//); return m ? m[1] : null; };
+const langProds = {}; for (const lg of ['fr', 'en', 'nl']) { try { langProds[lg] = require('../data/keywords/' + lg + '-products.json').products; } catch { langProds[lg] = {}; } }
+const frSlugOf = (p) => { const m = p.match(/^\/(fr|en|nl)\/shop\/(.+)$/); return m ? m[2] : null; };
+const prodLangOf = (p) => { const m = p.match(/^\/(fr|en|nl)\/shop\//); return m ? m[1] : null; };
 const famByPath = new Map(); for (const f of Array.isArray(families) ? families : Object.values(families)) famByPath.set(pathOf(f.path), f);
 const keywordOf = (path, type) => {
-  const fs0 = frSlugOf(path); if (fs0 && prods[fs0]) { const e = (langProds[prodLangOf(path)] || {})[fs0] || { primary: { keyword: (prodLangOf(path) === 'en' ? 'buy ' : 'acheter ') + prods[fs0].name.toLowerCase(), source: 'name', volume: 0, intent: 'T' }, secondary: [], faq: [] }; return { primary: e.primary, secondary: e.secondary || [], faq: e.faq || [], name: e.name ? e.name : prods[fs0].name }; }
+  const fs0 = frSlugOf(path); if (fs0 && prods[fs0]) { const e = (langProds[prodLangOf(path)] || {})[fs0] || { primary: { keyword: prodLangOf(path) === 'nl' ? prods[fs0].name.toLowerCase() + ' kopen' : (prodLangOf(path) === 'en' ? 'buy ' : 'acheter ') + prods[fs0].name.toLowerCase(), source: 'name', volume: 0, intent: 'T' }, secondary: [], faq: [] }; return { primary: e.primary, secondary: e.secondary || [], faq: e.faq || [], name: e.name ? e.name : prods[fs0].name }; }
   if (type === 'product') { const e = prods[path.replace(/^\/shop\//, '')]; return e ? { primary: e.primary, secondary: e.secondary || [], faq: e.faq || [], name: e.name } : null; }
   const l = l10nByPath.get(path); if (l) return { primary: l.primary, secondary: l.secondary || [], faq: l.faq || [], name: l.name };
   const f = famByPath.get(path); if (f) return { primary: f.primary, secondary: f.secondary || [], faq: f.faq || [], name: f.name };
@@ -60,7 +60,7 @@ const typeOf = (p) => {
 const xml = await (async (b) => { const i = await (await fetch(b + '/sitemap.xml')).text(); if (!/<sitemapindex/.test(i)) return i; const ls = [...i.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => new URL(m[1]).pathname); return (await Promise.all(ls.map(async (p) => (await fetch(b + p)).text()))).join('\n'); })(base);
 const urls = [...new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => pathOf(m[1])).filter(Boolean))];
 // grouped German variants are out of the sitemap but stay live and link onward: crawl them so the link graph is complete
-for (const v of Object.keys(JSON.parse(fs.readFileSync('data/variant-canonical.json', 'utf8')))) for (const pre of ['', '/en', '/fr']) if (!urls.includes(pre + '/shop/' + v)) urls.push(pre + '/shop/' + v);
+for (const v of Object.keys(JSON.parse(fs.readFileSync('data/variant-canonical.json', 'utf8')))) for (const pre of ['', '/en', '/fr', '/nl']) if (!urls.includes(pre + '/shop/' + v)) urls.push(pre + '/shop/' + v);
 const UA = { 'user-agent': 'Mozilla/5.0 (compatible; onpage-gate/1.0)' };
 const pages = new Map();
 let idx = 0;
@@ -146,7 +146,7 @@ for (const pg of pages.values()) {
   rec(pg, 'canonical present', !!pg.canonical);
   if (kw && kw.primary) {
     // mapping (stored data)
-    if (pg.type === 'product') rec(pg, 'M1 primary is a bank keyword (name-based fallback counts as miss)', kw.primary.source === 'bank' && (/^\/(fr|en)\//.test(pg.url) || (bank.size ? bank.has(pn) || kw.primary.volume === 0 : true)), nameBased ? 'name-based fallback' : '');
+    if (pg.type === 'product') rec(pg, 'M1 primary is a bank keyword (name-based fallback counts as miss)', kw.primary.source === 'bank' && (/^\/(fr|en|nl)\//.test(pg.url) || (bank.size ? bank.has(pn) || kw.primary.volume === 0 : true)), nameBased ? 'name-based fallback' : '');
     if (pg.type === 'product' && kw.primary.source === 'bank') { { const fb = m2Fallbacks[pg.url.replace(/\/$/, '')]; rec(pg, 'M2 main keyword intent is Transactional', kw.primary.intent === 'T' || (!!fb && fb.primary === kw.primary.keyword), kw.primary.intent === 'T' ? '' : fb ? 'rule fallback: best T alternative ' + (fb.bestT ? fb.bestT + ' (' + fb.tVolume + ') vs ' + fb.volume : 'none') : kw.primary.intent); } rec(pg, 'M2b main keyword intent is T or C', /^(T|C)$/.test(kw.primary.intent), kw.primary.intent); rec(pg, 'M3 main keyword volume above 0', kw.primary.volume > 0, kw.primary.volume); rec(pg, 'M4 main keyword KD at most 28', kw.primary.kd == null || kw.primary.kd <= 28, kw.primary.kd); }
     // Golden Keyword Rule: Transactional first; a Commercial/Navigational primary is accepted only when scripts/_m2-fallbacks.cjs measured that no relevant
     // Transactional keyword within half of its volume exists (data/keywords/m2-<lang>.json, recomputed from the refreshed bank each run).

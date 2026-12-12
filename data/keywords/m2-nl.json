@@ -1,0 +1,238 @@
+{
+ "accepted": {
+  "/nl/elektrische-fietsen/elektrische-mountainbike": {
+   "primary": "elektrische mountainbike",
+   "intent": "C",
+   "volume": 6600,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/elektrische-fietsen/elektrische-stadsfiets": {
+   "primary": "elektrische hybride fiets",
+   "intent": "I",
+   "volume": 390,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/elektrische-fietsen/elektrische-trekkingfiets": {
+   "primary": "elektrische trekkingfiets",
+   "intent": "C",
+   "volume": 260,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/elektrische-fietsen/elektrische-vouwfiets": {
+   "primary": "vouwfiets elektrisch",
+   "intent": "C",
+   "volume": 5400,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/elektrische-fietsen/elektrische-racefiets-gravel": {
+   "primary": "elektrische racefiets",
+   "intent": "C",
+   "volume": 1000,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/elektrische-fietsen/elektrische-fiets-kind": {
+   "primary": "kinderfiets elektrisch",
+   "intent": "C",
+   "volume": 320,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/elektrische-fietsen/elektrische-fiets-heren": {
+   "primary": "elektrische transportfiets heren",
+   "intent": "C",
+   "volume": 260,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/babboe": {
+   "primary": "bakfiets babboe",
+   "intent": "N",
+   "volume": 1600,
+   "bestT": "babboe elektrische bakfiets",
+   "tVolume": 140,
+   "ratio": 11.4
+  },
+  "/nl/merken/bulls": {
+   "primary": "bulls elektrische fiets",
+   "intent": "I",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/cube": {
+   "primary": "cube fietsen elektrisch",
+   "intent": "C",
+   "volume": 2400,
+   "bestT": "cube e bike met riemaandrijving",
+   "tVolume": 480,
+   "ratio": 5
+  },
+  "/nl/merken/flyer": {
+   "primary": "flyer elektrische fiets",
+   "intent": "N",
+   "volume": 1300,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/hercules": {
+   "primary": "hercules elektrische fiets",
+   "intent": "N",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/husqvarna": {
+   "primary": "husqvarna elektrische fiets",
+   "intent": "I",
+   "volume": 320,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/ktm": {
+   "primary": "ktm elektrische fiets",
+   "intent": "I",
+   "volume": 480,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/kalkhoff": {
+   "primary": "kalkhoff elektrische fiets",
+   "intent": "C",
+   "volume": 1000,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/kettler": {
+   "primary": "kettler elektrische fiets",
+   "intent": "I",
+   "volume": 110,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/merida": {
+   "primary": "merida elektrische fiets",
+   "intent": "I",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/scott": {
+   "primary": "scott elektrische fiets",
+   "intent": "C",
+   "volume": 480,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/stromer": {
+   "primary": "speed pedelec stromer",
+   "intent": "I",
+   "volume": 390,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/tenways": {
+   "primary": "tenways elektrische fiets",
+   "intent": "N",
+   "volume": 1600,
+   "bestT": "tenways damesfiets",
+   "tVolume": 170,
+   "ratio": 9.4
+  },
+  "/nl/merken/victoria": {
+   "primary": "elektrische fiets victoria",
+   "intent": "N",
+   "volume": 720,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/winora": {
+   "primary": "winora bakfiets",
+   "intent": "I",
+   "volume": 590,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/shimano": {
+   "primary": "shimano elektrische fiets",
+   "intent": "I",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken/yamaha-motor": {
+   "primary": "yamaha elektrische fiets",
+   "intent": "I",
+   "volume": 260,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/accessoires/telefoonhouders": {
+   "primary": "telefoonhouder elektrische fiets",
+   "intent": "C",
+   "volume": 90,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/accessoires/gereedschap-onderhoud": {
+   "primary": "elektrische fiets onderhoud",
+   "intent": "C",
+   "volume": 260,
+   "bestT": "bike totaal van der wekken fietsenwinkel en fietsreparatie",
+   "tVolume": 140,
+   "ratio": 1.9,
+   "exception": "the only Transactional alternative is a named local bike shop (van der Wekken), not a usable keyword"
+  },
+  "/nl/accessoires/regen-kleding": {
+   "primary": "regenhoes bakfiets",
+   "intent": "I",
+   "volume": 320,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/accessoires/bidons-bidonhouders": {
+   "primary": "bidonhouder elektrische fiets",
+   "intent": "I",
+   "volume": 110,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/merken": {
+   "primary": "elektrische fiets merken",
+   "intent": "I",
+   "volume": 880,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  }
+ },
+ "rejected": {}
+}

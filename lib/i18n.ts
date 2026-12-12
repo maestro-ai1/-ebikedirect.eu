@@ -28,7 +28,7 @@ export interface LocaleInfo {
 export const SUPPORTED_LOCALES: LocaleInfo[] = [
   { code: 'de', label: 'DE', nativeName: 'Deutsch', country: 'Deutschland, Österreich, Schweiz', hreflang: 'de-DE', regions: ['de', 'de-AT', 'de-CH'], intl: 'de-DE', hasKeywordBank: true },
   { code: 'fr', label: 'FR', nativeName: 'Français', country: 'France, Belgique', hreflang: 'fr-FR', regions: ['fr', 'fr-BE'], intl: 'fr-FR', hasKeywordBank: true },
-  { code: 'nl', label: 'NL', nativeName: 'Nederlands', country: 'Nederland, België', hreflang: 'nl-NL', regions: ['nl', 'nl-BE'], intl: 'nl-NL', hasKeywordBank: false },
+  { code: 'nl', label: 'NL', nativeName: 'Nederlands', country: 'Nederland, België', hreflang: 'nl-NL', regions: ['nl', 'nl-BE'], intl: 'nl-NL', hasKeywordBank: true },
   { code: 'it', label: 'IT', nativeName: 'Italiano', country: 'Italia', hreflang: 'it-IT', regions: ['it'], intl: 'it-IT', hasKeywordBank: false },
   { code: 'es', label: 'ES', nativeName: 'Español', country: 'España', hreflang: 'es-ES', regions: ['es'], intl: 'es-ES', hasKeywordBank: false },
   { code: 'pt', label: 'PT', nativeName: 'Português', country: 'Portugal', hreflang: 'pt-PT', regions: ['pt'], intl: 'pt-PT', hasKeywordBank: false },

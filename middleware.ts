@@ -3,7 +3,7 @@ import type { NextRequest } from 'next/server';
 
 const LOCALES = ['de', 'fr', 'nl', 'it', 'es', 'pt', 'en'];
 const DEFAULT_LOCALE = 'de';
-const BUILT = ['fr', 'en'];
+const BUILT = ['fr', 'en', 'nl'];
 
 // German is served without a prefix (/shop), every other language with one (/fr/shop).
 // Unprefixed paths are rewritten to /de/... internally; /de/... is redirected to the clean URL

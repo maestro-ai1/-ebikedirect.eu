@@ -8,27 +8,48 @@
    "type": "home",
    "name": "Home",
    "primary": {
-    "keyword": "electric bikes",
-    "volume": 22200,
-    "kd": 22,
-    "intent": "C"
+    "keyword": "electric bicycle sales",
+    "volume": 1900,
+    "kd": 20,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "ebikes",
-     "volume": 8100,
-     "kd": 15,
+     "keyword": "e bikes for sale",
+     "volume": 5400,
+     "kd": 27,
+     "intent": "T"
+    },
+    {
+     "keyword": "best electric bikes",
+     "volume": 2900,
+     "kd": 28,
      "intent": "C"
+    },
+    {
+     "keyword": "ebike sale",
+     "volume": 1900,
+     "kd": 22,
+     "intent": "T"
+    },
+    {
+     "keyword": "electric bike for sale",
+     "volume": 1900,
+     "kd": 27,
+     "intent": "T"
+    },
+    {
+     "keyword": "electric bike sale",
+     "volume": 1600,
+     "kd": 16,
+     "intent": "T"
     }
    ],
-   "faq": [
-    {
-     "keyword": "electric bike uk",
-     "volume": 8100,
-     "kd": 15,
-     "intent": "I"
-    }
-   ]
+   "faq": [],
+   "metaTitle": "Electric Bicycle Sales: E-Bikes Online | ebikedirect.eu",
+   "metaDescription": "Electric bicycle sales at ebikedirect.eu: e-bikes from Cube, Haibike, Kalkhoff and Riese & Müller. 2-year warranty and free shipping from €1,000.",
+   "display": "Electric bicycle sales"
   },
   {
    "url": "/e-bikes/",

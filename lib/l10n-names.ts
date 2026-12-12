@@ -24,7 +24,18 @@ const FR: [string, string][] = [
   ['Seitenständer', 'Béquille latérale'], ['Satteltasche', 'Sacoche de selle'], ['Fahrradklingel', 'Sonnette de vélo'], ['Reparaturset', 'Kit de réparation'], ['Flickzeug Set', 'Kit de rustines'], ['Kettenwachs', 'Cire pour chaîne'], ['Hüfttasche', 'Sac banane'],
   ['Bike Licht', 'Éclairage vélo'], ['Kindersitz', 'Siège enfant'], ['Minipumpe', 'Mini-pompe'], ['Messing', 'Laiton'], ['Helm', 'Casque'], ['Licht', 'Éclairage'], ['(NL-Schloss)', '(antivol néerlandais)'],
 ];
-const TABLES: Record<string, [string, string][]> = { en: EN, fr: FR };
+const NL: [string, string][] = [
+  ['Langarm Regenponcho', 'Regenponcho met lange mouwen'], ['Regen Überschuhe', 'Regenoverschoenen'], ['Regenanzug', 'Regenpak'], ['Regenjacke', 'Regenjas'], ['Regenhose', 'Regenbroek'],
+  ['Elektrischer Mini Inflator', 'Elektrische mini-inflator'], ['Elektrischer Inflator', 'Elektrische inflator'], ['Carbon Handpumpe', 'Carbon handpomp'], ['Mini Handpumpe', 'Mini-handpomp'], ['Handpumpe mit Plug-Tool', 'Handpomp met plug-tool'], ['Standpumpe analog', 'Analoge voetpomp'], ['Werkzeugflasche', 'gereedschapsbidon'], ['Trinkflasche', 'Bidon'], ['mit Halter', 'met houder'], ['Flaschenhalter', 'Bidonhouder'], ['Flatpedale', 'Platte pedalen'], ['Klickpedale', 'Klikpedalen'], ['Hybridpedale', 'Hybride pedalen'], ['Handpumpe', 'Handpomp'],
+  ['GPS-Fahrradcomputer', 'GPS-fietscomputer'],
+  ['Regenschutz für Cargo E-Bike', 'Regenhoes voor elektrische bakfiets'], ['Lenker- und Vorbau-Halterung', 'Stuur- en stuurpenhouder'], ['Reinigungs- und Schmierset', 'Reinigings- en smeerset'],
+  ['Wasserdichter Ladekopf', 'Waterdichte laadkop'], ['Elektrische Luftpumpe', 'Elektrische luchtpomp'], ['Gepäckträger hinten', 'Achterdrager'], ['Frontgepäckträger', 'Voordrager'], ['Bürsten-Set 3 in 1', 'Borstelset 3-in-1'],
+  ['Schaumsprüher-Set', 'Schuimsproeierset'], ['Out Front Halterung', 'Out Front-houder'], ['Bike Kit für iPhone', 'Bike Kit voor iPhone'], ['Pannenreparatur', 'bandenreparatie'], ['Vibrationsdämpfer', 'Trillingsdemper'],
+  ['Handyhalterung', 'Telefoonhouder'], ['Gepäcktasche', 'Bagagedragertas'], ['Kettenschloss', 'Kettingslot'], ['Rahmenschloss', 'Framslot'], ['Faltschloss', 'Vouwslot'], ['Gepäckträger', 'Bagagedrager'], ['Schutzbleche', 'Spatborden'],
+  ['Seitenständer', 'Zijstandaard'], ['Satteltasche', 'Zadeltas'], ['Fahrradklingel', 'Fietsbel'], ['Reparaturset', 'Reparatieset'], ['Flickzeug Set', 'Plakset'], ['Kettenwachs', 'Kettingwas'], ['Hüfttasche', 'Heuptas'],
+  ['Bike Licht', 'Fietslicht'], ['Kindersitz', 'Kinderzitje'], ['Minipumpe', 'Minipomp'], ['Messing', 'Messing'], ['Helm', 'Helm'], ['Licht', 'Licht'], ['(NL-Schloss)', '(Nederlands framslot)'],
+];
+const TABLES: Record<string, [string, string][]> = { en: EN, fr: FR, nl: NL };
 
 /** Product name as shown on a translated page. German names stay as they are on the German site. */
 export function localName(locale: string, name: string): string {

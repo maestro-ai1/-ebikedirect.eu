@@ -8,13 +8,48 @@
    "type": "home",
    "name": "Home",
    "primary": {
-    "keyword": "elektrische fietsen",
-    "volume": 3600,
-    "kd": 24,
-    "intent": "C"
+    "keyword": "e bike aanbieding",
+    "volume": 590,
+    "kd": 18,
+    "intent": "C",
+    "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "e bike sale",
+     "volume": 390,
+     "kd": 21,
+     "intent": "C"
+    },
+    {
+     "keyword": "elektrische fiets sale",
+     "volume": 320,
+     "kd": 24,
+     "intent": "C"
+    },
+    {
+     "keyword": "elektrische fiets duitsland",
+     "volume": 170,
+     "kd": 11,
+     "intent": "C"
+    },
+    {
+     "keyword": "elektrische fiets online kopen",
+     "volume": 140,
+     "kd": 15,
+     "intent": "T"
+    },
+    {
+     "keyword": "elektrische fiets bestellen",
+     "volume": 40,
+     "kd": 21,
+     "intent": "C"
+    }
+   ],
+   "faq": [],
+   "metaTitle": "E-bike aanbieding: online bestellen | ebikedirect.eu",
+   "metaDescription": "E-bike aanbieding bij ebikedirect.eu: elektrische fietsen van Cube, Haibike en Kalkhoff. 2 jaar garantie, gratis verzending vanaf €1.000. Bestel online.",
+   "display": "E-bike aanbieding"
   },
   {
    "url": "/elektrische-fietsen/elektrische-bakfiets/",

@@ -8,6 +8,8 @@ import { CategoryTiles } from '@/components/home/category-tiles';
 import { ServiceBand } from '@/components/home/service-band';
 import { GuideTeaser } from '@/components/home/guide-teaser';
 import { HomeFaq } from '@/components/home/home-faq';
+import { HomeSeoBlock } from '@/components/home/home-seo-block';
+import { HOME_SEO } from '@/lib/home-seo';
 import { isLocale, DEFAULT_LOCALE, MESSAGES } from '@/lib/i18n';
 import { PRODUCTS } from '@/lib/products';
 import { getKeywordPage, buildTitle } from '@/lib/seo';
@@ -38,11 +40,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <>
-      <HeroSlideshow h1={h1} sub={locale === 'de' ? `${primary.charAt(0).toUpperCase() + primary.slice(1)} bei ebikedirect.eu: ${m.seo.s1} ${m.seo.s3}` : `${m.seo.s1} ${m.seo.s3}`} allText={m.hero.explore} allHref={localHref(locale, '/e-bikes')} slides={slides} bullets={[why[0][1], why[2][1]]} />
+      <HeroSlideshow h1={h1} sub={HOME_SEO[locale] && home?.display ? `${home.display} ${HOME_SEO[locale]!.at} ebikedirect.eu: ${m.seo.s1} ${m.seo.s3}` : locale === 'de' ? `${primary.charAt(0).toUpperCase() + primary.slice(1)} bei ebikedirect.eu: ${m.seo.s1} ${m.seo.s3}` : `${m.seo.s1} ${m.seo.s3}`} allText={m.hero.explore} allHref={localHref(locale, '/e-bikes')} slides={slides} bullets={[why[0][1], why[2][1]]} />
       <CategoryTiles locale={locale} />
       <BestProducts locale={locale} />
       <ServiceBand locale={locale} />
       <TrustpilotWidget />
+      <HomeSeoBlock locale={locale} />
       <GuideTeaser locale={locale} />
       <BrandStrip locale={locale} />
       {locale === 'de' && <HomeFaq />}

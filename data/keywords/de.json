@@ -8,30 +8,48 @@
    "type": "home",
    "name": "Startseite",
    "primary": {
-    "keyword": "elektrofahrrad",
-    "volume": 33100,
-    "kd": 29,
-    "intent": "C",
+    "keyword": "e bike online kaufen",
+    "volume": 1000,
+    "kd": 17,
+    "intent": "T",
     "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "e-bike kaufen",
-     "volume": 2900,
-     "kd": 20,
-     "intent": "T"
+     "keyword": "e bike günstig",
+     "volume": 3600,
+     "kd": 27,
+     "intent": "C"
     },
     {
-     "keyword": "elektrorad",
-     "volume": 1600,
-     "kd": 30,
+     "keyword": "e bike hersteller",
+     "volume": 480,
+     "kd": 28,
+     "intent": "C"
+    },
+    {
+     "keyword": "e bike deutschland",
+     "volume": 260,
+     "kd": 13,
+     "intent": "C"
+    },
+    {
+     "keyword": "e bike neu",
+     "volume": 140,
+     "kd": 12,
+     "intent": "C"
+    },
+    {
+     "keyword": "elektrofahrrad angebote",
+     "volume": 90,
+     "kd": 24,
      "intent": "C"
     }
    ],
    "faq": [],
-   "metaTitle": "Elektrofahrrad kaufen: E-Bike online | ebikedirect.eu",
-   "metaDescription": "Elektrofahrrad kaufen bei ebikedirect.eu: E-Bikes von Kalkhoff, Haibike, Cube und Riese & Müller. 2 Jahre Garantie, große Auswahl. Jetzt entdecken!",
-   "display": "Elektrofahrrad"
+   "metaTitle": "E-Bike online kaufen: große Auswahl | ebikedirect.eu",
+   "metaDescription": "E-Bike online kaufen bei ebikedirect.eu: neue Elektrofahrräder von Kalkhoff, Haibike, Cube und Riese & Müller. 2 Jahre Garantie, Lieferung per Spedition.",
+   "display": "E-Bike online kaufen"
   },
   {
    "url": "/e-bikes/",

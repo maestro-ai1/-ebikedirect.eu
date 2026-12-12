@@ -46,7 +46,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
               <div className="text-xs text-gray-600 font-medium">{u('about.s1')}</div>
             </div>
             <div className="text-center p-3 bg-gray-50 rounded-xl">
-              <div className="text-2xl font-black text-[#00C853]">{l === 'fr' ? '4,9 / 5,0' : '4.9 / 5.0'}</div>
+              <div className="text-2xl font-black text-[#00C853]">{l === 'fr' || l === 'nl' ? '4,9 / 5,0' : '4.9 / 5.0'}</div>
               <div className="text-xs text-gray-600 font-medium">{u('about.s2')}</div>
             </div>
             <div className="text-center p-3 bg-gray-50 rounded-xl">

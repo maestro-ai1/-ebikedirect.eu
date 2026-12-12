@@ -28,3 +28,5 @@ module.exports = {
 
 // English plan lives in its own file
 module.exports.en = require('./_lang-plan-en.cjs');
+
+module.exports.nl = require('./_lang-plan-nl.cjs');

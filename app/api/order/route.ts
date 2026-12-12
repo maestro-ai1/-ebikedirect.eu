@@ -86,7 +86,7 @@ export async function POST(req: Request) {
 
   const build = (l: typeof lang, when: string): MailData => ({
     lang, ref, placed: when, payment,
-    lines: lines.map((x) => ({ name: l === 'de' ? x.name : localName(l === 'fr' ? 'fr' : 'en', x.name), qty: x.qty, unit: x.unit, options: [x.frame, `${x.wh} Wh`, x.color].filter(Boolean).join(' · '), img: x.img, url: l === 'de' ? `/shop/${x.slug}` : `/${l === 'fr' ? 'fr' : 'en'}/shop/${x.slug}` })),
+    lines: lines.map((x) => ({ name: l === 'de' ? x.name : localName(l === 'fr' ? 'fr' : l === 'nl' ? 'nl' : 'en', x.name), qty: x.qty, unit: x.unit, options: [x.frame, `${x.wh} Wh`, x.color].filter(Boolean).join(' · '), img: x.img, url: l === 'de' ? `/shop/${x.slug}` : `/${l === 'fr' ? 'fr' : l === 'nl' ? 'nl' : 'en'}/shop/${x.slug}` })),
     subtotal, discount, shipping, total,
     customer: { name: `${customer.firstName} ${customer.lastName}`, email: customer.email, phone: customer.phone, address: [`${customer.street} ${customer.houseNumber}`, `${customer.zip} ${customer.city}`, customer.country].filter(Boolean), country: customer.country, note: customer.note },
   });

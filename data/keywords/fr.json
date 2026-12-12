@@ -8,27 +8,48 @@
    "type": "home",
    "name": "Accueil",
    "primary": {
-    "keyword": "prix vélo électrique",
-    "volume": 2400,
-    "kd": 24,
-    "intent": "T"
+    "keyword": "velo assistance electrique",
+    "volume": 4400,
+    "kd": 23,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
-     "keyword": "velo électriques",
-     "volume": 70,
-     "kd": 25,
+     "keyword": "meilleur velo electrique",
+     "volume": 2400,
+     "kd": 28,
+     "intent": "C"
+    },
+    {
+     "keyword": "velo electrique puissant",
+     "volume": 1600,
+     "kd": 13,
+     "intent": "C"
+    },
+    {
+     "keyword": "velo electrique solde",
+     "volume": 720,
+     "kd": 15,
+     "intent": "C"
+    },
+    {
+     "keyword": "velo electrique allemand",
+     "volume": 390,
+     "kd": 11,
+     "intent": "C"
+    },
+    {
+     "keyword": "velo electrique haut de gamme",
+     "volume": 390,
+     "kd": 12,
      "intent": "C"
     }
    ],
-   "faq": [
-    {
-     "keyword": "vélo a assistance électrique",
-     "volume": 110,
-     "kd": 27,
-     "intent": "I"
-    }
-   ]
+   "faq": [],
+   "metaTitle": "Vélo assistance électrique en ligne | ebikedirect.eu",
+   "metaDescription": "Vélo assistance électrique chez ebikedirect.eu : Cube, Haibike, Kalkhoff et Riese & Müller. Garantie 2 ans, port offert dès 1 000 €. Commandez en ligne.",
+   "display": "Vélo assistance électrique"
   },
   {
    "url": "/velos-electriques/vtt-electrique/",

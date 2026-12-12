@@ -2,13 +2,13 @@
 // Every block is a real fact (price, brands, motor, battery, delivery) from the catalogue. A mapped secondary keyword is placed on the block
 // it fits (price words on the price block, buying words on the delivery block) and the heading says what the text below it answers.
 // Search phrases are never listed on their own and no filler sentence is repeated.
-export type TopicLang = 'de' | 'en' | 'fr';
+export type TopicLang = 'de' | 'en' | 'fr' | 'nl';
 export type AspectKey = 'price' | 'delivery' | 'range' | 'brands' | 'motor' | 'battery' | 'frame' | 'cheapest';
 export interface Aspect { key: AspectKey; label: string; text: string }
 
-const PRICE = /preis|price|prix|günstig|guenstig|cheap|pas cher|angebot|sale|deal|reduziert/i;
-const PRICE_WORD = /preis|price|prix/i;
-const BUY = /kaufen|\bbuy\b|acheter|achat|bestellen|\bshop\b/i;
+const PRICE = /preis|price|prix|prijs|goedkoop|goedkope|aanbieding|günstig|guenstig|cheap|pas cher|angebot|sale|deal|reduziert/i;
+const PRICE_WORD = /preis|price|prix|prijs/i;
+const BUY = /kaufen|\bbuy\b|acheter|achat|bestellen|\bshop\b|\bkopen\b|\bkoop\b|bestellen/i;
 
 const ACRONYM = /^(ktm|mtb|vtt|vae|uk|bmx|abs|bh|gps|usb|led|co2|xxl|suv)$/i;
 const DE_NOUN = /^(fahrr[aä]d.*|.*rad|.*r[aä]der|.*bikes?|damen|herren|kinder|jugend|trekking|city|gravel|preise?|set|multitool|flickzeug|werkzeug|.*pumpe|.*klingel|.*helm|.*schloss|.*tasche|.*taschen|.*korb|.*licht|sattel|lenker|griffe|pedale|akku|.*motor|.*motoren|bosch|shimano|zoll|angebote?|händler|modelle|mountain|fully|hardtail|ebike|ebikes)$/i;

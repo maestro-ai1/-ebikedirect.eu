@@ -26,6 +26,7 @@ export function L10nCategoryPage({ locale, url }: { locale: Locale; url: string 
   const ctx = all.length ? buildCtx(all, fmt) : null;
   if (ctx) { ctx.cheapest = { ...ctx.cheapest, name: localName(locale, ctx.cheapest.name) }; ctx.priciest = { ...ctx.priciest, name: localName(locale, ctx.priciest.name) }; }
   if (ctx && locale === 'en') ctx.whText = ctx.whText.replace(' à ', ' to ');
+  if (ctx && locale === 'nl') ctx.whText = ctx.whText.replace(' à ', ' tot ');
   const h1 = page.display;
   const note = S.notes[page.dePath];
   const prefix = `/${locale}`;

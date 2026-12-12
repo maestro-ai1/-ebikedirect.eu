@@ -5,7 +5,8 @@ const fs = require('fs');
 const root = 'C:/electric bikes europe';
 const lang = process.argv[2] || 'fr';
 const plan = require('./_lang-plan.cjs')[lang];
-const BUY = { fr: 'acheter ', en: 'buy ' }[lang];
+const BUY = { fr: 'acheter ', en: 'buy ', nl: '' }[lang];
+const BUYSUF = { nl: ' kopen' }[lang] || '';
 const pl = (l) => { const o = []; let f = '', q = false; for (let i = 0; i < l.length; i++) { const c = l[i]; if (q) { if (c === '"') { if (l[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; } else if (c === '"') q = true; else if (c === ',') { o.push(f); f = ''; } else f += c; } o.push(f); return o; };
 const IT = (x) => (/Transactional/.test(x) ? 'T' : /Commercial/.test(x) ? 'C' : /Navigational/.test(x) ? 'N' : /Informational/.test(x) ? 'I' : '-');
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -71,7 +72,7 @@ for (const m of meta) {
     faq = rest.filter((k) => !secondary.includes(k)).slice(0, 5);
     if (secondary.length >= 5 && faq.length >= 5) full++;
   } else {
-    primary = { keyword: BUY + norm(m.name).replace(/&/g, ' ').replace(/\s+/g, ' ').trim(), intent: 'T', volume: 0, kd: null, source: 'name' };
+    primary = { keyword: BUY + norm(m.name).replace(/&/g, ' ').replace(/\s+/g, ' ').trim() + BUYSUF, intent: 'T', volume: 0, kd: null, source: 'name' };
     faq = a.slice(0, 5);
   }
   out[m.slug] = { name: m.name, brand: m.brand, category: m.category, primary, secondary, faq };

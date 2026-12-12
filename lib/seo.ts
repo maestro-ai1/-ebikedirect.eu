@@ -1,4 +1,5 @@
 import deKw from '@/data/keywords/de.json';
+import enKw from '@/data/keywords/en.json';
 import frKw from '@/data/keywords/fr.json';
 import nlKw from '@/data/keywords/nl.json';
 import itKw from '@/data/keywords/it.json';
@@ -22,6 +23,7 @@ export interface KeywordPage {
   faq?: KeywordRef[];
   metaTitle?: string;
   metaDescription?: string;
+  display?: string;
 }
 
 // Word guard for page keywords (owner audit 2026-11-04): secondary and FAQ keywords never carry test/review/spec words or a model year up to 2025.
@@ -31,6 +33,8 @@ const guardPages = (bank: any) => ({ ...bank, pages: bank.pages.map((p: any) => 
 
 const BANK: Record<string, { pages: KeywordPage[] }> = {
   de: guardPages(deKw) as any,
+  // English keeps its live pages in l10n-pages; only the home entry is read from here
+  en: { pages: (enKw as any).pages.filter((p: any) => p.url === '/') },
   fr: frKw as any,
   nl: nlKw as any,
   it: itKw as any,

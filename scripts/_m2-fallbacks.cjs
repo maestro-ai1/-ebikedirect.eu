@@ -6,7 +6,7 @@
 const fs = require('fs');
 const lang = process.argv[2] || 'en';
 const root = 'C:/electric bikes europe';
-const bankDir = { en: 'uk', fr: 'fr' }[lang];
+const bankDir = { en: 'uk', fr: 'fr', nl: 'nl' }[lang];
 const pl = (l) => { const o = []; let f = '', q = false; for (let i = 0; i < l.length; i++) { const c = l[i]; if (q) { if (c === '"') { if (l[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; } else if (c === '"') q = true; else if (c === ',') { o.push(f); f = ''; } else f += c; } o.push(f); return o; };
 const IT = (x) => (/Transactional/.test(x) ? 'T' : /Commercial/.test(x) ? 'C' : /Navigational/.test(x) ? 'N' : /Informational/.test(x) ? 'I' : '-');
 const nk = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').sort().join(' ');
@@ -18,9 +18,18 @@ const prods = require(`../data/keywords/${lang}-products.json`).products;
 const used = new Set();
 for (const p of live) for (const k of [p.primary, ...p.secondary, ...p.faq]) if (k) used.add(nk(k.keyword));
 for (const e of Object.values(prods)) for (const k of [e.primary, ...e.secondary, ...e.faq]) if (k) used.add(nk(k.keyword));
-const BIKE = /\b(bike|bikes|bicycle|bicycles|cycle|cycles|ebike|ebikes|e bike|e bikes|pedelec)\b/;
+const BIKE = lang === 'nl' ? /\b(fiets|fietsen|bike|bikes|ebike|ebikes|e bike|e bikes|pedelec|bakfiets|bakfietsen|vouwfiets)\b/ : /\b(bike|bikes|bicycle|bicycles|cycle|cycles|ebike|ebikes|e bike|e bikes|pedelec)\b/;
 const BAD = /(gravel|cyclocross|\broad\b|bmx|motorcycle|scooter|quad|go kart|car\b|dirt|helmet|boots|adidas|nike|puma|chaussure|\b(vert|noir|rouge|bleu|blanc|gris|rose|jaune|violet|green|black|red|blue|white|grey|gray|pink|yellow|purple)\b|decathlon|halfords|tesco|argos|asda|amazon|near me|smyths|currys)/;
-const MAN = {
+const MAN_NL = {
+  '/elektrische-fietsen/elektrische-trekkingfiets/': (k) => /(trekking|toerfiets)/.test(k) && BIKE.test(k),
+  '/elektrische-fietsen/elektrische-bakfiets/': (k) => /(bakfiets|cargo|longtail)/.test(k),
+  '/elektrische-fietsen/elektrische-fiets-kind/': (k) => /(kind|kinderen|junior|tiener)/.test(k) && BIKE.test(k) && /(elektrisch|e bike|ebike)/.test(k),
+  '/elektrische-fietsen/elektrische-fiets-dames/': (k) => /(dames|lage instap|vrouw)/.test(k) && BIKE.test(k),
+  '/accessoires/telefoonhouders/': (k) => /(telefoonhouder|smartphonehouder)/.test(k),
+  '/accessoires/gereedschap-onderhoud/': (k) => /(reparatie|bandenplak|gereedschap|kettingolie|onderhoud)/.test(k) && BIKE.test(k),
+  '/merken/': (k) => /(merken|merk|fabrikant)/.test(k) && BIKE.test(k),
+};
+const MAN = lang === 'nl' ? MAN_NL : {
   '/electric-bikes/trekking-e-bikes/': (k) => /(trekking|touring|long distance)/.test(k) && BIKE.test(k),
   '/electric-bikes/cargo-e-bikes/': (k) => /(cargo|family)/.test(k) && BIKE.test(k),
   '/electric-bikes/kids-e-bikes/': (k) => /(kids?|child|childs|children|junior|teen|youth)/.test(k) && BIKE.test(k) && /(electric|e bike|ebike)/.test(k) && !/(car|motor|dirt|quad)/.test(k),
@@ -40,7 +49,7 @@ function check(url, entry, relFn, own) {
   const best = bank.filter((b) => b.i === 'T' && !BAD.test(b.k) && relFn(b.k) && !oth.test(norm(b.k)) && !used.has(nk(b.k))).sort((a, b) => b.v - a.v)[0];
   const rec = { primary: pr.keyword, intent: pr.intent, volume: pr.volume, bestT: best ? best.k : null, tVolume: best ? best.v : 0, ratio: best ? +(pr.volume / best.v).toFixed(1) : null };
   // read one by one by the owner-rule audit (2026-11-20): the close Transactional keyword is not valid for the page, so the Commercial primary stands
-  const MANUAL = { '/fr/velos-electriques/vtt-electrique': 'the Transactional alternative is second-hand (guard word occasion)', '/en/brands/merida': 'merida e160 is a single model name, not a brand-hub keyword', '/fr/accessoires/selles-guidons': 'the French bank has no Transactional or Commercial bell keyword with volume; the Informational "sonnette velo" (1,600) is the only demand' };
+  const MANUAL = { '/nl/accessoires/gereedschap-onderhoud': 'the only Transactional alternative is a named local bike shop (van der Wekken), not a usable keyword', '/fr/velos-electriques/vtt-electrique': 'the Transactional alternative is second-hand (guard word occasion)', '/en/brands/merida': 'merida e160 is a single model name, not a brand-hub keyword', '/fr/accessoires/selles-guidons': 'the French bank has no Transactional or Commercial bell keyword with volume; the Informational "sonnette velo" (1,600) is the only demand' };
   if (MANUAL[url] && best) rec.exception = MANUAL[url];
   if (!best || pr.volume >= 2 * best.v || MANUAL[url]) out[url] = rec; else rejected[url] = rec;
 }
@@ -52,7 +61,7 @@ for (const p of live) {
 }
 for (const [slug, e] of Object.entries(prods)) {
   const t = toks(e.name); const brand = toks(e.brand); const model = t.filter((x) => !brand.includes(x));
-  check('/' + lang + '/shop/' + slug, e, (k) => { const nkk = norm(k); const own = new Set(t.concat(['bike', 'bikes', 'e', 'ebike', 'ebikes', 'electric', 'price', 'buy', 'sale', 'for', 'uk', 'the', 'bicycle', 'cycle'])); const extra = nkk.split(/[^a-z0-9]+/).filter((w) => w && !own.has(w) && !brand.includes(w)); if (extra.length) return false; return brand.every((b) => new RegExp('\\b' + b + '\\b').test(nkk)) && model.filter((m) => new RegExp('\\b' + m + '\\b').test(nkk)).length >= Math.min(2, model.length); }, t);
+  check('/' + lang + '/shop/' + slug, e, (k) => { const nkk = norm(k); const own = new Set(t.concat(['bike', 'bikes', 'e', 'ebike', 'ebikes', 'electric', 'price', 'buy', 'sale', 'for', 'uk', 'the', 'bicycle', 'cycle', 'fiets', 'fietsen', 'elektrische', 'elektrisch', 'kopen', 'aanbieding', 'prijs'])); const extra = nkk.split(/[^a-z0-9]+/).filter((w) => w && !own.has(w) && !brand.includes(w)); if (extra.length) return false; return brand.every((b) => new RegExp('\\b' + b + '\\b').test(nkk)) && model.filter((m) => new RegExp('\\b' + m + '\\b').test(nkk)).length >= Math.min(2, model.length); }, t);
 }
 fs.writeFileSync(`data/keywords/m2-${lang}.json`, JSON.stringify({ accepted: out, rejected }, null, 1));
 console.log('accepted fallbacks', Object.keys(out).length, '| T alternative is close (replace the primary):', Object.keys(rejected).length);

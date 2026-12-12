@@ -1,0 +1,1857 @@
+{
+ "locale": "nl",
+ "pages": [
+  {
+   "display": "Elektrische mountainbike",
+   "url": "/elektrische-fietsen/elektrische-mountainbike/",
+   "dePath": "/e-bikes/e-mountainbikes",
+   "name": "Elektrische mountainbikes",
+   "type": "category",
+   "primary": {
+    "keyword": "elektrische mountainbike",
+    "intent": "C",
+    "volume": 6600,
+    "kd": 20
+   },
+   "secondary": [
+    {
+     "keyword": "mountainbike elektrisch",
+     "intent": "C",
+     "volume": 880,
+     "kd": 27
+    },
+    {
+     "keyword": "elektrische mtb",
+     "intent": "C",
+     "volume": 590,
+     "kd": 17
+    },
+    {
+     "keyword": "elektrische mountainbikes",
+     "intent": "C",
+     "volume": 480,
+     "kd": 15
+    },
+    {
+     "keyword": "elektrische fiets mountainbike",
+     "intent": "C",
+     "volume": 320,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "elektrische mountainbike full suspension",
+     "intent": "I",
+     "volume": 320,
+     "kd": 14
+    }
+   ]
+  },
+  {
+   "display": "Elektrische hybride fiets",
+   "url": "/elektrische-fietsen/elektrische-stadsfiets/",
+   "dePath": "/e-bikes/city-e-bikes",
+   "name": "Elektrische stadsfietsen",
+   "type": "category",
+   "primary": {
+    "keyword": "elektrische hybride fiets",
+    "intent": "I",
+    "volume": 390,
+    "kd": 21
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Elektrische trekkingfiets",
+   "url": "/elektrische-fietsen/elektrische-trekkingfiets/",
+   "dePath": "/e-bikes/trekking-e-bikes",
+   "name": "Elektrische trekkingfietsen",
+   "type": "category",
+   "primary": {
+    "keyword": "elektrische trekkingfiets",
+    "intent": "C",
+    "volume": 260,
+    "kd": 15
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Speed pedelec kopen",
+   "url": "/elektrische-fietsen/speed-pedelec/",
+   "dePath": "/e-bikes/s-pedelec",
+   "name": "Speed pedelecs (45 km/u)",
+   "type": "category",
+   "primary": {
+    "keyword": "speed pedelec kopen",
+    "intent": "T",
+    "volume": 880,
+    "kd": 12
+   },
+   "secondary": [
+    {
+     "keyword": "speed pedelec aanbieding",
+     "volume": 390,
+     "kd": 19,
+     "intent": "T"
+    },
+    {
+     "keyword": "speed pedelec 45 km/h",
+     "intent": "C",
+     "volume": 590,
+     "kd": 16
+    },
+    {
+     "keyword": "s pedelec 45 km h",
+     "intent": "T",
+     "volume": 480,
+     "kd": 10
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "verzekeren speed pedelec",
+     "intent": "I",
+     "volume": 480,
+     "kd": 27
+    }
+   ]
+  },
+  {
+   "display": "Bakfiets 3 wielen",
+   "url": "/elektrische-fietsen/elektrische-bakfiets/",
+   "dePath": "/e-bikes/cargo-bikes",
+   "name": "Elektrische bakfietsen",
+   "type": "category",
+   "primary": {
+    "keyword": "bakfiets 3 wielen",
+    "intent": "T",
+    "volume": 880,
+    "kd": 11
+   },
+   "secondary": [
+    {
+     "keyword": "bakfiets elektrisch aanbieding",
+     "volume": 320,
+     "kd": 14,
+     "intent": "T"
+    },
+    {
+     "keyword": "3 wiel bakfiets",
+     "intent": "T",
+     "volume": 720,
+     "kd": 18
+    },
+    {
+     "keyword": "cangoo bakfiets",
+     "intent": "T",
+     "volume": 590,
+     "kd": 21
+    },
+    {
+     "keyword": "bullitt bakfiets",
+     "intent": "C",
+     "volume": 480,
+     "kd": 9
+    },
+    {
+     "keyword": "bakfiets beste",
+     "intent": "T",
+     "volume": 320,
+     "kd": 17
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "longtail elektrische fiets",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    },
+    {
+     "keyword": "maxi cosi in bakfiets",
+     "intent": "I",
+     "volume": 590,
+     "kd": 10
+    },
+    {
+     "keyword": "bakfiets centrum",
+     "intent": "N",
+     "volume": 590,
+     "kd": 11
+    },
+    {
+     "keyword": "bakfiets kussens",
+     "intent": "I",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "bakfiets 2 wielen",
+     "intent": "I",
+     "volume": 480,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "Vouwfiets elektrisch",
+   "url": "/elektrische-fietsen/elektrische-vouwfiets/",
+   "dePath": "/e-bikes/falt-e-bikes",
+   "name": "Elektrische vouwfietsen",
+   "type": "category",
+   "primary": {
+    "keyword": "vouwfiets elektrisch",
+    "intent": "C",
+    "volume": 5400,
+    "kd": 26
+   },
+   "secondary": [
+    {
+     "keyword": "lichtgewicht elektrische vouwfiets",
+     "volume": 590,
+     "kd": 17,
+     "intent": "T"
+    },
+    {
+     "keyword": "elektrische vouwfiets aanbieding",
+     "intent": "T",
+     "volume": 590,
+     "kd": 26
+    },
+    {
+     "keyword": "vouwfiets elektrische",
+     "intent": "C",
+     "volume": 320,
+     "kd": 17
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "beste elektrische vouwfiets",
+     "volume": 480,
+     "kd": 13,
+     "intent": "I"
+    },
+    {
+     "keyword": "opvouwbare elektrische fiets",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 21
+    },
+    {
+     "keyword": "elektrische fiets opvouwbaar",
+     "intent": "I",
+     "volume": 880,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Elektrische racefiets",
+   "url": "/elektrische-fietsen/elektrische-racefiets-gravel/",
+   "dePath": "/e-bikes/e-rennrad-gravel",
+   "name": "Elektrische racefietsen en gravelbikes",
+   "type": "category",
+   "primary": {
+    "keyword": "elektrische racefiets",
+    "intent": "C",
+    "volume": 1000,
+    "kd": 18
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Kinderfiets elektrisch",
+   "url": "/elektrische-fietsen/elektrische-fiets-kind/",
+   "dePath": "/e-bikes/kinder-jugend",
+   "name": "Elektrische fietsen voor kinderen",
+   "type": "category",
+   "primary": {
+    "keyword": "kinderfiets elektrisch",
+    "intent": "C",
+    "volume": 320,
+    "kd": 18
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "elektrische kinderfiets",
+     "intent": "I",
+     "volume": 880,
+     "kd": 17
+    },
+    {
+     "keyword": "elektrische fiets kind",
+     "intent": "I",
+     "volume": 590,
+     "kd": 17
+    },
+    {
+     "keyword": "elektrische fiets kind 12 jaar",
+     "intent": "I",
+     "volume": 590,
+     "kd": 9
+    },
+    {
+     "keyword": "elektrische fiets voor kinderen",
+     "intent": "I",
+     "volume": 320,
+     "kd": 12
+    },
+    {
+     "keyword": "kinderzit elektrische fiets",
+     "intent": "I",
+     "volume": 260,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Elektrische fiets met lage instap voor ouderen",
+   "url": "/elektrische-fietsen/elektrische-fiets-dames/",
+   "dePath": "/e-bikes/damen",
+   "name": "Elektrische damesfietsen",
+   "type": "category",
+   "primary": {
+    "keyword": "elektrische fiets met lage instap voor ouderen",
+    "intent": "T",
+    "volume": 320,
+    "kd": 22
+   },
+   "secondary": [
+    {
+     "keyword": "elektrische transportfiets dames",
+     "intent": "C",
+     "volume": 590,
+     "kd": 21
+    },
+    {
+     "keyword": "elektrische fiets dames middenmotor",
+     "intent": "C",
+     "volume": 590,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "elektrische fiets dames lage instap",
+     "volume": 260,
+     "kd": 22,
+     "intent": "I"
+    },
+    {
+     "keyword": "elektrische fiets lage instap",
+     "intent": "I",
+     "volume": 1900,
+     "kd": 21
+    },
+    {
+     "keyword": "elektrische fiets met lage instap voor ouderen middenmotor",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 23
+    },
+    {
+     "keyword": "fiets lage instap elektrisch",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 15
+    },
+    {
+     "keyword": "elektrische fiets met lage instap",
+     "intent": "I",
+     "volume": 720,
+     "kd": 18
+    }
+   ]
+  },
+  {
+   "display": "Elektrische transportfiets heren",
+   "url": "/elektrische-fietsen/elektrische-fiets-heren/",
+   "dePath": "/e-bikes/herren",
+   "name": "Elektrische herenfietsen",
+   "type": "category",
+   "primary": {
+    "keyword": "elektrische transportfiets heren",
+    "intent": "C",
+    "volume": 260,
+    "kd": 28
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "sportieve elektrische fiets heren",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
+  },
+  {
+   "display": "Elektrische fiets motor",
+   "url": "/elektrische-fietsen/motor-accu/",
+   "dePath": "/e-bikes/motor-antrieb",
+   "name": "Motor en accu",
+   "type": "category",
+   "primary": {
+    "keyword": "elektrische fiets motor",
+    "intent": "T",
+    "volume": 390,
+    "kd": 15
+   },
+   "secondary": [
+    {
+     "keyword": "goedkope elektrische fiets met middenmotor",
+     "volume": 590,
+     "kd": 23,
+     "intent": "C"
+    },
+    {
+     "keyword": "goedkoopste elektrische fiets met middenmotor",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "elektrische fiets voorwielmotor",
+     "intent": "C",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "elektrisch fiets middenmotor",
+     "intent": "C",
+     "volume": 320,
+     "kd": 28
+    },
+    {
+     "keyword": "elektrische fiets welke motor",
+     "intent": "C",
+     "volume": 320,
+     "kd": 13
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "elektrische fiets middenmotor",
+     "volume": 1600,
+     "kd": 15,
+     "intent": "I"
+    },
+    {
+     "keyword": "elektrische motor voor fiets",
+     "volume": 390,
+     "kd": 14,
+     "intent": "I"
+    },
+    {
+     "keyword": "elektrische fiets met middenmotor",
+     "intent": "I",
+     "volume": 720,
+     "kd": 23
+    },
+    {
+     "keyword": "elektrische fiets met voorwielmotor",
+     "intent": "I",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "fiets middenmotor",
+     "intent": "I",
+     "volume": 260,
+     "kd": 8
+    }
+   ]
+  },
+  {
+   "display": "Bakfiets Babboe",
+   "url": "/merken/babboe/",
+   "dePath": "/marken/babboe",
+   "name": "Babboe",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bakfiets babboe",
+    "intent": "N",
+    "volume": 1600,
+    "kd": 24,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "babboe bakfiets elektrisch",
+     "intent": "I",
+     "volume": 260,
+     "kd": 18
+    }
+   ]
+  },
+  {
+   "display": "Bergamont elektrische fietsen",
+   "url": "/merken/bergamont/",
+   "dePath": "/marken/bergamont",
+   "name": "Bergamont",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "bergamont elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Brompton elektrische vouwfiets",
+   "url": "/merken/brompton/",
+   "dePath": "/marken/brompton",
+   "name": "Brompton",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "brompton elektrische vouwfiets",
+    "intent": "T",
+    "volume": 260,
+    "kd": 16,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "brompton vouwfiets elektrisch",
+     "intent": "N",
+     "volume": 260,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Bulls elektrische fiets",
+   "url": "/merken/bulls/",
+   "dePath": "/marken/bulls",
+   "name": "Bulls",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bulls elektrische fiets",
+    "intent": "I",
+    "volume": 210,
+    "kd": 14,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Cannondale elektrische fietsen",
+   "url": "/merken/cannondale/",
+   "dePath": "/marken/cannondale",
+   "name": "Cannondale",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "cannondale elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Conway elektrische fietsen",
+   "url": "/merken/conway/",
+   "dePath": "/marken/conway",
+   "name": "Conway",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "conway elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Cube fietsen elektrisch",
+   "url": "/merken/cube/",
+   "dePath": "/marken/cube",
+   "name": "Cube",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "cube fietsen elektrisch",
+    "intent": "C",
+    "volume": 2400,
+    "kd": 26,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "elektrische fiets cube",
+     "intent": "C",
+     "volume": 1300,
+     "kd": 24
+    },
+    {
+     "keyword": "cube elektrische fietsen",
+     "intent": "C",
+     "volume": 880,
+     "kd": 26
+    },
+    {
+     "keyword": "cube bakfiets",
+     "intent": "T",
+     "volume": 590,
+     "kd": 14
+    },
+    {
+     "keyword": "cube elektrische mountainbike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 17
+    },
+    {
+     "keyword": "cube bikes ebike",
+     "intent": "T",
+     "volume": 480,
+     "kd": 26
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cube e bike",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 19
+    },
+    {
+     "keyword": "cube elektrische fiets dames",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 24
+    },
+    {
+     "keyword": "cube elektrische fiets heren",
+     "intent": "I",
+     "volume": 720,
+     "kd": 23
+    },
+    {
+     "keyword": "cube e bikes",
+     "intent": "C",
+     "volume": 320,
+     "kd": 27
+    },
+    {
+     "keyword": "cube e mountainbike",
+     "intent": "T",
+     "volume": 320,
+     "kd": 14
+    }
+   ]
+  },
+  {
+   "display": "Diamant elektrische fietsen",
+   "url": "/merken/diamant/",
+   "dePath": "/marken/diamant",
+   "name": "Diamant",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "diamant elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Flyer elektrische fiets",
+   "url": "/merken/flyer/",
+   "dePath": "/marken/flyer",
+   "name": "Flyer",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "flyer elektrische fiets",
+    "intent": "N",
+    "volume": 1300,
+    "kd": 14,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Focus elektrische fietsen",
+   "url": "/merken/focus/",
+   "dePath": "/marken/focus",
+   "name": "Focus",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "focus elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Elektrische fiets Gazelle dames",
+   "url": "/merken/gazelle/",
+   "dePath": "/marken/gazelle",
+   "name": "Gazelle",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "elektrische fiets gazelle dames",
+    "intent": "T",
+    "volume": 1600,
+    "kd": 28,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "bakfiets gazelle",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 23
+    },
+    {
+     "keyword": "fiets gazelle dames",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 15
+    },
+    {
+     "keyword": "aanbiedingen gazelle elektrische fietsen",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 28
+    },
+    {
+     "keyword": "gazelle elektrische fiets aanbieding",
+     "intent": "C",
+     "volume": 880,
+     "kd": 28
+    },
+    {
+     "keyword": "gazelle elektrische fiets heren",
+     "intent": "T",
+     "volume": 720,
+     "kd": 17
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gazelle e bike heren",
+     "intent": "T",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "gazelle elektrische fiets middenmotor",
+     "intent": "C",
+     "volume": 480,
+     "kd": 22
+    },
+    {
+     "keyword": "accu gazelle fiets",
+     "intent": "I",
+     "volume": 480,
+     "kd": 18
+    },
+    {
+     "keyword": "accu van gazelle fiets",
+     "intent": "I",
+     "volume": 480,
+     "kd": 18
+    },
+    {
+     "keyword": "gazelle stadsfiets",
+     "intent": "C",
+     "volume": 480,
+     "kd": 23
+    }
+   ]
+  },
+  {
+   "display": "Ghost elektrische fietsen",
+   "url": "/merken/ghost/",
+   "dePath": "/marken/ghost",
+   "name": "Ghost",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "ghost elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Giant elektrische fiets dames",
+   "url": "/merken/giant/",
+   "dePath": "/marken/giant",
+   "name": "Giant",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "giant elektrische fiets dames",
+    "intent": "T",
+    "volume": 720,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "giant dames fiets",
+     "intent": "I",
+     "volume": 260,
+     "kd": 24
+    }
+   ]
+  },
+  {
+   "display": "Haibike elektrische fietsen",
+   "url": "/merken/haibike/",
+   "dePath": "/marken/haibike",
+   "name": "Haibike",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "haibike elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Hercules elektrische fiets",
+   "url": "/merken/hercules/",
+   "dePath": "/marken/hercules",
+   "name": "Hercules",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "hercules elektrische fiets",
+    "intent": "N",
+    "volume": 210,
+    "kd": 7,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Husqvarna elektrische fiets",
+   "url": "/merken/husqvarna/",
+   "dePath": "/marken/husqvarna",
+   "name": "Husqvarna",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "husqvarna elektrische fiets",
+    "intent": "I",
+    "volume": 320,
+    "kd": 15,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "KTM elektrische fiets",
+   "url": "/merken/ktm/",
+   "dePath": "/marken/ktm",
+   "name": "KTM",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "ktm elektrische fiets",
+    "intent": "I",
+    "volume": 480,
+    "kd": 15,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Kalkhoff elektrische fiets",
+   "url": "/merken/kalkhoff/",
+   "dePath": "/marken/kalkhoff",
+   "name": "Kalkhoff",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "kalkhoff elektrische fiets",
+    "intent": "C",
+    "volume": 1000,
+    "kd": 23,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "kalkhoff elektrische fiets dames",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "kalkhoff elektrische fiets heren",
+     "intent": "I",
+     "volume": 110,
+     "kd": 20
+    }
+   ]
+  },
+  {
+   "display": "Kettler elektrische fiets",
+   "url": "/merken/kettler/",
+   "dePath": "/marken/kettler",
+   "name": "Kettler",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "kettler elektrische fiets",
+    "intent": "I",
+    "volume": 110,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Liv elektrische fietsen",
+   "url": "/merken/liv/",
+   "dePath": "/marken/liv",
+   "name": "Liv",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "liv elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Merida elektrische fiets",
+   "url": "/merken/merida/",
+   "dePath": "/marken/merida",
+   "name": "Merida",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "merida elektrische fiets",
+    "intent": "I",
+    "volume": 210,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Orbea elektrische fietsen",
+   "url": "/merken/orbea/",
+   "dePath": "/marken/orbea",
+   "name": "Orbea",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "orbea elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "QiO elektrische fietsen",
+   "url": "/merken/qio/",
+   "dePath": "/marken/qio",
+   "name": "QiO",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "qio elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Raymon elektrische fietsen",
+   "url": "/merken/raymon/",
+   "dePath": "/marken/raymon",
+   "name": "Raymon",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "raymon elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Elektrische fiets Riese & Müller",
+   "url": "/merken/riese-und-mueller/",
+   "dePath": "/marken/riese-und-mueller",
+   "name": "Riese & Müller",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "elektrische fiets riese muller",
+    "intent": "T",
+    "volume": 260,
+    "kd": 24,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "riese en muller elektrische fiets",
+     "intent": "T",
+     "volume": 210,
+     "kd": 20
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "riese muller speed pedelec",
+     "intent": "I",
+     "volume": 210,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Scott elektrische fiets",
+   "url": "/merken/scott/",
+   "dePath": "/marken/scott",
+   "name": "Scott",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "scott elektrische fiets",
+    "intent": "C",
+    "volume": 480,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Elektrische fiets Specialized",
+   "url": "/merken/specialized/",
+   "dePath": "/marken/specialized",
+   "name": "Specialized",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "elektrische fiets specialized",
+    "intent": "T",
+    "volume": 480,
+    "kd": 17,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "specialized elektrische fiets dames",
+     "intent": "N",
+     "volume": 170,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Speed pedelec Stromer",
+   "url": "/merken/stromer/",
+   "dePath": "/marken/stromer",
+   "name": "Stromer",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "speed pedelec stromer",
+    "intent": "I",
+    "volume": 390,
+    "kd": 20,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Tenways elektrische fiets",
+   "url": "/merken/tenways/",
+   "dePath": "/marken/tenways",
+   "name": "Tenways",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "tenways elektrische fiets",
+    "intent": "N",
+    "volume": 1600,
+    "kd": 15,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "tenways bakfiets",
+     "intent": "C",
+     "volume": 590,
+     "kd": 12
+    },
+    {
+     "keyword": "tenways aanbieding",
+     "intent": "T",
+     "volume": 170,
+     "kd": 20
+    },
+    {
+     "keyword": "tenways kopen",
+     "intent": "T",
+     "volume": 140,
+     "kd": 19
+    },
+    {
+     "keyword": "tenways elektrische fiets dames",
+     "intent": "T",
+     "volume": 140,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "tenways e bike",
+     "intent": "N",
+     "volume": 1300,
+     "kd": 21
+    },
+    {
+     "keyword": "tenways elektrische fietsen",
+     "intent": "N",
+     "volume": 170,
+     "kd": 13
+    },
+    {
+     "keyword": "tenways fiets elektrisch",
+     "intent": "N",
+     "volume": 170,
+     "kd": 13
+    }
+   ]
+  },
+  {
+   "display": "Trek elektrische fiets",
+   "url": "/merken/trek/",
+   "dePath": "/marken/trek",
+   "name": "Trek",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "trek elektrische fiets",
+    "intent": "T",
+    "volume": 2400,
+    "kd": 24,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "trek elektrische fiets dames",
+     "intent": "C",
+     "volume": 390,
+     "kd": 21
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Bakfiets Urban Arrow",
+   "url": "/merken/urban-arrow/",
+   "dePath": "/marken/urban-arrow",
+   "name": "Urban Arrow",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bakfiets urban arrow",
+    "intent": "T",
+    "volume": 1600,
+    "kd": 21,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "elektrische bakfiets urban arrow",
+     "intent": "T",
+     "volume": 320,
+     "kd": 15
+    },
+    {
+     "keyword": "urban arrow bakfiets aanbieding",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Elektrische fiets Victoria",
+   "url": "/merken/victoria/",
+   "dePath": "/marken/victoria",
+   "name": "Victoria",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "elektrische fiets victoria",
+    "intent": "N",
+    "volume": 720,
+    "kd": 15,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "victoria elektrische fiets dames",
+     "intent": "N",
+     "volume": 110,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Winora bakfiets",
+   "url": "/merken/winora/",
+   "dePath": "/marken/winora",
+   "name": "Winora",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "winora bakfiets",
+    "intent": "I",
+    "volume": 590,
+    "kd": 16,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "winora elektrische fiets",
+     "intent": "I",
+     "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "winora fiets",
+     "intent": "I",
+     "volume": 170,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Bosch motor elektrische fiets",
+   "url": "/merken/bosch/",
+   "dePath": "/marken/bosch",
+   "name": "Bosch motoren",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bosch motor elektrische fiets",
+    "intent": "T",
+    "volume": 590,
+    "kd": 23,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "elektrische fiets met bosch middenmotor",
+     "intent": "T",
+     "volume": 320,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bosch elektrische fiets",
+     "intent": "I",
+     "volume": 720,
+     "kd": 22
+    },
+    {
+     "keyword": "elektrische fiets met bosch motor",
+     "intent": "I",
+     "volume": 590,
+     "kd": 20
+    },
+    {
+     "keyword": "elektrische fiets middenmotor bosch",
+     "intent": "I",
+     "volume": 320,
+     "kd": 18
+    }
+   ]
+  },
+  {
+   "display": "Shimano elektrische fiets",
+   "url": "/merken/shimano/",
+   "dePath": "/marken/shimano",
+   "name": "Shimano STEPS",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "shimano elektrische fiets",
+    "intent": "I",
+    "volume": 210,
+    "kd": 12,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Yamaha elektrische fiets",
+   "url": "/merken/yamaha-motor/",
+   "dePath": "/marken/yamaha-motor",
+   "name": "Yamaha motoren",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "yamaha elektrische fiets",
+    "intent": "I",
+    "volume": 260,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Fietsslot kopen",
+   "url": "/accessoires/sloten/",
+   "dePath": "/zubehoer/schloesser",
+   "name": "Fietssloten",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "fietsslot kopen",
+    "intent": "T",
+    "volume": 880,
+    "kd": 14,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "beste fietsslot consumentenbond",
+     "intent": "C",
+     "volume": 320,
+     "kd": 8
+    },
+    {
+     "keyword": "karwei fietsslot",
+     "intent": "T",
+     "volume": 140,
+     "kd": 20
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "walfort fietsslot",
+     "intent": "I",
+     "volume": 590,
+     "kd": 25
+    },
+    {
+     "keyword": "beste fietssloten",
+     "intent": "I",
+     "volume": 210,
+     "kd": 13
+    }
+   ]
+  },
+  {
+   "display": "Fietshelmen voor elektrische fietsen",
+   "url": "/accessoires/helmen/",
+   "dePath": "/zubehoer/helme",
+   "name": "Fietshelmen",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "fietshelmen voor elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Fietstassen voor elektrische fiets",
+   "url": "/accessoires/tassen-manden/",
+   "dePath": "/zubehoer/taschen-koerbe",
+   "name": "Fietstassen en manden",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "fietstassen voor elektrische fiets",
+    "intent": "T",
+    "volume": 1600,
+    "kd": 12,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "gazelle fietstassen",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 14
+    },
+    {
+     "keyword": "elektrische fiets fietstassen",
+     "intent": "T",
+     "volume": 720,
+     "kd": 14
+    },
+    {
+     "keyword": "gazelle fietstas",
+     "intent": "T",
+     "volume": 390,
+     "kd": 14
+    },
+    {
+     "keyword": "stuurtasjes fiets",
+     "intent": "C",
+     "volume": 260,
+     "kd": 13
+    },
+    {
+     "keyword": "hippe fietstassen elektrische fiets",
+     "intent": "T",
+     "volume": 260,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "fietstassen op elektrische fiets",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 11
+    },
+    {
+     "keyword": "fietstas elektrische fiets",
+     "intent": "N",
+     "volume": 720,
+     "kd": 12
+    },
+    {
+     "keyword": "fietstas op elektrische fiets",
+     "intent": "I",
+     "volume": 720,
+     "kd": 11
+    },
+    {
+     "keyword": "elektrische fiets met mand",
+     "intent": "I",
+     "volume": 590,
+     "kd": 14
+    },
+    {
+     "keyword": "dubbele fietstas elektrische fiets",
+     "intent": "I",
+     "volume": 480,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Bagagedrager elektrische fiets",
+   "url": "/accessoires/dragers-kinderzitjes/",
+   "dePath": "/zubehoer/gepaecktraeger-anhaenger",
+   "name": "Bagagedragers, kinderzitjes en aanhangers",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "bagagedrager elektrische fiets",
+    "intent": "T",
+    "volume": 260,
+    "kd": 15,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "elektrische fiets met kinderzitje achter",
+     "intent": "T",
+     "volume": 110,
+     "kd": 14
+    },
+    {
+     "keyword": "kinderzitje elektrische fiets achter",
+     "intent": "T",
+     "volume": 90,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "elektrische fiets met kinderzitje",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 18
+    },
+    {
+     "keyword": "kinderzitje elektrische fiets",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 16
+    },
+    {
+     "keyword": "kinderzitje op een elektrische fiets",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 15
+    },
+    {
+     "keyword": "kinderzitje voor elektrische fiets",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 14
+    },
+    {
+     "keyword": "kinderzitjes voor elektrische fiets",
+     "intent": "I",
+     "volume": 390,
+     "kd": 15
+    }
+   ]
+  },
+  {
+   "display": "Elektrische fiets spatbord colorway",
+   "url": "/accessoires/spatborden-standaards/",
+   "dePath": "/zubehoer/schutzbleche-staender",
+   "name": "Spatborden en standaards",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "elektrische fiets spatbord colorway",
+    "intent": "T",
+    "volume": 1000,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "fietsstandaard elektrische fiets",
+     "intent": "T",
+     "volume": 170,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "dubbele standaard elektrische fiets",
+     "intent": "I",
+     "volume": 110,
+     "kd": 7
+    }
+   ]
+  },
+  {
+   "display": "Telefoonhouder elektrische fiets",
+   "url": "/accessoires/telefoonhouders/",
+   "dePath": "/zubehoer/handyhalter",
+   "name": "Telefoonhouders",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "telefoonhouder elektrische fiets",
+    "intent": "C",
+    "volume": 90,
+    "kd": 19,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Elektrische fiets onderhoud",
+   "url": "/accessoires/gereedschap-onderhoud/",
+   "dePath": "/zubehoer/werkzeug-pflege",
+   "name": "Gereedschap en onderhoud",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "elektrische fiets onderhoud",
+    "intent": "C",
+    "volume": 260,
+    "kd": 18,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "fietspomp elektrische fiets",
+     "intent": "I",
+     "volume": 110,
+     "kd": 16
+    },
+    {
+     "keyword": "fietspomp voor elektrische fiets",
+     "intent": "I",
+     "volume": 110,
+     "kd": 13
+    }
+   ]
+  },
+  {
+   "display": "Regenhoes bakfiets",
+   "url": "/accessoires/regen-kleding/",
+   "dePath": "/zubehoer/regenschutz-bekleidung",
+   "name": "Regenbescherming",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "regenhoes bakfiets",
+    "intent": "I",
+    "volume": 320,
+    "kd": 13,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Fietsverlichting voor elektrische fietsen",
+   "url": "/accessoires/verlichting/",
+   "dePath": "/zubehoer/beleuchtung",
+   "name": "Fietsverlichting",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "fietsverlichting voor elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Zadelhoogte elektrische fiets",
+   "url": "/accessoires/zadels-sturen/",
+   "dePath": "/zubehoer/sattel-lenker",
+   "name": "Zadels, sturen en grepen",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "zadelhoogte elektrische fiets",
+    "intent": "T",
+    "volume": 110,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "verende zadelpen elektrische fiets",
+     "intent": "I",
+     "volume": 260,
+     "kd": 14
+    }
+   ]
+  },
+  {
+   "display": "Fietscomputers en GPS voor elektrische fietsen",
+   "url": "/accessoires/displays-elektronica/",
+   "dePath": "/zubehoer/gps-fahrradcomputer",
+   "name": "Fietscomputers en GPS",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "fietscomputers en gps voor elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bidonhouder elektrische fiets",
+   "url": "/accessoires/bidons-bidonhouders/",
+   "dePath": "/zubehoer/trinkflaschen-flaschenhalter",
+   "name": "Bidons en bidonhouders",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "bidonhouder elektrische fiets",
+    "intent": "I",
+    "volume": 110,
+    "kd": 13,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Fietspedalen voor elektrische fietsen",
+   "url": "/accessoires/pedalen/",
+   "dePath": "/zubehoer/pedale",
+   "name": "Fietspedalen",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "fietspedalen voor elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Fietspompen voor elektrische fietsen",
+   "url": "/accessoires/pompen/",
+   "dePath": "/zubehoer/luftpumpen-inflatoren",
+   "name": "Fietspompen",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "fietspompen voor elektrische fietsen",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bakfiets accessoires",
+   "url": "/accessoires/",
+   "dePath": "/zubehoer",
+   "name": "Accessoires voor elektrische fietsen",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "bakfiets accessoires",
+    "intent": "T",
+    "volume": 260,
+    "kd": 6,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "elektrische fiets accessoires",
+     "intent": "T",
+     "volume": 140,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "accessoires voor elektrische fiets",
+     "intent": "I",
+     "volume": 140,
+     "kd": 13
+    }
+   ]
+  },
+  {
+   "display": "Elektrische fiets merken",
+   "url": "/merken/",
+   "dePath": "/marken",
+   "name": "Merken",
+   "type": "hub",
+   "source": "bank",
+   "primary": {
+    "keyword": "elektrische fiets merken",
+    "intent": "I",
+    "volume": 880,
+    "kd": 24,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "merken elektrische fietsen",
+     "intent": "I",
+     "volume": 880,
+     "kd": 21
+    },
+    {
+     "keyword": "e bike merken",
+     "intent": "I",
+     "volume": 390,
+     "kd": 23
+    },
+    {
+     "keyword": "elektrische fietsen merken",
+     "intent": "I",
+     "volume": 320,
+     "kd": 23
+    },
+    {
+     "keyword": "e bikes merken",
+     "intent": "I",
+     "volume": 140,
+     "kd": 20
+    },
+    {
+     "keyword": "e-bike merken",
+     "intent": "I",
+     "volume": 110,
+     "kd": 19
+    }
+   ]
+  }
+ ]
+}

@@ -206,7 +206,91 @@ const EN: L10nStrings = {
   },
 };
 
-export const L10N: Partial<Record<Locale, L10nStrings>> = { fr: FR, en: EN };
+const NL_DELIVERY = 'De levering gebeurt per vrachtvervoerder met laadklep, op afspraak. Onder een bestelwaarde van 1.000 € komt er een vast vrachttarief van 49 € bij; daarboven is de levering gratis. 2 jaar garantie en 30 dagen retour.';
+
+const NL: L10nStrings = {
+  intl: 'nl-NL',
+  home: 'Home',
+  eyebrow: { category: 'Categorie', brand: 'Merk', accessory: 'Accessoires' },
+  models: { category: 'Beschikbare modellen', brand: 'Beschikbare modellen', accessory: 'Beschikbare artikelen' },
+  noModels: 'Er zijn op dit moment geen modellen vermeld.',
+  seeAll: 'Bekijk het hele assortiment in de webshop',
+  moreCategories: { category: 'Meer categorieën', brand: 'Meer merken', accessory: 'Meer accessoires' },
+  topicsH2: (name) => `${name}: prijzen, aanbod en levering`,
+  topicLabels: { range: 'Het aanbod', price: 'De prijzen', brands: 'De merken', cheapest: 'Het goedkoopste artikel', battery: 'De accu', motor: 'De motoren', delivery: 'Levering en garantie' },
+  hubLabels: ['Het aanbod', 'Grootste merk', 'De prijzen', 'Motorfabrikanten', 'Levering en garantie'],
+  faqH2: (name) => `Veelgestelde vragen: ${name}`,
+  intro: (kind, h1, n, name) => {
+    if (kind === 'accessory') return `${h1}: de webshop biedt ${n === 1 ? 'het beschikbare artikel' : `de ${n} beschikbare artikelen`} uit de rubriek ${name}, met de prijs en de fietsen waar elk artikel op past. Bestel uw accessoires voor elektrische fietsen direct online.`;
+    if (kind === 'brand') return `${h1}: de webshop biedt ${n === 1 ? 'het beschikbare model' : `de ${n} beschikbare modellen`} van ${name}, met prijs, motor en accucapaciteit in één oogopslag. Vergelijk de uitrusting en bestel online, met levering per vrachtvervoerder op het adres van uw keuze.`;
+    return `${h1}: de webshop biedt ${n === 1 ? 'het beschikbare model' : `de ${n} beschikbare modellen`} in de categorie ${name}, met prijs, motor en accucapaciteit in één oogopslag. Vergelijk de uitrusting en bestel uw elektrische fiets online, met levering per vrachtvervoerder op het adres van uw keuze.`;
+  },
+  categoryTag: { 'E-MTB': 'Elektrische mountainbike', 'E-Trekking': 'Elektrische trekkingfiets', 'E-City': 'Elektrische stadsfiets', 'Speed-Pedelec': 'Speed pedelec', 'Cargo-E-Bike': 'Elektrische bakfiets', 'Falt-E-Bike': 'Elektrische vouwfiets', 'E-Gravel': 'Elektrische gravelbike', 'E-Kinder': 'Elektrische kinderfiets' },
+  notes: {
+    '/e-bikes/damen': 'Deze lijst bevat de modellen waarvan de naam, het frame of de specificaties een lage instap of een damesframe vermelden (bijvoorbeeld Wave, Low, Easy Entry of Trapez).',
+    '/e-bikes/herren': 'Deze lijst bevat de modellen waarvan de naam, het frame of de specificaties een diamantframe of een herenframe vermelden.',
+    '/e-bikes/motor-antrieb': 'Een selectie van modellen met hun motor. Alle modellen per motorfabrikant vindt u op de pagina’s van Bosch, Shimano en Yamaha.',
+  },
+  facts: (kind, c, name) => {
+    const delivery = 'De levering gebeurt per vrachtvervoerder, op afspraak. 2 jaar garantie en 30 dagen retour.';
+    if (kind === 'accessory') {
+      return [
+        `De webshop biedt ${c.n} ${c.n === 1 ? 'artikel' : 'artikelen'} in de rubriek ${name}.`,
+        `De prijzen lopen van ${c.fmt(c.min)} tot ${c.fmt(c.max)}.`,
+        `De artikelen komen van de merken ${list(c.brands.slice(0, 5), 'en')}.`,
+        `Het goedkoopste artikel is de ${c.cheapest.name}, voor ${c.fmt(c.cheapest.price)}.`,
+        delivery,
+      ];
+    }
+    return [
+      `De webshop biedt ${c.n} ${c.n === 1 ? 'model' : 'modellen'}${kind === 'brand' ? ` van ${name}` : ' in deze categorie'}${c.brands.length > 1 ? `, van de merken ${list(c.brands.slice(0, 5), 'en')}` : ''}.`,
+      `De prijzen lopen van ${c.fmt(c.min)} tot ${c.fmt(c.max)}, met een gemiddelde prijs van ${c.fmt(c.avg)}.`,
+      c.whText ? `De accucapaciteit is ${c.whText}.` : 'De accucapaciteit staat in de specificaties van elk model.',
+      c.motors.length ? `De gemonteerde motoren zijn: ${c.motors.join(', ')}.` : 'De motor staat in de specificaties van elk model.',
+      'De levering gebeurt per vrachtvervoerder met laadklep, op afspraak. 2 jaar garantie en 30 dagen retour.',
+    ];
+  },
+  faq: (kind, c, name) => {
+    if (kind === 'accessory') {
+      return [
+        { q: 'Welke artikelen zijn beschikbaar?', a: `De webshop biedt ${c.n} ${c.n === 1 ? 'artikel' : 'artikelen'} in de rubriek ${name}, van de merken ${list(c.brands.slice(0, 6), 'en')}.` },
+        { q: 'Wat kosten de artikelen?', a: `De prijzen lopen van ${c.fmt(c.min)} tot ${c.fmt(c.max)}.` },
+        { q: 'Van welke merken zijn de artikelen?', a: `De vermelde artikelen komen van de merken ${list(c.brands, 'en')}.` },
+        { q: 'Wat is het goedkoopste artikel?', a: `Het goedkoopste is de ${c.cheapest.name} van ${c.cheapest.brand}, voor ${c.fmt(c.cheapest.price)}.` },
+        { q: 'Wat is het duurste artikel?', a: `Het duurste is de ${c.priciest.name} van ${c.priciest.brand}, voor ${c.fmt(c.priciest.price)}.` },
+      ];
+    }
+    const which = kind === 'brand' ? `Welke ${name}-modellen zijn beschikbaar?` : 'Welke modellen zijn beschikbaar in deze categorie?';
+    return [
+      { q: which, a: `De webshop biedt ${c.n} ${c.n === 1 ? 'model' : 'modellen'}${kind === 'brand' ? '' : `, van de merken ${list(c.brands.slice(0, 8), 'en')}${c.brands.length > 8 ? ' en andere' : ''}`}.` },
+      { q: 'Wat kosten de modellen?', a: `De prijzen lopen van ${c.fmt(c.min)} tot ${c.fmt(c.max)}, met een gemiddelde prijs van ${c.fmt(c.avg)}. Het goedkoopste model is de ${c.cheapest.name} voor ${c.fmt(c.cheapest.price)}.` },
+      { q: 'Welke motoren zijn gemonteerd?', a: c.motors.length ? `De gemonteerde motoren zijn: ${c.motors.join(', ')}.` : 'De motor staat in de specificaties van elk model.' },
+      { q: 'Wat is de accucapaciteit?', a: c.whText ? `De accucapaciteit is ${c.whText}.` : 'De accucapaciteit staat in de specificaties van elk model.' },
+      { q: 'Hoe worden de fietsen geleverd?', a: NL_DELIVERY },
+    ];
+  },
+  hub: {
+    intro: (d, n) => `${d}: hier staan de ${n} merken en motorfabrikanten van de webshop, met het aantal beschikbare modellen per merk. Klik op een merk om de modellen, prijzen, motoren en accu’s te vergelijken.`,
+    allH2: 'Alle merken',
+    models: (n) => `${n} ${n === 1 ? 'model' : 'modellen'}`,
+    facts: (h) => [
+      `De webshop toont ${h.brands.length} merken en motorfabrikanten, met in totaal ${h.total} modellen.`,
+      h.top ? `Het merk met de meeste modellen is ${h.top.name}, met ${h.top.n} modellen.` : '',
+      `De prijzen van elektrische fietsen lopen van ${h.fmt(h.min)} tot ${h.fmt(h.max)}.`,
+      'De pagina’s van Bosch, Shimano en Yamaha bundelen de modellen per motorfabrikant.',
+      'De levering gebeurt per vrachtvervoerder met laadklep, op afspraak. 2 jaar garantie en 30 dagen retour.',
+    ],
+    faq: (h) => [
+      { q: 'Welke merken elektrische fietsen biedt u aan?', a: `Wij bieden ${h.brands.length} merken en motorfabrikanten aan, waaronder ${h.brands.slice(0, 8).join(', ')}.` },
+      { q: 'Welk merk heeft de meeste modellen?', a: h.top ? `${h.top.name}, met ${h.top.n} beschikbare modellen.` : '' },
+      { q: 'Welke motorfabrikanten vind ik hier?', a: 'De modellen zijn gegroepeerd op de pagina’s van Bosch, Shimano en Yamaha, naar de gemonteerde motor.' },
+      { q: 'Wat kosten elektrische fietsen?', a: `De prijzen lopen van ${h.fmt(h.min)} tot ${h.fmt(h.max)}.` },
+      { q: 'Hoe worden de fietsen geleverd?', a: NL_DELIVERY },
+    ],
+  },
+};
+
+export const L10N: Partial<Record<Locale, L10nStrings>> = { fr: FR, en: EN, nl: NL };
 
 export function buildCtx(products: Product[], fmt: (n: number) => string): Ctx {
   const prices = products.map((p) => p.price);
@@ -230,6 +314,7 @@ export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 /** Meta description (110 to 158 characters) with the page's main keyword and a call to action, by page kind. */
 export function l10nDescription(locale: Locale, kind0: PageKind | 'hub', display: string, name: string): string {
   if (locale === 'en') return enDescription(kind0, display, name);
+  if (locale === 'nl') return nlDescription(kind0, display, name);
   if (locale !== 'fr') return '';
   if (kind0 === 'hub') return `${display} : toutes les marques de vélos électriques de la boutique avec le nombre de modèles. Comparez et commandez en ligne, garantie de 2 ans.`;
   const kind: PageKind = kind0;
@@ -277,5 +362,30 @@ function enDescription(kind0: PageKind | 'hub', display: string, name: string): 
   let t = tails[kind][0];
   if (t.length > 158) t = t.slice(0, 157).replace(/\s+\S*$/, '') + '.';
   if (t.length < 110) t += ' Delivery by freight carrier across Europe.';
+  return t;
+}
+
+function nlDescription(kind0: PageKind | 'hub', display: string, name: string): string {
+  if (kind0 === 'hub') return `${display}: alle merken elektrische fietsen van de webshop met het aantal modellen per merk. Vergelijk en bestel online, 2 jaar garantie.`;
+  const kind: PageKind = kind0;
+  const tails: Record<PageKind, string[]> = {
+    category: [
+      `${display}: modellen met prijs, motor en accu. Vergelijk de uitrusting en bestel online, levering per vrachtvervoerder, 2 jaar garantie.`,
+      `${display}: vergelijk modellen met prijs, motor en accu. Bestel online, 2 jaar garantie en 30 dagen retour.`,
+    ],
+    brand: [
+      `${display}: ${name}-modellen met prijs, motor en accu. Vergelijk en bestel online, levering per vrachtvervoerder, 2 jaar garantie.`,
+      `${display}: bekijk de ${name}-modellen met prijs en uitrusting. Bestel online, 2 jaar garantie, 30 dagen retour.`,
+    ],
+    accessory: [
+      `${display}: ${name} voor elektrische fietsen met prijs en pasvorm. Bestel online, 2 jaar garantie en 30 dagen retour.`,
+      `${display}: accessoires voor elektrische fietsen met prijs. Bestel online, 2 jaar garantie, 30 dagen retour.`,
+    ],
+  };
+  const ok = tails[kind].find((t) => t.length >= 110 && t.length <= 158);
+  if (ok) return ok;
+  let t = tails[kind][0];
+  if (t.length > 158) t = t.slice(0, 157).replace(/\s+\S*$/, '') + '.';
+  if (t.length < 110) t += ' Levering per vrachtvervoerder in heel Europa.';
   return t;
 }

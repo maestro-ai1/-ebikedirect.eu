@@ -19,7 +19,7 @@ const idx = new Map(); // every bank row by keyword (all KD): stored map keyword
 for (const l of fs.readFileSync(root + '/03-keywords/by-market/' + (plan.bankDir || lang) + '/' + (plan.bankDir || lang) + '_master_merged.csv', 'utf8').split(/\r?\n/).slice(1)) {
   if (!l) continue; const p = pl(l); const kd = p[3] === '' ? null : +p[3]; const vol = +p[2] || 0;
   idx.set(p[0].toLowerCase(), { keyword: p[0].toLowerCase(), intent: IT(p[1]), volume: vol, kd });
-  if (kd === null || kd > 28 || vol < (process.env.FLOOR ? +process.env.FLOOR : (plan.floor || 50))) continue;
+  if (kd === null || kd > (process.env.KD30 && vol >= 1000 ? 30 : 28) || vol < (process.env.FLOOR ? +process.env.FLOOR : (plan.floor || 50))) continue;
   if (REF && !REF.has(p[0].toLowerCase())) continue;
   bank.push({ keyword: p[0].toLowerCase(), intent: IT(p[1]), volume: vol, kd });
 }
@@ -36,11 +36,11 @@ for (const t of BATCH) {
   const claim = (k) => { used.add(nk(k.keyword)); return k; };
   const fresh = (k) => { const b = idx.get(k.keyword.toLowerCase()); return b ? { ...k, intent: b.intent, volume: b.volume, kd: b.kd } : k; };
   const keep = (arr) => (arr || []).map(fresh).filter((k) => (!REF || REF.has(k.keyword.toLowerCase())) && !bad(k.keyword) && !used.has(nk(k.keyword)) && k.kd != null && (k.kd <= 28 || (k.kd <= 30 && k.volume >= 1000)));
-  const ownP = own.primary ? fresh(own.primary) : null;
+  const ownP = own.primary && !process.env.NOOWN ? fresh(own.primary) : null;
   let primary = ownP && (!REF || REF.has(ownP.keyword.toLowerCase())) && ownP.kd != null && ownP.kd <= 28 && !bad(ownP.keyword) && !used.has(nk(ownP.keyword)) && (ownP.intent === 'T' || ownP.intent === 'C') ? ownP : null;
   const rel0 = new RegExp(t.rel, 'i'); const ELEC = new RegExp(plan.elec, 'i'); const rel = { test: (k) => rel0.test(k) && (t.needElectric === false || ELEC.test(k)) }; const exclude = t.exclude ? new RegExp(t.exclude, 'i') : null;
   const pool = bank.filter((b) => rel.test(b.keyword) && !(exclude && exclude.test(b.keyword)) && !bad(b.keyword) && !used.has(nk(b.keyword)));
-  if (!primary) { const pe = pool.filter((b) => ELEC.test(b.keyword)); const c = pe.find((b) => b.intent === 'T') || pe.find((b) => b.intent === 'C') || pool.find((b) => b.intent === 'T') || pool.find((b) => b.intent === 'C') || pool[0]; if (c) primary = c; }
+  if (!primary) { const pe = pool.filter((b) => ELEC.test(b.keyword)); const tcOf = (arr) => arr.filter((x) => x.intent === 'T' || x.intent === 'C').sort((x, y) => y.volume - x.volume); const pick = (arr) => { const tc = tcOf(arr); if (!tc.length) return null; const bt = tc.find((x) => x.intent === 'T'); return bt && bt.volume * 2 >= tc[0].volume ? bt : tc[0]; }; const c = pick(pe) || pick(pool) || pool[0]; if (c) primary = c; }
   if (primary) claim(primary);
   let secondary = keep(own.secondary).filter((k) => (k.intent === 'T' || k.intent === 'C') && rel.test(k.keyword) && !(exclude && exclude.test(k.keyword)));
   secondary.forEach(claim);

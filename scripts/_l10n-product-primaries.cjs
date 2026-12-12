@@ -3,19 +3,19 @@
 // One keyword = one URL. usage: node scripts/_l10n-product-primaries.cjs en|fr [--dry]
 const fs = require('fs');
 const lang = process.argv[2];
-if (!/^(en|fr)$/.test(lang)) throw new Error('en or fr');
+if (!/^(en|fr|nl)$/.test(lang)) throw new Error('en, fr or nl');
 const dry = process.argv.includes('--dry');
-const mk = lang === 'en' ? 'uk' : 'fr';
+const mk = lang === 'en' ? 'uk' : lang;
 const root = 'C:/electric bikes europe/03-keywords/by-market/' + mk + '/' + mk;
 const pl = (l) => { const o = []; let f = '', q = false; for (let i = 0; i < l.length; i++) { const c = l[i]; if (q) { if (c === '"') { if (l[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; } else if (c === '"') q = true; else if (c === ',') { o.push(f); f = ''; } else f += c; } o.push(f); return o; };
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' ').replace(/\+/g, ' plus ');
 const toks = (s) => norm(s).split(/[^a-z0-9.]+/).filter(Boolean);
-const SYN = lang === 'en' ? /^(buy|price|prices|sale|for|uk|deals|deal|shop|online|cheap)$/ : /^(acheter|achat|prix|vente|pas|cher|boutique)$/;
+const SYN = lang === 'en' ? /^(buy|price|prices|sale|for|uk|deals|deal|shop|online|cheap)$/ : lang === 'nl' ? /^(kopen|koop|prijs|prijzen|aanbieding|aanbiedingen|goedkoop|online|webshop|winkel)$/ : /^(acheter|achat|prix|vente|pas|cher|boutique)$/;
 const nk = (s) => toks(s).filter((t) => !SYN.test(t)).sort().join(' ');
-const GUARD = lang === 'en'
+const GUARD = lang === 'nl' ? /(tweedehands|2e hands|gebruikt|review|test\b|accu\b|lader|onderdelen|handleiding|\b20(19|2[0-5])\b|kinder|decathlon|marktplaats|bol\.com|amazon|huren|verhuur|lease|maat\b|gewicht|bereik|kleur|vergelijk|\bvs\b|specificaties|anwb|verzekeren|verzekering)/ : lang === 'en'
   ? /(used|second hand|review|\btest\b|battery|charger|spare|parts|manual|\b20(19|2[0-5])\b|kids|halfords|amazon|ebay|decathlon|lease|rental|hire|size|weight|range|colou?r|recall|problems|\bvs\b|spec)/
   : /(occasion|\bavis\b|\btest\b|batterie|chargeur|notice|piece|\b20(19|2[0-5])\b|enfant|decathlon|leboncoin|amazon|taille|poids|autonomie|location|reparation|probleme|\bvs\b|fiche)/;
-const VOC = new Set((lang === 'en' ? 'e bike bikes ebike ebikes electric bicycle buy price prices for sale uk' : 'e bike bikes ebike velo velos electrique electriques vae vtt vtc acheter achat prix').split(' '));
+const VOC = new Set((lang === 'nl' ? 'e bike bikes ebike ebikes fiets fietsen elektrisch elektrische kopen koop prijs aanbieding' : lang === 'en' ? 'e bike bikes ebike ebikes electric bicycle buy price prices for sale uk' : 'e bike bikes ebike velo velos electrique electriques vae vtt vtc acheter achat prix').split(' '));
 const GEN = new Set('plus pro wh zoll gen sport one sl race ex fe lite sx st abs move advance hybrid e bike turbo comp advanced line miss slx exc expert elite team tm at urban comfort electric city mountain trail cross tour street evo'.split(' '));
 const REJECT = new Set(['giant bikes defy', 'specialized s works']); /* reviewed: odd heading, or a trim line shared across models */
 const REF = new Set(JSON.parse(fs.readFileSync(root + '_refreshed_keys.json', 'utf8')));

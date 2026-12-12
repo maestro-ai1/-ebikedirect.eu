@@ -15,7 +15,7 @@ http.createServer((req, res) => {
   let body = '';
   req.on('data', (c) => (body += c));
   req.on('end', () => {
-    const d = u.searchParams.get('dir'); fs.writeFileSync(path.join(/^(de|en|fr|nl)-refresh$/.test(d) ? '.image-work/' + d : outDir, name), body, 'utf8');
+    const d = u.searchParams.get('dir'); fs.writeFileSync(path.join(/^(de|en|fr|nl|es)-refresh$/.test(d) ? '.image-work/' + d : outDir, name), body, 'utf8');
     res.writeHead(200, cors);
     res.end('ok ' + body.split('\n').length);
   });

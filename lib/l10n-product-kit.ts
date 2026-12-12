@@ -2,6 +2,7 @@ import type { Product } from '@/lib/types';
 import type { Locale } from '@/lib/i18n';
 import { buildFrContent, frRelated, frEntry, frH1, frTitle, frDescription, FR_CATEGORY_LABEL } from '@/lib/l10n-product';
 import { localName } from '@/lib/l10n-names';
+import { buildNlContent, nlRelated, nlEntry, nlH1, nlTitle, nlDescription, NL_CATEGORY_LABEL } from '@/lib/l10n-product-nl';
 import { buildEnContent, enRelated, enEntry, enH1, enTitle, enDescription, EN_CATEGORY_LABEL } from '@/lib/l10n-product-en';
 
 // One kit per product language: the page code asks the kit for title, description, copy and labels, so a new language is one new file plus a row here.
@@ -24,7 +25,7 @@ export interface ProductKit {
 }
 
 const loc = (lg: string) => (p: Product): Product => ({ ...p, name: localName(lg, p.name) });
-const lf = loc('fr'), le = loc('en');
+const lf = loc('fr'), le = loc('en'), ln = loc('nl');
 
 const FR: ProductKit = {
   intl: 'fr-FR', build: (p) => buildFrContent(lf(p)), related: frRelated, entry: (p) => frEntry(lf(p)), h1: (p) => frH1(lf(p)), title: (p) => frTitle(lf(p)), description: (p) => frDescription(lf(p)), categoryLabel: FR_CATEGORY_LABEL,
@@ -48,5 +49,16 @@ const EN: ProductKit = {
     wikiLabel: 'Electric bicycle on Wikipedia', wikiHref: 'https://en.wikipedia.org/wiki/Electric_bicycle', wikiNote: 'Basics of the electric bicycle: motor, battery and regulation.',
   },
 };
-const KITS: Partial<Record<Locale, ProductKit>> = { fr: FR, en: EN };
+const NL: ProductKit = {
+  intl: 'nl-NL', build: (p) => buildNlContent(ln(p)), related: nlRelated, entry: (p) => nlEntry(ln(p)), h1: (p) => nlH1(ln(p)), title: (p) => nlTitle(ln(p)), description: (p) => nlDescription(ln(p)), categoryLabel: NL_CATEGORY_LABEL,
+  ui: {
+    shop: 'Webshop', faqH2: (n) => `Veelgestelde vragen over ${n}`, seeAlso: 'Zie ook', brandModels: 'Alle modellen van het merk', category: 'Categorie', accessoryCategory: 'Rubriek', allRange: 'het hele assortiment in de webshop',
+    faqLink: 'Levering, betaling en retour: de FAQ', contactLink: 'Een vraag? Neem contact op', aboutLink: 'Over de webshop',
+    similar: 'Vergelijkbare producten', learnMore: 'Meer informatie', aria: (n) => `Informatie over ${n}`,
+    mfrSite: (b) => `${b}: website van de fabrikant`, mfrNote: 'Officiële website met alle modellen en technische informatie.', boschNote: 'Aandrijfsystemen, accu’s en updates van de motorfabrikant.', boschHref: 'https://www.bosch-ebike.com/nl/',
+    assocLabel: 'Fietsersbond', assocHref: 'https://www.fietsersbond.nl/', assocNote: 'Informatie en advies voor dagelijkse fietsers.',
+    wikiLabel: 'Elektrische fiets op Wikipedia', wikiHref: 'https://nl.wikipedia.org/wiki/Elektrische_fiets', wikiNote: 'Basisprincipes van de elektrische fiets: motor, accu en regelgeving.',
+  },
+};
+const KITS: Partial<Record<Locale, ProductKit>> = { fr: FR, en: EN, nl: NL };
 export const productKit = (locale: string): ProductKit | undefined => KITS[locale as Locale];

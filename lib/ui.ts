@@ -149,7 +149,7 @@ const T: Record<string, Row> = {
 Object.assign(T, PAGES);
 
 /** Languages whose FAQ, About and Contact copy exists. Other languages are sent to the German page until their batch is built. */
-export const hasPages = (l: Locale) => l === 'de' || l === 'fr' || l === 'en';
+export const hasPages = (l: Locale) => l === 'de' || l === 'fr' || l === 'nl' || l === 'en';
 
 const IDX: Record<string, number> = Object.fromEntries(ORDER.map((l, i) => [l, i]));
 

@@ -59,14 +59,41 @@ function h1WithKeyword(name: string, kw: string): string {
   if (!kw || h1Norm(name).includes(h1Norm(kw))) return name;
   return name + ' – ' + kw.charAt(0).toUpperCase() + kw.slice(1);
 }
+const NL_PC: Record<string, string> = {
+  '-10 % en crypto': '-10% met crypto',
+  'vue': 'weergave',
+  'Garantie de 2 ans': '2 jaar garantie',
+  'Retour sous 30 jours': '30 dagen retour',
+  'Transporteur avec hayon élévateur': 'Vrachtvervoerder met laadklep',
+  'Monté à 95 %': 'Voor 95% gemonteerd',
+  'Disponible immédiatement ({n} en stock)': 'Direct leverbaar ({n} op voorraad)',
+  'Disponible en stock': 'Op voorraad',
+  'Moteur': 'Motor',
+  'voir fiche': 'zie specificaties',
+  'Batterie': 'Accu',
+  'Autonomie': 'Bereik',
+  'jusqu’à {n} km': 'tot {n} km',
+  'Choisir la taille de cadre :': 'Kies de framemaat:',
+  'Capacité de la batterie :': 'Accucapaciteit:',
+  'Couleur': 'Kleur',
+  'Couleur du cadre': 'Framekleur',
+  'Remise crypto de 10 % : économisez': '10% crypto-korting: u bespaart',
+  'Prix en paiement USDT (TRC-20/ERC-20) ou Bitcoin :': 'Prijs bij betaling met USDT (TRC-20/ERC-20) of Bitcoin:',
+  'Expédition assurée par transporteur, port gratuit dès 1 000 €': 'Verzekerde levering per vrachtvervoerder, gratis verzending vanaf 1.000 €',
+  'Ajouter au panier': 'In winkelwagen',
+  'Acheter maintenant': 'Nu kopen',
+  'Pas de commande minimum. Livraison gratuite dès 1 000 €, sinon 49 €.': 'Geen minimale bestelwaarde. Gratis verzending vanaf 1.000 €, daaronder 49 €.',
+  'Caractéristiques techniques complètes': 'Volledige technische specificaties',
+  'Poids :': 'Gewicht:',
+};
 export function ProductDetailClient({ product, focusKeyword, frView }: { product: Product; focusKeyword: string; frView?: FrView }) {
   const { locale, u } = useI18n();
-  const fr = (locale === 'fr' || locale === 'en') && !!frView;
-  const nloc = fr ? (locale === 'en' ? 'en-IE' : 'fr-FR') : 'de-DE';
+  const fr = (locale === 'fr' || locale === 'en' || locale === 'nl') && !!frView;
+  const nloc = fr ? (locale === 'en' ? 'en-IE' : locale === 'nl' ? 'nl-NL' : 'fr-FR') : 'de-DE';
   const ol = (s: string) => (fr ? optLabel(locale, s) : s);
   const show = (s: string) => (locale !== 'de' && isFrameNote(s) ? u('pc.frameNote') : ol(s));
   const money = (n: number) => n.toLocaleString(nloc, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const tr = (k: string) => (locale === 'en' ? EN_PC[k] ?? k : k);
+  const tr = (k: string) => (locale === 'en' ? EN_PC[k] ?? k : locale === 'nl' ? NL_PC[k] ?? k : k);
   const router = useRouter();
   const { addToCart } = useCart();
 
