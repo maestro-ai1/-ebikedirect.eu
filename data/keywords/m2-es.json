@@ -1,0 +1,182 @@
+{
+ "accepted": {
+  "/es/bicicletas-electricas/bicicleta-electrica-montana": {
+   "primary": "bici electrica montaña",
+   "intent": "C",
+   "volume": 2900,
+   "bestT": "bicicletas eléctricas de montaña",
+   "tVolume": 880,
+   "ratio": 3.3
+  },
+  "/es/bicicletas-electricas/bicicleta-electrica-ciudad": {
+   "primary": "bicicleta electrica urbana",
+   "intent": "C",
+   "volume": 880,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/bicicletas-electricas/bicicleta-electrica-trekking": {
+   "primary": "bicicleta electrica trekking",
+   "intent": "C",
+   "volume": 320,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/bicicletas-electricas/bicicleta-electrica-plegable": {
+   "primary": "bicicleta electrica plegable",
+   "intent": "C",
+   "volume": 3600,
+   "bestT": "bicicletas electricas plegables baratas",
+   "tVolume": 260,
+   "ratio": 13.8
+  },
+  "/es/bicicletas-electricas/bicicleta-electrica-gravel-carretera": {
+   "primary": "bicicleta electrica carretera",
+   "intent": "C",
+   "volume": 720,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/bicicletas-electricas/bicicleta-electrica-hombre": {
+   "primary": "bicicleta electrica hombre",
+   "intent": "I",
+   "volume": 90,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/bulls": {
+   "primary": "bulls ebike",
+   "intent": "N",
+   "volume": 40,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/conway": {
+   "primary": "bici electrica conway",
+   "intent": "I",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/cube": {
+   "primary": "cube",
+   "intent": "C",
+   "volume": 14800,
+   "bestT": "cube bike",
+   "tVolume": 1000,
+   "ratio": 14.8
+  },
+  "/es/marcas/giant": {
+   "primary": "bicicletas giant",
+   "intent": "C",
+   "volume": 720,
+   "bestT": "giant electric bike",
+   "tVolume": 320,
+   "ratio": 2.3
+  },
+  "/es/marcas/kettler": {
+   "primary": "kettler",
+   "intent": "N",
+   "volume": 390,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/riese-und-mueller": {
+   "primary": "bicicleta electrica riese muller",
+   "intent": "I",
+   "volume": 50,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/trek": {
+   "primary": "trek",
+   "intent": "N",
+   "volume": 18100,
+   "bestT": "e bikes trek",
+   "tVolume": 320,
+   "ratio": 56.6
+  },
+  "/es/marcas/bosch": {
+   "primary": "ebike con motor bosch",
+   "intent": "I",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/accesorios/portaequipajes-remolques": {
+   "primary": "silla bebe bicicleta",
+   "intent": "I",
+   "volume": 880,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/accesorios/guardabarros-caballetes": {
+   "primary": "guardabarros bicicleta",
+   "intent": "I",
+   "volume": 880,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/accesorios/soportes-movil": {
+   "primary": "soporte movil para bicicletas",
+   "intent": "C",
+   "volume": 480,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/accesorios/pantallas-electronica": {
+   "primary": "gps bicicleta",
+   "intent": "C",
+   "volume": 1600,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/accesorios": {
+   "primary": "accesorios bici",
+   "intent": "C",
+   "volume": 720,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  }
+ },
+ "rejected": {
+  "/es/marcas/cannondale": {
+   "primary": "cannondale",
+   "intent": "N",
+   "volume": 12100,
+   "bestT": "cannondale cannondale",
+   "tVolume": 6600,
+   "ratio": 1.8
+  },
+  "/es/marcas/ghost": {
+   "primary": "ghost bikes",
+   "intent": "N",
+   "volume": 880,
+   "bestT": "ghost bicycle",
+   "tVolume": 880,
+   "ratio": 1
+  },
+  "/es/marcas/orbea": {
+   "primary": "bici orbea",
+   "intent": "N",
+   "volume": 1600,
+   "bestT": "cycles orbea",
+   "tVolume": 1300,
+   "ratio": 1.2
+  }
+ }
+}

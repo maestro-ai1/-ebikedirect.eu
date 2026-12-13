@@ -2,7 +2,7 @@
  "locale": "es",
  "pages": [
   {
-   "display": "Bicicleta eléctrica de montaña",
+   "display": "Bici electrica montaña",
    "url": "/bicicletas-electricas/bicicleta-electrica-montana/",
    "dePath": "/e-bikes/e-mountainbikes",
    "name": "Bicicletas eléctricas de montaña",
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "display": "Bicicleta eléctrica urbana",
+   "display": "Bicicleta electrica urbana",
    "url": "/bicicletas-electricas/bicicleta-electrica-ciudad/",
    "dePath": "/e-bikes/city-e-bikes",
    "name": "Bicicletas eléctricas urbanas",
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "display": "Bicicleta eléctrica trekking",
+   "display": "Bicicleta electrica trekking",
    "url": "/bicicletas-electricas/bicicleta-electrica-trekking/",
    "dePath": "/e-bikes/trekking-e-bikes",
    "name": "Bicicletas eléctricas trekking",
@@ -167,7 +167,7 @@
    ]
   },
   {
-   "display": "Bicicleta eléctrica plegable",
+   "display": "Bicicleta electrica plegable",
    "url": "/bicicletas-electricas/bicicleta-electrica-plegable/",
    "dePath": "/e-bikes/falt-e-bikes",
    "name": "Bicicletas eléctricas plegables",
@@ -207,7 +207,7 @@
    "faq": []
   },
   {
-   "display": "Bicicleta eléctrica de carretera y gravel",
+   "display": "Bicicleta electrica carretera",
    "url": "/bicicletas-electricas/bicicleta-electrica-gravel-carretera/",
    "dePath": "/e-bikes/e-rennrad-gravel",
    "name": "Bicicletas eléctricas de carretera y gravel",
@@ -278,16 +278,17 @@
    ]
   },
   {
-   "display": "Bicicleta eléctrica para niños",
+   "display": "Bicicletas electricas para niños",
    "url": "/bicicletas-electricas/bicicleta-electrica-ninos/",
    "dePath": "/e-bikes/kinder-jugend",
    "name": "Bicicletas eléctricas para niños",
    "type": "category",
    "primary": {
-    "keyword": "bicicleta electrica para niños",
-    "intent": "I",
-    "volume": 320,
-    "kd": 9
+    "keyword": "bicicletas electricas para niños",
+    "intent": "T",
+    "volume": 170,
+    "kd": 8,
+    "source": "bank"
    },
    "secondary": [],
    "faq": [
@@ -300,7 +301,7 @@
    ]
   },
   {
-   "display": "Bicicleta eléctrica de mujer",
+   "display": "Bicicleta electrica mujer",
    "url": "/bicicletas-electricas/bicicleta-electrica-mujer/",
    "dePath": "/e-bikes/damen",
    "name": "Bicicletas eléctricas de mujer",
@@ -322,17 +323,23 @@
    ]
   },
   {
-   "display": "Bicicleta eléctrica de hombre",
+   "display": "Bicicleta electrica hombre",
    "url": "/bicicletas-electricas/bicicleta-electrica-hombre/",
    "dePath": "/e-bikes/herren",
    "name": "Bicicletas eléctricas de hombre",
    "type": "category",
-   "primary": null,
+   "primary": {
+    "keyword": "bicicleta electrica hombre",
+    "intent": "I",
+    "volume": 90,
+    "kd": 19,
+    "source": "bank"
+   },
    "secondary": [],
    "faq": []
   },
   {
-   "display": "Bicicleta eléctrica de carga",
+   "display": "Cargo bicycle",
    "url": "/bicicletas-electricas/bicicleta-electrica-cargo/",
    "dePath": "/e-bikes/cargo-bikes",
    "name": "Bicicletas eléctricas de carga",
@@ -403,7 +410,7 @@
    ]
   },
   {
-   "display": "Motor y batería de bicicleta eléctrica",
+   "display": "Motorcito para bicicletas",
    "url": "/bicicletas-electricas/motor-bateria/",
    "dePath": "/e-bikes/motor-antrieb",
    "name": "Motor y batería",

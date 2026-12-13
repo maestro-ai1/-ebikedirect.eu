@@ -6,7 +6,7 @@
 const fs = require('fs');
 const lang = process.argv[2] || 'en';
 const root = 'C:/electric bikes europe';
-const bankDir = { en: 'uk', fr: 'fr', nl: 'nl' }[lang];
+const bankDir = { en: 'uk', fr: 'fr', nl: 'nl', es: 'es' }[lang];
 const pl = (l) => { const o = []; let f = '', q = false; for (let i = 0; i < l.length; i++) { const c = l[i]; if (q) { if (c === '"') { if (l[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; } else if (c === '"') q = true; else if (c === ',') { o.push(f); f = ''; } else f += c; } o.push(f); return o; };
 const IT = (x) => (/Transactional/.test(x) ? 'T' : /Commercial/.test(x) ? 'C' : /Navigational/.test(x) ? 'N' : /Informational/.test(x) ? 'I' : '-');
 const nk = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').sort().join(' ');
@@ -18,7 +18,7 @@ const prods = require(`../data/keywords/${lang}-products.json`).products;
 const used = new Set();
 for (const p of live) for (const k of [p.primary, ...p.secondary, ...p.faq]) if (k) used.add(nk(k.keyword));
 for (const e of Object.values(prods)) for (const k of [e.primary, ...e.secondary, ...e.faq]) if (k) used.add(nk(k.keyword));
-const BIKE = lang === 'nl' ? /\b(fiets|fietsen|bike|bikes|ebike|ebikes|e bike|e bikes|pedelec|bakfiets|bakfietsen|vouwfiets)\b/ : /\b(bike|bikes|bicycle|bicycles|cycle|cycles|ebike|ebikes|e bike|e bikes|pedelec)\b/;
+const BIKE = lang === 'es' ? /\b(bici|bicis|bicicleta|bicicletas|bike|bikes|ebike|ebikes|e bike|e bikes|pedelec)\b/ : lang === 'nl' ? /\b(fiets|fietsen|bike|bikes|ebike|ebikes|e bike|e bikes|pedelec|bakfiets|bakfietsen|vouwfiets)\b/ : /\b(bike|bikes|bicycle|bicycles|cycle|cycles|ebike|ebikes|e bike|e bikes|pedelec)\b/;
 const BAD = /(gravel|cyclocross|\broad\b|bmx|motorcycle|scooter|quad|go kart|car\b|dirt|helmet|boots|adidas|nike|puma|chaussure|\b(vert|noir|rouge|bleu|blanc|gris|rose|jaune|violet|green|black|red|blue|white|grey|gray|pink|yellow|purple)\b|decathlon|halfords|tesco|argos|asda|amazon|near me|smyths|currys)/;
 const MAN_NL = {
   '/elektrische-fietsen/elektrische-trekkingfiets/': (k) => /(trekking|toerfiets)/.test(k) && BIKE.test(k),
