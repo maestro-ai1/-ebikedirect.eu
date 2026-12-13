@@ -114,6 +114,12 @@
      "intent": "C",
      "volume": 390,
      "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "volume": 70,
+     "kd": 19,
+     "intent": "C"
     }
    ],
    "faq": [
@@ -202,6 +208,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "volume": 260,
+     "kd": 20,
+     "intent": "C"
     }
    ],
    "faq": []
@@ -278,19 +290,32 @@
    ]
   },
   {
-   "display": "Bicicletas eléctricas para niños",
+   "display": "Bicicletas eléctricas niños",
    "url": "/bicicletas-electricas/bicicleta-electrica-ninos/",
    "dePath": "/e-bikes/kinder-jugend",
    "name": "Bicicletas eléctricas para niños",
    "type": "category",
    "primary": {
-    "keyword": "bicicletas electricas para niños",
-    "intent": "T",
-    "volume": 170,
-    "kd": 8,
+    "keyword": "bicicletas electricas niños",
+    "intent": "C",
+    "volume": 1600,
+    "kd": 10,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bicicletas electricas 20 pulgadas",
+     "volume": 210,
+     "kd": 12,
+     "intent": "C"
+    },
+    {
+     "keyword": "bicicletas electricas junior",
+     "volume": 20,
+     "kd": 7,
+     "intent": "T"
+    }
+   ],
    "faq": [
     {
      "keyword": "ebike para niños",

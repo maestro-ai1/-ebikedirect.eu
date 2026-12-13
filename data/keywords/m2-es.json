@@ -20,9 +20,9 @@
    "primary": "bicicleta electrica trekking",
    "intent": "C",
    "volume": 320,
-   "bestT": null,
-   "tVolume": 0,
-   "ratio": null
+   "bestT": "bicicletas electricas trekking mujer",
+   "tVolume": 20,
+   "ratio": 16
   },
   "/es/bicicletas-electricas/bicicleta-electrica-plegable": {
    "primary": "bicicleta electrica plegable",
@@ -36,6 +36,14 @@
    "primary": "bicicleta electrica carretera",
    "intent": "C",
    "volume": 720,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/bicicletas-electricas/bicicleta-electrica-ninos": {
+   "primary": "bicicletas electricas niños",
+   "intent": "C",
+   "volume": 1600,
    "bestT": null,
    "tVolume": 0,
    "ratio": null
