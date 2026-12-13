@@ -149,9 +149,9 @@
    "primary": "specialized e bike",
    "intent": "TN",
    "volume": 210,
-   "bestT": "casco bicicleta specialized",
-   "tVolume": 140,
-   "ratio": 1.5,
+   "bestT": "specialized s-works",
+   "tVolume": 390,
+   "ratio": 0.5,
    "exception": "the only Transactional alternative is a helmet keyword (casco bicicleta specialized), not a brand-hub keyword"
   },
   "/es/marcas/trek": {
