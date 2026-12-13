@@ -208,8 +208,34 @@
     "intent": "T",
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "tenways cargo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 18
+    },
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "babboe-curve-mountain-enviolo-500-wh": {
    "name": "Babboe Curve Mountain",
@@ -222,8 +248,28 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "babboe-go-mountain-enviolo-500-wh": {
    "name": "Babboe Go Mountain",
@@ -236,8 +282,28 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "bergamont-e-ville-suv-elite-625-wh-28-zoll": {
    "name": "Bergamont E-Ville SUV Elite",
@@ -812,6 +878,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -1077,6 +1149,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -1110,6 +1188,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": [
@@ -1214,6 +1298,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -1241,6 +1331,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -1268,6 +1364,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": [
@@ -1314,6 +1416,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -1353,6 +1461,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -1386,6 +1500,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": [
@@ -1426,6 +1546,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -1459,6 +1585,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": [
@@ -1505,6 +1637,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -8560,8 +8698,34 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gazelle bici elettrica",
+     "intent": "I",
+     "volume": 30,
+     "kd": 12
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "gazelle-arroyo-c5-elite-rt-600-wh-28-zoll": {
    "name": "Gazelle Arroyo C5 Elite RT",
@@ -8630,8 +8794,34 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gazelle bici elettrica",
+     "intent": "I",
+     "volume": 30,
+     "kd": 12
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "gazelle-eclipse-c380-750-wh-27-5-zoll": {
    "name": "Gazelle Eclipse C380",
@@ -8700,8 +8890,34 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gazelle bici elettrica",
+     "intent": "I",
+     "volume": 30,
+     "kd": 12
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "gazelle-curb-c1-360-wh-27-5-zoll": {
    "name": "Gazelle Curb C1",
@@ -12416,8 +12632,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "hercules-futura-hd-10-800-wh-28-zoll": {
    "name": "Hercules Futura HD 10",
@@ -13173,8 +13409,40 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "kettler bici elettrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "kettler biciclette elettriche",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "kettler-flair-l-n-plus-passenger-kit-545-wh-20-zoll": {
    "name": "Kettler Flair L-N+ Passenger Kit",
@@ -13187,8 +13455,40 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "kettler bici elettrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "kettler biciclette elettriche",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "kettler-cargoline-ht-800-e-ca-belt-750-wh-20-zoll": {
    "name": "Kettler Cargoline HT 800 E-CA Belt",
@@ -13201,8 +13501,46 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "kettler cargoline",
+     "intent": "I",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "kettler bici elettrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "kettler biciclette elettriche",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "kettler-quadriga-px5-rt-800-wh-28-zoll": {
    "name": "Kettler Quadriga PX5 RT 800 Wh 28 pollici",
@@ -13327,8 +13665,40 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "kettler bici elettrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "kettler biciclette elettriche",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "kettler-quadriga-px5-rt-600-wh-28-zoll": {
    "name": "Kettler Quadriga PX5 RT 600 Wh 28 pollici",
@@ -14603,6 +14973,12 @@
      "intent": "T",
      "volume": 110,
      "kd": 8
+    },
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -16843,8 +17219,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-long-p9-545-wh-20-zoll": {
    "name": "QiO Long P9",
@@ -16857,8 +17253,34 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "qio long",
+     "intent": "I",
+     "volume": 10,
+     "kd": 7
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-compact-cxninex-800-wh-20-zoll": {
    "name": "QiO Compact CXNINEx",
@@ -16871,8 +17293,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-long-cla-800-wh-20-zoll": {
    "name": "QiO Long CLA",
@@ -16885,8 +17327,34 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "qio long",
+     "intent": "I",
+     "volume": 10,
+     "kd": 7
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-compact-ap-8-545-wh-20-zoll": {
    "name": "QiO Compact AP-8",
@@ -16899,8 +17367,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-compact-pe-545-wh-20-zoll": {
    "name": "QiO Compact PE",
@@ -16913,8 +17401,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-compact-p5-545-wh-20-zoll": {
    "name": "QiO Compact P5",
@@ -16927,8 +17435,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-compact-px5-plus-800-wh-20-zoll": {
    "name": "QiO Compact PX5+",
@@ -16941,8 +17469,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "qio-compact-pxa-plus-800-wh-20-zoll": {
    "name": "QiO Compact PXA+",
@@ -16955,8 +17503,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "raymon-trailray-150-ultra-800-wh-29-zoll": {
    "name": "Raymon Trailray 150 Ultra",
@@ -18507,8 +19075,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "riese-und-mueller-swing4-silent-500-wh-28-zoll": {
    "name": "Riese & Müller Swing4 silent",
@@ -18759,8 +19347,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "riese-und-mueller-multicharger3-vario-750-wh-26-zoll": {
    "name": "Riese & Müller Multicharger3 vario",
@@ -18773,8 +19381,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "riese-und-mueller-multicharger3-mixte-family-625-wh-26-zoll": {
    "name": "Riese & Müller Multicharger3 Mixte FAMILY",
@@ -18787,8 +19415,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "riese-und-mueller-swing5-ruecktritt-500-wh-26-zoll": {
    "name": "Riese & Müller Swing5 rücktritt 500 Wh 26 pollici",
@@ -19441,8 +20089,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "specialized-turbo-levo-pro-carbon-g4-840-wh-29": {
    "name": "Specialized Turbo Levo Pro Carbon G4",
@@ -21753,8 +22421,28 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-family-classic-essential-75-plus-paket-545-wh-26-zoll": {
    "name": "Urban Arrow Family Classic Essential 75+ Paket",
@@ -21767,8 +22455,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-familynext-pro-plus-100nm-plus-paket-800-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Pro+ 100Nm+ Paket",
@@ -21781,8 +22489,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-familynext-advanced-chain-545-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Advanced Chain",
@@ -21795,8 +22523,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-familynext-advanced-belt-auto-800-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Advanced Belt Auto",
@@ -21809,8 +22557,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-familynext-pro-plus-100nm-545-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Pro+ 100Nm 545 Wh 26 pollici",
@@ -21823,8 +22591,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-familynext-advanced-belt-400-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Advanced Belt 400 Wh 26 pollici",
@@ -21837,8 +22625,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-family-classic-essential-75-800-wh-26-zoll": {
    "name": "Urban Arrow Family Classic Essential 75",
@@ -21851,8 +22659,28 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-breeze-545-wh-26-zoll": {
    "name": "Urban Arrow Breeze 545 Wh 26 pollici",
@@ -21865,8 +22693,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-breeze-800-wh-26-zoll": {
    "name": "Urban Arrow Breeze 800 Wh 26 pollici",
@@ -21879,8 +22727,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "urban-arrow-familynext-pro-plus-100nm-800-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Pro+ 100Nm 800 Wh 26 pollici",
@@ -21893,8 +22761,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "winora-sinus-fs-x12-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS X12",
@@ -22890,6 +23778,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -23069,6 +23963,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -23236,8 +24136,28 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "cannondale-tesoro-automatiq-low-stepthru-headshok": {
    "name": "Cannondale Tesoro Automatiq Low StepThru HeadShok",
@@ -23320,8 +24240,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "cannondale-wonderwagen-neo-2": {
    "name": "Cannondale Wonderwagen Neo 2",
@@ -23334,8 +24274,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "cannondale-mavaro-1-c66112m": {
    "name": "Cannondale Mavaro 1 C66112M",
@@ -23536,8 +24496,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "cannondale-synapse-neo-allroad-2": {
    "name": "Cannondale Synapse Neo Allroad 2",
@@ -23562,6 +24542,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -24065,8 +25051,34 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gazelle bici elettrica",
+     "intent": "I",
+     "volume": 30,
+     "kd": 12
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "gazelle-makki-urban": {
    "name": "Gazelle Makki Urban",
@@ -24079,8 +25091,34 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "cargo bike elettrica prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gazelle bici elettrica",
+     "intent": "I",
+     "volume": 30,
+     "kd": 12
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    },
+    {
+     "keyword": "bici cargo elettrica",
+     "intent": "I",
+     "volume": 880,
+     "kd": 13
+    }
+   ]
   },
   "gazelle-orange-c8": {
    "name": "Gazelle Orange C8",
@@ -32584,6 +33622,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": [
@@ -32756,6 +33800,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": [
@@ -32808,6 +33858,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": [
@@ -34758,6 +35814,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -38445,6 +39507,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -38472,6 +39540,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -38499,6 +39573,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -38526,6 +39606,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -38553,6 +39639,12 @@
      "intent": "C",
      "volume": 170,
      "kd": 11
+    },
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
     }
    ],
    "faq": []
@@ -39734,11 +40826,11 @@
    "brand": "Quad Lock",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare quad lock bike kit per iphone",
+    "keyword": "quad lock bike",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -39804,11 +40896,11 @@
    "brand": "Lezyne",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare lezyne co2 kit di riparazione",
+    "keyword": "lezyne co2",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -39818,11 +40910,11 @@
    "brand": "Tip Top",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare tip top kit toppe",
+    "keyword": "tip top kit",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -39832,11 +40924,11 @@
    "brand": "Finish Line",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare finish line dry lube 120 ml",
+    "keyword": "finish line dry lube",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -39846,11 +40938,11 @@
    "brand": "Finish Line",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare finish line wet lube 120 ml",
+    "keyword": "finish line wet lube",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -39866,7 +40958,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "muc-off dark",
+     "intent": "T",
+     "volume": 10,
+     "kd": 7
+    }
+   ],
    "faq": []
   },
   "muc-off-reinigungs-und-schmierset": {
@@ -40056,11 +41155,11 @@
    "brand": "Wahoo",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare wahoo elemnt bolt 3 ciclocomputer gps",
+    "keyword": "wahoo elemnt",
+    "volume": 210,
+    "kd": 19,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -40118,7 +41217,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "muc-off tool bottle",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    }
+   ],
    "faq": []
   },
   "crankbrothers-bc2-flaschenhalter": {
@@ -40154,11 +41260,11 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare crankbrothers stamp 7 large flatpedale",
+    "keyword": "crankbrothers stamp",
+    "volume": 90,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -40168,11 +41274,11 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare crankbrothers mallet enduro klickpedale",
+    "keyword": "crankbrothers mallet",
+    "volume": 110,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -40182,11 +41288,11 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare crankbrothers eggbeater 3 klickpedale",
+    "keyword": "crankbrothers eggbeater",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -40196,13 +41302,20 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare crankbrothers double shot 2 hybridpedale",
+    "keyword": "crankbrothers double",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "crankbrothers double shot",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    }
+   ],
    "faq": []
   },
   "muc-off-airmach-elektrischer-mini-inflator-pro": {
@@ -40266,11 +41379,11 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprare crankbrothers klic hv pompa a mano con plug tool",
+    "keyword": "crankbrothers klic hv",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []

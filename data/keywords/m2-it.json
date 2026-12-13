@@ -32,13 +32,13 @@
    "tVolume": 0,
    "ratio": null
   },
-  "/it/biciclette-elettriche/bici-elettrica-gravel-corsa": {
-   "primary": "gravel e bike",
-   "intent": "C",
-   "volume": 590,
-   "bestT": null,
-   "tVolume": 0,
-   "ratio": null
+  "/it/biciclette-elettriche/bici-elettrica-bambini": {
+   "primary": "bici elettrica per bambini",
+   "intent": "I",
+   "volume": 1600,
+   "bestT": "bici elettriche per bambini",
+   "tVolume": 70,
+   "ratio": 22.9
   },
   "/it/biciclette-elettriche/bici-elettrica-uomo": {
    "primary": "bici elettriche uomo",
@@ -124,6 +124,14 @@
    "primary": "lucchetti bici migliori",
    "intent": "C",
    "volume": 480,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/accessori/portapacchi-rimorchi": {
+   "primary": "seggiolino bici",
+   "intent": "I",
+   "volume": 1900,
    "bestT": null,
    "tVolume": 0,
    "ratio": null

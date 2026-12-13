@@ -53,6 +53,12 @@
      "kd": 16
     },
     {
+     "keyword": "garmin edge mtb",
+     "intent": "I",
+     "volume": 720,
+     "kd": 14
+    },
+    {
      "keyword": "mtb elettrica offerte",
      "intent": "C",
      "volume": 210,
@@ -66,12 +72,6 @@
     },
     {
      "keyword": "miglior mtb elettrica",
-     "intent": "C",
-     "volume": 140,
-     "kd": 10
-    },
-    {
-     "keyword": "miglior mtb elettrica biammortizzata",
      "intent": "C",
      "volume": 140,
      "kd": 10
@@ -162,18 +162,24 @@
    ]
   },
   {
-   "display": "Gravel e bike",
+   "display": "Bici elettrica da corsa",
    "url": "/biciclette-elettriche/bici-elettrica-gravel-corsa/",
    "dePath": "/e-bikes/e-rennrad-gravel",
    "name": "Gravel e bici elettriche da corsa",
    "type": "category",
    "primary": {
-    "keyword": "gravel e bike",
-    "intent": "C",
-    "volume": 590,
-    "kd": 18
+    "keyword": "bici elettrica da corsa",
+    "intent": "T",
+    "volume": 390,
+    "kd": 10
    },
    "secondary": [
+    {
+     "keyword": "gravel e bike",
+     "intent": "C",
+     "volume": 590,
+     "kd": 18
+    },
     {
      "keyword": "bicicletta gravel elettrica",
      "intent": "C",
@@ -190,21 +196,32 @@
    "faq": []
   },
   {
-   "display": "Bici elettriche per bambini",
+   "display": "Bici elettrica per bambini",
    "url": "/biciclette-elettriche/bici-elettrica-bambini/",
    "dePath": "/e-bikes/kinder-jugend",
    "name": "Bici elettriche per bambini",
    "type": "category",
    "primary": {
-    "keyword": "bici elettriche per bambini",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "bici elettrica per bambini",
+    "intent": "I",
+    "volume": 1600,
+    "kd": 10
    },
    "secondary": [],
-   "faq": [],
-   "source": "name"
+   "faq": [
+    {
+     "keyword": "bici elettrica bambino",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicletta elettrica bambini",
+     "intent": "I",
+     "volume": 90,
+     "kd": 7
+    }
+   ]
   },
   {
    "display": "Bici elettriche da donna",
@@ -283,38 +300,79 @@
    "faq": []
   },
   {
-   "display": "Cargo bike elettriche",
+   "display": "Bicicletta elettrica cargo",
    "url": "/biciclette-elettriche/cargo-bike-elettrica/",
    "dePath": "/e-bikes/cargo-bikes",
    "name": "Cargo bike elettriche",
    "type": "category",
    "primary": {
-    "keyword": "cargo bike elettriche",
+    "keyword": "bicicletta elettrica cargo",
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "volume": 110,
+    "kd": 13
    },
    "secondary": [],
-   "faq": [],
-   "source": "name"
+   "faq": [
+    {
+     "keyword": "bici cargo elettrica",
+     "volume": 880,
+     "kd": 13,
+     "intent": "I"
+    },
+    {
+     "keyword": "cargo bike elettrica",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 12
+    }
+   ]
   },
   {
-   "display": "Motore e batteria bici elettrica",
+   "display": "Motore bici elettrica",
    "url": "/biciclette-elettriche/motore-batteria/",
    "dePath": "/e-bikes/motor-antrieb",
    "name": "Motore e batteria",
    "type": "category",
    "primary": {
-    "keyword": "motore e batteria bici elettrica",
+    "keyword": "motore bici elettrica",
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "volume": 1900,
+    "kd": 16
    },
-   "secondary": [],
-   "faq": [],
-   "source": "name"
+   "secondary": [
+    {
+     "keyword": "rigenerazione batteria bici elettrica",
+     "intent": "T",
+     "volume": 170,
+     "kd": 10
+    },
+    {
+     "keyword": "batteria per bicicletta elettrica prezzi",
+     "intent": "T",
+     "volume": 110,
+     "kd": 7
+    },
+    {
+     "keyword": "riparazione batteria bici elettrica nelle vicinanze",
+     "intent": "C",
+     "volume": 70,
+     "kd": 11
+    },
+    {
+     "keyword": "batteria bici elettrica prezzi",
+     "intent": "T",
+     "volume": 50,
+     "kd": 10
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bici elettrica motore centrale",
+     "intent": "I",
+     "volume": 480,
+     "kd": 9
+    }
+   ]
   },
   {
    "display": "Babboe bicicletta elettrica",
@@ -1391,6 +1449,12 @@
    },
    "secondary": [
     {
+     "keyword": "bici elettrica shimano",
+     "intent": "C",
+     "volume": 70,
+     "kd": 20
+    },
+    {
      "keyword": "shimano steps",
      "intent": "T",
      "volume": 30,
@@ -1400,20 +1464,26 @@
    "faq": []
   },
   {
-   "display": "Yamaha motor e bike",
+   "display": "Bici elettrica Yamaha",
    "url": "/marchi/yamaha-motor/",
    "dePath": "/marken/yamaha-motor",
    "name": "Yamaha motoren",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "yamaha motor e bike",
+    "keyword": "bici elettrica yamaha",
     "intent": "T",
-    "volume": 20,
-    "kd": 17,
+    "volume": 390,
+    "kd": 22,
     "source": "bank"
    },
    "secondary": [
+    {
+     "keyword": "yamaha motor e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 17
+    },
     {
      "keyword": "yamaha motor ebike",
      "intent": "T",
@@ -1466,6 +1536,12 @@
    ],
    "faq": [
     {
+     "keyword": "lucchetto bicicletta",
+     "intent": "I",
+     "volume": 590,
+     "kd": 18
+    },
+    {
      "keyword": "lucchetto bici antifurto",
      "intent": "I",
      "volume": 110,
@@ -1474,17 +1550,17 @@
    ]
   },
   {
-   "display": "Caschi giro bici corsa",
+   "display": "Casco bicicletta",
    "url": "/accessori/caschi/",
    "dePath": "/zubehoer/helme",
    "name": "Caschi per bici",
    "type": "accessory",
    "source": "bank",
    "primary": {
-    "keyword": "caschi giro bici corsa",
+    "keyword": "casco bicicletta",
     "intent": "T",
-    "volume": 70,
-    "kd": 15,
+    "volume": 720,
+    "kd": 21,
     "source": "bank"
    },
    "secondary": [
@@ -1511,6 +1587,12 @@
      "intent": "C",
      "volume": 110,
      "kd": 12
+    },
+    {
+     "keyword": "caschi giro bici corsa",
+     "intent": "T",
+     "volume": 70,
+     "kd": 15
     }
    ],
    "faq": [
@@ -1529,35 +1611,42 @@
    ]
   },
   {
-   "display": "Borse e cestini",
+   "display": "Cestino bicicletta",
    "url": "/accessori/borse-cestini/",
    "dePath": "/zubehoer/taschen-koerbe",
    "name": "Borse e cestini",
    "type": "accessory",
-   "source": "name",
+   "source": "bank",
    "primary": {
-    "keyword": "borse e cestini",
+    "keyword": "cestino bicicletta",
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "volume": 1300,
+    "kd": 18,
+    "source": "bank"
    },
    "secondary": [],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "borse bicicletta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 17
+    }
+   ]
   },
   {
-   "display": "Portapacchi e rimorchi",
+   "display": "Seggiolino bici",
    "url": "/accessori/portapacchi-rimorchi/",
    "dePath": "/zubehoer/gepaecktraeger-anhaenger",
    "name": "Portapacchi e rimorchi",
    "type": "accessory",
-   "source": "name",
+   "source": "bank",
    "primary": {
-    "keyword": "portapacchi e rimorchi",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "seggiolino bici",
+    "intent": "I",
+    "volume": 1900,
+    "kd": 25,
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
