@@ -8,39 +8,48 @@
    "type": "home",
    "name": "Inicio",
    "primary": {
-    "keyword": "comprar bicicleta eléctrica",
+    "keyword": "comprar bicicleta electrica",
     "volume": 720,
-    "kd": 17,
-    "intent": "T"
+    "kd": 26,
+    "intent": "T",
+    "source": "bank"
    },
    "secondary": [
     {
+     "keyword": "bicis electricas",
+     "volume": 3600,
+     "kd": 25,
+     "intent": "C"
+    },
+    {
      "keyword": "bici eléctrica",
      "volume": 1600,
-     "kd": 19,
+     "kd": 27,
      "intent": "C"
     },
     {
-     "keyword": "e-bikes",
-     "volume": 590,
-     "kd": 19,
+     "keyword": "mejor bicicleta electrica calidad precio",
+     "volume": 880,
+     "kd": 13,
      "intent": "C"
+    },
+    {
+     "keyword": "bicicletas electricas precios",
+     "volume": 590,
+     "kd": 12,
+     "intent": "T"
+    },
+    {
+     "keyword": "precio bicicleta electrica",
+     "volume": 720,
+     "kd": 19,
+     "intent": "T"
     }
    ],
-   "faq": [
-    {
-     "keyword": "ebike",
-     "volume": 5400,
-     "kd": 26,
-     "intent": "I"
-    },
-    {
-     "keyword": "bicicleta electricas",
-     "volume": 390,
-     "kd": 29,
-     "intent": "I"
-    }
-   ]
+   "faq": [],
+   "display": "Comprar bicicleta eléctrica",
+   "metaTitle": "Comprar bicicleta eléctrica online | ebikedirect.eu",
+   "metaDescription": "Comprar bicicleta eléctrica en ebikedirect.eu: modelos de Cube, Haibike y Kalkhoff. 2 años de garantía, envío gratuito desde 1.000 €. Pida online."
   },
   {
    "url": "/bicicletas-electricas/",

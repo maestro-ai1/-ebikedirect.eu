@@ -50,5 +50,17 @@ export const HOME_SEO: Partial<Record<Locale, HomeSeoCopy>> = {
       { h3: 'Elektrische fiets Duitsland: Duitse merken', p: `Wij leveren elektrische fietsen van Duitse merken zoals ${brands}. Elk merk heeft een eigen pagina met alle leverbare modellen.`, link: { path: '/marken', label: 'Alle merken bekijken' } },
       { h3: 'Gratis verzending vanaf €1.000', p: 'Vanaf €1.000 is de verzending gratis, in alle landen. Daaronder rekenen we een vaste vrachtprijs van €49.' }
     ]
+  },
+  es: {
+    at: 'en',
+    h2: 'Comprar bicicleta eléctrica online: modelos, marcas y entrega',
+    intro: (n, b) => `En ebikedirect.eu puede comprar una bicicleta eléctrica online entre ${n} modelos de ${b} marcas, todos disponibles en stock. La entrega se hace por transportista con plataforma elevadora, con cita previa.`,
+    items: (brands) => [
+      { h3: 'Bicis eléctricas para todos los usos', p: 'La tienda ofrece bicis eléctricas de montaña, trekking, urbanas, de carga y plegables. Cada modelo incluye 2 años de garantía y 30 días de devolución.', link: { path: '/e-bikes', label: 'Ver todas las bicicletas eléctricas' } },
+      { h3: 'Bici eléctrica: precio, motor y batería', p: 'En cada categoría figuran el precio, el motor y la batería de cada bici eléctrica, para comparar los modelos con facilidad.' },
+      { h3: 'Mejor bicicleta eléctrica calidad precio', p: `Para elegir la mejor bicicleta eléctrica calidad precio, compare marcas como ${brands}. Cada marca tiene su propia página con todos los modelos disponibles.`, link: { path: '/marken', label: 'Ver todas las marcas' } },
+      { h3: 'Bicicletas eléctricas precios y envío', p: 'Entre las bicicletas eléctricas precios van de gama en gama según el modelo. A partir de 1.000 € el envío es gratuito, a cualquier país; por debajo se aplica una tarifa fija de transporte de 49 €.' },
+      { h3: 'Precio bicicleta eléctrica: pago y garantía', p: 'El precio bicicleta eléctrica de cada modelo figura en su ficha. Se puede pagar por transferencia, tarjeta, Apple Pay, Google Pay o cripto, con un 10 % de descuento en cripto.' }
+    ]
   }
 };

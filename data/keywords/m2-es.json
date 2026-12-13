@@ -56,6 +56,15 @@
    "tVolume": 0,
    "ratio": null
   },
+  "/es/marcas/cannondale": {
+   "primary": "cannondale",
+   "intent": "N",
+   "volume": 12100,
+   "bestT": "cannondale cannondale",
+   "tVolume": 6600,
+   "ratio": 1.8,
+   "exception": "the only close Transactional alternative is \"cannondale cannondale\", the brand word twice, not a usable keyword"
+  },
   "/es/marcas/conway": {
    "primary": "bici electrica conway",
    "intent": "I",
@@ -153,30 +162,5 @@
    "ratio": null
   }
  },
- "rejected": {
-  "/es/marcas/cannondale": {
-   "primary": "cannondale",
-   "intent": "N",
-   "volume": 12100,
-   "bestT": "cannondale cannondale",
-   "tVolume": 6600,
-   "ratio": 1.8
-  },
-  "/es/marcas/ghost": {
-   "primary": "ghost bikes",
-   "intent": "N",
-   "volume": 880,
-   "bestT": "ghost bicycle",
-   "tVolume": 880,
-   "ratio": 1
-  },
-  "/es/marcas/orbea": {
-   "primary": "bici orbea",
-   "intent": "N",
-   "volume": 1600,
-   "bestT": "cycles orbea",
-   "tVolume": 1300,
-   "ratio": 1.2
-  }
- }
+ "rejected": {}
 }

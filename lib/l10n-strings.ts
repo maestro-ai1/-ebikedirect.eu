@@ -290,7 +290,91 @@ const NL: L10nStrings = {
   },
 };
 
-export const L10N: Partial<Record<Locale, L10nStrings>> = { fr: FR, en: EN, nl: NL };
+const ES_DELIVERY = 'La entrega se hace por transportista con plataforma elevadora, con cita previa. En pedidos de menos de 1.000 € se añade una tarifa fija de transporte de 49 €; a partir de esa cantidad la entrega es gratuita. 2 años de garantía y 30 días de devolución.';
+
+const ES: L10nStrings = {
+  intl: 'es-ES',
+  home: 'Inicio',
+  eyebrow: { category: 'Categoría', brand: 'Marca', accessory: 'Accesorios' },
+  models: { category: 'Modelos disponibles', brand: 'Modelos disponibles', accessory: 'Artículos disponibles' },
+  noModels: 'Por ahora no hay modelos en esta lista.',
+  seeAll: 'Ver toda la gama en la tienda',
+  moreCategories: { category: 'Más categorías', brand: 'Más marcas', accessory: 'Más accesorios' },
+  topicsH2: (name) => `${name}: precios, gama y entrega`,
+  topicLabels: { range: 'La gama', price: 'Los precios', brands: 'Las marcas', cheapest: 'El artículo más barato', battery: 'La batería', motor: 'Los motores', delivery: 'Entrega y garantía' },
+  hubLabels: ['La gama', 'Marca más grande', 'Los precios', 'Fabricantes de motores', 'Entrega y garantía'],
+  faqH2: (name) => `Preguntas frecuentes: ${name}`,
+  intro: (kind, h1, n, name) => {
+    if (kind === 'accessory') return `${h1}: la tienda ofrece ${n === 1 ? 'el artículo disponible' : `los ${n} artículos disponibles`} de la categoría ${name}, con el precio y las bicicletas en las que encaja cada uno. Pida sus accesorios para bicicleta eléctrica directamente online.`;
+    if (kind === 'brand') return `${h1}: la tienda ofrece ${n === 1 ? 'el modelo disponible' : `los ${n} modelos disponibles`} de ${name}, con precio, motor y capacidad de batería de un vistazo. Compare el equipamiento y pida online, con entrega por transportista en la dirección que elija.`;
+    return `${h1}: la tienda ofrece ${n === 1 ? 'el modelo disponible' : `los ${n} modelos disponibles`} de la categoría ${name}, con precio, motor y capacidad de batería de un vistazo. Compare el equipamiento y pida su bicicleta eléctrica online, con entrega por transportista en la dirección que elija.`;
+  },
+  categoryTag: { 'E-MTB': 'Bicicleta eléctrica de montaña', 'E-Trekking': 'Bicicleta eléctrica trekking', 'E-City': 'Bicicleta eléctrica urbana', 'Speed-Pedelec': 'Speed pedelec', 'Cargo-E-Bike': 'Bicicleta eléctrica de carga', 'Falt-E-Bike': 'Bicicleta eléctrica plegable', 'E-Gravel': 'Bicicleta eléctrica gravel', 'E-Kinder': 'Bicicleta eléctrica para niños' },
+  notes: {
+    '/e-bikes/damen': 'Esta lista incluye los modelos cuyo nombre, cuadro o especificaciones indican un cuadro bajo o de mujer (por ejemplo Wave, Low, Easy Entry o Trapez).',
+    '/e-bikes/herren': 'Esta lista incluye los modelos cuyo nombre, cuadro o especificaciones indican un cuadro diamante o de hombre.',
+    '/e-bikes/motor-antrieb': 'Una selección de modelos con su motor. Todos los modelos por fabricante de motor están en las páginas de Bosch, Shimano y Yamaha.',
+  },
+  facts: (kind, c, name) => {
+    const delivery = 'La entrega se hace por transportista, con cita previa. 2 años de garantía y 30 días de devolución.';
+    if (kind === 'accessory') {
+      return [
+        `La tienda ofrece ${c.n} ${c.n === 1 ? 'artículo' : 'artículos'} de la categoría ${name}.`,
+        `Los precios van de ${c.fmt(c.min)} a ${c.fmt(c.max)}.`,
+        `Los artículos son de las marcas ${list(c.brands.slice(0, 5), 'y')}.`,
+        `El artículo más barato es ${c.cheapest.name}, por ${c.fmt(c.cheapest.price)}.`,
+        delivery,
+      ];
+    }
+    return [
+      `La tienda ofrece ${c.n} ${c.n === 1 ? 'modelo' : 'modelos'}${kind === 'brand' ? ` de ${name}` : ' en esta categoría'}${c.brands.length > 1 ? `, de las marcas ${list(c.brands.slice(0, 5), 'y')}` : ''}.`,
+      `Los precios van de ${c.fmt(c.min)} a ${c.fmt(c.max)}, con un precio medio de ${c.fmt(c.avg)}.`,
+      c.whText ? `La capacidad de la batería es ${c.whText}.` : 'La capacidad de la batería figura en las especificaciones de cada modelo.',
+      c.motors.length ? `Los motores montados son: ${c.motors.join(', ')}.` : 'El motor figura en las especificaciones de cada modelo.',
+      'La entrega se hace por transportista con plataforma elevadora, con cita previa. 2 años de garantía y 30 días de devolución.',
+    ];
+  },
+  faq: (kind, c, name) => {
+    if (kind === 'accessory') {
+      return [
+        { q: '¿Qué artículos hay disponibles?', a: `La tienda ofrece ${c.n} ${c.n === 1 ? 'artículo' : 'artículos'} de la categoría ${name}, de las marcas ${list(c.brands.slice(0, 6), 'y')}.` },
+        { q: '¿Cuánto cuestan los artículos?', a: `Los precios van de ${c.fmt(c.min)} a ${c.fmt(c.max)}.` },
+        { q: '¿De qué marcas son los artículos?', a: `Los artículos indicados son de las marcas ${list(c.brands, 'y')}.` },
+        { q: '¿Cuál es el artículo más barato?', a: `El más barato es ${c.cheapest.name} de ${c.cheapest.brand}, por ${c.fmt(c.cheapest.price)}.` },
+        { q: '¿Cuál es el artículo más caro?', a: `El más caro es ${c.priciest.name} de ${c.priciest.brand}, por ${c.fmt(c.priciest.price)}.` },
+      ];
+    }
+    const which = kind === 'brand' ? `¿Qué modelos de ${name} hay disponibles?` : '¿Qué modelos hay disponibles en esta categoría?';
+    return [
+      { q: which, a: `La tienda ofrece ${c.n} ${c.n === 1 ? 'modelo' : 'modelos'}${kind === 'brand' ? '' : `, de las marcas ${list(c.brands.slice(0, 8), 'y')}${c.brands.length > 8 ? ' y otras' : ''}`}.` },
+      { q: '¿Cuánto cuestan los modelos?', a: `Los precios van de ${c.fmt(c.min)} a ${c.fmt(c.max)}, con un precio medio de ${c.fmt(c.avg)}. El modelo más barato es ${c.cheapest.name}, por ${c.fmt(c.cheapest.price)}.` },
+      { q: '¿Qué motores llevan?', a: c.motors.length ? `Los motores montados son: ${c.motors.join(', ')}.` : 'El motor figura en las especificaciones de cada modelo.' },
+      { q: '¿Qué capacidad tiene la batería?', a: c.whText ? `La capacidad de la batería es ${c.whText}.` : 'La capacidad de la batería figura en las especificaciones de cada modelo.' },
+      { q: '¿Cómo se entregan las bicicletas?', a: ES_DELIVERY },
+    ];
+  },
+  hub: {
+    intro: (d, n) => `${d}: aquí están las ${n} marcas y fabricantes de motores de la tienda, con el número de modelos disponibles de cada una. Pulse en una marca para comparar sus modelos, precios, motores y baterías.`,
+    allH2: 'Todas las marcas',
+    models: (n) => `${n} ${n === 1 ? 'modelo' : 'modelos'}`,
+    facts: (h) => [
+      `La tienda muestra ${h.brands.length} marcas y fabricantes de motores, con ${h.total} modelos en total.`,
+      h.top ? `La marca con más modelos es ${h.top.name}, con ${h.top.n} modelos.` : '',
+      `Los precios de las bicicletas eléctricas van de ${h.fmt(h.min)} a ${h.fmt(h.max)}.`,
+      'Las páginas de Bosch, Shimano y Yamaha reúnen los modelos por fabricante de motor.',
+      'La entrega se hace por transportista con plataforma elevadora, con cita previa. 2 años de garantía y 30 días de devolución.',
+    ],
+    faq: (h) => [
+      { q: '¿Qué marcas de bicicletas eléctricas ofrecen?', a: `Ofrecemos ${h.brands.length} marcas y fabricantes de motores, entre ellos ${h.brands.slice(0, 8).join(', ')}.` },
+      { q: '¿Qué marca tiene más modelos?', a: h.top ? `${h.top.name}, con ${h.top.n} modelos disponibles.` : '' },
+      { q: '¿Qué fabricantes de motores hay aquí?', a: 'Los modelos están agrupados en las páginas de Bosch, Shimano y Yamaha, según el motor que montan.' },
+      { q: '¿Cuánto cuestan las bicicletas eléctricas?', a: `Los precios van de ${h.fmt(h.min)} a ${h.fmt(h.max)}.` },
+      { q: '¿Cómo se entregan las bicicletas?', a: ES_DELIVERY },
+    ],
+  },
+};
+
+export const L10N: Partial<Record<Locale, L10nStrings>> = { fr: FR, en: EN, nl: NL, es: ES };
 
 export function buildCtx(products: Product[], fmt: (n: number) => string): Ctx {
   const prices = products.map((p) => p.price);
@@ -315,6 +399,7 @@ export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 export function l10nDescription(locale: Locale, kind0: PageKind | 'hub', display: string, name: string): string {
   if (locale === 'en') return enDescription(kind0, display, name);
   if (locale === 'nl') return nlDescription(kind0, display, name);
+  if (locale === 'es') return esDescription(kind0, display, name);
   if (locale !== 'fr') return '';
   if (kind0 === 'hub') return `${display} : toutes les marques de vélos électriques de la boutique avec le nombre de modèles. Comparez et commandez en ligne, garantie de 2 ans.`;
   const kind: PageKind = kind0;
@@ -387,5 +472,30 @@ function nlDescription(kind0: PageKind | 'hub', display: string, name: string): 
   let t = tails[kind][0];
   if (t.length > 158) t = t.slice(0, 157).replace(/\s+\S*$/, '') + '.';
   if (t.length < 110) t += ' Levering per vrachtvervoerder in heel Europa.';
+  return t;
+}
+
+function esDescription(kind0: PageKind | 'hub', display: string, name: string): string {
+  if (kind0 === 'hub') return `${display}: todas las marcas de bicicletas eléctricas de la tienda y sus modelos. Compare y pida online, 2 años de garantía.`;
+  const kind: PageKind = kind0;
+  const tails: Record<PageKind, string[]> = {
+    category: [
+      `${display}: modelos con precio, motor y batería. Compare el equipamiento y pida online, entrega por transportista, 2 años de garantía.`,
+      `${display}: compare modelos con precio, motor y batería. Pida online, 2 años de garantía y 30 días de devolución.`,
+    ],
+    brand: [
+      `${display}: modelos ${name} con precio, motor y batería. Compare y pida online, entrega por transportista, 2 años de garantía.`,
+      `${display}: descubra los modelos ${name} con precio y equipamiento. Pida online, 2 años de garantía, 30 días de devolución.`,
+    ],
+    accessory: [
+      `${display}: ${name} para bicicleta eléctrica con precio y compatibilidad. Pida online, 2 años de garantía y 30 días de devolución.`,
+      `${display}: accesorios para bicicleta eléctrica con precio. Pida online, 2 años de garantía, 30 días de devolución.`,
+    ],
+  };
+  const ok = tails[kind].find((t) => t.length >= 110 && t.length <= 158);
+  if (ok) return ok;
+  let t = tails[kind][0];
+  if (t.length > 158) t = t.slice(0, 157).replace(/\s+\S*$/, '') + '.';
+  if (t.length < 110) t += ' Entrega por transportista en toda Europa.';
   return t;
 }

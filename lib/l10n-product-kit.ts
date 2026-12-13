@@ -2,6 +2,7 @@ import type { Product } from '@/lib/types';
 import type { Locale } from '@/lib/i18n';
 import { buildFrContent, frRelated, frEntry, frH1, frTitle, frDescription, FR_CATEGORY_LABEL } from '@/lib/l10n-product';
 import { localName } from '@/lib/l10n-names';
+import { buildEsContent, esRelated, esEntry, esH1, esTitle, esDescription, ES_CATEGORY_LABEL } from '@/lib/l10n-product-es';
 import { buildNlContent, nlRelated, nlEntry, nlH1, nlTitle, nlDescription, NL_CATEGORY_LABEL } from '@/lib/l10n-product-nl';
 import { buildEnContent, enRelated, enEntry, enH1, enTitle, enDescription, EN_CATEGORY_LABEL } from '@/lib/l10n-product-en';
 
@@ -25,7 +26,7 @@ export interface ProductKit {
 }
 
 const loc = (lg: string) => (p: Product): Product => ({ ...p, name: localName(lg, p.name) });
-const lf = loc('fr'), le = loc('en'), ln = loc('nl');
+const lf = loc('fr'), le = loc('en'), ln = loc('nl'), les = loc('es');
 
 const FR: ProductKit = {
   intl: 'fr-FR', build: (p) => buildFrContent(lf(p)), related: frRelated, entry: (p) => frEntry(lf(p)), h1: (p) => frH1(lf(p)), title: (p) => frTitle(lf(p)), description: (p) => frDescription(lf(p)), categoryLabel: FR_CATEGORY_LABEL,
@@ -60,5 +61,16 @@ const NL: ProductKit = {
     wikiLabel: 'Elektrische fiets op Wikipedia', wikiHref: 'https://nl.wikipedia.org/wiki/Elektrische_fiets', wikiNote: 'Basisprincipes van de elektrische fiets: motor, accu en regelgeving.',
   },
 };
-const KITS: Partial<Record<Locale, ProductKit>> = { fr: FR, en: EN, nl: NL };
+const ES: ProductKit = {
+  intl: 'es-ES', build: (p) => buildEsContent(les(p)), related: esRelated, entry: (p) => esEntry(les(p)), h1: (p) => esH1(les(p)), title: (p) => esTitle(les(p)), description: (p) => esDescription(les(p)), categoryLabel: ES_CATEGORY_LABEL,
+  ui: {
+    shop: 'Tienda', faqH2: (n) => `Preguntas frecuentes sobre ${n}`, seeAlso: 'Ver también', brandModels: 'Todos los modelos de la marca', category: 'Categoría', accessoryCategory: 'Sección', allRange: 'toda la gama en la tienda',
+    faqLink: 'Entrega, pago y devolución: la FAQ', contactLink: '¿Tiene alguna pregunta? Contacte con nosotros', aboutLink: 'Sobre la tienda',
+    similar: 'Productos similares', learnMore: 'Más información', aria: (n) => `Información sobre ${n}`,
+    mfrSite: (b) => `${b}: web del fabricante`, mfrNote: 'Web oficial con todos los modelos e información técnica.', boschNote: 'Sistemas de propulsión, baterías y actualizaciones del fabricante del motor.', boschHref: 'https://www.bosch-ebike.com/es/',
+    assocLabel: 'ConBici', assocHref: 'https://conbici.org/', assocNote: 'Información y consejos para ciclistas urbanos.',
+    wikiLabel: 'Bicicleta eléctrica en Wikipedia', wikiHref: 'https://es.wikipedia.org/wiki/Bicicleta_eléctrica', wikiNote: 'Conceptos básicos de la bicicleta eléctrica: motor, batería y normativa.',
+  },
+};
+const KITS: Partial<Record<Locale, ProductKit>> = { fr: FR, en: EN, nl: NL, es: ES };
 export const productKit = (locale: string): ProductKit | undefined => KITS[locale as Locale];

@@ -2,7 +2,7 @@
  "locale": "es",
  "pages": [
   {
-   "display": "Bici electrica montaña",
+   "display": "Bici eléctrica montaña",
    "url": "/bicicletas-electricas/bicicleta-electrica-montana/",
    "dePath": "/e-bikes/e-mountainbikes",
    "name": "Bicicletas eléctricas de montaña",
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "display": "Bicicleta electrica urbana",
+   "display": "Bicicleta eléctrica urbana",
    "url": "/bicicletas-electricas/bicicleta-electrica-ciudad/",
    "dePath": "/e-bikes/city-e-bikes",
    "name": "Bicicletas eléctricas urbanas",
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "display": "Bicicleta electrica trekking",
+   "display": "Bicicleta eléctrica trekking",
    "url": "/bicicletas-electricas/bicicleta-electrica-trekking/",
    "dePath": "/e-bikes/trekking-e-bikes",
    "name": "Bicicletas eléctricas trekking",
@@ -167,7 +167,7 @@
    ]
   },
   {
-   "display": "Bicicleta electrica plegable",
+   "display": "Bicicleta eléctrica plegable",
    "url": "/bicicletas-electricas/bicicleta-electrica-plegable/",
    "dePath": "/e-bikes/falt-e-bikes",
    "name": "Bicicletas eléctricas plegables",
@@ -207,7 +207,7 @@
    "faq": []
   },
   {
-   "display": "Bicicleta electrica carretera",
+   "display": "Bicicleta eléctrica carretera",
    "url": "/bicicletas-electricas/bicicleta-electrica-gravel-carretera/",
    "dePath": "/e-bikes/e-rennrad-gravel",
    "name": "Bicicletas eléctricas de carretera y gravel",
@@ -278,7 +278,7 @@
    ]
   },
   {
-   "display": "Bicicletas electricas para niños",
+   "display": "Bicicletas eléctricas para niños",
    "url": "/bicicletas-electricas/bicicleta-electrica-ninos/",
    "dePath": "/e-bikes/kinder-jugend",
    "name": "Bicicletas eléctricas para niños",
@@ -301,7 +301,7 @@
    ]
   },
   {
-   "display": "Bicicleta electrica mujer",
+   "display": "Bicicleta eléctrica mujer",
    "url": "/bicicletas-electricas/bicicleta-electrica-mujer/",
    "dePath": "/e-bikes/damen",
    "name": "Bicicletas eléctricas de mujer",
@@ -323,7 +323,7 @@
    ]
   },
   {
-   "display": "Bicicleta electrica hombre",
+   "display": "Bicicleta eléctrica hombre",
    "url": "/bicicletas-electricas/bicicleta-electrica-hombre/",
    "dePath": "/e-bikes/herren",
    "name": "Bicicletas eléctricas de hombre",
@@ -339,24 +339,19 @@
    "faq": []
   },
   {
-   "display": "Cargo bicycle",
+   "display": "Cargo bike",
    "url": "/bicicletas-electricas/bicicleta-electrica-cargo/",
    "dePath": "/e-bikes/cargo-bikes",
    "name": "Bicicletas eléctricas de carga",
    "type": "category",
    "primary": {
-    "keyword": "cargo bicycle",
+    "keyword": "cargo bike",
     "intent": "T",
-    "volume": 1000,
-    "kd": 15
+    "volume": 880,
+    "kd": 19,
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "cargo bike",
-     "intent": "T",
-     "volume": 880,
-     "kd": 19
-    },
     {
      "keyword": "cargo bikes",
      "intent": "T",
@@ -410,16 +405,17 @@
    ]
   },
   {
-   "display": "Motorcito para bicicletas",
+   "display": "Motor eléctrico para bicicleta",
    "url": "/bicicletas-electricas/motor-bateria/",
    "dePath": "/e-bikes/motor-antrieb",
    "name": "Motor y batería",
    "type": "category",
    "primary": {
-    "keyword": "motorcito para bicicletas",
+    "keyword": "motor eléctrico para bicicleta",
     "intent": "T",
-    "volume": 720,
-    "kd": 12
+    "volume": 390,
+    "kd": 10,
+    "source": "bank"
    },
    "secondary": [
     {
@@ -439,12 +435,6 @@
      "intent": "T",
      "volume": 390,
      "kd": 20
-    },
-    {
-     "keyword": "motor eléctrico para bicicleta",
-     "intent": "T",
-     "volume": 390,
-     "kd": 10
     },
     {
      "keyword": "motores para bicicletas electricas",
@@ -487,7 +477,7 @@
    ]
   },
   {
-   "display": "Babboe bicicleta electrica",
+   "display": "Babboe bicicleta eléctrica",
    "url": "/marcas/babboe/",
    "dePath": "/marken/babboe",
    "name": "Babboe",
@@ -504,7 +494,7 @@
    "faq": []
   },
   {
-   "display": "Bergamont bicicleta electrica",
+   "display": "Bergamont bicicleta eléctrica",
    "url": "/marcas/bergamont/",
    "dePath": "/marken/bergamont",
    "name": "Bergamont",
@@ -521,7 +511,7 @@
    "faq": []
   },
   {
-   "display": "Bici electrica Brompton",
+   "display": "Bici eléctrica Brompton",
    "url": "/marcas/brompton/",
    "dePath": "/marken/brompton",
    "name": "Brompton",
@@ -611,7 +601,7 @@
    ]
   },
   {
-   "display": "Bici electrica Conway",
+   "display": "Bici eléctrica Conway",
    "url": "/marcas/conway/",
    "dePath": "/marken/conway",
    "name": "Conway",
@@ -701,7 +691,7 @@
    ]
   },
   {
-   "display": "Diamant bicicleta electrica",
+   "display": "Diamant bicicleta eléctrica",
    "url": "/marcas/diamant/",
    "dePath": "/marken/diamant",
    "name": "Diamant",
@@ -833,17 +823,17 @@
    ]
   },
   {
-   "display": "Ghost bikes",
+   "display": "Ghost bicycle",
    "url": "/marcas/ghost/",
    "dePath": "/marken/ghost",
    "name": "Ghost",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "ghost bikes",
-    "intent": "N",
+    "keyword": "ghost bicycle",
+    "intent": "T",
     "volume": 880,
-    "kd": 24,
+    "kd": 16,
     "source": "bank"
    },
    "secondary": [
@@ -861,6 +851,13 @@
     }
    ],
    "faq": [
+    {
+     "keyword": "ghost bikes",
+     "intent": "N",
+     "volume": 880,
+     "kd": 24,
+     "source": "bank"
+    },
     {
      "keyword": "bici ghost",
      "intent": "N",
@@ -1039,7 +1036,7 @@
    ]
   },
   {
-   "display": "Kalkhoff bicicleta electrica",
+   "display": "Kalkhoff bicicleta eléctrica",
    "url": "/marcas/kalkhoff/",
    "dePath": "/marken/kalkhoff",
    "name": "Kalkhoff",
@@ -1073,7 +1070,7 @@
    "faq": []
   },
   {
-   "display": "Bicicleta electrica Liv",
+   "display": "Bicicleta eléctrica Liv",
    "url": "/marcas/liv/",
    "dePath": "/marken/liv",
    "name": "Liv",
@@ -1169,17 +1166,17 @@
    ]
   },
   {
-   "display": "Bici Orbea",
+   "display": "Cycles Orbea",
    "url": "/marcas/orbea/",
    "dePath": "/marken/orbea",
    "name": "Orbea",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "bici orbea",
-    "intent": "N",
-    "volume": 1600,
-    "kd": 20,
+    "keyword": "cycles orbea",
+    "intent": "T",
+    "volume": 1300,
+    "kd": 25,
     "source": "bank"
    },
    "secondary": [
@@ -1216,6 +1213,13 @@
    ],
    "faq": [
     {
+     "keyword": "bici orbea",
+     "intent": "N",
+     "volume": 1600,
+     "kd": 20,
+     "source": "bank"
+    },
+    {
      "keyword": "bicis orbea",
      "intent": "N",
      "volume": 880,
@@ -1238,17 +1242,11 @@
      "intent": "I",
      "volume": 480,
      "kd": 14
-    },
-    {
-     "keyword": "e bike orbea",
-     "intent": "N",
-     "volume": 390,
-     "kd": 12
     }
    ]
   },
   {
-   "display": "QiO bicicleta electrica",
+   "display": "QiO bicicleta eléctrica",
    "url": "/marcas/qio/",
    "dePath": "/marken/qio",
    "name": "QiO",
@@ -1265,7 +1263,7 @@
    "faq": []
   },
   {
-   "display": "Raymon bicicleta electrica",
+   "display": "Raymon bicicleta eléctrica",
    "url": "/marcas/raymon/",
    "dePath": "/marken/raymon",
    "name": "Raymon",
@@ -1282,7 +1280,7 @@
    "faq": []
   },
   {
-   "display": "Bicicleta electrica Riese & Müller",
+   "display": "Bicicleta eléctrica Riese & Müller",
    "url": "/marcas/riese-und-mueller/",
    "dePath": "/marken/riese-und-mueller",
    "name": "Riese & Müller",
@@ -1299,7 +1297,7 @@
    "faq": []
   },
   {
-   "display": "Bicicleta electrica Scott",
+   "display": "Bicicleta eléctrica Scott",
    "url": "/marcas/scott/",
    "dePath": "/marken/scott",
    "name": "Scott",
@@ -1359,7 +1357,7 @@
    ]
   },
   {
-   "display": "Bicicleta electrica Stromer",
+   "display": "Bicicleta eléctrica Stromer",
    "url": "/marcas/stromer/",
    "dePath": "/marken/stromer",
    "name": "Stromer",
@@ -1376,7 +1374,7 @@
    "faq": []
   },
   {
-   "display": "Tenways bicicleta electrica",
+   "display": "Tenways bicicleta eléctrica",
    "url": "/marcas/tenways/",
    "dePath": "/marken/tenways",
    "name": "Tenways",
@@ -1454,7 +1452,7 @@
    ]
   },
   {
-   "display": "Urban Arrow bicicleta electrica",
+   "display": "Urban Arrow bicicleta eléctrica",
    "url": "/marcas/urban-arrow/",
    "dePath": "/marken/urban-arrow",
    "name": "Urban Arrow",
@@ -1471,7 +1469,7 @@
    "faq": []
   },
   {
-   "display": "Victoria bicicleta electrica",
+   "display": "Victoria bicicleta eléctrica",
    "url": "/marcas/victoria/",
    "dePath": "/marken/victoria",
    "name": "Victoria",
@@ -1488,7 +1486,7 @@
    "faq": []
   },
   {
-   "display": "Winora bicicleta electrica",
+   "display": "Winora bicicleta eléctrica",
    "url": "/marcas/winora/",
    "dePath": "/marken/winora",
    "name": "Winora",
@@ -1522,7 +1520,7 @@
    "faq": []
   },
   {
-   "display": "Shimano bicicleta electrica",
+   "display": "Shimano bicicleta eléctrica",
    "url": "/marcas/shimano/",
    "dePath": "/marken/shimano",
    "name": "Shimano STEPS",
@@ -1539,7 +1537,7 @@
    "faq": []
   },
   {
-   "display": "Yamaha bicicleta electrica",
+   "display": "Yamaha bicicleta eléctrica",
    "url": "/marcas/yamaha-motor/",
    "dePath": "/marken/yamaha-motor",
    "name": "Yamaha motoren",
@@ -1793,7 +1791,7 @@
    ]
   },
   {
-   "display": "Silla bebe bicicleta",
+   "display": "Silla bebé bicicleta",
    "url": "/accesorios/portaequipajes-remolques/",
    "dePath": "/zubehoer/gepaecktraeger-anhaenger",
    "name": "Portaequipajes y remolques",
@@ -1859,7 +1857,7 @@
    ]
   },
   {
-   "display": "Soporte movil para bicicletas",
+   "display": "Soporte móvil para bicicletas",
    "url": "/accesorios/soportes-movil/",
    "dePath": "/zubehoer/handyhalter",
    "name": "Soportes de móvil",
@@ -1974,7 +1972,7 @@
    ]
   },
   {
-   "display": "Ropa de lluvia para bicicleta electrica",
+   "display": "Ropa de lluvia para bicicleta eléctrica",
    "url": "/accesorios/lluvia-ropa/",
    "dePath": "/zubehoer/regenschutz-bekleidung",
    "name": "Ropa de lluvia",
@@ -2064,7 +2062,7 @@
    ]
   },
   {
-   "display": "Sillin de bicicleta",
+   "display": "Sillín de bicicleta",
    "url": "/accesorios/sillines-manillares/",
    "dePath": "/zubehoer/sattel-lenker",
    "name": "Sillines y manillares",
@@ -2137,7 +2135,7 @@
    ]
   },
   {
-   "display": "Gps bicicleta",
+   "display": "GPS bicicleta",
    "url": "/accesorios/pantallas-electronica/",
    "dePath": "/zubehoer/gps-fahrradcomputer",
    "name": "Ciclocomputadores y GPS",
@@ -2307,7 +2305,7 @@
    ]
   },
   {
-   "display": "Marcas de bicicletas electricas",
+   "display": "Marcas de bicicletas eléctricas",
    "url": "/marcas/",
    "dePath": "/marken",
    "name": "Marcas",

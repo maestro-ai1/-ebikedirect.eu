@@ -1,6 +1,7 @@
 import frLive from '@/data/keywords/fr-live.json';
 import enLive from '@/data/keywords/en-live.json';
 import nlLive from '@/data/keywords/nl-live.json';
+import esLive from '@/data/keywords/es-live.json';
 import { extractLocaleFromPath, type Locale } from '@/lib/i18n';
 
 // Pages that exist in another language than German. Each one is rendered by the same internal (German) route and carries its own
@@ -21,6 +22,7 @@ const LIVE: Partial<Record<Locale, L10nPage[]>> = {
   fr: (frLive as unknown as { pages: L10nPage[] }).pages,
   en: (enLive as unknown as { pages: L10nPage[] }).pages,
   nl: (nlLive as unknown as { pages: L10nPage[] }).pages,
+  es: (esLive as unknown as { pages: L10nPage[] }).pages,
 };
 
 // every product page exists in French (batch 3); the shop route returns 404 for unknown slugs, so the path pattern is enough here
@@ -43,7 +45,7 @@ export const L10N_LOCALES = Object.keys(LIVE) as Locale[];
 /** hreflang pairs for a page: its German original and every language version, whichever of them is the current URL. */
 // FAQ, About and Contact exist in these languages besides German (see hasPages in lib/ui.ts)
 export const SERVICE_PATHS = ['/faq', '/about', '/contact'];
-export const SERVICE_LANGS: Locale[] = ['fr', 'en', 'nl'];
+export const SERVICE_LANGS: Locale[] = ['fr', 'en', 'nl', 'es'];
 const isService = (p: string) => SERVICE_PATHS.includes(norm0(p));
 
 export function l10nAlternates(strippedPath: string, locale: Locale, baseUrl: string): { hreflang: string; url: string }[] | null {
@@ -93,7 +95,7 @@ export function isL10nPath(locale: Locale, strippedPath: string): boolean {
 // pages that exist in every language (translated user interface)
 const SHARED_PAGES = new Set(['/', '/shop', '/checkout', '/cart']);
 // product pages exist in these languages
-export const PRODUCT_LANGS = new Set<Locale>(['fr', 'en', 'nl']);
+export const PRODUCT_LANGS = new Set<Locale>(['fr', 'en', 'nl', 'es']);
 
 /** Path of the same page in another language: its translation when one exists, otherwise the language's shop or home (never a 404, never German text under another prefix). */
 export function switchPath(pathname: string, from: Locale, to: Locale): string {

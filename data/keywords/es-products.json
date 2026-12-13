@@ -1,5 +1,5 @@
 {
- "locale": "fr",
+ "locale": "es",
  "products": {
   "kalkhoff-endeavour-5-advance-plus": {
    "name": "Kalkhoff Endeavour 5+ Advance",
@@ -224,7 +224,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 vario",
+    "keyword": "comprar riese & müller charger5 vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -2779,7 +2779,7 @@
    "brand": "Riese & Müller",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "comprar riese muller charger5 vario hs 45 km/h",
+    "keyword": "comprar riese & müller charger5 vario hs 45 km/h",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -2793,7 +2793,7 @@
    "brand": "Riese & Müller",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "comprar riese muller delite5 rohloff hs 45 km/h",
+    "keyword": "comprar riese & müller delite5 rohloff hs 45 km/h",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -2817,11 +2817,11 @@
    "faq": []
   },
   "flyer-g1-upstreet-tr-cf-7-63-hs-eu-nl-schloss-700-wh-29-zoll": {
-   "name": "Flyer G1 Upstreet TR:CF 7.63 HS EU (NL-Schloss)",
+   "name": "Flyer G1 Upstreet TR:CF 7.63 HS EU (candado NL)",
    "brand": "Flyer",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "comprar flyer g1 upstreet tr:cf 7.63 hs eu (nl-schloss)",
+    "keyword": "comprar flyer g1 upstreet tr:cf 7.63 hs eu (candado nl)",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3475,11 +3475,11 @@
    ]
   },
   "conway-cairon-suv-4-0-800-wh-27-5-zoll": {
-   "name": "Conway Cairon SUV 4.0 800 Wh 27,5 Zoll",
+   "name": "Conway Cairon SUV 4.0 800 Wh 27,5 pulgadas",
    "brand": "Conway",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar conway cairon suv 4.0 800 wh 27,5 zoll",
+    "keyword": "comprar conway cairon suv 4.0 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3579,11 +3579,11 @@
    ]
   },
   "conway-cairon-suv-4-0-800-wh-29-zoll": {
-   "name": "Conway Cairon SUV 4.0 800 Wh 29 Zoll",
+   "name": "Conway Cairon SUV 4.0 800 Wh 29 pulgadas",
    "brand": "Conway",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar conway cairon suv 4.0 800 wh 29 zoll",
+    "keyword": "comprar conway cairon suv 4.0 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3635,11 +3635,11 @@
    ]
   },
   "conway-cairon-suv-6-0-b-auto-800-wh-29-zoll": {
-   "name": "Conway Cairon SUV 6.0 B Auto 800 Wh 29 Zoll",
+   "name": "Conway Cairon SUV 6.0 B Auto 800 Wh 29 pulgadas",
    "brand": "Conway",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar conway cairon suv 6.0 b auto 800 wh 29 zoll",
+    "keyword": "comprar conway cairon suv 6.0 b auto 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3663,11 +3663,11 @@
    ]
   },
   "conway-cairon-suv-6-0-b-auto-800-wh-27-5-zoll": {
-   "name": "Conway Cairon SUV 6.0 B Auto 800 Wh 27,5 Zoll",
+   "name": "Conway Cairon SUV 6.0 B Auto 800 Wh 27,5 pulgadas",
    "brand": "Conway",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar conway cairon suv 6.0 b auto 800 wh 27,5 zoll",
+    "keyword": "comprar conway cairon suv 6.0 b auto 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3715,11 +3715,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-race-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC Race 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC Race 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc race 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc race 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3767,11 +3767,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-slx-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC SLX 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC SLX 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc slx 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc slx 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3843,11 +3843,11 @@
    ]
   },
   "cube-reaction-hybrid-one-800-800-wh-29-zoll": {
-   "name": "Cube Reaction Hybrid ONE 800 800 Wh 29 Zoll",
+   "name": "Cube Reaction Hybrid ONE 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid one 800 800 wh 29 zoll",
+    "keyword": "comprar cube reaction hybrid one 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3919,11 +3919,11 @@
    ]
   },
   "cube-reaction-hybrid-pro-800-800-wh-29-zoll": {
-   "name": "Cube Reaction Hybrid Pro 800 800 Wh 29 Zoll",
+   "name": "Cube Reaction Hybrid Pro 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid pro 800 800 wh 29 zoll",
+    "keyword": "comprar cube reaction hybrid pro 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -3995,11 +3995,11 @@
    ]
   },
   "cube-reaction-hybrid-performance-600-600-wh-29-zoll": {
-   "name": "Cube Reaction Hybrid Performance 600 600 Wh 29 Zoll",
+   "name": "Cube Reaction Hybrid Performance 600 600 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid performance 600 600 wh 29 zoll",
+    "keyword": "comprar cube reaction hybrid performance 600 600 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4071,11 +4071,11 @@
    ]
   },
   "cube-stereo-hybrid-one22-pro-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE22 Pro 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE22 Pro 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one22 pro 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one22 pro 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4147,11 +4147,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-pro-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 Pro 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 Pro 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 pro 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 pro 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4299,11 +4299,11 @@
    ]
   },
   "cube-reaction-hybrid-race-800-800-wh-29-zoll": {
-   "name": "Cube Reaction Hybrid Race 800 800 Wh 29 Zoll",
+   "name": "Cube Reaction Hybrid Race 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid race 800 800 wh 29 zoll",
+    "keyword": "comprar cube reaction hybrid race 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4375,11 +4375,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-race-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC Race 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC Race 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc race 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc race 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4527,11 +4527,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-slx-evo-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC SLX Evo 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC SLX Evo 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc slx evo 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc slx evo 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4603,11 +4603,11 @@
    ]
   },
   "cube-reaction-hybrid-slx-800-800-wh-29-zoll": {
-   "name": "Cube Reaction Hybrid SLX 800 800 Wh 29 Zoll",
+   "name": "Cube Reaction Hybrid SLX 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid slx 800 800 wh 29 zoll",
+    "keyword": "comprar cube reaction hybrid slx 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4679,11 +4679,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-ex-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 EX 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 EX 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 ex 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 ex 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4755,11 +4755,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-at-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC AT 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC AT 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc at 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc at 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4831,11 +4831,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-tm-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC TM 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC TM 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc tm 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc tm 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -4907,11 +4907,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-pro-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 Pro 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 Pro 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 pro 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 pro 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -5135,11 +5135,11 @@
    ]
   },
   "cube-reaction-hybrid-one-800-800-wh-27-5-zoll": {
-   "name": "Cube Reaction Hybrid ONE 800 800 Wh 27,5 Zoll",
+   "name": "Cube Reaction Hybrid ONE 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid one 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube reaction hybrid one 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -5287,11 +5287,11 @@
    ]
   },
   "cube-reaction-hybrid-pro-800-800-wh-27-5-zoll": {
-   "name": "Cube Reaction Hybrid Pro 800 800 Wh 27,5 Zoll",
+   "name": "Cube Reaction Hybrid Pro 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid pro 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube reaction hybrid pro 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -5515,11 +5515,11 @@
    ]
   },
   "cube-stereo-hybrid-one22-slx-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE22 SLX 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE22 SLX 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one22 slx 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one22 slx 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -5819,11 +5819,11 @@
    ]
   },
   "cube-reaction-hybrid-performance-600-600-wh-27-5-zoll": {
-   "name": "Cube Reaction Hybrid Performance 600 600 Wh 27,5 Zoll",
+   "name": "Cube Reaction Hybrid Performance 600 600 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid performance 600 600 wh 27,5 zoll",
+    "keyword": "comprar cube reaction hybrid performance 600 600 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -5895,11 +5895,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-slt-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC SLT 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC SLT 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc slt 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc slt 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -5971,11 +5971,11 @@
    ]
   },
   "cube-reaction-hybrid-slx-800-800-wh-27-5-zoll": {
-   "name": "Cube Reaction Hybrid SLX 800 800 Wh 27,5 Zoll",
+   "name": "Cube Reaction Hybrid SLX 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid slx 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube reaction hybrid slx 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6047,11 +6047,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-slx-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC SLX 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC SLX 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc slx 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc slx 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6275,11 +6275,11 @@
    ]
   },
   "cube-reaction-hybrid-race-800-800-wh-27-5-zoll": {
-   "name": "Cube Reaction Hybrid Race 800 800 Wh 27,5 Zoll",
+   "name": "Cube Reaction Hybrid Race 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid race 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube reaction hybrid race 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6427,11 +6427,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-slx-evo-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC SLX Evo 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC SLX Evo 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc slx evo 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc slx evo 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6503,11 +6503,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-ex-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 EX 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 EX 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 ex 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 ex 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6579,11 +6579,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-pro-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC Pro 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC Pro 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc pro 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc pro 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6655,11 +6655,11 @@
    ]
   },
   "cube-reaction-hybrid-performance-720-720-wh-29-zoll": {
-   "name": "Cube Reaction Hybrid Performance 720 720 Wh 29 Zoll",
+   "name": "Cube Reaction Hybrid Performance 720 720 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid performance 720 720 wh 29 zoll",
+    "keyword": "comprar cube reaction hybrid performance 720 720 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6807,11 +6807,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-slx-800-800-wh-29-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 SLX 800 800 Wh 29 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 SLX 800 800 Wh 29 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 slx 800 800 wh 29 zoll",
+    "keyword": "comprar cube stereo hybrid one44 slx 800 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -6883,11 +6883,11 @@
    ]
   },
   "cube-reaction-hybrid-performance-720-720-wh-27-5-zoll": {
-   "name": "Cube Reaction Hybrid Performance 720 720 Wh 27,5 Zoll",
+   "name": "Cube Reaction Hybrid Performance 720 720 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid performance 720 720 wh 27,5 zoll",
+    "keyword": "comprar cube reaction hybrid performance 720 720 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -7339,11 +7339,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-pro-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC Pro 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC Pro 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc pro 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc pro 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -7415,11 +7415,11 @@
    ]
   },
   "cube-stereo-hybrid-one22-pro-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE22 Pro 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE22 Pro 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one22 pro 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one22 pro 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -7567,11 +7567,11 @@
    ]
   },
   "cube-stereo-hybrid-one22-slx-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE22 SLX 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE22 SLX 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one22 slx 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one22 slx 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -7643,11 +7643,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-slx-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 SLX 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 SLX 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 slx 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 slx 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -7795,11 +7795,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-tm-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC TM 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC TM 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc tm 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc tm 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -7947,11 +7947,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-slt-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC SLT 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC SLT 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc slt 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc slt 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8023,11 +8023,11 @@
    ]
   },
   "cube-stereo-hybrid-one44-hpc-at-800-800-wh-27-5-zoll": {
-   "name": "Cube Stereo Hybrid ONE44 HPC AT 800 800 Wh 27,5 Zoll",
+   "name": "Cube Stereo Hybrid ONE44 HPC AT 800 800 Wh 27,5 pulgadas",
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one44 hpc at 800 800 wh 27,5 zoll",
+    "keyword": "comprar cube stereo hybrid one44 hpc at 800 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8127,11 +8127,11 @@
    ]
   },
   "flyer-g1-goroc-tr-7-33-800-wh-29-zoll": {
-   "name": "Flyer G1 Goroc TR 7.33 800 Wh 29 Zoll",
+   "name": "Flyer G1 Goroc TR 7.33 800 Wh 29 pulgadas",
    "brand": "Flyer",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar flyer g1 goroc tr 7.33 800 wh 29 zoll",
+    "keyword": "comprar flyer g1 goroc tr 7.33 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8155,11 +8155,11 @@
    ]
   },
   "flyer-g1-goroc-tr-7-33-800-wh-28-zoll": {
-   "name": "Flyer G1 Goroc TR 7.33 800 Wh 28 Zoll",
+   "name": "Flyer G1 Goroc TR 7.33 800 Wh 28 pulgadas",
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar flyer g1 goroc tr 7.33 800 wh 28 zoll",
+    "keyword": "comprar flyer g1 goroc tr 7.33 800 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8207,11 +8207,11 @@
    ]
   },
   "flyer-g1-upstreet-tr-cf-7-63-nl-schloss-700-wh-29-zoll": {
-   "name": "Flyer G1 Upstreet TR:CF 7.63 (NL-Schloss)",
+   "name": "Flyer G1 Upstreet TR:CF 7.63 (candado NL)",
    "brand": "Flyer",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar flyer g1 upstreet tr:cf 7.63 (nl-schloss)",
+    "keyword": "comprar flyer g1 upstreet tr:cf 7.63 (candado nl)",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8235,11 +8235,11 @@
    ]
   },
   "flyer-g1-upstreet-5-43r-le-630-wh-28-zoll": {
-   "name": "Flyer G1 Upstreet 5.43R LE 630 Wh 28 Zoll",
+   "name": "Flyer G1 Upstreet 5.43R LE 630 Wh 28 pulgadas",
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar flyer g1 upstreet 5.43r le 630 wh 28 zoll",
+    "keyword": "comprar flyer g1 upstreet 5.43r le 630 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8367,11 +8367,11 @@
    ]
   },
   "flyer-g2-gotour-7-23-800-wh-28-zoll": {
-   "name": "Flyer G2 Gotour 7.23 800 Wh 28 Zoll",
+   "name": "Flyer G2 Gotour 7.23 800 Wh 28 pulgadas",
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar flyer g2 gotour 7.23 800 wh 28 zoll",
+    "keyword": "comprar flyer g2 gotour 7.23 800 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8419,11 +8419,11 @@
    ]
   },
   "flyer-g1-gotour-7-23-nl-schloss-750-wh-28-zoll": {
-   "name": "Flyer G1 Gotour 7.23 (NL-Schloss)",
+   "name": "Flyer G1 Gotour 7.23 (candado NL)",
    "brand": "Flyer",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar flyer g1 gotour 7.23 (nl-schloss)",
+    "keyword": "comprar flyer g1 gotour 7.23 (candado nl)",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8447,11 +8447,11 @@
    ]
   },
   "flyer-g2-gotour-7-23-nl-schloss-800-wh-28-zoll": {
-   "name": "Flyer G2 Gotour 7.23 (NL-Schloss)",
+   "name": "Flyer G2 Gotour 7.23 (candado NL)",
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar flyer g2 gotour 7.23 (nl-schloss)",
+    "keyword": "comprar flyer g2 gotour 7.23 (candado nl)",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8579,11 +8579,11 @@
    ]
   },
   "flyer-g1-upstreet-5-43r-le-750-wh-28-zoll": {
-   "name": "Flyer G1 Upstreet 5.43R LE 750 Wh 28 Zoll",
+   "name": "Flyer G1 Upstreet 5.43R LE 750 Wh 28 pulgadas",
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar flyer g1 upstreet 5.43r le 750 wh 28 zoll",
+    "keyword": "comprar flyer g1 upstreet 5.43r le 750 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8683,11 +8683,11 @@
    ]
   },
   "flyer-g2-gotour-7-23-800-wh-27-5-zoll": {
-   "name": "Flyer G2 Gotour 7.23 800 Wh 27,5 Zoll",
+   "name": "Flyer G2 Gotour 7.23 800 Wh 27,5 pulgadas",
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar flyer g2 gotour 7.23 800 wh 27,5 zoll",
+    "keyword": "comprar flyer g2 gotour 7.23 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8811,11 +8811,11 @@
    ]
   },
   "focus-jam2-6-8-800-wh-29-zoll": {
-   "name": "Focus Jam2 6.8 800 Wh 29 Zoll",
+   "name": "Focus Jam2 6.8 800 Wh 29 pulgadas",
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus jam2 6.8 800 wh 29 zoll",
+    "keyword": "comprar focus jam2 6.8 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -8963,11 +8963,11 @@
    ]
   },
   "focus-thron2-6-7-600-wh-29-zoll": {
-   "name": "Focus Thron2 6.7 600 Wh 29 Zoll",
+   "name": "Focus Thron2 6.7 600 Wh 29 pulgadas",
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus thron2 6.7 600 wh 29 zoll",
+    "keyword": "comprar focus thron2 6.7 600 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -9115,11 +9115,11 @@
    ]
   },
   "focus-jam2-6-7-600-wh-29-zoll": {
-   "name": "Focus Jam2 6.7 600 Wh 29 Zoll",
+   "name": "Focus Jam2 6.7 600 Wh 29 pulgadas",
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus jam2 6.7 600 wh 29 zoll",
+    "keyword": "comprar focus jam2 6.7 600 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -9495,11 +9495,11 @@
    ]
   },
   "focus-thron2-6-7-800-wh-29-zoll": {
-   "name": "Focus Thron2 6.7 800 Wh 29 Zoll",
+   "name": "Focus Thron2 6.7 800 Wh 29 pulgadas",
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus thron2 6.7 800 wh 29 zoll",
+    "keyword": "comprar focus thron2 6.7 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -9571,11 +9571,11 @@
    ]
   },
   "focus-jam2-6-7-800-wh-29-zoll": {
-   "name": "Focus Jam2 6.7 800 Wh 29 Zoll",
+   "name": "Focus Jam2 6.7 800 Wh 29 pulgadas",
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus jam2 6.7 800 wh 29 zoll",
+    "keyword": "comprar focus jam2 6.7 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -9647,11 +9647,11 @@
    ]
   },
   "focus-jam2-6-8-600-wh-29-zoll": {
-   "name": "Focus Jam2 6.8 600 Wh 29 Zoll",
+   "name": "Focus Jam2 6.8 600 Wh 29 pulgadas",
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus jam2 6.8 600 wh 29 zoll",
+    "keyword": "comprar focus jam2 6.8 600 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -9845,11 +9845,11 @@
    ]
   },
   "gazelle-miss-grace-c7-plus-rt-500-wh-28-zoll": {
-   "name": "Gazelle Miss Grace C7+ RT 500 Wh 28 Zoll",
+   "name": "Gazelle Miss Grace C7+ RT 500 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle miss grace c7+ rt 500 wh 28 zoll",
+    "keyword": "comprar gazelle miss grace c7+ rt 500 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -9897,11 +9897,11 @@
    ]
   },
   "gazelle-miss-grace-c7-plus-rt-400-wh-28-zoll": {
-   "name": "Gazelle Miss Grace C7+ RT 400 Wh 28 Zoll",
+   "name": "Gazelle Miss Grace C7+ RT 400 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle miss grace c7+ rt 400 wh 28 zoll",
+    "keyword": "comprar gazelle miss grace c7+ rt 400 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10133,11 +10133,11 @@
    ]
   },
   "gazelle-arroyo-c8-elite-rt-600-wh-28-zoll": {
-   "name": "Gazelle Arroyo C8 Elite RT 600 Wh 28 Zoll",
+   "name": "Gazelle Arroyo C8 Elite RT 600 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle arroyo c8 elite rt 600 wh 28 zoll",
+    "keyword": "comprar gazelle arroyo c8 elite rt 600 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10185,11 +10185,11 @@
    ]
   },
   "gazelle-grenoble-c8-600-wh-28-zoll": {
-   "name": "Gazelle Grenoble C8 600 Wh 28 Zoll",
+   "name": "Gazelle Grenoble C8 600 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle grenoble c8 600 wh 28 zoll",
+    "keyword": "comprar gazelle grenoble c8 600 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10289,11 +10289,11 @@
    ]
   },
   "gazelle-avignon-c380-600-wh-28-zoll": {
-   "name": "Gazelle Avignon C380 600 Wh 28 Zoll",
+   "name": "Gazelle Avignon C380 600 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle avignon c380 600 wh 28 zoll",
+    "keyword": "comprar gazelle avignon c380 600 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10341,11 +10341,11 @@
    ]
   },
   "gazelle-miss-grace-c7-400-wh-28-zoll": {
-   "name": "Gazelle Miss Grace C7 400 Wh 28 Zoll",
+   "name": "Gazelle Miss Grace C7 400 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle miss grace c7 400 wh 28 zoll",
+    "keyword": "comprar gazelle miss grace c7 400 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10570,11 +10570,11 @@
    ]
   },
   "gazelle-miss-grace-c7-500-wh-28-zoll": {
-   "name": "Gazelle Miss Grace C7 500 Wh 28 Zoll",
+   "name": "Gazelle Miss Grace C7 500 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle miss grace c7 500 wh 28 zoll",
+    "keyword": "comprar gazelle miss grace c7 500 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10622,11 +10622,11 @@
    ]
   },
   "gazelle-arroyo-c8-elite-rt-540-wh-28-zoll": {
-   "name": "Gazelle Arroyo C8 Elite RT 540 Wh 28 Zoll",
+   "name": "Gazelle Arroyo C8 Elite RT 540 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle arroyo c8 elite rt 540 wh 28 zoll",
+    "keyword": "comprar gazelle arroyo c8 elite rt 540 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10702,11 +10702,11 @@
    ]
   },
   "gazelle-cabby-c380-l-24-se-800-wh-24-zoll": {
-   "name": "Gazelle Cabby C380 L 24\" SE 800 Wh 24 Zoll",
+   "name": "Gazelle Cabby C380 L 24\" SE 800 Wh 24 pulgadas",
    "brand": "Gazelle",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar gazelle cabby c380 l 24\" se 800 wh 24 zoll",
+    "keyword": "comprar gazelle cabby c380 l 24\" se 800 wh 24 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10827,11 +10827,11 @@
    ]
   },
   "gazelle-avignon-c380-800-wh-28-zoll": {
-   "name": "Gazelle Avignon C380 800 Wh 28 Zoll",
+   "name": "Gazelle Avignon C380 800 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle avignon c380 800 wh 28 zoll",
+    "keyword": "comprar gazelle avignon c380 800 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -10931,11 +10931,11 @@
    ]
   },
   "gazelle-cabby-c380-l-24-se-545-wh-24-zoll": {
-   "name": "Gazelle Cabby C380 L 24\" SE 545 Wh 24 Zoll",
+   "name": "Gazelle Cabby C380 L 24\" SE 545 Wh 24 pulgadas",
    "brand": "Gazelle",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar gazelle cabby c380 l 24\" se 545 wh 24 zoll",
+    "keyword": "comprar gazelle cabby c380 l 24\" se 545 wh 24 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -11164,11 +11164,11 @@
    ]
   },
   "gazelle-grenoble-c8-540-wh-28-zoll": {
-   "name": "Gazelle Grenoble C8 540 Wh 28 Zoll",
+   "name": "Gazelle Grenoble C8 540 Wh 28 pulgadas",
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle grenoble c8 540 wh 28 zoll",
+    "keyword": "comprar gazelle grenoble c8 540 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -14528,11 +14528,11 @@
    ]
   },
   "haibike-alltrack-6-800-wh-29-zoll": {
-   "name": "Haibike Alltrack 6 800 Wh 29 Zoll",
+   "name": "Haibike Alltrack 6 800 Wh 29 pulgadas",
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrack 6 800 wh 29 zoll",
+    "keyword": "comprar haibike alltrack 6 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -14604,11 +14604,11 @@
    ]
   },
   "haibike-alltrack-6-800-wh-27-5-zoll": {
-   "name": "Haibike Alltrack 6 800 Wh 27,5 Zoll",
+   "name": "Haibike Alltrack 6 800 Wh 27,5 pulgadas",
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrack 6 800 wh 27,5 zoll",
+    "keyword": "comprar haibike alltrack 6 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -15606,11 +15606,11 @@
    ]
   },
   "kalkhoff-entice-7-excite-plus-abs-800-wh-27-5-zoll": {
-   "name": "Kalkhoff Entice 7 Excite+ ABS 800 Wh 27,5 Zoll",
+   "name": "Kalkhoff Entice 7 Excite+ ABS 800 Wh 27,5 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff entice 7 excite+ abs 800 wh 27,5 zoll",
+    "keyword": "comprar kalkhoff entice 7 excite+ abs 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -15662,11 +15662,11 @@
    ]
   },
   "kalkhoff-entice-7-advance-plus-800-wh-29-zoll": {
-   "name": "Kalkhoff Entice 7 Advance+ 800 Wh 29 Zoll",
+   "name": "Kalkhoff Entice 7 Advance+ 800 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff entice 7 advance+ 800 wh 29 zoll",
+    "keyword": "comprar kalkhoff entice 7 advance+ 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -15718,11 +15718,11 @@
    ]
   },
   "kalkhoff-entice-7-advance-plus-800-wh-27-5-zoll": {
-   "name": "Kalkhoff Entice 7 Advance+ 800 Wh 27,5 Zoll",
+   "name": "Kalkhoff Entice 7 Advance+ 800 Wh 27,5 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff entice 7 advance+ 800 wh 27,5 zoll",
+    "keyword": "comprar kalkhoff entice 7 advance+ 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -15774,11 +15774,11 @@
    ]
   },
   "kalkhoff-image-5-plus-move-purion-200-800-wh": {
-   "name": "Kalkhoff Image 5+ Move 200 Wh 29 Zoll",
+   "name": "Kalkhoff Image 5+ Move 200 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff image 5+ move 200 wh 29 zoll",
+    "keyword": "comprar kalkhoff image 5+ move 200 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -15802,11 +15802,11 @@
    ]
   },
   "kalkhoff-image-5-plus-advance-kiox-300-800-wh": {
-   "name": "Kalkhoff Image 5+ Advance 300 Wh 29 Zoll",
+   "name": "Kalkhoff Image 5+ Advance 300 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff image 5+ advance 300 wh 29 zoll",
+    "keyword": "comprar kalkhoff image 5+ advance 300 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16098,11 +16098,11 @@
    ]
   },
   "kalkhoff-entice-7-excite-plus-abs-800-wh-29-zoll": {
-   "name": "Kalkhoff Entice 7 Excite+ ABS 800 Wh 29 Zoll",
+   "name": "Kalkhoff Entice 7 Excite+ ABS 800 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff entice 7 excite+ abs 800 wh 29 zoll",
+    "keyword": "comprar kalkhoff entice 7 excite+ abs 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16282,11 +16282,11 @@
    ]
   },
   "kalkhoff-image-3-advance-540-wh-29-zoll": {
-   "name": "Kalkhoff Image 3 Advance 540 Wh 29 Zoll",
+   "name": "Kalkhoff Image 3 Advance 540 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 advance 540 wh 29 zoll",
+    "keyword": "comprar kalkhoff image 3 advance 540 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16334,11 +16334,11 @@
    ]
   },
   "kalkhoff-entice-3-advance-600-wh-29-zoll": {
-   "name": "Kalkhoff Entice 3 Advance 600 Wh 29 Zoll",
+   "name": "Kalkhoff Entice 3 Advance 600 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff entice 3 advance 600 wh 29 zoll",
+    "keyword": "comprar kalkhoff entice 3 advance 600 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16390,11 +16390,11 @@
    ]
   },
   "kalkhoff-image-3-excite-600-wh-29-zoll": {
-   "name": "Kalkhoff Image 3 Excite 600 Wh 29 Zoll",
+   "name": "Kalkhoff Image 3 Excite 600 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 excite 600 wh 29 zoll",
+    "keyword": "comprar kalkhoff image 3 excite 600 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16498,11 +16498,11 @@
    ]
   },
   "kalkhoff-image-3-advance-540-wh-27-5-zoll": {
-   "name": "Kalkhoff Image 3 Advance 540 Wh 27,5 Zoll",
+   "name": "Kalkhoff Image 3 Advance 540 Wh 27,5 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 advance 540 wh 27,5 zoll",
+    "keyword": "comprar kalkhoff image 3 advance 540 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16578,11 +16578,11 @@
    ]
   },
   "kalkhoff-image-5-plus-advance-kiox-500-800-wh": {
-   "name": "Kalkhoff Image 5+ Advance 500 Wh 29 Zoll",
+   "name": "Kalkhoff Image 5+ Advance 500 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 5+ advance 500 wh 29 zoll",
+    "keyword": "comprar kalkhoff image 5+ advance 500 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16630,11 +16630,11 @@
    ]
   },
   "kalkhoff-image-3-excite-600-wh-27-5-zoll": {
-   "name": "Kalkhoff Image 3 Excite 600 Wh 27,5 Zoll",
+   "name": "Kalkhoff Image 3 Excite 600 Wh 27,5 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 excite 600 wh 27,5 zoll",
+    "keyword": "comprar kalkhoff image 3 excite 600 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16710,11 +16710,11 @@
    ]
   },
   "kalkhoff-image-5-plus-move-kiox-300-800-wh": {
-   "name": "Kalkhoff Image 5+ Move 300 Wh 29 Zoll",
+   "name": "Kalkhoff Image 5+ Move 300 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff image 5+ move 300 wh 29 zoll",
+    "keyword": "comprar kalkhoff image 5+ move 300 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16766,11 +16766,11 @@
    ]
   },
   "kalkhoff-entice-3-advance-600-wh-27-5-zoll": {
-   "name": "Kalkhoff Entice 3 Advance 600 Wh 27,5 Zoll",
+   "name": "Kalkhoff Entice 3 Advance 600 Wh 27,5 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff entice 3 advance 600 wh 27,5 zoll",
+    "keyword": "comprar kalkhoff entice 3 advance 600 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -16902,11 +16902,11 @@
    ]
   },
   "kalkhoff-image-3-excite-380-600-wh-29-zoll": {
-   "name": "Kalkhoff Image 3 Excite 380 600 Wh 29 Zoll",
+   "name": "Kalkhoff Image 3 Excite 380 600 Wh 29 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 excite 380 600 wh 29 zoll",
+    "keyword": "comprar kalkhoff image 3 excite 380 600 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17034,11 +17034,11 @@
    ]
   },
   "kalkhoff-image-3-excite-380-600-wh-27-5-zoll": {
-   "name": "Kalkhoff Image 3 Excite 380 600 Wh 27,5 Zoll",
+   "name": "Kalkhoff Image 3 Excite 380 600 Wh 27,5 pulgadas",
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 excite 380 600 wh 27,5 zoll",
+    "keyword": "comprar kalkhoff image 3 excite 380 600 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17149,11 +17149,11 @@
    "faq": []
   },
   "kettler-quadriga-px5-rt-800-wh-28-zoll": {
-   "name": "Kettler Quadriga PX5 RT 800 Wh 28 Zoll",
+   "name": "Kettler Quadriga PX5 RT 800 Wh 28 pulgadas",
    "brand": "Kettler",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kettler quadriga px5 rt 800 wh 28 zoll",
+    "keyword": "comprar kettler quadriga px5 rt 800 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17205,7 +17205,7 @@
    "brand": "Kettler",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kettler town country cx11 di2",
+    "keyword": "comprar kettler town & country cx11 di2",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17257,11 +17257,11 @@
    ]
   },
   "kettler-e-comfort-p5-rt-545-wh-28-zoll": {
-   "name": "Kettler E-Comfort P5 RT 545 Wh 28 Zoll",
+   "name": "Kettler E-Comfort P5 RT 545 Wh 28 pulgadas",
    "brand": "Kettler",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kettler e-comfort p5 rt 545 wh 28 zoll",
+    "keyword": "comprar kettler e-comfort p5 rt 545 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17313,7 +17313,7 @@
    "brand": "Kettler",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kettler town country px5 fl",
+    "keyword": "comprar kettler town & country px5 fl",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17361,11 +17361,11 @@
    ]
   },
   "kettler-e-comfort-p5-rt-545-wh-26-zoll": {
-   "name": "Kettler E-Comfort P5 RT 545 Wh 26 Zoll",
+   "name": "Kettler E-Comfort P5 RT 545 Wh 26 pulgadas",
    "brand": "Kettler",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kettler e-comfort p5 rt 545 wh 26 zoll",
+    "keyword": "comprar kettler e-comfort p5 rt 545 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17469,7 +17469,7 @@
    "brand": "Kettler",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kettler town country cx11 di2-720wh",
+    "keyword": "comprar kettler town & country cx11 di2-720wh",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17514,11 +17514,11 @@
    "faq": []
   },
   "kettler-quadriga-px5-rt-600-wh-28-zoll": {
-   "name": "Kettler Quadriga PX5 RT 600 Wh 28 Zoll",
+   "name": "Kettler Quadriga PX5 RT 600 Wh 28 pulgadas",
    "brand": "Kettler",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kettler quadriga px5 rt 600 wh 28 zoll",
+    "keyword": "comprar kettler quadriga px5 rt 600 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17566,11 +17566,11 @@
    ]
   },
   "kettler-e-comfort-px5-rt-800-wh-28-zoll": {
-   "name": "Kettler E-Comfort PX5 RT 800 Wh 28 Zoll",
+   "name": "Kettler E-Comfort PX5 RT 800 Wh 28 pulgadas",
    "brand": "Kettler",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kettler e-comfort px5 rt 800 wh 28 zoll",
+    "keyword": "comprar kettler e-comfort px5 rt 800 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -17594,11 +17594,11 @@
    ]
   },
   "kettler-e-comfort-px5-rt-800-wh-26-zoll": {
-   "name": "Kettler E-Comfort PX5 RT 800 Wh 26 Zoll",
+   "name": "Kettler E-Comfort PX5 RT 800 Wh 26 pulgadas",
    "brand": "Kettler",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kettler e-comfort px5 rt 800 wh 26 zoll",
+    "keyword": "comprar kettler e-comfort px5 rt 800 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -21865,11 +21865,11 @@
    ]
   },
   "raymon-durok-pro-800-wh-29-zoll": {
-   "name": "Raymon Durok Pro 800 Wh 29 Zoll",
+   "name": "Raymon Durok Pro 800 Wh 29 pulgadas",
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon durok pro 800 wh 29 zoll",
+    "keyword": "comprar raymon durok pro 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22225,11 +22225,11 @@
    ]
   },
   "raymon-durok-pro-800-wh-27-5-zoll": {
-   "name": "Raymon Durok Pro 800 Wh 27,5 Zoll",
+   "name": "Raymon Durok Pro 800 Wh 27,5 pulgadas",
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon durok pro 800 wh 27,5 zoll",
+    "keyword": "comprar raymon durok pro 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22301,11 +22301,11 @@
    ]
   },
   "raymon-zorq-pure-504-wh-29-zoll": {
-   "name": "Raymon Zorq Pure 504 Wh 29 Zoll",
+   "name": "Raymon Zorq Pure 504 Wh 29 pulgadas",
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon zorq pure 504 wh 29 zoll",
+    "keyword": "comprar raymon zorq pure 504 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22377,11 +22377,11 @@
    ]
   },
   "raymon-durok-comp-800-wh-29-zoll": {
-   "name": "Raymon Durok Comp 800 Wh 29 Zoll",
+   "name": "Raymon Durok Comp 800 Wh 29 pulgadas",
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon durok comp 800 wh 29 zoll",
+    "keyword": "comprar raymon durok comp 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22605,11 +22605,11 @@
    ]
   },
   "raymon-durok-comp-800-wh-27-5-zoll": {
-   "name": "Raymon Durok Comp 800 Wh 27,5 Zoll",
+   "name": "Raymon Durok Comp 800 Wh 27,5 pulgadas",
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon durok comp 800 wh 27,5 zoll",
+    "keyword": "comprar raymon durok comp 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22757,11 +22757,11 @@
    ]
   },
   "raymon-zorq-pure-504-wh-27-5-zoll": {
-   "name": "Raymon Zorq Pure 504 Wh 27,5 Zoll",
+   "name": "Raymon Zorq Pure 504 Wh 27,5 pulgadas",
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon zorq pure 504 wh 27,5 zoll",
+    "keyword": "comprar raymon zorq pure 504 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22837,7 +22837,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller swing5 silent",
+    "keyword": "comprar riese & müller swing5 silent",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22889,7 +22889,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo5 vario",
+    "keyword": "comprar riese & müller nevo5 vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22941,7 +22941,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 rohloff",
+    "keyword": "comprar riese & müller charger5 rohloff",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -22969,7 +22969,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo5 rohloff",
+    "keyword": "comprar riese & müller nevo5 rohloff",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23021,7 +23021,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 vario core",
+    "keyword": "comprar riese & müller charger5 vario core",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23045,11 +23045,11 @@
    ]
   },
   "riese-und-mueller-nevo5-vario-core-600-wh-27-5-zoll": {
-   "name": "Riese & Müller Nevo5 vario CORE 600 Wh 27,5 Zoll",
+   "name": "Riese & Müller Nevo5 vario CORE 600 Wh 27,5 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo5 vario core 600 wh 27,5 zoll",
+    "keyword": "comprar riese & müller nevo5 vario core 600 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23101,7 +23101,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 pinion",
+    "keyword": "comprar riese & müller charger5 pinion",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23129,7 +23129,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo5 pinion",
+    "keyword": "comprar riese & müller nevo5 pinion",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23177,11 +23177,11 @@
    ]
   },
   "riese-und-mueller-swing5-ruecktritt-500-wh-28-zoll": {
-   "name": "Riese & Müller Swing5 rücktritt 500 Wh 28 Zoll",
+   "name": "Riese & Müller Swing5 rücktritt 500 Wh 28 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller swing5 rucktritt 500 wh 28 zoll",
+    "keyword": "comprar riese & müller swing5 rücktritt 500 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23233,7 +23233,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller swing5 vario",
+    "keyword": "comprar riese & müller swing5 vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23281,11 +23281,11 @@
    ]
   },
   "riese-und-mueller-nevo5-touring-core-600-wh-27-5-zoll": {
-   "name": "Riese & Müller Nevo5 touring CORE 600 Wh 27,5 Zoll",
+   "name": "Riese & Müller Nevo5 touring CORE 600 Wh 27,5 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller nevo5 touring core 600 wh 27,5 zoll",
+    "keyword": "comprar riese & müller nevo5 touring core 600 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23313,7 +23313,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 touring",
+    "keyword": "comprar riese & müller charger5 touring",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23341,7 +23341,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller culture touring",
+    "keyword": "comprar riese & müller culture touring",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23365,11 +23365,11 @@
    ]
   },
   "riese-und-mueller-nevo5-touring-core-600-wh-28-zoll": {
-   "name": "Riese & Müller Nevo5 touring CORE 600 Wh 28 Zoll",
+   "name": "Riese & Müller Nevo5 touring CORE 600 Wh 28 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller nevo5 touring core 600 wh 28 zoll",
+    "keyword": "comprar riese & müller nevo5 touring core 600 wh 28 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23397,7 +23397,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo5 core",
+    "keyword": "comprar riese & müller nevo5 core",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23449,7 +23449,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo4 gt vario",
+    "keyword": "comprar riese & müller nevo4 gt vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23501,7 +23501,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger4 mixte gt vario",
+    "keyword": "comprar riese & müller charger4 mixte gt vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23529,7 +23529,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger4 gt touring",
+    "keyword": "comprar riese & müller charger4 gt touring",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23557,7 +23557,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger4 gt vario",
+    "keyword": "comprar riese & müller charger4 gt vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23585,7 +23585,7 @@
    "brand": "Riese & Müller",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar riese muller multitinker2 family",
+    "keyword": "comprar riese & müller multitinker2 family",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23606,7 +23606,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller swing4 silent",
+    "keyword": "comprar riese & müller swing4 silent",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23658,7 +23658,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo5 automatic",
+    "keyword": "comprar riese & müller nevo5 automatic",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23710,7 +23710,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller delite5 rohloff",
+    "keyword": "comprar riese & müller delite5 rohloff",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23738,7 +23738,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller homage5 pinion",
+    "keyword": "comprar riese & müller homage5 pinion",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23786,11 +23786,11 @@
    ]
   },
   "riese-und-mueller-nevo4-gt-touring-625-wh-26-zoll": {
-   "name": "Riese & Müller Nevo4 GT touring 625 Wh 26 Zoll",
+   "name": "Riese & Müller Nevo4 GT touring 625 Wh 26 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller nevo4 gt touring 625 wh 26 zoll",
+    "keyword": "comprar riese & müller nevo4 gt touring 625 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23818,7 +23818,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller culture mixte vario",
+    "keyword": "comprar riese & müller culture mixte vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23870,7 +23870,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller swing4 vario",
+    "keyword": "comprar riese & müller swing4 vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23922,7 +23922,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 mixte vario core",
+    "keyword": "comprar riese & müller charger5 mixte vario core",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23950,7 +23950,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller nevo4 touring",
+    "keyword": "comprar riese & müller nevo4 touring",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -23978,7 +23978,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller culture mixte touring",
+    "keyword": "comprar riese & müller culture mixte touring",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24006,7 +24006,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger4 mixte gt touring",
+    "keyword": "comprar riese & müller charger4 mixte gt touring",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24030,11 +24030,11 @@
    ]
   },
   "riese-und-mueller-nevo4-gt-touring-750-wh-27-5-zoll": {
-   "name": "Riese & Müller Nevo4 GT touring 750 Wh 27,5 Zoll",
+   "name": "Riese & Müller Nevo4 GT touring 750 Wh 27,5 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller nevo4 gt touring 750 wh 27,5 zoll",
+    "keyword": "comprar riese & müller nevo4 gt touring 750 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24062,7 +24062,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 touring core",
+    "keyword": "comprar riese & müller charger5 touring core",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24090,7 +24090,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller culture vario",
+    "keyword": "comprar riese & müller culture vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24142,7 +24142,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 mixte vario",
+    "keyword": "comprar riese & müller charger5 mixte vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24170,7 +24170,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller charger5 mixte touring",
+    "keyword": "comprar riese & müller charger5 mixte touring",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24194,11 +24194,11 @@
    ]
   },
   "riese-und-mueller-nevo5-vario-core-720-wh-27-5-zoll": {
-   "name": "Riese & Müller Nevo5 vario CORE 720 Wh 27,5 Zoll",
+   "name": "Riese & Müller Nevo5 vario CORE 720 Wh 27,5 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller nevo5 vario core 720 wh 27,5 zoll",
+    "keyword": "comprar riese & müller nevo5 vario core 720 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24250,7 +24250,7 @@
    "brand": "Riese & Müller",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar riese muller multicharger3 family",
+    "keyword": "comprar riese & müller multicharger3 family",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24271,7 +24271,7 @@
    "brand": "Riese & Müller",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar riese muller multicharger3 vario",
+    "keyword": "comprar riese & müller multicharger3 vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24292,7 +24292,7 @@
    "brand": "Riese & Müller",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar riese muller multicharger3 mixte family",
+    "keyword": "comprar riese & müller multicharger3 mixte family",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24309,11 +24309,11 @@
    "faq": []
   },
   "riese-und-mueller-swing5-ruecktritt-500-wh-26-zoll": {
-   "name": "Riese & Müller Swing5 rücktritt 500 Wh 26 Zoll",
+   "name": "Riese & Müller Swing5 rücktritt 500 Wh 26 pulgadas",
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller swing5 rucktritt 500 wh 26 zoll",
+    "keyword": "comprar riese & müller swing5 rücktritt 500 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24365,7 +24365,7 @@
    "brand": "Riese & Müller",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar riese muller superdelite5 rohloff",
+    "keyword": "comprar riese & müller superdelite5 rohloff",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -24393,7 +24393,7 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese muller homage5 vario",
+    "keyword": "comprar riese & müller homage5 vario",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -26014,11 +26014,11 @@
    ]
   },
   "specialized-turbo-vado-3-evo-4-0-840-wh-29": {
-   "name": "Specialized Turbo Vado 3 EVO 4.0 840 Wh 27,5 Zoll",
+   "name": "Specialized Turbo Vado 3 EVO 4.0 840 Wh 27,5 pulgadas",
    "brand": "Specialized",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar specialized turbo vado 3 evo 4.0 840 wh 27,5 zoll",
+    "keyword": "comprar specialized turbo vado 3 evo 4.0 840 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -26374,11 +26374,11 @@
    ]
   },
   "trek-powerfly-plus-4-gen-5-800-wh-29-zoll": {
-   "name": "Trek Powerfly+ 4 Gen 5 800 Wh 29 Zoll",
+   "name": "Trek Powerfly+ 4 Gen 5 800 Wh 29 pulgadas",
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek powerfly+ 4 gen 5 800 wh 29 zoll",
+    "keyword": "comprar trek powerfly+ 4 gen 5 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -26906,11 +26906,11 @@
    ]
   },
   "trek-powerfly-fs-plus-4-equipped-gen-5-800-wh-29-zoll": {
-   "name": "Trek Powerfly FS+ 4 Equipped Gen 5 800 Wh 29 Zoll",
+   "name": "Trek Powerfly FS+ 4 Equipped Gen 5 800 Wh 29 pulgadas",
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek powerfly fs+ 4 equipped gen 5 800 wh 29 zoll",
+    "keyword": "comprar trek powerfly fs+ 4 equipped gen 5 800 wh 29 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -27134,11 +27134,11 @@
    ]
   },
   "trek-powerfly-plus-4-gen-5-800-wh-27-5-zoll": {
-   "name": "Trek Powerfly+ 4 Gen 5 800 Wh 27,5 Zoll",
+   "name": "Trek Powerfly+ 4 Gen 5 800 Wh 27,5 pulgadas",
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek powerfly+ 4 gen 5 800 wh 27,5 zoll",
+    "keyword": "comprar trek powerfly+ 4 gen 5 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -27210,11 +27210,11 @@
    ]
   },
   "trek-powerfly-fs-plus-4-equipped-gen-5-800-wh-27-5-zoll": {
-   "name": "Trek Powerfly FS+ 4 Equipped Gen 5 800 Wh 27,5 Zoll",
+   "name": "Trek Powerfly FS+ 4 Equipped Gen 5 800 Wh 27,5 pulgadas",
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek powerfly fs+ 4 equipped gen 5 800 wh 27,5 zoll",
+    "keyword": "comprar trek powerfly fs+ 4 equipped gen 5 800 wh 27,5 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -27880,11 +27880,11 @@
    ]
   },
   "urban-arrow-familynext-advanced-belt-800-wh-26-zoll": {
-   "name": "Urban Arrow FamilyNext Advanced Belt 800 Wh 26 Zoll",
+   "name": "Urban Arrow FamilyNext Advanced Belt 800 Wh 26 pulgadas",
    "brand": "Urban Arrow",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar urban arrow familynext advanced belt 800 wh 26 zoll",
+    "keyword": "comprar urban arrow familynext advanced belt 800 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -27985,11 +27985,11 @@
    "faq": []
   },
   "urban-arrow-familynext-pro-plus-100nm-545-wh-26-zoll": {
-   "name": "Urban Arrow FamilyNext Pro+ 100Nm 545 Wh 26 Zoll",
+   "name": "Urban Arrow FamilyNext Pro+ 100Nm 545 Wh 26 pulgadas",
    "brand": "Urban Arrow",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar urban arrow familynext pro+ 100nm 545 wh 26 zoll",
+    "keyword": "comprar urban arrow familynext pro+ 100nm 545 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -28006,11 +28006,11 @@
    "faq": []
   },
   "urban-arrow-familynext-advanced-belt-400-wh-26-zoll": {
-   "name": "Urban Arrow FamilyNext Advanced Belt 400 Wh 26 Zoll",
+   "name": "Urban Arrow FamilyNext Advanced Belt 400 Wh 26 pulgadas",
    "brand": "Urban Arrow",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar urban arrow familynext advanced belt 400 wh 26 zoll",
+    "keyword": "comprar urban arrow familynext advanced belt 400 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -28048,11 +28048,11 @@
    "faq": []
   },
   "urban-arrow-breeze-545-wh-26-zoll": {
-   "name": "Urban Arrow Breeze 545 Wh 26 Zoll",
+   "name": "Urban Arrow Breeze 545 Wh 26 pulgadas",
    "brand": "Urban Arrow",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar urban arrow breeze 545 wh 26 zoll",
+    "keyword": "comprar urban arrow breeze 545 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -28069,11 +28069,11 @@
    "faq": []
   },
   "urban-arrow-breeze-800-wh-26-zoll": {
-   "name": "Urban Arrow Breeze 800 Wh 26 Zoll",
+   "name": "Urban Arrow Breeze 800 Wh 26 pulgadas",
    "brand": "Urban Arrow",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar urban arrow breeze 800 wh 26 zoll",
+    "keyword": "comprar urban arrow breeze 800 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -28090,11 +28090,11 @@
    "faq": []
   },
   "urban-arrow-familynext-pro-plus-100nm-800-wh-26-zoll": {
-   "name": "Urban Arrow FamilyNext Pro+ 100Nm 800 Wh 26 Zoll",
+   "name": "Urban Arrow FamilyNext Pro+ 100Nm 800 Wh 26 pulgadas",
    "brand": "Urban Arrow",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar urban arrow familynext pro+ 100nm 800 wh 26 zoll",
+    "keyword": "comprar urban arrow familynext pro+ 100nm 800 wh 26 pulgadas",
     "intent": "T",
     "volume": 0,
     "kd": null,
@@ -49280,6 +49280,1946 @@
      "kd": 17
     }
    ]
+  },
+  "abus-iven-kettenschloss-140-cm": {
+   "name": "ABUS IVEN Candado de cadena 8210, 140 cm",
+   "brand": "ABUS",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar abus iven candado de cadena 8210, 140 cm",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "candado bicicleta",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 27
+    },
+    {
+     "keyword": "candado para bicicleta",
+     "intent": "C",
+     "volume": 880,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bici",
+     "intent": "T",
+     "volume": 880,
+     "kd": 10
+    },
+    {
+     "keyword": "candado para bicis",
+     "intent": "C",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bicicleta",
+     "intent": "C",
+     "volume": 480,
+     "kd": 24
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "candados para bicis",
+     "intent": "I",
+     "volume": 590,
+     "kd": 20
+    },
+    {
+     "keyword": "candado de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 17
+    },
+    {
+     "keyword": "candado de bici",
+     "intent": "I",
+     "volume": 390,
+     "kd": 18
+    },
+    {
+     "keyword": "candado de bicis",
+     "intent": "I",
+     "volume": 390,
+     "kd": 23
+    },
+    {
+     "keyword": "candados para bicicletas",
+     "intent": "C",
+     "volume": 390,
+     "kd": 18
+    }
+   ]
+  },
+  "abus-iven-kettenschloss-85-cm": {
+   "name": "ABUS IVEN Candado de cadena 8210, 85 cm",
+   "brand": "ABUS",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar abus iven candado de cadena 8210, 85 cm",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "candado bicicleta",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 27
+    },
+    {
+     "keyword": "candado para bicicleta",
+     "intent": "C",
+     "volume": 880,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bici",
+     "intent": "T",
+     "volume": 880,
+     "kd": 10
+    },
+    {
+     "keyword": "candado para bicis",
+     "intent": "C",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bicicleta",
+     "intent": "C",
+     "volume": 480,
+     "kd": 24
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "candados para bicis",
+     "intent": "I",
+     "volume": 590,
+     "kd": 20
+    },
+    {
+     "keyword": "candado de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 17
+    },
+    {
+     "keyword": "candado de bici",
+     "intent": "I",
+     "volume": 390,
+     "kd": 18
+    },
+    {
+     "keyword": "candado de bicis",
+     "intent": "I",
+     "volume": 390,
+     "kd": 23
+    },
+    {
+     "keyword": "candados para bicicletas",
+     "intent": "C",
+     "volume": 390,
+     "kd": 18
+    }
+   ]
+  },
+  "abus-rahmenschloss": {
+   "name": "ABUS Candado de cuadro",
+   "brand": "ABUS",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar abus candado de cuadro",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "candado bicicleta",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 27
+    },
+    {
+     "keyword": "candado para bicicleta",
+     "intent": "C",
+     "volume": 880,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bici",
+     "intent": "T",
+     "volume": 880,
+     "kd": 10
+    },
+    {
+     "keyword": "candado para bicis",
+     "intent": "C",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bicicleta",
+     "intent": "C",
+     "volume": 480,
+     "kd": 24
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "candados para bicis",
+     "intent": "I",
+     "volume": 590,
+     "kd": 20
+    },
+    {
+     "keyword": "candado de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 17
+    },
+    {
+     "keyword": "candado de bici",
+     "intent": "I",
+     "volume": 390,
+     "kd": 18
+    },
+    {
+     "keyword": "candado de bicis",
+     "intent": "I",
+     "volume": 390,
+     "kd": 23
+    },
+    {
+     "keyword": "candados para bicicletas",
+     "intent": "C",
+     "volume": 390,
+     "kd": 18
+    }
+   ]
+  },
+  "abus-faltschloss": {
+   "name": "ABUS Candado plegable",
+   "brand": "ABUS",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar abus candado plegable",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "candado bicicleta",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 27
+    },
+    {
+     "keyword": "candado para bicicleta",
+     "intent": "C",
+     "volume": 880,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bici",
+     "intent": "T",
+     "volume": 880,
+     "kd": 10
+    },
+    {
+     "keyword": "candado para bicis",
+     "intent": "C",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "candados bicicleta",
+     "intent": "C",
+     "volume": 480,
+     "kd": 24
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "candados para bicis",
+     "intent": "I",
+     "volume": 590,
+     "kd": 20
+    },
+    {
+     "keyword": "candado de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 17
+    },
+    {
+     "keyword": "candado de bici",
+     "intent": "I",
+     "volume": 390,
+     "kd": 18
+    },
+    {
+     "keyword": "candado de bicis",
+     "intent": "I",
+     "volume": 390,
+     "kd": 23
+    },
+    {
+     "keyword": "candados para bicicletas",
+     "intent": "C",
+     "volume": 390,
+     "kd": 18
+    }
+   ]
+  },
+  "tenways-universal-handyhalterung": {
+   "name": "Tenways Universal Soporte de móvil",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways universal soporte de móvil",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-eh20-smart-helm": {
+   "name": "Tenways EH20 Smart Casco",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways eh20 smart casco",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "cascos bicicleta",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 29
+    },
+    {
+     "keyword": "casco de bicicleta",
+     "intent": "C",
+     "volume": 1900,
+     "kd": 29
+    },
+    {
+     "keyword": "casco para la bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 25
+    },
+    {
+     "keyword": "cascos bicis",
+     "intent": "T",
+     "volume": 260,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "casco de bici",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 25
+    },
+    {
+     "keyword": "cascos de bicicleta",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 30
+    },
+    {
+     "keyword": "casco para bici",
+     "intent": "I",
+     "volume": 590,
+     "kd": 25
+    },
+    {
+     "keyword": "cascos para bici",
+     "intent": "I",
+     "volume": 590,
+     "kd": 28
+    },
+    {
+     "keyword": "casco para la bicicleta",
+     "intent": "I",
+     "volume": 590,
+     "kd": 25
+    }
+   ]
+  },
+  "tenways-elektrische-luftpumpe": {
+   "name": "Tenways Bomba de aire eléctrica",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways bomba de aire eléctrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "tenways-gepaecktasche": {
+   "name": "Tenways Alforja",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways alforja",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "alforja bicicleta",
+     "intent": "T",
+     "volume": 590,
+     "kd": 16
+    },
+    {
+     "keyword": "alforja bici",
+     "intent": "T",
+     "volume": 480,
+     "kd": 15
+    },
+    {
+     "keyword": "bolsa bici",
+     "intent": "T",
+     "volume": 390,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "alforjas bicicleta",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas alforjas",
+     "intent": "I",
+     "volume": 880,
+     "kd": 17
+    },
+    {
+     "keyword": "cesta bicicleta",
+     "intent": "I",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "bolsa bicicleta",
+     "intent": "I",
+     "volume": 590,
+     "kd": 19
+    },
+    {
+     "keyword": "alforjas para la bici",
+     "intent": "I",
+     "volume": 480,
+     "kd": 11
+    }
+   ]
+  },
+  "tenways-gepaecktasche-m": {
+   "name": "Tenways Alforja M",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways alforja m",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "alforja bicicleta",
+     "intent": "T",
+     "volume": 590,
+     "kd": 16
+    },
+    {
+     "keyword": "alforja bici",
+     "intent": "T",
+     "volume": 480,
+     "kd": 15
+    },
+    {
+     "keyword": "bolsa bici",
+     "intent": "T",
+     "volume": 390,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "alforjas bicicleta",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas alforjas",
+     "intent": "I",
+     "volume": 880,
+     "kd": 17
+    },
+    {
+     "keyword": "cesta bicicleta",
+     "intent": "I",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "bolsa bicicleta",
+     "intent": "I",
+     "volume": 590,
+     "kd": 19
+    },
+    {
+     "keyword": "alforjas para la bici",
+     "intent": "I",
+     "volume": 480,
+     "kd": 11
+    }
+   ]
+  },
+  "tenways-gepaecktasche-l": {
+   "name": "Tenways Alforja L",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways alforja l",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "alforja bicicleta",
+     "intent": "T",
+     "volume": 590,
+     "kd": 16
+    },
+    {
+     "keyword": "alforja bici",
+     "intent": "T",
+     "volume": 480,
+     "kd": 15
+    },
+    {
+     "keyword": "bolsa bici",
+     "intent": "T",
+     "volume": 390,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "alforjas bicicleta",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas alforjas",
+     "intent": "I",
+     "volume": 880,
+     "kd": 17
+    },
+    {
+     "keyword": "cesta bicicleta",
+     "intent": "I",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "bolsa bicicleta",
+     "intent": "I",
+     "volume": 590,
+     "kd": 19
+    },
+    {
+     "keyword": "alforjas para la bici",
+     "intent": "I",
+     "volume": 480,
+     "kd": 11
+    }
+   ]
+  },
+  "tenways-huefttasche": {
+   "name": "Tenways Riñonera",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways riñonera",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-regenschutz": {
+   "name": "Tenways Cubierta de lluvia para bicicleta eléctrica de carga",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cubierta de lluvia para bicicleta eléctrica de carga",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-kindersitz-mik-hd": {
+   "name": "Tenways Silla infantil MIK HD",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways silla infantil mik hd",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo009-gepaecktraeger-hinten": {
+   "name": "Tenways CGO009 Portaequipajes trasero",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo009 portaequipajes trasero",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo009-gepaecktraeger-vorne": {
+   "name": "Tenways CGO009 Portaequipajes delantero",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo009 portaequipajes delantero",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo-compact-gepaecktraeger-hinten": {
+   "name": "Tenways CGO COMPACT Portaequipajes trasero",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo compact portaequipajes trasero",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-ago-air-gepaecktraeger": {
+   "name": "Tenways AGO AIR Portaequipajes",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways ago air portaequipajes",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-ago-x-gepaecktraeger-hinten": {
+   "name": "Tenways AGO X Portaequipajes trasero",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways ago x portaequipajes trasero",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo600-gepaecktraeger": {
+   "name": "Tenways CGO600 Portaequipajes",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo600 portaequipajes",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo600-schutzbleche": {
+   "name": "Tenways CGO600 Guardabarros",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo600 guardabarros",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-ago-air-schutzbleche": {
+   "name": "Tenways AGO AIR Guardabarros",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways ago air guardabarros",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo009-schutzbleche": {
+   "name": "Tenways CGO009 Guardabarros",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo009 guardabarros",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-ago-x-schutzbleche": {
+   "name": "Tenways AGO X Guardabarros",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways ago x guardabarros",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo600-seitenstaender": {
+   "name": "Tenways CGO600 Caballete lateral",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo600 caballete lateral",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-ago-air-seitenstaender": {
+   "name": "Tenways AGO AIR Caballete lateral",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways ago air caballete lateral",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tenways-cgo009-seitenstaender": {
+   "name": "Tenways CGO009 Caballete lateral",
+   "brand": "Tenways",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tenways cgo009 caballete lateral",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "reelight-stadium-bike-licht": {
+   "name": "Reelight STADIUM Luz de bicicleta",
+   "brand": "Reelight",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar reelight stadium luz de bicicleta",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "luces bicicleta",
+     "intent": "C",
+     "volume": 1000,
+     "kd": 23
+    },
+    {
+     "keyword": "luz bici",
+     "intent": "T",
+     "volume": 720,
+     "kd": 23
+    },
+    {
+     "keyword": "luz para bici",
+     "intent": "T",
+     "volume": 720,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "luz bicicleta",
+     "intent": "I",
+     "volume": 880,
+     "kd": 14
+    },
+    {
+     "keyword": "luz para bicicleta",
+     "intent": "I",
+     "volume": 720,
+     "kd": 21
+    },
+    {
+     "keyword": "luces bici",
+     "intent": "I",
+     "volume": 720,
+     "kd": 20
+    },
+    {
+     "keyword": "luces para bici",
+     "intent": "I",
+     "volume": 720,
+     "kd": 14
+    },
+    {
+     "keyword": "luces para bicicletas",
+     "intent": "I",
+     "volume": 590,
+     "kd": 18
+    }
+   ]
+  },
+  "lezyne-smart-grip-handyhalterung": {
+   "name": "Lezyne Smart Grip Soporte de móvil",
+   "brand": "Lezyne",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar lezyne smart grip soporte de móvil",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "quad-lock-lenker-vorbau-halterung": {
+   "name": "Quad Lock Soporte para manillar y potencia",
+   "brand": "Quad Lock",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar quad lock soporte para manillar y potencia",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "quad-lock-out-front-halterung": {
+   "name": "Quad Lock Soporte Out Front",
+   "brand": "Quad Lock",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar quad lock soporte out front",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "quad-lock-bike-kit-universal": {
+   "name": "Quad Lock Bike Kit Universal",
+   "brand": "Quad Lock",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar quad lock bike kit universal",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "quad-lock-bike-kit-iphone": {
+   "name": "Quad Lock Bike Kit para iPhone",
+   "brand": "Quad Lock",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar quad lock bike kit para iphone",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "soporte bici",
+     "intent": "T",
+     "volume": 1000,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "soporte bicicleta",
+     "intent": "I",
+     "volume": 1900,
+     "kd": 23
+    },
+    {
+     "keyword": "soporte para la bici",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 13
+    },
+    {
+     "keyword": "soporte movil bici",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 14
+    },
+    {
+     "keyword": "soporte para bicicleta",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 24
+    },
+    {
+     "keyword": "soporte movil bicicleta",
+     "intent": "I",
+     "volume": 1000,
+     "kd": 13
+    }
+   ]
+  },
+  "quad-lock-vibrationsdaempfer": {
+   "name": "Quad Lock Amortiguador de vibraciones",
+   "brand": "Quad Lock",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar quad lock amortiguador de vibraciones",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "quad-lock-wasserdichter-ladekopf": {
+   "name": "Quad Lock Cabezal de carga impermeable",
+   "brand": "Quad Lock",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar quad lock cabezal de carga impermeable",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "bbb-dualpressure-minipumpe": {
+   "name": "BBB Dualpressure Minibomba",
+   "brand": "BBB",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar bbb dualpressure minibomba",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "lezyne-sv-pro-7-multitool": {
+   "name": "Lezyne SV Pro 7 Multitool",
+   "brand": "Lezyne",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar lezyne sv pro 7 multitool",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "lezyne-co2-reparaturset": {
+   "name": "Lezyne CO2 Kit de reparación",
+   "brand": "Lezyne",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar lezyne co2 kit de reparación",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "tip-top-flickzeug-set": {
+   "name": "Tip Top Kit de parches",
+   "brand": "Tip Top",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar tip top kit de parches",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "finish-line-dry-lube-120-ml": {
+   "name": "Finish Line Dry Lube 120 ml",
+   "brand": "Finish Line",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar finish line dry lube 120 ml",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "finish-line-wet-lube-120-ml": {
+   "name": "Finish Line Wet Lube 120 ml",
+   "brand": "Finish Line",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar finish line wet lube 120 ml",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-dark-energy-kettenwachs": {
+   "name": "Muc-Off Dark Energy Cera para cadena",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off dark energy cera para cadena",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-reinigungs-und-schmierset": {
+   "name": "Muc-Off Kit de limpieza y lubricación",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off kit de limpieza y lubricación",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-bam-pannenreparatur": {
+   "name": "Muc-Off B.A.M! reparación de pinchazos",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off b.a.m! reparación de pinchazos",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-buersten-set-3-in-1": {
+   "name": "Muc-Off Set de cepillos 3 en 1",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off set de cepillos 3 en 1",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-schaumspruehr-set": {
+   "name": "Muc-Off Set pulverizador de espuma",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off set pulverizador de espuma",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "lezyne-m-caddy-satteltasche": {
+   "name": "Lezyne M-Caddy Bolsa de sillín",
+   "brand": "Lezyne",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar lezyne m-caddy bolsa de sillín",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "alforja bicicleta",
+     "intent": "T",
+     "volume": 590,
+     "kd": 16
+    },
+    {
+     "keyword": "alforja bici",
+     "intent": "T",
+     "volume": 480,
+     "kd": 15
+    },
+    {
+     "keyword": "bolsa bici",
+     "intent": "T",
+     "volume": 390,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "alforjas bicicleta",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas alforjas",
+     "intent": "I",
+     "volume": 880,
+     "kd": 17
+    },
+    {
+     "keyword": "cesta bicicleta",
+     "intent": "I",
+     "volume": 880,
+     "kd": 11
+    },
+    {
+     "keyword": "bolsa bicicleta",
+     "intent": "I",
+     "volume": 590,
+     "kd": 19
+    },
+    {
+     "keyword": "alforjas para la bici",
+     "intent": "I",
+     "volume": 480,
+     "kd": 11
+    }
+   ]
+  },
+  "crane-e-ne-fahrradklingel": {
+   "name": "Crane E-NE Timbre de bicicleta",
+   "brand": "Crane",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crane e-ne timbre de bicicleta",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crane-mini-karen-fahrradklingel": {
+   "name": "Crane Mini Karen Timbre de bicicleta",
+   "brand": "Crane",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crane mini karen timbre de bicicleta",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crane-mini-suzu-fahrradklingel": {
+   "name": "Crane Mini Suzu Timbre de bicicleta",
+   "brand": "Crane",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crane mini suzu timbre de bicicleta",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "basil-portland-fahrradklingel-messing": {
+   "name": "Basil Portland Timbre de bicicleta Latón",
+   "brand": "Basil",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar basil portland timbre de bicicleta latón",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "garmin-edge-540": {
+   "name": "Garmin Edge 540 Ciclocomputador GPS",
+   "brand": "Garmin",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar garmin edge 540 ciclocomputador gps",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "garmin-edge-840": {
+   "name": "Garmin Edge 840 Ciclocomputador GPS",
+   "brand": "Garmin",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar garmin edge 840 ciclocomputador gps",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "garmin-edge-1050": {
+   "name": "Garmin Edge 1050 Ciclocomputador GPS",
+   "brand": "Garmin",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar garmin edge 1050 ciclocomputador gps",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "garmin-edge-mtb": {
+   "name": "Garmin Edge MTB Ciclocomputador GPS",
+   "brand": "Garmin",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar garmin edge mtb ciclocomputador gps",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "wahoo-elemnt-bolt-3": {
+   "name": "Wahoo ELEMNT BOLT 3 Ciclocomputador GPS",
+   "brand": "Wahoo",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar wahoo elemnt bolt 3 ciclocomputador gps",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-fidlock-twist-trinkflasche-600-ml-mit-halter": {
+   "name": "Muc-Off x Fidlock Twist Trinkflasche 600 ml mit Halter",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off x fidlock twist trinkflasche 600 ml mit halter",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-fidlock-twist-trinkflasche-450-ml-mit-halter": {
+   "name": "Muc-Off x Fidlock Twist Trinkflasche 450 ml mit Halter",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off x fidlock twist trinkflasche 450 ml mit halter",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-elite-fly-trinkflasche": {
+   "name": "Muc-Off x Elite Fly Trinkflasche",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off x elite fly trinkflasche",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-tool-bottle-werkzeugflasche": {
+   "name": "Muc-Off Tool Bottle Werkzeugflasche",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off tool bottle werkzeugflasche",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crankbrothers-bc2-flaschenhalter": {
+   "name": "Crankbrothers BC2 Flaschenhalter",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers bc2 flaschenhalter",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crankbrothers-stamp-1-gen-2-large-flatpedale": {
+   "name": "Crankbrothers Stamp 1 Gen 2 Large Flatpedale",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers stamp 1 gen 2 large flatpedale",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crankbrothers-stamp-7-large-flatpedale": {
+   "name": "Crankbrothers Stamp 7 Large Flatpedale",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers stamp 7 large flatpedale",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crankbrothers-mallet-enduro-klickpedale": {
+   "name": "Crankbrothers Mallet Enduro Klickpedale",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers mallet enduro klickpedale",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crankbrothers-eggbeater-3-klickpedale": {
+   "name": "Crankbrothers Eggbeater 3 Klickpedale",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers eggbeater 3 klickpedale",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "crankbrothers-double-shot-2-hybridpedale": {
+   "name": "Crankbrothers Double Shot 2 Hybridpedale",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers double shot 2 hybridpedale",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "muc-off-airmach-elektrischer-mini-inflator-pro": {
+   "name": "Muc-Off AirMach Mini inflador eléctrico Pro",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off airmach mini inflador eléctrico pro",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "muc-off-airmach-elektrischer-inflator-pro-max": {
+   "name": "Muc-Off AirMach Inflador eléctrico Pro Max",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off airmach inflador eléctrico pro max",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "muc-off-airmach-carbon-handpumpe": {
+   "name": "Muc-Off AirMach Bomba de mano de carbono",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off airmach bomba de mano de carbono",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "muc-off-airmach-mini-handpumpe": {
+   "name": "Muc-Off AirMach Mini bomba de mano",
+   "brand": "Muc-Off",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar muc-off airmach mini bomba de mano",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "crankbrothers-klic-hv-handpumpe-mit-pluggingtool": {
+   "name": "Crankbrothers Klic HV Bomba de mano con herramienta plug",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers klic hv bomba de mano con herramienta plug",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "crankbrothers-klic-standpumpe-analog": {
+   "name": "Crankbrothers Klic Standpumpe analog",
+   "brand": "Crankbrothers",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar crankbrothers klic standpumpe analog",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [
+    {
+     "keyword": "inflador bicicletas",
+     "intent": "T",
+     "volume": 590,
+     "kd": 22
+    },
+    {
+     "keyword": "inflador bici",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "bomba bici",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "inflador de bicicleta",
+     "intent": "T",
+     "volume": 390,
+     "kd": 25
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bomba bicicleta",
+     "intent": "I",
+     "volume": 480,
+     "kd": 22
+    }
+   ]
+  },
+  "agu-langarm-regenponcho-urban-outdoor": {
+   "name": "AGU Poncho de lluvia de manga larga Urban Outdoor",
+   "brand": "AGU",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar agu poncho de lluvia de manga larga urban outdoor",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "agu-original-premium-regenjacke": {
+   "name": "AGU Original Premium Chaqueta de lluvia",
+   "brand": "AGU",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar agu original premium chaqueta de lluvia",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "agu-rainguard-regenjacke": {
+   "name": "AGU RainGuard Chaqueta de lluvia",
+   "brand": "AGU",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar agu rainguard chaqueta de lluvia",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "agu-rainguard-regenhose": {
+   "name": "AGU RainGuard Pantalón de lluvia",
+   "brand": "AGU",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar agu rainguard pantalón de lluvia",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "agu-original-regenanzug-essential": {
+   "name": "AGU Original Traje de lluvia Essential",
+   "brand": "AGU",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar agu original traje de lluvia essential",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "agu-tech-regen-ueberschuhe-commuter-hi-vis": {
+   "name": "AGU Tech Cubrezapatos de lluvia Commuter Hi-Vis",
+   "brand": "AGU",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar agu tech cubrezapatos de lluvia commuter hi-vis",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  "agu-winter-regen-ueberschuhe-commuter": {
+   "name": "AGU Winter Cubrezapatos de lluvia Commuter",
+   "brand": "AGU",
+   "category": "Zubehör",
+   "primary": {
+    "keyword": "comprar agu winter cubrezapatos de lluvia commuter",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
   }
  }
 }
