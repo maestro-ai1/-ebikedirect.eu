@@ -72,14 +72,6 @@
    "tVolume": 0,
    "ratio": null
   },
-  "/it/marchi/haibike": {
-   "primary": "haibike prezzo",
-   "intent": "C",
-   "volume": 20,
-   "bestT": null,
-   "tVolume": 0,
-   "ratio": null
-  },
   "/it/marchi/kalkhoff": {
    "primary": "kalkhoff ebike",
    "intent": "C",

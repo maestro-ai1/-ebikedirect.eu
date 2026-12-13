@@ -737,20 +737,27 @@
    "faq": []
   },
   {
-   "display": "Haibike prezzo",
+   "display": "Haibike e-bike",
    "url": "/marchi/haibike/",
    "dePath": "/marken/haibike",
    "name": "Haibike",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "haibike prezzo",
-    "intent": "C",
-    "volume": 20,
-    "kd": 9,
+    "keyword": "haibike e-bike",
+    "intent": "T",
+    "volume": 170,
+    "kd": 21,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "haibike prezzo",
+     "intent": "C",
+     "volume": 20,
+     "kd": 9
+    }
+   ],
    "faq": [
     {
      "keyword": "haibike e bike",
@@ -1202,6 +1209,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 14
+    },
+    {
+     "keyword": "tenways cargo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 18
     }
    ],
    "faq": [
