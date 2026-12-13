@@ -1,0 +1,1723 @@
+{
+ "locale": "it",
+ "pages": [
+  {
+   "display": "eMTB",
+   "url": "/biciclette-elettriche/mountain-bike-elettrica/",
+   "dePath": "/e-bikes/e-mountainbikes",
+   "name": "Mountain bike elettriche",
+   "type": "category",
+   "primary": {
+    "keyword": "emtb",
+    "intent": "C",
+    "volume": 1300,
+    "kd": 15
+   },
+   "secondary": [
+    {
+     "keyword": "bicicletta mountain bike elettrica",
+     "intent": "C",
+     "volume": 390,
+     "kd": 12
+    },
+    {
+     "keyword": "miglior e-bike mtb qualità prezzo",
+     "intent": "C",
+     "volume": 390,
+     "kd": 9
+    },
+    {
+     "keyword": "e mtb full",
+     "intent": "C",
+     "volume": 210,
+     "kd": 9
+    },
+    {
+     "keyword": "marche mtb",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "mountain bike elettrica offerte",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bici elettrica mountain bike",
+     "intent": "I",
+     "volume": 720,
+     "kd": 16
+    },
+    {
+     "keyword": "mtb elettrica offerte",
+     "intent": "C",
+     "volume": 210,
+     "kd": 13
+    },
+    {
+     "keyword": "mtb bicicletta elettrica",
+     "intent": "C",
+     "volume": 170,
+     "kd": 12
+    },
+    {
+     "keyword": "miglior mtb elettrica",
+     "intent": "C",
+     "volume": 140,
+     "kd": 10
+    },
+    {
+     "keyword": "miglior mtb elettrica biammortizzata",
+     "intent": "C",
+     "volume": 140,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "Migliori city bike elettriche",
+   "url": "/biciclette-elettriche/bici-elettrica-city/",
+   "dePath": "/e-bikes/city-e-bikes",
+   "name": "City bike e bici elettriche urbane",
+   "type": "category",
+   "primary": {
+    "keyword": "migliori city bike elettriche",
+    "intent": "C",
+    "volume": 110,
+    "kd": 15
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bicicletta elettrica trekking",
+   "url": "/biciclette-elettriche/bici-elettrica-trekking/",
+   "dePath": "/e-bikes/trekking-e-bikes",
+   "name": "Bici elettriche trekking e touring",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletta elettrica trekking",
+    "intent": "I",
+    "volume": 170,
+    "kd": 10
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bici elettrica pieghevole",
+   "url": "/biciclette-elettriche/bici-elettrica-pieghevole/",
+   "dePath": "/e-bikes/falt-e-bikes",
+   "name": "Bici elettriche pieghevoli",
+   "type": "category",
+   "primary": {
+    "keyword": "bici elettrica pieghevole",
+    "intent": "C",
+    "volume": 8100,
+    "kd": 15
+   },
+   "secondary": [
+    {
+     "keyword": "miglio bici elettrica pieghevole motore centrale",
+     "intent": "C",
+     "volume": 2400,
+     "kd": 8
+    },
+    {
+     "keyword": "biciclette elettriche pieghevoli",
+     "intent": "C",
+     "volume": 720,
+     "kd": 13
+    },
+    {
+     "keyword": "migliore bici elettrica pieghevole",
+     "intent": "C",
+     "volume": 140,
+     "kd": 11
+    },
+    {
+     "keyword": "miglior bici elettrica pieghevole",
+     "intent": "C",
+     "volume": 110,
+     "kd": 11
+    },
+    {
+     "keyword": "migliori bici elettriche pieghevoli",
+     "intent": "C",
+     "volume": 110,
+     "kd": 8
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bici elettrica pieghevole 20 pollici",
+     "intent": "I",
+     "volume": 90,
+     "kd": 9
+    }
+   ]
+  },
+  {
+   "display": "Gravel e bike",
+   "url": "/biciclette-elettriche/bici-elettrica-gravel-corsa/",
+   "dePath": "/e-bikes/e-rennrad-gravel",
+   "name": "Gravel e bici elettriche da corsa",
+   "type": "category",
+   "primary": {
+    "keyword": "gravel e bike",
+    "intent": "C",
+    "volume": 590,
+    "kd": 18
+   },
+   "secondary": [
+    {
+     "keyword": "bicicletta gravel elettrica",
+     "intent": "C",
+     "volume": 210,
+     "kd": 10
+    },
+    {
+     "keyword": "bici elettrica gravel",
+     "intent": "C",
+     "volume": 170,
+     "kd": 11
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Bici elettriche per bambini",
+   "url": "/biciclette-elettriche/bici-elettrica-bambini/",
+   "dePath": "/e-bikes/kinder-jugend",
+   "name": "Bici elettriche per bambini",
+   "type": "category",
+   "primary": {
+    "keyword": "bici elettriche per bambini",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Bici elettriche da donna",
+   "url": "/biciclette-elettriche/bici-elettrica-donna/",
+   "dePath": "/e-bikes/damen",
+   "name": "Bici elettriche da donna",
+   "type": "category",
+   "primary": {
+    "keyword": "bici elettriche da donna",
+    "intent": "T",
+    "volume": 1000,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "migliore bici elettrica donna",
+     "intent": "C",
+     "volume": 90,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bici elettrica donna",
+     "volume": 2900,
+     "kd": 17,
+     "intent": "I"
+    },
+    {
+     "keyword": "biciclette donna elettriche",
+     "intent": "I",
+     "volume": 1600,
+     "kd": 16
+    },
+    {
+     "keyword": "bici elettrica da città donna",
+     "intent": "I",
+     "volume": 70,
+     "kd": 11
+    }
+   ]
+  },
+  {
+   "display": "Bici elettriche uomo",
+   "url": "/biciclette-elettriche/bici-elettrica-uomo/",
+   "dePath": "/e-bikes/herren",
+   "name": "Bici elettriche da uomo",
+   "type": "category",
+   "primary": {
+    "keyword": "bici elettriche uomo",
+    "intent": "C",
+    "volume": 1000,
+    "kd": 19
+   },
+   "secondary": [
+    {
+     "keyword": "bici elettrica uomo migliore",
+     "volume": 210,
+     "kd": 13,
+     "intent": "C"
+    },
+    {
+     "keyword": "bicicletta elettrica uomo offerta",
+     "intent": "C",
+     "volume": 390,
+     "kd": 17
+    },
+    {
+     "keyword": "bici elettrica uomo offerta",
+     "intent": "C",
+     "volume": 320,
+     "kd": 23
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Cargo bike elettriche",
+   "url": "/biciclette-elettriche/cargo-bike-elettrica/",
+   "dePath": "/e-bikes/cargo-bikes",
+   "name": "Cargo bike elettriche",
+   "type": "category",
+   "primary": {
+    "keyword": "cargo bike elettriche",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Motore e batteria bici elettrica",
+   "url": "/biciclette-elettriche/motore-batteria/",
+   "dePath": "/e-bikes/motor-antrieb",
+   "name": "Motore e batteria",
+   "type": "category",
+   "primary": {
+    "keyword": "motore e batteria bici elettrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Babboe bicicletta elettrica",
+   "url": "/marchi/babboe/",
+   "dePath": "/marken/babboe",
+   "name": "Babboe",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "babboe bicicletta elettrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bergamont ebike",
+   "url": "/marchi/bergamont/",
+   "dePath": "/marken/bergamont",
+   "name": "Bergamont",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bergamont ebike",
+    "intent": "T",
+    "volume": 210,
+    "kd": 13,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "bergamont bici elettrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Brompton bici elettrica",
+   "url": "/marchi/brompton/",
+   "dePath": "/marken/brompton",
+   "name": "Brompton",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "brompton bici elettrica",
+    "intent": "T",
+    "volume": 30,
+    "kd": 22,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "brompton prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 22
+    },
+    {
+     "keyword": "brompton ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 22
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Bulls bici elettrica",
+   "url": "/marchi/bulls/",
+   "dePath": "/marken/bulls",
+   "name": "Bulls",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bulls bici elettrica",
+    "intent": "T",
+    "volume": 20,
+    "kd": 8,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "bulls ebike",
+     "intent": "N",
+     "volume": 40,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Cannondale electric bicycles",
+   "url": "/marchi/cannondale/",
+   "dePath": "/marken/cannondale",
+   "name": "Cannondale",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "cannondale electric bicycles",
+    "intent": "T",
+    "volume": 880,
+    "kd": 25,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "cannondale prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 17
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cannondale ebike",
+     "intent": "N",
+     "volume": 260,
+     "kd": 14
+    },
+    {
+     "keyword": "cannondale bici elettrica",
+     "intent": "N",
+     "volume": 140,
+     "kd": 21
+    },
+    {
+     "keyword": "cannondale offerta",
+     "intent": "I",
+     "volume": 10,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "Conway ebike",
+   "url": "/marchi/conway/",
+   "dePath": "/marken/conway",
+   "name": "Conway",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "conway ebike",
+    "intent": "T",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "conway bici elettrica",
+     "intent": "N",
+     "volume": 10,
+     "kd": 7
+    }
+   ]
+  },
+  {
+   "display": "Cube e bike",
+   "url": "/marchi/cube/",
+   "dePath": "/marken/cube",
+   "name": "Cube",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "cube e bike",
+    "intent": "T",
+    "volume": 1300,
+    "kd": 23,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "bici elettrica cube prezzi",
+     "intent": "T",
+     "volume": 90,
+     "kd": 9
+    },
+    {
+     "keyword": "bici elettriche cube prezzi",
+     "intent": "T",
+     "volume": 90,
+     "kd": 11
+    },
+    {
+     "keyword": "bici elettrica cube prezzo",
+     "intent": "T",
+     "volume": 90,
+     "kd": 11
+    },
+    {
+     "keyword": "cube bicicletta elettrica",
+     "intent": "C",
+     "volume": 30,
+     "kd": 17
+    },
+    {
+     "keyword": "cube biciclette elettriche",
+     "intent": "C",
+     "volume": 20,
+     "kd": 21
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cube ebike",
+     "intent": "N",
+     "volume": 1300,
+     "kd": 25
+    },
+    {
+     "keyword": "ebike cube offerta",
+     "intent": "I",
+     "volume": 260,
+     "kd": 11
+    },
+    {
+     "keyword": "cube bike.",
+     "intent": "N",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "cube offerta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "cube prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    }
+   ]
+  },
+  {
+   "display": "Diamant e bike",
+   "url": "/marchi/diamant/",
+   "dePath": "/marken/diamant",
+   "name": "Diamant",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "diamant e bike",
+    "intent": "I",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Flyer e bike",
+   "url": "/marchi/flyer/",
+   "dePath": "/marken/flyer",
+   "name": "Flyer",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "flyer e bike",
+    "intent": "C",
+    "volume": 210,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "flyer bici elettrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "flyer prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Focus ebike",
+   "url": "/marchi/focus/",
+   "dePath": "/marken/focus",
+   "name": "Focus",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "focus ebike",
+    "intent": "T",
+    "volume": 390,
+    "kd": 20,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "focus bici elettrica",
+     "intent": "T",
+     "volume": 70,
+     "kd": 18
+    },
+    {
+     "keyword": "focus bicicletta elettrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
+     "keyword": "focus biciclette elettriche",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
+     "keyword": "focus offerta",
+     "intent": "T",
+     "volume": 20,
+     "kd": 25
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Gazelle e bike",
+   "url": "/marchi/gazelle/",
+   "dePath": "/marken/gazelle",
+   "name": "Gazelle",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "gazelle e bike",
+    "intent": "I",
+    "volume": 70,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "gazelle bici elettrica",
+     "intent": "I",
+     "volume": 30,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Ghost prezzo",
+   "url": "/marchi/ghost/",
+   "dePath": "/marken/ghost",
+   "name": "Ghost",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "ghost prezzo",
+    "intent": "T",
+    "volume": 20,
+    "kd": 17,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "ghost e bike",
+     "intent": "N",
+     "volume": 210,
+     "kd": 14
+    }
+   ]
+  },
+  {
+   "display": "Giant e bike",
+   "url": "/marchi/giant/",
+   "dePath": "/marken/giant",
+   "name": "Giant",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "giant e bike",
+    "intent": "T",
+    "volume": 720,
+    "kd": 24,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "giant bici elettrica",
+     "intent": "T",
+     "volume": 320,
+     "kd": 28
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 25
+    },
+    {
+     "keyword": "giant biciclette elettriche",
+     "intent": "C",
+     "volume": 20,
+     "kd": 27
+    },
+    {
+     "keyword": "giant offerta",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Haibike prezzo",
+   "url": "/marchi/haibike/",
+   "dePath": "/marken/haibike",
+   "name": "Haibike",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "haibike prezzo",
+    "intent": "C",
+    "volume": 20,
+    "kd": 9,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "haibike e bike",
+     "intent": "N",
+     "volume": 390,
+     "kd": 15
+    },
+    {
+     "keyword": "haibike bici elettrica",
+     "intent": "N",
+     "volume": 90,
+     "kd": 12
+    },
+    {
+     "keyword": "haibike offerta",
+     "intent": "I",
+     "volume": 10,
+     "kd": 8
+    }
+   ]
+  },
+  {
+   "display": "Hercules bici elettrica",
+   "url": "/marchi/hercules/",
+   "dePath": "/marken/hercules",
+   "name": "Hercules",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "hercules bici elettrica",
+    "intent": "T",
+    "volume": 20,
+    "kd": 9,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "hercules e bike",
+     "intent": "N",
+     "volume": 20,
+     "kd": 7
+    }
+   ]
+  },
+  {
+   "display": "Husqvarna e bike",
+   "url": "/marchi/husqvarna/",
+   "dePath": "/marken/husqvarna",
+   "name": "Husqvarna",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "husqvarna e bike",
+    "intent": "T",
+    "volume": 260,
+    "kd": 12,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "KTM prezzo",
+   "url": "/marchi/ktm/",
+   "dePath": "/marken/ktm",
+   "name": "KTM",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "ktm prezzo",
+    "intent": "T",
+    "volume": 210,
+    "kd": 27,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "bici elettrica ktm prezzo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 8
+    },
+    {
+     "keyword": "ktm offerta",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "ktm ebike",
+     "intent": "I",
+     "volume": 880,
+     "kd": 15
+    },
+    {
+     "keyword": "ktm e bike",
+     "intent": "I",
+     "volume": 720,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm bici elettrica",
+     "intent": "I",
+     "volume": 320,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Kalkhoff ebike",
+   "url": "/marchi/kalkhoff/",
+   "dePath": "/marken/kalkhoff",
+   "name": "Kalkhoff",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "kalkhoff ebike",
+    "intent": "C",
+    "volume": 10,
+    "kd": 12,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "kalkhoff e bike",
+     "intent": "I",
+     "volume": 170,
+     "kd": 12
+    },
+    {
+     "keyword": "kalkhoff bici elettrica",
+     "intent": "I",
+     "volume": 70,
+     "kd": 9
+    }
+   ]
+  },
+  {
+   "display": "Kettler e bike",
+   "url": "/marchi/kettler/",
+   "dePath": "/marken/kettler",
+   "name": "Kettler",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "kettler e bike",
+    "intent": "T",
+    "volume": 140,
+    "kd": 12,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "kettler bici elettrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "kettler biciclette elettriche",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    }
+   ]
+  },
+  {
+   "display": "Liv e bike",
+   "url": "/marchi/liv/",
+   "dePath": "/marken/liv",
+   "name": "Liv",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "liv e bike",
+    "intent": "T",
+    "volume": 30,
+    "kd": 13,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "liv ebike",
+     "intent": "T",
+     "volume": 30,
+     "kd": 10
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Merida e bike",
+   "url": "/marchi/merida/",
+   "dePath": "/marken/merida",
+   "name": "Merida",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "merida e bike",
+    "intent": "T",
+    "volume": 260,
+    "kd": 27,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "merida bici elettrica",
+     "intent": "T",
+     "volume": 40,
+     "kd": 22
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "merida biciclette elettriche",
+     "intent": "N",
+     "volume": 20,
+     "kd": 23
+    }
+   ]
+  },
+  {
+   "display": "Orbea prezzo",
+   "url": "/marchi/orbea/",
+   "dePath": "/marken/orbea",
+   "name": "Orbea",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "orbea prezzo",
+    "intent": "T",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "orbea e bike",
+     "intent": "N",
+     "volume": 480,
+     "kd": 19
+    },
+    {
+     "keyword": "orbea bici elettrica",
+     "intent": "N",
+     "volume": 110,
+     "kd": 11
+    }
+   ]
+  },
+  {
+   "display": "QiO ebike",
+   "url": "/marchi/qio/",
+   "dePath": "/marken/qio",
+   "name": "QiO",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "qio ebike",
+    "intent": "N",
+    "volume": 10,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Raymon e bike",
+   "url": "/marchi/raymon/",
+   "dePath": "/marken/raymon",
+   "name": "Raymon",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "raymon e bike",
+    "intent": "I",
+    "volume": 390,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "raymon ebike",
+     "intent": "I",
+     "volume": 110,
+     "kd": 10
+    },
+    {
+     "keyword": "raymon bici elettrica",
+     "intent": "I",
+     "volume": 50,
+     "kd": 8
+    }
+   ]
+  },
+  {
+   "display": "Riese & Müller ebike",
+   "url": "/marchi/riese-und-mueller/",
+   "dePath": "/marken/riese-und-mueller",
+   "name": "Riese & Müller",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "riese muller ebike",
+    "intent": "C",
+    "volume": 20,
+    "kd": 7,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "riese muller prezzo",
+     "intent": "C",
+     "volume": 20,
+     "kd": 8
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Scott bici elettrica",
+   "url": "/marchi/scott/",
+   "dePath": "/marken/scott",
+   "name": "Scott",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "scott bici elettrica",
+    "intent": "T",
+    "volume": 590,
+    "kd": 20,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "scott ebike",
+     "intent": "T",
+     "volume": 590,
+     "kd": 20
+    },
+    {
+     "keyword": "scott prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "scott e bike mtb",
+     "intent": "N",
+     "volume": 210,
+     "kd": 18
+    },
+    {
+     "keyword": "scott bicicletta elettrica",
+     "intent": "N",
+     "volume": 40,
+     "kd": 17
+    }
+   ]
+  },
+  {
+   "display": "Mtb specialized",
+   "url": "/marchi/specialized/",
+   "dePath": "/marken/specialized",
+   "name": "Specialized",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "mtb specialized",
+    "intent": "T",
+    "volume": 880,
+    "kd": 22,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "mtb e bike specialized",
+     "intent": "T",
+     "volume": 110,
+     "kd": 26
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "specialized ebike",
+     "intent": "N",
+     "volume": 390,
+     "kd": 28
+    }
+   ]
+  },
+  {
+   "display": "Stromer bici elettrica",
+   "url": "/marchi/stromer/",
+   "dePath": "/marken/stromer",
+   "name": "Stromer",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "stromer bici elettrica",
+    "intent": "N",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "stromer e bike",
+     "intent": "N",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "stromer ebike",
+     "intent": "N",
+     "volume": 10,
+     "kd": 9
+    }
+   ]
+  },
+  {
+   "display": "Tenways e bike",
+   "url": "/marchi/tenways/",
+   "dePath": "/marken/tenways",
+   "name": "Tenways",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "tenways e bike",
+    "intent": "T",
+    "volume": 70,
+    "kd": 20,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "tenways prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 14
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "tenways bici elettrica",
+     "intent": "N",
+     "volume": 20,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Trek ebike",
+   "url": "/marchi/trek/",
+   "dePath": "/marken/trek",
+   "name": "Trek",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "trek ebike",
+    "intent": "T",
+    "volume": 880,
+    "kd": 24,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "trek bici elettrica",
+     "intent": "T",
+     "volume": 480,
+     "kd": 22
+    },
+    {
+     "keyword": "trek biciclette elettriche",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
+    },
+    {
+     "keyword": "trek prezzo",
+     "intent": "T",
+     "volume": 20,
+     "kd": 18
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Urban Arrow e bike",
+   "url": "/marchi/urban-arrow/",
+   "dePath": "/marken/urban-arrow",
+   "name": "Urban Arrow",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "urban arrow e bike",
+    "intent": "N",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Victoria bici elettrica",
+   "url": "/marchi/victoria/",
+   "dePath": "/marken/victoria",
+   "name": "Victoria",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "victoria bici elettrica",
+    "intent": "T",
+    "volume": 20,
+    "kd": 4,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Winora bici elettrica",
+   "url": "/marchi/winora/",
+   "dePath": "/marken/winora",
+   "name": "Winora",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "winora bici elettrica",
+    "intent": "T",
+    "volume": 70,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Bosch offerta",
+   "url": "/marchi/bosch/",
+   "dePath": "/marken/bosch",
+   "name": "Bosch motoren",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bosch offerta",
+    "intent": "T",
+    "volume": 40,
+    "kd": 18,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "bosch prezzo",
+     "intent": "T",
+     "volume": 10,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bosch ebike",
+     "intent": "N",
+     "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bosch bici elettrica",
+     "intent": "N",
+     "volume": 320,
+     "kd": 17
+    },
+    {
+     "keyword": "bosch e bike",
+     "intent": "N",
+     "volume": 140,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicletta elettrica bosch",
+     "intent": "I",
+     "volume": 90,
+     "kd": 13
+    },
+    {
+     "keyword": "bosch biciclette elettriche",
+     "intent": "N",
+     "volume": 20,
+     "kd": 8
+    }
+   ]
+  },
+  {
+   "display": "Shimano e bike",
+   "url": "/marchi/shimano/",
+   "dePath": "/marken/shimano",
+   "name": "Shimano STEPS",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "shimano e bike",
+    "intent": "T",
+    "volume": 70,
+    "kd": 19,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "shimano steps",
+     "intent": "T",
+     "volume": 30,
+     "kd": 20
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Yamaha motor e bike",
+   "url": "/marchi/yamaha-motor/",
+   "dePath": "/marken/yamaha-motor",
+   "name": "Yamaha motoren",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "yamaha motor e bike",
+    "intent": "T",
+    "volume": 20,
+    "kd": 17,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "yamaha motor ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 19
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "yamaha bicicletta elettrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 17
+    }
+   ]
+  },
+  {
+   "display": "Lucchetti bici migliori",
+   "url": "/accessori/lucchetti/",
+   "dePath": "/zubehoer/schloesser",
+   "name": "Lucchetti per bici",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "lucchetti bici migliori",
+    "intent": "C",
+    "volume": 480,
+    "kd": 25,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "lucchetti per bici migliori",
+     "intent": "C",
+     "volume": 480,
+     "kd": 20
+    },
+    {
+     "keyword": "lucchetto bici migliore",
+     "intent": "C",
+     "volume": 390,
+     "kd": 20
+    },
+    {
+     "keyword": "miglior lucchetto bici",
+     "intent": "C",
+     "volume": 390,
+     "kd": 17
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "lucchetto bici antifurto",
+     "intent": "I",
+     "volume": 110,
+     "kd": 20
+    }
+   ]
+  },
+  {
+   "display": "Caschi giro bici corsa",
+   "url": "/accessori/caschi/",
+   "dePath": "/zubehoer/helme",
+   "name": "Caschi per bici",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "caschi giro bici corsa",
+    "intent": "T",
+    "volume": 70,
+    "kd": 15,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "migliori caschi bici da corsa",
+     "intent": "C",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "caschi bici in offerta",
+     "intent": "C",
+     "volume": 110,
+     "kd": 12
+    },
+    {
+     "keyword": "caschi bici offerta",
+     "intent": "C",
+     "volume": 110,
+     "kd": 12
+    },
+    {
+     "keyword": "offerta caschi bici corsa",
+     "intent": "C",
+     "volume": 110,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "oakley casco bici",
+     "intent": "I",
+     "volume": 110,
+     "kd": 14
+    },
+    {
+     "keyword": "casco bici da corsa giro",
+     "intent": "I",
+     "volume": 50,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "Borse e cestini",
+   "url": "/accessori/borse-cestini/",
+   "dePath": "/zubehoer/taschen-koerbe",
+   "name": "Borse e cestini",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "borse e cestini",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Portapacchi e rimorchi",
+   "url": "/accessori/portapacchi-rimorchi/",
+   "dePath": "/zubehoer/gepaecktraeger-anhaenger",
+   "name": "Portapacchi e rimorchi",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "portapacchi e rimorchi",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Parafanghi e cavalletti",
+   "url": "/accessori/parafanghi-cavalletti/",
+   "dePath": "/zubehoer/schutzbleche-staender",
+   "name": "Parafanghi e cavalletti",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "parafanghi e cavalletti",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Supporti per smartphone",
+   "url": "/accessori/porta-cellulare/",
+   "dePath": "/zubehoer/handyhalter",
+   "name": "Supporti per smartphone",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "supporti per smartphone",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Attrezzi e manutenzione",
+   "url": "/accessori/attrezzi-cura/",
+   "dePath": "/zubehoer/werkzeug-pflege",
+   "name": "Attrezzi e manutenzione",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "attrezzi e manutenzione",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Antipioggia e abbigliamento",
+   "url": "/accessori/pioggia-abbigliamento/",
+   "dePath": "/zubehoer/regenschutz-bekleidung",
+   "name": "Antipioggia e abbigliamento",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "antipioggia e abbigliamento",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Luci per bici",
+   "url": "/accessori/luci/",
+   "dePath": "/zubehoer/beleuchtung",
+   "name": "Luci per bici",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "luci per bici",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Selle e manubri",
+   "url": "/accessori/selle-manubri/",
+   "dePath": "/zubehoer/sattel-lenker",
+   "name": "Selle e manubri",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "selle e manubri",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Ciclocomputer e GPS",
+   "url": "/accessori/display-elettronica/",
+   "dePath": "/zubehoer/gps-fahrradcomputer",
+   "name": "Ciclocomputer e GPS",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "ciclocomputer e gps",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Pedali per bici",
+   "url": "/accessori/freni-trasmissione/",
+   "dePath": "/zubehoer/pedale",
+   "name": "Pedali per bici",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "pedali per bici",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Accessori per bici elettriche",
+   "url": "/accessori/",
+   "dePath": "/zubehoer",
+   "name": "Accessori per bici elettriche",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "accessori per bici elettriche",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Migliori marche biciclette elettriche",
+   "url": "/marchi/",
+   "dePath": "/marken",
+   "name": "Marchi",
+   "type": "hub",
+   "source": "bank",
+   "primary": {
+    "keyword": "migliori marche biciclette elettriche",
+    "intent": "C",
+    "volume": 140,
+    "kd": 9,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  }
+ ]
+}

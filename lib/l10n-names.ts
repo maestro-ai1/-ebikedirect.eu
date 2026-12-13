@@ -46,7 +46,18 @@ const ES: [string, string][] = [
   ['Seitenständer', 'Caballete lateral'], ['Satteltasche', 'Bolsa de sillín'], ['Fahrradklingel', 'Timbre de bicicleta'], ['Reparaturset', 'Kit de reparación'], ['Flickzeug Set', 'Kit de parches'], ['Kettenwachs', 'Cera para cadena'], ['Hüfttasche', 'Riñonera'],
   ['Bike Licht', 'Luz de bicicleta'], ['Kindersitz', 'Silla infantil'], ['Minipumpe', 'Minibomba'], ['Messing', 'Latón'], ['Helm', 'Casco'], ['Licht', 'Luz'], ['(NL-Schloss)', '(candado NL)'],
 ];
-const TABLES: Record<string, [string, string][]> = { en: EN, fr: FR, nl: NL, es: ES };
+const IT: [string, string][] = [
+  ['Langarm Regenponcho', 'Poncho antipioggia a maniche lunghe'], ['Regen Überschuhe', 'Copriscarpe antipioggia'], ['Regenanzug', 'Completo antipioggia'], ['Regenjacke', 'Giacca antipioggia'], ['Regenhose', 'Pantaloni antipioggia'],
+  ['Elektrischer Mini Inflator', 'Mini gonfiatore elettrico'], ['Elektrischer Inflator', 'Gonfiatore elettrico'], ['Carbon Handpumpe', 'Pompa a mano in carbonio'], ['Mini Handpumpe', 'Mini pompa a mano'], ['Handpumpe mit Plug-Tool', 'Pompa a mano con plug tool'],
+  ['GPS-Fahrradcomputer', 'Ciclocomputer GPS'],
+  ['Regenschutz für Cargo E-Bike', 'Telo antipioggia per cargo bike elettrica'], ['Lenker- und Vorbau-Halterung', 'Supporto per manubrio e attacco'], ['Reinigungs- und Schmierset', 'Kit di pulizia e lubrificazione'],
+  ['Wasserdichter Ladekopf', 'Testina di carica impermeabile'], ['Elektrische Luftpumpe', 'Pompa elettrica'], ['Gepäckträger hinten', 'Portapacchi posteriore'], ['Frontgepäckträger', 'Portapacchi anteriore'], ['Bürsten-Set 3 in 1', 'Set di spazzole 3 in 1'],
+  ['Schaumsprüher-Set', 'Set nebulizzatore schiuma'], ['Out Front Halterung', 'Supporto Out Front'], ['Bike Kit für iPhone', 'Bike Kit per iPhone'], ['Pannenreparatur', 'riparazione forature'], ['Vibrationsdämpfer', 'Ammortizzatore di vibrazioni'],
+  ['Handyhalterung', 'Supporto per smartphone'], ['Gepäcktasche', 'Borsa portapacchi'], ['Kettenschloss', 'Lucchetto a catena'], ['Rahmenschloss', 'Lucchetto a ferro di cavallo'], ['Faltschloss', 'Lucchetto pieghevole'], ['Gepäckträger', 'Portapacchi'], ['Schutzbleche', 'Parafanghi'],
+  ['Seitenständer', 'Cavalletto laterale'], ['Satteltasche', 'Borsa sottosella'], ['Fahrradklingel', 'Campanello per bici'], ['Reparaturset', 'Kit di riparazione'], ['Flickzeug Set', 'Kit toppe'], ['Kettenwachs', 'Cera per catena'], ['Hüfttasche', 'Marsupio'],
+  ['Bike Licht', 'Luce per bici'], ['Kindersitz', 'Seggiolino per bambini'], ['Minipumpe', 'Minipompa'], ['Messing', 'Ottone'], ['Helm', 'Casco'], ['Licht', 'Luce'], ['(NL-Schloss)', '(lucchetto NL)'],
+];
+const TABLES: Record<string, [string, string][]> = { en: EN, fr: FR, nl: NL, es: ES, it: IT };
 
 /** Product name as shown on a translated page. German names stay as they are on the German site. */
 export function localName(locale: string, name: string): string {

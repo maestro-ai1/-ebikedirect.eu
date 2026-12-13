@@ -2,13 +2,13 @@
 // Every block is a real fact (price, brands, motor, battery, delivery) from the catalogue. A mapped secondary keyword is placed on the block
 // it fits (price words on the price block, buying words on the delivery block) and the heading says what the text below it answers.
 // Search phrases are never listed on their own and no filler sentence is repeated.
-export type TopicLang = 'de' | 'en' | 'fr' | 'nl' | 'es';
+export type TopicLang = 'de' | 'en' | 'fr' | 'nl' | 'es' | 'it';
 export type AspectKey = 'price' | 'delivery' | 'range' | 'brands' | 'motor' | 'battery' | 'frame' | 'cheapest';
 export interface Aspect { key: AspectKey; label: string; text: string }
 
-const PRICE = /preis|price|prix|prijs|precio|barata|baratas|oferta|ofertas|goedkoop|goedkope|aanbieding|günstig|guenstig|cheap|pas cher|angebot|sale|deal|reduziert/i;
-const PRICE_WORD = /preis|price|prix|prijs|precio/i;
-const BUY = /kaufen|\bbuy\b|acheter|achat|bestellen|\bshop\b|\bkopen\b|\bkoop\b|bestellen|comprar|pedir/i;
+const PRICE = /preis|price|prix|prijs|precio|prezzo|prezzi|economica|economiche|barata|baratas|oferta|ofertas|offerta|offerte|goedkoop|goedkope|aanbieding|günstig|guenstig|cheap|pas cher|angebot|sale|deal|reduziert/i;
+const PRICE_WORD = /preis|price|prix|prijs|precio|prezzo|prezzi/i;
+const BUY = /kaufen|\bbuy\b|acheter|achat|bestellen|\bshop\b|\bkopen\b|\bkoop\b|bestellen|comprar|pedir|comprare|acquistare|acquisto|ordinare/i;
 
 const ACRONYM = /^(ktm|mtb|vtt|vae|uk|bmx|abs|bh|gps|usb|led|co2|xxl|suv)$/i;
 const DE_NOUN = /^(fahrr[aä]d.*|.*rad|.*r[aä]der|.*bikes?|damen|herren|kinder|jugend|trekking|city|gravel|preise?|set|multitool|flickzeug|werkzeug|.*pumpe|.*klingel|.*helm|.*schloss|.*tasche|.*taschen|.*korb|.*licht|sattel|lenker|griffe|pedale|akku|.*motor|.*motoren|bosch|shimano|zoll|angebote?|händler|modelle|mountain|fully|hardtail|ebike|ebikes)$/i;
@@ -30,6 +30,7 @@ export function prettyKeyword(keyword: string, lang: TopicLang, names: string[])
   });
   let joined = words.join(' ');
   if (lang === 'fr') joined = joined.replace(/\b([dl]) (?=[aeiouyhé])/gi, '$1’').replace(/\bvelo(s?)\b/g, 'vélo$1').replace(/\bVelo(s?)\b/g, 'Vélo$1').replace(/\belectrique(s?)\b/gi, 'électrique$1');
+  if (lang === 'it') joined = joined.replace(/\bbatteria\b/gi, (m) => m).replace(/\bcitta\b/gi, (m) => m.charAt(0) + 'ittà');
   if (lang === 'es') joined = joined.replace(/\belectrica(s?)\b/gi, (m) => m.charAt(0) + 'léctrica' + (m.endsWith('s') || m.endsWith('S') ? 's' : '')).replace(/\bbateria(s?)\b/gi, 'batería$1').replace(/\bninos\b/gi, 'niños').replace(/\bmovil\b/gi, 'móvil').replace(/\bsillin\b/gi, 'sillín');
   const s = joined.replace(/\bE (MTB|Mountainbike|Rennrad)\b/g, 'E-$1');
   return s.charAt(0).toUpperCase() + s.slice(1);

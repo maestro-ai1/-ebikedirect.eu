@@ -5,7 +5,7 @@ const fs = require('fs');
 const root = 'C:/electric bikes europe';
 const lang = process.argv[2] || 'fr';
 const plan = require('./_lang-plan.cjs')[lang];
-const BUY = { fr: 'acheter ', en: 'buy ', nl: '', es: 'comprar ' }[lang];
+const BUY = { fr: 'acheter ', en: 'buy ', nl: '', es: 'comprar ', it: 'comprare ' }[lang];
 const BUYSUF = { nl: ' kopen' }[lang] || '';
 const pl = (l) => { const o = []; let f = '', q = false; for (let i = 0; i < l.length; i++) { const c = l[i]; if (q) { if (c === '"') { if (l[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; } else if (c === '"') q = true; else if (c === ',') { o.push(f); f = ''; } else f += c; } o.push(f); return o; };
 const IT = (x) => (/Transactional/.test(x) ? 'T' : /Commercial/.test(x) ? 'C' : /Navigational/.test(x) ? 'N' : /Informational/.test(x) ? 'I' : '-');

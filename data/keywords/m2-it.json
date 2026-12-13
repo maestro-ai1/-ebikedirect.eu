@@ -1,0 +1,165 @@
+{
+ "accepted": {
+  "/it/biciclette-elettriche/mountain-bike-elettrica": {
+   "primary": "emtb",
+   "intent": "C",
+   "volume": 1300,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/biciclette-elettriche/bici-elettrica-city": {
+   "primary": "migliori city bike elettriche",
+   "intent": "C",
+   "volume": 110,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/biciclette-elettriche/bici-elettrica-trekking": {
+   "primary": "bicicletta elettrica trekking",
+   "intent": "I",
+   "volume": 170,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/biciclette-elettriche/bici-elettrica-pieghevole": {
+   "primary": "bici elettrica pieghevole",
+   "intent": "C",
+   "volume": 8100,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/biciclette-elettriche/bici-elettrica-gravel-corsa": {
+   "primary": "gravel e bike",
+   "intent": "C",
+   "volume": 590,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/biciclette-elettriche/bici-elettrica-uomo": {
+   "primary": "bici elettriche uomo",
+   "intent": "C",
+   "volume": 1000,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/diamant": {
+   "primary": "diamant e bike",
+   "intent": "I",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/flyer": {
+   "primary": "flyer e bike",
+   "intent": "C",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/gazelle": {
+   "primary": "gazelle e bike",
+   "intent": "I",
+   "volume": 70,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/haibike": {
+   "primary": "haibike prezzo",
+   "intent": "C",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/kalkhoff": {
+   "primary": "kalkhoff ebike",
+   "intent": "C",
+   "volume": 10,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/qio": {
+   "primary": "qio ebike",
+   "intent": "N",
+   "volume": 10,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/raymon": {
+   "primary": "raymon e bike",
+   "intent": "I",
+   "volume": 390,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/riese-und-mueller": {
+   "primary": "riese muller ebike",
+   "intent": "C",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/stromer": {
+   "primary": "stromer bici elettrica",
+   "intent": "N",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi/urban-arrow": {
+   "primary": "urban arrow e bike",
+   "intent": "N",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/accessori/lucchetti": {
+   "primary": "lucchetti bici migliori",
+   "intent": "C",
+   "volume": 480,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/marchi": {
+   "primary": "migliori marche biciclette elettriche",
+   "intent": "C",
+   "volume": 140,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/shop/cube-stereo-hybrid-one44-hpc-race-800-800-wh-29-zoll": {
+   "primary": "stereo cube bike",
+   "intent": "C",
+   "volume": 320,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/it/shop/cannondale-mavaro-1-c64014u": {
+   "primary": "e bike cannondale mavaro",
+   "intent": "C",
+   "volume": 140,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  }
+ },
+ "rejected": {}
+}

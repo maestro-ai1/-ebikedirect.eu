@@ -113,14 +113,41 @@ const ES_PC: Record<string, string> = {
   'Caractéristiques techniques complètes': 'Especificaciones técnicas completas',
   'Poids :': 'Peso:',
 };
+const IT_PC: Record<string, string> = {
+  '-10 % en crypto': '-10 % in cripto',
+  'vue': 'vista',
+  'Garantie de 2 ans': '2 anni di garanzia',
+  'Retour sous 30 jours': 'Reso entro 30 giorni',
+  'Transporteur avec hayon élévateur': 'Spedizioniere con sponda idraulica',
+  'Monté à 95 %': 'Montata al 95 %',
+  'Disponible immédiatement ({n} en stock)': 'Disponibile subito ({n} in magazzino)',
+  'Disponible en stock': 'Disponibile in magazzino',
+  'Moteur': 'Motore',
+  'voir fiche': 'vedi scheda',
+  'Batterie': 'Batteria',
+  'Autonomie': 'Autonomia',
+  'jusqu’à {n} km': 'fino a {n} km',
+  'Choisir la taille de cadre :': 'Scelga la taglia del telaio:',
+  'Capacité de la batterie :': 'Capacità della batteria:',
+  'Couleur': 'Colore',
+  'Couleur du cadre': 'Colore del telaio',
+  'Remise crypto de 10 % : économisez': 'Sconto cripto del 10 %: risparmi',
+  'Prix en paiement USDT (TRC-20/ERC-20) ou Bitcoin :': 'Prezzo pagando con USDT (TRC-20/ERC-20) o Bitcoin:',
+  'Expédition assurée par transporteur, port gratuit dès 1 000 €': 'Spedizione assicurata con spedizioniere, gratuita da 1.000 €',
+  'Ajouter au panier': 'Aggiungi al carrello',
+  'Acheter maintenant': 'Acquista ora',
+  'Pas de commande minimum. Livraison gratuite dès 1 000 €, sinon 49 €.': 'Nessun ordine minimo. Consegna gratuita da 1.000 €, altrimenti 49 €.',
+  'Caractéristiques techniques complètes': 'Specifiche tecniche complete',
+  'Poids :': 'Peso:',
+};
 export function ProductDetailClient({ product, focusKeyword, frView }: { product: Product; focusKeyword: string; frView?: FrView }) {
   const { locale, u } = useI18n();
-  const fr = (locale === 'fr' || locale === 'en' || locale === 'nl' || locale === 'es') && !!frView;
-  const nloc = fr ? (locale === 'en' ? 'en-IE' : locale === 'nl' ? 'nl-NL' : locale === 'es' ? 'es-ES' : 'fr-FR') : 'de-DE';
+  const fr = (locale === 'fr' || locale === 'en' || locale === 'nl' || locale === 'es' || locale === 'it') && !!frView;
+  const nloc = fr ? (locale === 'en' ? 'en-IE' : locale === 'nl' ? 'nl-NL' : locale === 'es' ? 'es-ES' : locale === 'it' ? 'it-IT' : 'fr-FR') : 'de-DE';
   const ol = (s: string) => (fr ? optLabel(locale, s) : s);
   const show = (s: string) => (locale !== 'de' && isFrameNote(s) ? u('pc.frameNote') : ol(s));
   const money = (n: number) => n.toLocaleString(nloc, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const tr = (k: string) => (locale === 'en' ? EN_PC[k] ?? k : locale === 'nl' ? NL_PC[k] ?? k : locale === 'es' ? ES_PC[k] ?? k : k);
+  const tr = (k: string) => (locale === 'en' ? EN_PC[k] ?? k : locale === 'nl' ? NL_PC[k] ?? k : locale === 'es' ? ES_PC[k] ?? k : locale === 'it' ? IT_PC[k] ?? k : k);
   const router = useRouter();
   const { addToCart } = useCart();
 

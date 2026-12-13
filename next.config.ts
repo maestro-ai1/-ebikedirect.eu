@@ -39,7 +39,10 @@ const nextConfig: NextConfig = {
       {source: '/elektrische-fietsen/:slug*', destination: '/nl/elektrische-fietsen/:slug*', permanent: true},
       {source: '/marcas/:slug*', destination: '/es/marcas/:slug*', permanent: true},
       {source: '/bicicletas-electricas/:slug*', destination: '/es/bicicletas-electricas/:slug*', permanent: true},
-      {source: '/accesorios/:slug*', destination: '/es/accesorios/:slug*', permanent: true}
+      {source: '/accesorios/:slug*', destination: '/es/accesorios/:slug*', permanent: true},
+      {source: '/marchi/:slug*', destination: '/it/marchi/:slug*', permanent: true},
+      {source: '/biciclette-elettriche/:slug*', destination: '/it/biciclette-elettriche/:slug*', permanent: true},
+      {source: '/accessori/:slug*', destination: '/it/accessori/:slug*', permanent: true}
     ];
     return [...unprefixed, ...Object.entries(REMOVED_PRODUCTS).flatMap(([from, to]) => [
       {source: `/shop/${from}`, destination: `/shop/${to}`, permanent: true},

@@ -1,6 +1,7 @@
 import { PAGES_EN } from '@/lib/ui-pages-en';
 import { PAGES_NL } from '@/lib/ui-pages-nl';
 import { PAGES_ES } from '@/lib/ui-pages-es';
+import { PAGES_IT } from '@/lib/ui-pages-it';
 // FAQ, About and Contact copy: German, French and English so far ('=' = not translated yet, the page then redirects to its German original until the language is built).
 // Business facts are the owner's wording; no VAT wording outside German; the JobRad leasing option is German-only.
 type Row = [string, string, string, string, string, string, string];
@@ -97,3 +98,4 @@ export const PAGES: Record<string, Row> = {
 for (const [k, v] of Object.entries(PAGES_EN)) { if (PAGES[k]) PAGES[k][6] = v; }
 for (const [k, v] of Object.entries(PAGES_NL)) { if (PAGES[k]) PAGES[k][2] = v; }
 for (const [k, v] of Object.entries(PAGES_ES)) { if (PAGES[k]) PAGES[k][4] = v; }
+for (const [k, v] of Object.entries(PAGES_IT)) { if (PAGES[k]) PAGES[k][3] = v; }

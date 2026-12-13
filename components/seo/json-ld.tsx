@@ -45,7 +45,7 @@ export function StoreJsonLd() {
         '@id': `${baseUrl}/#website`,
         'url': baseUrl,
         'name': 'ebikedirect.eu',
-        'inLanguage': ['de', 'fr', 'en', 'nl', 'es'],
+        'inLanguage': ['de', 'fr', 'en', 'nl', 'es', 'it'],
         'publisher': { '@id': ORG }
       },
       {

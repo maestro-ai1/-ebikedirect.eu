@@ -31,3 +31,5 @@ module.exports.en = require('./_lang-plan-en.cjs');
 
 module.exports.nl = require('./_lang-plan-nl.cjs');
 module.exports.es = require('./_lang-plan-es.cjs');
+
+module.exports.it = require('./_lang-plan-it.cjs');

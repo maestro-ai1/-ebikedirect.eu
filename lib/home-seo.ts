@@ -51,6 +51,18 @@ export const HOME_SEO: Partial<Record<Locale, HomeSeoCopy>> = {
       { h3: 'Gratis verzending vanaf €1.000', p: 'Vanaf €1.000 is de verzending gratis, in alle landen. Daaronder rekenen we een vaste vrachtprijs van €49.' }
     ]
   },
+  it: {
+    at: 'su',
+    h2: 'Vendita bici elettriche online: modelli, marchi e consegna',
+    intro: (n, b) => `Su ebikedirect.eu può comprare una bicicletta elettrica online tra ${n} modelli di ${b} marchi, tutti disponibili in magazzino. La consegna avviene con spedizioniere e sponda idraulica, su appuntamento.`,
+    items: (brands) => [
+      { h3: 'Bicicletta elettrica in offerta per ogni uso', p: 'Il negozio offre mountain bike elettriche, bici da trekking, city bike, cargo bike e bici pieghevoli. Ogni modello ha 2 anni di garanzia e 30 giorni per il reso.', link: { path: '/e-bikes', label: 'Vedi tutte le biciclette elettriche' } },
+      { h3: 'Bici elettrica costi: prezzo, motore e batteria', p: 'In ogni categoria sono indicati prezzo, motore e batteria di ogni bici elettrica, per confrontare facilmente i modelli.' },
+      { h3: 'Bici elettriche migliori: qualità e prezzo', p: `Per scegliere la migliore bici elettrica in rapporto qualità-prezzo, confronti marchi come ${brands}. Ogni marchio ha una pagina propria con tutti i modelli disponibili.`, link: { path: '/marken', label: 'Vedi tutti i marchi' } },
+      { h3: 'Prezzo delle biciclette elettriche e spedizione', p: 'I prezzi delle biciclette elettriche variano da modello a modello. Da 1.000 € la spedizione è gratuita, in tutti i paesi; sotto questa soglia si applica un costo fisso di trasporto di 49 €.' },
+      { h3: 'Prezzo bici elettrica: pagamento e garanzia', p: 'Il prezzo di ogni bici elettrica è indicato nella sua scheda. Si può pagare con bonifico, carta, Apple Pay, Google Pay o cripto, con il 10 % di sconto in cripto.' }
+    ]
+  },
   es: {
     at: 'en',
     h2: 'Comprar bicicleta eléctrica online: modelos, marcas y entrega',

@@ -8,39 +8,44 @@
    "type": "home",
    "name": "Home",
    "primary": {
-    "keyword": "biciclette elettriche",
-    "volume": 5400,
+    "keyword": "prezzo bici elettrica",
+    "volume": 1300,
     "kd": 28,
     "intent": "T"
    },
    "secondary": [
     {
-     "keyword": "ebike",
-     "volume": 14800,
-     "kd": 21,
+     "keyword": "vendita bici elettriche",
+     "volume": 2400,
+     "kd": 22,
      "intent": "C"
     },
     {
-     "keyword": "bici elettriche",
-     "volume": 8100,
-     "kd": 22,
+     "keyword": "prezzo delle biciclette elettriche",
+     "volume": 1300,
+     "kd": 23,
+     "intent": "T"
+    },
+    {
+     "keyword": "bici elettrica costi",
+     "volume": 1300,
+     "kd": 20,
+     "intent": "T"
+    },
+    {
+     "keyword": "bicicletta elettrica in offerta",
+     "volume": 1000,
+     "kd": 28,
+     "intent": "C"
+    },
+    {
+     "keyword": "bici elettriche migliori",
+     "volume": 720,
+     "kd": 13,
      "intent": "C"
     }
    ],
-   "faq": [
-    {
-     "keyword": "bici elettrica",
-     "volume": 90500,
-     "kd": 27,
-     "intent": "I"
-    },
-    {
-     "keyword": "e bike",
-     "volume": 12100,
-     "kd": 27,
-     "intent": "I"
-    }
-   ]
+   "faq": []
   },
   {
    "url": "/biciclette-elettriche/bici-elettrica-usata/",
