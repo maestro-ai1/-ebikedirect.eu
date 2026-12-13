@@ -34,11 +34,11 @@
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff entice 5+ advance belt",
+    "keyword": "kalkhoff entice 5",
+    "volume": 10,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -51,6 +51,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -86,11 +98,11 @@
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 advance",
+    "keyword": "kalkhoff image",
+    "volume": 20,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -103,6 +115,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -138,11 +162,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar haibike trekking 4 low",
+    "keyword": "haibike trekking 4",
+    "volume": 50,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -156,6 +180,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "haibike e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ],
    "faq": [
@@ -189,6 +219,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -236,6 +278,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -269,6 +317,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -304,11 +364,11 @@
    "brand": "Tenways",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar tenways ago air",
+    "keyword": "tenways ago air",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -321,6 +381,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -356,11 +428,11 @@
    "brand": "Tenways",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar tenways ago x",
+    "keyword": "tenways ago",
+    "volume": 20,
+    "kd": 22,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -412,11 +484,11 @@
    "brand": "Tenways",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar tenways cgo009",
+    "keyword": "tenways cgo009",
+    "volume": 20,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -429,6 +501,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -464,11 +548,11 @@
    "brand": "Tenways",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar tenways cgo compact",
+    "keyword": "tenways cgo compact",
+    "volume": 10,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -481,6 +565,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -516,11 +612,11 @@
    "brand": "Tenways",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar tenways cgo600",
+    "keyword": "tenways cgo600",
+    "volume": 110,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -533,6 +629,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -586,6 +694,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -620,11 +740,11 @@
    "brand": "Tenways",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar tenways cargo one",
+    "keyword": "tenways cargo",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -632,9 +752,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "babboe-curve-mountain-enviolo-500-wh": {
    "name": "Babboe Curve Mountain",
@@ -653,9 +822,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "babboe curve mountain",
+     "intent": "I",
+     "volume": 20,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    }
+   ]
   },
   "babboe-go-mountain-enviolo-500-wh": {
    "name": "Babboe Go Mountain",
@@ -674,9 +892,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "bergamont-e-ville-suv-elite-625-wh-28-zoll": {
    "name": "Bergamont E-Ville SUV Elite",
@@ -701,6 +968,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bergamont e-ville",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bergamont e-ville suv",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -747,6 +1032,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bergamont e-ville",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bergamont e-ville suv",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -869,9 +1166,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica brompton",
+     "intent": "T",
+     "volume": 20,
+     "kd": 24
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "brompton bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 21
+    },
+    {
+     "keyword": "brompton e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 22
+    },
+    {
+     "keyword": "brompton ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ]
   },
   "brompton-electric-g-line-e-motiq-city-plus-345-wh-20-zoll": {
    "name": "Brompton Electric G Line e-Motiq City+",
@@ -908,20 +1242,57 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica brompton",
+     "intent": "T",
+     "volume": 20,
+     "kd": 24
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "brompton bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 21
+    },
+    {
+     "keyword": "brompton e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 22
+    },
+    {
+     "keyword": "brompton ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ]
   },
   "brompton-g-line-explore-345-wh-20-zoll": {
    "name": "Brompton G Line Explore",
    "brand": "Brompton",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "comprar brompton g line explore",
+    "keyword": "brompton g line",
+    "volume": 320,
+    "kd": 19,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -947,9 +1318,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica brompton",
+     "intent": "T",
+     "volume": 20,
+     "kd": 24
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "brompton bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 21
+    },
+    {
+     "keyword": "brompton e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 22
+    },
+    {
+     "keyword": "brompton ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ]
   },
   "brompton-electric-p-line-e-motiq-urban-mk2-345-wh-16-zoll": {
    "name": "Brompton Electric P Line e-Motiq Urban MK2",
@@ -986,9 +1394,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica brompton",
+     "intent": "T",
+     "volume": 20,
+     "kd": 24
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "brompton bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 21
+    },
+    {
+     "keyword": "brompton e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 22
+    },
+    {
+     "keyword": "brompton ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ]
   },
   "brompton-electric-c-line-e-motiq-urban-345-wh-16-zoll": {
    "name": "Brompton Electric C Line e-Motiq Urban",
@@ -1025,9 +1470,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica brompton",
+     "intent": "T",
+     "volume": 20,
+     "kd": 24
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "brompton bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 21
+    },
+    {
+     "keyword": "brompton e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 22
+    },
+    {
+     "keyword": "brompton ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ]
   },
   "brompton-electric-c-line-urban-345-wh-16-zoll": {
    "name": "Brompton Electric C Line Urban",
@@ -1064,9 +1546,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica brompton",
+     "intent": "T",
+     "volume": 20,
+     "kd": 24
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "brompton bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 21
+    },
+    {
+     "keyword": "brompton e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 22
+    },
+    {
+     "keyword": "brompton ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    }
+   ]
   },
   "cannondale-moterra-carbon-sl-2-601-wh-29": {
    "name": "Cannondale Moterra Carbon SL 2",
@@ -1301,11 +1820,11 @@
    "brand": "Merida",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar merida esilex 400",
+    "keyword": "merida esilex",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -1377,11 +1896,11 @@
    "brand": "Cube",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar cube nuroad hybrid c:62 exc 400x",
+    "keyword": "cube nuroad",
+    "volume": 1000,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -1903,11 +2422,11 @@
    "brand": "Orbea",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar orbea denna h50",
+    "keyword": "orbea denna",
+    "volume": 720,
+    "kd": 19,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2155,6 +2674,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
     }
    ],
    "faq": [
@@ -2271,11 +2796,11 @@
    "brand": "Liv",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar liv avail advanced e+ elite ar",
+    "keyword": "liv avail",
+    "volume": 110,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2301,6 +2826,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "liv e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 13
     }
    ],
    "faq": [
@@ -2341,11 +2872,11 @@
    "brand": "Scott",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar scott solace gravel 20",
+    "keyword": "scott solace gravel",
+    "volume": 30,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2417,11 +2948,11 @@
    "brand": "Scott",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar scott fastlane 20",
+    "keyword": "scott fastlane 20",
+    "volume": 50,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2493,11 +3024,11 @@
    "brand": "Trek",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar trek domane+ alr 5",
+    "keyword": "trek domane",
+    "volume": 1600,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2651,8 +3182,52 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "bici electrica niños",
+     "intent": "T",
+     "volume": 210,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas junior",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "ktm e bike",
+     "intent": "I",
+     "volume": 260,
+     "kd": 23
+    },
+    {
+     "keyword": "ktm ebike",
+     "intent": "I",
+     "volume": 210,
+     "kd": 24
+    },
+    {
+     "keyword": "ktm bicicleta electrica",
+     "intent": "I",
+     "volume": 110,
+     "kd": 15
+    },
+    {
+     "keyword": "ktm bicicletas electricas",
+     "intent": "I",
+     "volume": 50,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicleta electrica para niños",
+     "intent": "I",
+     "volume": 320,
+     "kd": 9
+    }
+   ]
   },
   "cube-acid-240-hybrid-rookie-pro-400x-400-wh-24-zoll": {
    "name": "Cube Acid 240 Hybrid Rookie Pro 400x",
@@ -2683,6 +3258,18 @@
      "intent": "T",
      "volume": 260,
      "kd": 15
+    },
+    {
+     "keyword": "bici electrica niños",
+     "intent": "T",
+     "volume": 210,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas junior",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -2723,6 +3310,18 @@
      "intent": "T",
      "volume": 260,
      "kd": 15
+    },
+    {
+     "keyword": "bici electrica niños",
+     "intent": "T",
+     "volume": 210,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas junior",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
     }
    ],
    "faq": [
@@ -2785,7 +3384,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    }
+   ],
    "faq": []
   },
   "riese-und-mueller-delite5-rohloff-hs-45-km-h-800-wh-27-5-zoll": {
@@ -2799,7 +3405,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    }
+   ],
    "faq": []
   },
   "specialized-turbo-vado-s-igh-st-45-km-h-710-wh-28-zoll": {
@@ -2813,7 +3426,20 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
+    }
+   ],
    "faq": []
   },
   "flyer-g1-upstreet-tr-cf-7-63-hs-eu-nl-schloss-700-wh-29-zoll": {
@@ -2827,8 +3453,28 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "flyer bicicleta electrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 9
+    },
+    {
+     "keyword": "flyer bicicletas electricas",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    }
+   ]
   },
   "conway-cairon-c-1-0-b-800-800-wh-27-5-zoll": {
    "name": "Conway Cairon C 1.0 B 800",
@@ -2852,6 +3498,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -2915,11 +3573,11 @@
    "brand": "Conway",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar conway xyron suv 4.0",
+    "keyword": "conway xyron suv",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -2991,11 +3649,11 @@
    "brand": "Conway",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar conway xyron c 2.0",
+    "keyword": "conway xyron",
+    "volume": 50,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3095,11 +3753,11 @@
    "brand": "Conway",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar conway cairon c 2.0 b",
+    "keyword": "conway cairon 2.0",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3112,6 +3770,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -3147,11 +3817,11 @@
    "brand": "Conway",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar conway xyron st 5.0",
+    "keyword": "conway xyron st",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3479,11 +4149,11 @@
    "brand": "Conway",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar conway cairon suv 4.0 800 wh 27,5 pulgadas",
+    "keyword": "conway cairon suv",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3583,11 +4253,11 @@
    "brand": "Conway",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar conway cairon suv 4.0 800 wh 29 pulgadas",
+    "keyword": "conway cairon",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3684,6 +4354,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -3847,11 +4529,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid one 800 800 wh 29 pulgadas",
+    "keyword": "cube reaction 29",
+    "volume": 20,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -8115,6 +8797,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -8143,6 +8831,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -8176,6 +8870,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -8223,6 +8935,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -8256,6 +8974,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -8291,11 +9027,11 @@
    "brand": "Flyer",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar flyer g1 upstreet sl 3.10",
+    "keyword": "flyer g1 upstreet",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -8303,6 +9039,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -8319,11 +9061,11 @@
    "brand": "Flyer",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar flyer g1 gotour 7.23",
+    "keyword": "flyer g1",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -8336,6 +9078,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -8389,6 +9149,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8435,6 +9213,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -8468,6 +9252,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -8521,6 +9323,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8567,6 +9387,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
     }
    ],
    "faq": [
@@ -8600,6 +9426,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -8653,6 +9497,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -8704,6 +9566,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -9195,11 +10075,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus sam2 6.8",
+    "keyword": "focus sam2 6.8",
+    "volume": 260,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -9347,11 +10227,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus thron2 6.9 abs",
+    "keyword": "focus thron2 6.9",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -9867,6 +10747,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -9918,6 +10810,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -9971,6 +10875,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10005,11 +10921,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle grenoble c5",
+    "keyword": "gazelle grenoble c5",
+    "volume": 20,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10022,6 +10938,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10103,6 +11031,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10154,6 +11094,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10207,6 +11159,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10258,6 +11222,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10311,6 +11287,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10362,6 +11350,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10415,6 +11415,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10467,6 +11479,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10513,9 +11537,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "gazelle makki",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "gazelle bicicletas electricas",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    }
+   ]
   },
   "gazelle-arroyo-c5-elite-rt-600-wh-28-zoll": {
    "name": "Gazelle Arroyo C5 Elite RT",
@@ -10539,6 +11612,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10592,6 +11677,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10643,6 +11740,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10718,9 +11827,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "gazelle cabby",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "gazelle bicicletas electricas",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    }
+   ]
   },
   "gazelle-eclipse-c380-750-wh-27-5-zoll": {
    "name": "Gazelle Eclipse C380",
@@ -10744,6 +11902,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10797,6 +11967,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10848,6 +12030,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -10901,6 +12095,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -10947,9 +12153,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "gazelle cabby",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "gazelle bicicletas electricas",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    }
+   ]
   },
   "gazelle-curb-c1-360-wh-27-5-zoll": {
    "name": "Gazelle Curb C1",
@@ -11001,6 +12256,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -11082,6 +12349,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -11134,6 +12413,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -11185,6 +12476,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -11782,6 +13085,12 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
     }
    ],
    "faq": [
@@ -11840,6 +13149,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -11886,6 +13207,12 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
     }
    ],
    "faq": [
@@ -12102,6 +13429,12 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
     }
    ],
    "faq": [
@@ -12166,6 +13499,12 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
     }
    ],
    "faq": [
@@ -12224,6 +13563,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -12346,6 +13697,12 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
     }
    ],
    "faq": [
@@ -12480,6 +13837,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -12572,11 +13941,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar haibike trekking 9 abs",
+    "keyword": "haibike trekking 9",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -12590,6 +13959,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "haibike e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ],
    "faq": [
@@ -13062,11 +14437,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar haibike trekking 6.5",
+    "keyword": "haibike trekking 6.5",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -13080,6 +14455,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "haibike e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ],
    "faq": [
@@ -13172,11 +14553,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrack 10 29",
+    "keyword": "haibike alltrack 10",
+    "volume": 20,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -13248,11 +14629,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrack 6.5 29",
+    "keyword": "haibike alltrack 6.5",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -13780,11 +15161,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike adventr 11 abs",
+    "keyword": "haibike adventr 11",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14160,11 +15541,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar haibike trekking 7.5",
+    "keyword": "haibike trekking 7.5",
+    "volume": 20,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14178,6 +15559,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "haibike e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ],
    "faq": [
@@ -14212,6 +15599,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "haibike e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ],
    "faq": [
@@ -14456,11 +15849,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike adventr 4",
+    "keyword": "haibike adventr 4",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14684,11 +16077,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike adventr 6",
+    "keyword": "haibike adventr 6",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14760,11 +16153,11 @@
    "brand": "Hercules",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar hercules nos suv 3.1",
+    "keyword": "hercules nos suv",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14812,9 +16205,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "hercules rob",
+     "intent": "I",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "hercules-futura-sl-i-9-400-wh-28-zoll": {
    "name": "Hercules Futura SL I-9",
@@ -14866,6 +16296,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -14981,9 +16423,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "hercules rob",
+     "intent": "I",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "hercules-nos-fs-4-1-800-wh-29": {
    "name": "Hercules Nos FS 4.1",
@@ -15174,9 +16653,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "hercules rob",
+     "intent": "I",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "hercules-rob-fold-r5-545-wh-20-zoll": {
    "name": "Hercules Rob Fold R5",
@@ -15207,20 +16723,57 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "hercules rob",
+     "intent": "I",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "hercules-roberta-r5-600-wh-28-zoll": {
    "name": "Hercules Roberta R5",
    "brand": "Hercules",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar hercules roberta r5",
+    "keyword": "hercules roberta",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -15233,6 +16786,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -15280,9 +16845,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "hercules-futura-hd-10-800-wh-28-zoll": {
    "name": "Hercules Futura HD 10",
@@ -15334,6 +16948,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -15393,20 +17019,57 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "hercules rob",
+     "intent": "I",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "hercules-rob-fold-9-545-wh-20-zoll": {
    "name": "Hercules Rob Fold 9",
    "brand": "Hercules",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "comprar hercules rob fold 9",
+    "keyword": "hercules rob fold",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -15426,9 +17089,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "hercules rob",
+     "intent": "I",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "hercules-futura-i-10-ltd-800-wh-26-zoll": {
    "name": "Hercules Futura I-10 LTD",
@@ -15487,9 +17187,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "hercules rob",
+     "intent": "I",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "husqvarna-tourer-t2-625-wh-27-5-zoll": {
    "name": "Husqvarna Tourer T2",
@@ -15575,6 +17312,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -15918,11 +17667,11 @@
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff image l season",
+    "keyword": "kalkhoff image l",
+    "volume": 10,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -15963,6 +17712,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -16016,6 +17777,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -16067,6 +17840,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -16120,6 +17905,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -16172,6 +17969,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -16206,11 +18015,11 @@
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff entice 7 move plus",
+    "keyword": "kalkhoff entice 7",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -16223,6 +18032,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -16303,6 +18124,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -16412,6 +18245,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -16520,6 +18365,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -16600,6 +18457,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -16651,6 +18520,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -16844,6 +18725,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -16923,6 +18816,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -17004,6 +18909,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -17056,6 +18973,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -17102,9 +19031,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "kettler e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 9
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    }
+   ]
   },
   "kettler-flair-l-n-plus-passenger-kit-545-wh-20-zoll": {
    "name": "Kettler Flair L-N+ Passenger Kit",
@@ -17123,9 +19107,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "kettler e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 9
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    }
+   ]
   },
   "kettler-cargoline-ht-800-e-ca-belt-750-wh-20-zoll": {
    "name": "Kettler Cargoline HT 800 E-CA Belt",
@@ -17144,9 +19183,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "kettler e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 9
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    }
+   ]
   },
   "kettler-quadriga-px5-rt-800-wh-28-zoll": {
    "name": "Kettler Quadriga PX5 RT 800 Wh 28 pulgadas",
@@ -17170,6 +19264,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -17217,6 +19329,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -17245,6 +19363,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -17278,6 +19402,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -17331,6 +19473,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -17382,6 +19542,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -17435,6 +19613,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -17481,6 +19677,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -17509,9 +19711,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "kettler e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 9
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    }
+   ]
   },
   "kettler-quadriga-px5-rt-600-wh-28-zoll": {
    "name": "Kettler Quadriga PX5 RT 600 Wh 28 pulgadas",
@@ -17535,6 +19792,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -17582,6 +19857,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -17610,6 +19891,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -17638,6 +19925,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "kettler bicicleta electrica",
+     "intent": "T",
+     "volume": 20,
+     "kd": 8
     }
    ],
    "faq": [
@@ -17671,6 +19964,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -18330,6 +20635,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
    "faq": [
@@ -18363,6 +20680,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -18726,6 +21055,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -18784,6 +21125,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -18836,6 +21189,24 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
    "faq": [
@@ -18979,6 +21350,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -19300,6 +21683,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -19416,11 +21811,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar orbea muga 20",
+    "keyword": "orbea muga",
+    "volume": 110,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -19644,11 +22039,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar orbea rise sl h10",
+    "keyword": "orbea rise sl",
+    "volume": 140,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -19796,11 +22191,11 @@
    "brand": "Orbea",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar orbea kemen adv 20",
+    "keyword": "orbea kemen adv",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -19826,6 +22221,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "orbea bicicletas electricas",
+     "intent": "T",
+     "volume": 140,
+     "kd": 19
     }
    ],
    "faq": [
@@ -19848,11 +22249,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar orbea wild st h20",
+    "keyword": "orbea wild st",
+    "volume": 40,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -20076,11 +22477,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar orbea muga 30",
+    "keyword": "orbea muga 30",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -20334,6 +22735,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "orbea bicicletas electricas",
+     "intent": "T",
+     "volume": 140,
+     "kd": 19
     }
    ],
    "faq": [
@@ -20386,6 +22793,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "orbea bicicletas electricas",
+     "intent": "T",
+     "volume": 140,
+     "kd": 19
     }
    ],
    "faq": [
@@ -20788,11 +23201,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar orbea wild tr h10",
+    "keyword": "orbea wild tr",
+    "volume": 40,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -21332,9 +23745,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-long-p9-545-wh-20-zoll": {
    "name": "QiO Long P9",
@@ -21353,9 +23815,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-compact-cxninex-800-wh-20-zoll": {
    "name": "QiO Compact CXNINEx",
@@ -21374,9 +23885,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-long-cla-800-wh-20-zoll": {
    "name": "QiO Long CLA",
@@ -21395,9 +23955,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-compact-ap-8-545-wh-20-zoll": {
    "name": "QiO Compact AP-8",
@@ -21416,9 +24025,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-compact-pe-545-wh-20-zoll": {
    "name": "QiO Compact PE",
@@ -21437,9 +24095,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-compact-p5-545-wh-20-zoll": {
    "name": "QiO Compact P5",
@@ -21458,9 +24165,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-compact-px5-plus-800-wh-20-zoll": {
    "name": "QiO Compact PX5+",
@@ -21479,9 +24235,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "qio-compact-pxa-plus-800-wh-20-zoll": {
    "name": "QiO Compact PXA+",
@@ -21500,9 +24305,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "raymon-trailray-150-ultra-800-wh-29-zoll": {
    "name": "Raymon Trailray 150 Ultra",
@@ -21869,11 +24723,11 @@
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon durok pro 800 wh 29 pulgadas",
+    "keyword": "raymon durok",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -22021,11 +24875,11 @@
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon tarok comp",
+    "keyword": "raymon tarok comp",
+    "volume": 10,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -22855,6 +25709,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -22907,6 +25779,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -22953,6 +25843,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -22986,6 +25882,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -23033,6 +25947,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23066,6 +25986,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -23113,6 +26051,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23146,6 +26090,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -23199,6 +26161,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -23251,6 +26231,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -23297,6 +26295,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23325,6 +26329,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23353,6 +26363,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23381,6 +26397,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23414,6 +26436,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -23467,6 +26507,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -23513,6 +26571,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23541,6 +26605,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23569,6 +26639,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23597,9 +26673,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "riese-und-mueller-swing4-silent-500-wh-28-zoll": {
    "name": "Riese & Müller Swing4 silent",
@@ -23623,6 +26754,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -23676,6 +26825,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -23722,6 +26889,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23755,6 +26928,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -23802,6 +26993,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23835,6 +27032,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -23888,6 +27103,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -23934,6 +27167,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23962,6 +27201,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -23990,6 +27235,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24018,6 +27269,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24046,6 +27303,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24074,6 +27337,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24107,6 +27376,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -24154,6 +27441,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24182,6 +27475,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24215,6 +27514,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -24262,9 +27579,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "riese-und-mueller-multicharger3-vario-750-wh-26-zoll": {
    "name": "Riese & Müller Multicharger3 vario",
@@ -24283,9 +27655,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "riese-und-mueller-multicharger3-mixte-family-625-wh-26-zoll": {
    "name": "Riese & Müller Multicharger3 Mixte FAMILY",
@@ -24304,9 +27731,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "riese-und-mueller-swing5-ruecktritt-500-wh-26-zoll": {
    "name": "Riese & Müller Swing5 rücktritt 500 Wh 26 pulgadas",
@@ -24330,6 +27812,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -24377,6 +27877,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
     }
    ],
    "faq": [
@@ -24410,6 +27916,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "riese muller e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -24837,6 +28361,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25093,9 +28629,64 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "specialized-turbo-levo-pro-carbon-g4-840-wh-29": {
    "name": "Specialized Turbo Levo Pro Carbon G4",
@@ -25266,6 +28857,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25294,6 +28897,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25550,6 +29165,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25578,6 +29205,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25682,6 +29321,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25710,6 +29361,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25738,6 +29401,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25766,6 +29441,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25794,6 +29481,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -25974,6 +29673,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -26002,6 +29713,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -26030,6 +29753,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -26134,6 +29869,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -27896,9 +31643,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-family-classic-essential-75-plus-paket-545-wh-26-zoll": {
    "name": "Urban Arrow Family Classic Essential 75+ Paket",
@@ -27917,9 +31713,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-familynext-pro-plus-100nm-plus-paket-800-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Pro+ 100Nm+ Paket",
@@ -27938,9 +31783,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-familynext-advanced-chain-545-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Advanced Chain",
@@ -27959,9 +31853,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-familynext-advanced-belt-auto-800-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Advanced Belt Auto",
@@ -27980,9 +31923,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-familynext-pro-plus-100nm-545-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Pro+ 100Nm 545 Wh 26 pulgadas",
@@ -28001,9 +31993,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-familynext-advanced-belt-400-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Advanced Belt 400 Wh 26 pulgadas",
@@ -28022,9 +32063,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-family-classic-essential-75-800-wh-26-zoll": {
    "name": "Urban Arrow Family Classic Essential 75",
@@ -28043,9 +32133,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-breeze-545-wh-26-zoll": {
    "name": "Urban Arrow Breeze 545 Wh 26 pulgadas",
@@ -28064,9 +32203,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-breeze-800-wh-26-zoll": {
    "name": "Urban Arrow Breeze 800 Wh 26 pulgadas",
@@ -28085,9 +32273,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "urban-arrow-familynext-pro-plus-100nm-800-wh-26-zoll": {
    "name": "Urban Arrow FamilyNext Pro+ 100Nm 800 Wh 26 pulgadas",
@@ -28106,9 +32343,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "winora-sinus-fs-x12-800-wh-27-5-zoll": {
    "name": "Winora Sinus FS X12",
@@ -28127,6 +32413,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28155,6 +32447,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28183,6 +32481,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28216,6 +32520,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -28263,6 +32585,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28291,6 +32619,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28319,6 +32653,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28347,6 +32687,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28375,6 +32721,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28403,6 +32755,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
     }
    ],
    "faq": [
@@ -28436,6 +32794,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -28489,6 +32865,24 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -28540,6 +32934,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "winora ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -29639,11 +34051,11 @@
    "brand": "Cannondale",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cannondale moterra 2",
+    "keyword": "cannondale moterra",
+    "volume": 1000,
+    "kd": 16,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -29733,9 +34145,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "cannondale-tesoro-automatiq-low-stepthru-headshok": {
    "name": "Cannondale Tesoro Automatiq Low StepThru HeadShok",
@@ -29760,6 +34221,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -29794,6 +34261,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -29828,6 +34301,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -29868,6 +34347,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -29926,6 +34417,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -29978,9 +34481,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "cannondale-wonderwagen-neo-2": {
    "name": "Cannondale Wonderwagen Neo 2",
@@ -30005,9 +34557,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "cannondale-mavaro-1-c66112m": {
    "name": "Cannondale Mavaro 1 C66112M",
@@ -30038,6 +34639,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -30090,6 +34703,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30130,6 +34749,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -30188,6 +34819,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -30240,6 +34883,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30274,6 +34923,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30308,6 +34963,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30348,6 +35009,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -30476,9 +35149,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicleta electrica familiar",
+     "intent": "I",
+     "volume": 70,
+     "kd": 21
+    },
+    {
+     "keyword": "bici electrica familiar",
+     "intent": "I",
+     "volume": 20,
+     "kd": 20
+    }
+   ]
   },
   "cannondale-synapse-neo-allroad-2": {
    "name": "Cannondale Synapse Neo Allroad 2",
@@ -30579,6 +35301,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30613,6 +35341,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30653,6 +35387,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -30711,6 +35457,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -30915,6 +35673,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30949,6 +35713,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -30983,6 +35753,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
     }
    ],
    "faq": [
@@ -31023,6 +35799,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -31081,6 +35869,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "cannondale ebike",
+     "intent": "T",
+     "volume": 90,
+     "kd": 25
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
     }
    ],
    "faq": [
@@ -31121,7 +35921,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "stromer e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
    "faq": []
   },
   "stromer-st2": {
@@ -31135,7 +35942,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "stromer e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
    "faq": []
   },
   "stromer-st3": {
@@ -31149,7 +35963,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "stromer e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
    "faq": []
   },
   "stromer-st5": {
@@ -31163,7 +35984,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "stromer e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
    "faq": []
   },
   "stromer-st7": {
@@ -31177,7 +36005,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "stromer e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
    "faq": []
   },
   "gazelle-paris-c7": {
@@ -31202,6 +36037,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -31255,6 +36102,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -31306,6 +36165,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -31359,6 +36230,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -31410,6 +36293,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -31463,6 +36358,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -31514,6 +36421,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -31567,6 +36486,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -31618,6 +36549,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -31671,6 +36614,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -31717,9 +36672,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "gazelle makki",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "gazelle bicicletas electricas",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    }
+   ]
   },
   "gazelle-makki-urban": {
    "name": "Gazelle Makki Urban",
@@ -31738,9 +36742,58 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "intent": "T",
+     "volume": 40,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicletas electricas de reparto",
+     "intent": "T",
+     "volume": 20,
+     "kd": 5
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "gazelle makki",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "gazelle bicicletas electricas",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicleta electrica de carga",
+     "intent": "I",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "bicicletas electricas de carga",
+     "intent": "I",
+     "volume": 140,
+     "kd": 25
+    },
+    {
+     "keyword": "bici electrica de carga",
+     "intent": "I",
+     "volume": 110,
+     "kd": 17
+    }
+   ]
   },
   "gazelle-orange-c8": {
    "name": "Gazelle Orange C8",
@@ -31764,6 +36817,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -31817,6 +36882,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -31869,6 +36946,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -31903,11 +36992,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle arroyo c5+ elite",
+    "keyword": "gazelle arroyo c5",
+    "volume": 20,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -31920,6 +37009,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -31973,6 +37074,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -32025,6 +37138,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "haibike e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ],
    "faq": [
@@ -32059,6 +37178,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "haibike e bike",
+     "intent": "T",
+     "volume": 170,
+     "kd": 14
     }
    ],
    "faq": [
@@ -32303,11 +37428,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike lyke cf se",
+    "keyword": "haibike lyke cf",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32683,11 +37808,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrail 5",
+    "keyword": "haibike alltrail",
+    "volume": 90,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32911,11 +38036,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrail 10.5 abs",
+    "keyword": "haibike alltrail 10",
+    "volume": 30,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32987,11 +38112,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrack 4",
+    "keyword": "haibike alltrack",
+    "volume": 30,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -33063,11 +38188,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike allmtn 7",
+    "keyword": "haibike allmtn",
+    "volume": 260,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -33671,11 +38796,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube reaction hybrid performance 720 fe",
+    "keyword": "cube reaction performance",
+    "volume": 20,
+    "kd": 3,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -34203,11 +39328,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube ams hybrid one44 c:68x slt 400x",
+    "keyword": "cube ams one44",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -37117,6 +42242,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37163,6 +42294,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37209,6 +42346,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37255,6 +42398,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37301,6 +42450,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37347,6 +42502,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37393,6 +42554,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37439,6 +42606,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37485,6 +42658,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37531,6 +42710,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37577,6 +42762,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37623,6 +42814,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -37669,6 +42866,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicleta electrica cargo",
+     "intent": "T",
+     "volume": 110,
+     "kd": 17
     }
    ],
    "faq": [
@@ -38369,11 +43572,11 @@
    "brand": "KTM",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar ktm macina lycan elite cx-r",
+    "keyword": "ktm macina lycan",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38597,11 +43800,11 @@
    "brand": "KTM",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar ktm macina prowler elite cx-r",
+    "keyword": "ktm macina prowler",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -39443,11 +44646,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar ktm macina team 892 xl pts",
+    "keyword": "ktm macina xl",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -40179,11 +45382,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar ktm macina style 830",
+    "keyword": "ktm macina style",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -40247,11 +45450,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar ktm macina style cx 720",
+    "keyword": "ktm macina cx",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -40417,11 +45620,11 @@
    "brand": "KTM",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar ktm macina city 810 belt",
+    "keyword": "ktm macina city",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -40434,6 +45637,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -40493,6 +45708,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -40550,6 +45777,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -40609,6 +45848,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -40667,6 +45918,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -40724,6 +45987,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -41387,11 +46662,11 @@
    "brand": "KTM",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar ktm macina gravelator sx 10",
+    "keyword": "ktm macina gravelator",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -41463,8 +46738,52 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "bici electrica niños",
+     "intent": "T",
+     "volume": 210,
+     "kd": 6
+    },
+    {
+     "keyword": "bicicletas electricas junior",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "ktm e bike",
+     "intent": "I",
+     "volume": 260,
+     "kd": 23
+    },
+    {
+     "keyword": "ktm ebike",
+     "intent": "I",
+     "volume": 210,
+     "kd": 24
+    },
+    {
+     "keyword": "ktm bicicleta electrica",
+     "intent": "I",
+     "volume": 110,
+     "kd": 15
+    },
+    {
+     "keyword": "ktm bicicletas electricas",
+     "intent": "I",
+     "volume": 50,
+     "kd": 14
+    },
+    {
+     "keyword": "bicicleta electrica para niños",
+     "intent": "I",
+     "volume": 320,
+     "kd": 9
+    }
+   ]
   },
   "giant-reign-advanced-eplus-0": {
    "name": "Giant Reign Advanced E+ 0",
@@ -42003,11 +47322,11 @@
    "brand": "Giant",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar giant anytour x e+ 0",
+    "keyword": "giant anytour",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42027,6 +47346,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42043,11 +47374,11 @@
    "brand": "Giant",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar giant anytour x e+ 2",
+    "keyword": "giant anytour x",
+    "volume": 20,
+    "kd": 17,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42067,6 +47398,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42083,11 +47426,11 @@
    "brand": "Giant",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar giant newtour e+ 1 lst",
+    "keyword": "giant newtour",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42107,6 +47450,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42147,6 +47502,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42187,6 +47554,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42227,6 +47606,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42267,6 +47658,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42307,6 +47710,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42551,11 +47966,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar giant talon e+ 1",
+    "keyword": "giant talon",
+    "volume": 590,
+    "kd": 17,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42779,11 +48194,11 @@
    "brand": "Giant",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar giant defy advanced e+ elite 0",
+    "keyword": "giant defy",
+    "volume": 880,
+    "kd": 22,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42855,11 +48270,11 @@
    "brand": "Giant",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar giant defy advanced e+ elite 1",
+    "keyword": "giant defy e",
+    "volume": 20,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42955,6 +48370,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -42995,6 +48422,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -43035,6 +48474,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -43075,6 +48526,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -43115,6 +48578,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -43155,6 +48630,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "giant e bike",
+     "intent": "T",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 24
     }
    ],
    "faq": [
@@ -43183,6 +48670,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43533,6 +49032,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
     }
    ],
    "faq": [
@@ -43585,6 +49090,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43613,6 +49130,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43641,6 +49170,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43669,6 +49210,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43697,6 +49250,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43725,6 +49290,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43753,6 +49330,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43857,6 +49446,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43885,6 +49486,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43913,6 +49526,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43941,6 +49566,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -43969,6 +49606,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44073,6 +49722,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44101,6 +49762,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44129,6 +49802,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44157,6 +49842,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44185,6 +49882,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44213,6 +49922,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44393,6 +50114,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44421,6 +50154,18 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "specialized bici electrica",
+     "intent": "T",
+     "volume": 90,
+     "kd": 20
+    },
+    {
+     "keyword": "specialized bicicleta electrica",
+     "intent": "T",
+     "volume": 50,
+     "kd": 19
     }
    ],
    "faq": [
@@ -44893,11 +50638,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar orbea wild lt h10 mullet",
+    "keyword": "orbea wild h10",
+    "volume": 260,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -46653,6 +52398,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -46681,6 +52432,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47469,6 +53226,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47497,6 +53260,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47525,6 +53294,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47553,6 +53328,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47581,6 +53362,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47609,6 +53396,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47655,6 +53448,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47725,6 +53524,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47795,6 +53600,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47865,6 +53676,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47935,6 +53752,12 @@
      "intent": "C",
      "volume": 20,
      "kd": 9
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -47987,6 +53810,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -48015,6 +53844,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -48043,6 +53878,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -48071,6 +53912,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -48099,6 +53946,12 @@
      "intent": "C",
      "volume": 260,
      "kd": 23
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -48132,6 +53985,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -48184,6 +54055,24 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bulls bicicletas electricas",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],
@@ -48663,9 +54552,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "victoria-fylgran-7": {
    "name": "Victoria Fylgran 7",
@@ -48696,9 +54622,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "victoria-fylgran-1": {
    "name": "Victoria Fylgran 1",
@@ -48729,9 +54692,46 @@
      "intent": "C",
      "volume": 260,
      "kd": 17
+    },
+    {
+     "keyword": "bici electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
+    },
+    {
+     "keyword": "bicicleta electrica plegable barata",
+     "intent": "C",
+     "volume": 260,
+     "kd": 20
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "keyword": "victoria e bike",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica plegable precio",
+     "intent": "T",
+     "volume": 70,
+     "kd": 16
+    },
+    {
+     "keyword": "bici electrica plegable precio",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicleta electrica plegable oferta",
+     "intent": "C",
+     "volume": 20,
+     "kd": 11
+    }
+   ]
   },
   "victoria-cysalo-5-wave": {
    "name": "Victoria Cysalo 5 Wave",
@@ -49148,6 +55148,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -49200,6 +55212,18 @@
      "intent": "C",
      "volume": 480,
      "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
+     "kd": 13
     }
    ],
    "faq": [
@@ -49251,6 +55275,18 @@
      "keyword": "bicicleta electrica paseo",
      "intent": "C",
      "volume": 480,
+     "kd": 13
+    },
+    {
+     "keyword": "bicicletas electricas de ciudad",
+     "intent": "C",
+     "volume": 70,
+     "kd": 19
+    },
+    {
+     "keyword": "bici electrica de ciudad",
+     "intent": "C",
+     "volume": 50,
      "kd": 13
     }
    ],

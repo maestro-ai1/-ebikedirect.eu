@@ -400,6 +400,12 @@
      "intent": "C",
      "volume": 30,
      "kd": 19
+    },
+    {
+     "keyword": "bicicletas electricas cargo",
+     "volume": 40,
+     "kd": 20,
+     "intent": "T"
     }
    ],
    "faq": [
@@ -519,37 +525,43 @@
    "faq": []
   },
   {
-   "display": "Bergamont bicicleta eléctrica",
+   "display": "Bergamont e bike",
    "url": "/marcas/bergamont/",
    "dePath": "/marken/bergamont",
    "name": "Bergamont",
    "type": "brand",
    "source": "name",
    "primary": {
-    "keyword": "bergamont bicicleta electrica",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "bergamont e bike",
+    "intent": "IT",
+    "volume": 30,
+    "kd": 10,
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
   },
   {
-   "display": "Bici eléctrica Brompton",
+   "display": "Brompton precio",
    "url": "/marcas/brompton/",
    "dePath": "/marken/brompton",
    "name": "Brompton",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "bici electrica brompton",
+    "keyword": "brompton precio",
     "intent": "T",
-    "volume": 20,
-    "kd": 24,
+    "volume": 30,
+    "kd": 12,
     "source": "bank"
    },
    "secondary": [
+    {
+     "keyword": "brompton oferta",
+     "volume": 30,
+     "kd": 13,
+     "intent": "C"
+    },
     {
      "keyword": "comprar brompton electrica",
      "intent": "T",
@@ -573,7 +585,14 @@
     "kd": 8,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "bulls bicicletas electricas",
+     "volume": 20,
+     "kd": 11,
+     "intent": "C"
+    }
+   ],
    "faq": []
   },
   {
@@ -680,6 +699,12 @@
      "intent": "T",
      "volume": 260,
      "kd": 15
+    },
+    {
+     "keyword": "cube oferta",
+     "volume": 20,
+     "kd": 14,
+     "intent": "T"
     }
    ],
    "faq": [
@@ -733,17 +758,17 @@
    "faq": []
   },
   {
-   "display": "Flyer ebike",
+   "display": "Flyer e bike",
    "url": "/marcas/flyer/",
    "dePath": "/marken/flyer",
    "name": "Flyer",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "flyer ebike",
+    "keyword": "flyer e bike",
     "intent": "T",
-    "volume": 20,
-    "kd": 12,
+    "volume": 30,
+    "kd": 11,
     "source": "bank"
    },
    "secondary": [
@@ -794,6 +819,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 4
+    },
+    {
+     "keyword": "focus comprar",
+     "volume": 20,
+     "kd": 17,
+     "intent": "T"
     }
    ],
    "faq": [
@@ -831,7 +862,14 @@
     "kd": 10,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "gazelle comprar",
+     "volume": 20,
+     "kd": 9,
+     "intent": "T"
+    }
+   ],
    "faq": [
     {
      "keyword": "gazelle",
@@ -873,6 +911,12 @@
      "intent": "T",
      "volume": 20,
      "kd": 18
+    },
+    {
+     "keyword": "ghost comprar",
+     "volume": 20,
+     "kd": 10,
+     "intent": "T"
     }
    ],
    "faq": [
@@ -929,6 +973,24 @@
      "intent": "T",
      "volume": 260,
      "kd": 20
+    },
+    {
+     "keyword": "giant ebike",
+     "volume": 210,
+     "kd": 24,
+     "intent": "T"
+    },
+    {
+     "keyword": "giant bici electrica",
+     "volume": 90,
+     "kd": 14,
+     "intent": "C"
+    },
+    {
+     "keyword": "giant bicicleta electrica",
+     "volume": 30,
+     "kd": 21,
+     "intent": "C"
     }
    ],
    "faq": [
@@ -972,6 +1034,12 @@
      "intent": "T",
      "volume": 210,
      "kd": 13
+    },
+    {
+     "keyword": "haibike oferta",
+     "volume": 20,
+     "kd": 7,
+     "intent": "T"
     }
    ],
    "faq": [
@@ -1007,20 +1075,33 @@
    "faq": []
   },
   {
-   "display": "Husqvarna precio",
+   "display": "Husqvarna e bike",
    "url": "/marcas/husqvarna/",
    "dePath": "/marken/husqvarna",
    "name": "Husqvarna",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "husqvarna precio",
-    "intent": "T",
-    "volume": 30,
-    "kd": 17,
+    "keyword": "husqvarna e bike",
+    "intent": "IT",
+    "volume": 210,
+    "kd": 11,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "husqvarna precio",
+     "volume": 30,
+     "kd": 12,
+     "intent": "T"
+    },
+    {
+     "keyword": "husqvarna comprar",
+     "volume": 20,
+     "kd": 8,
+     "intent": "T"
+    }
+   ],
    "faq": [
     {
      "keyword": "husqvarna ebike",
@@ -1050,7 +1131,14 @@
     "kd": 11,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "ktm comprar",
+     "volume": 10,
+     "kd": 9,
+     "intent": "T"
+    }
+   ],
    "faq": [
     {
      "keyword": "ktm ebike",
@@ -1061,18 +1149,18 @@
    ]
   },
   {
-   "display": "Kalkhoff bicicleta eléctrica",
+   "display": "Kalkhoff ebike",
    "url": "/marcas/kalkhoff/",
    "dePath": "/marken/kalkhoff",
    "name": "Kalkhoff",
    "type": "brand",
    "source": "name",
    "primary": {
-    "keyword": "kalkhoff bicicleta electrica",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "kalkhoff ebike",
+    "intent": "IT",
+    "volume": 10,
+    "kd": 12,
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -1288,18 +1376,18 @@
    "faq": []
   },
   {
-   "display": "Raymon bicicleta eléctrica",
+   "display": "Raymon ebike",
    "url": "/marcas/raymon/",
    "dePath": "/marken/raymon",
    "name": "Raymon",
    "type": "brand",
    "source": "name",
    "primary": {
-    "keyword": "raymon bicicleta electrica",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "raymon ebike",
+    "intent": "IT",
+    "volume": 30,
+    "kd": 9,
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -1347,22 +1435,28 @@
      "intent": "T",
      "volume": 260,
      "kd": 26
+    },
+    {
+     "keyword": "scott precio",
+     "volume": 10,
+     "kd": 8,
+     "intent": "T"
     }
    ],
    "faq": []
   },
   {
-   "display": "Specialized precio",
+   "display": "Specialized e bike",
    "url": "/marcas/specialized/",
    "dePath": "/marken/specialized",
    "name": "Specialized",
    "type": "brand",
    "source": "bank",
    "primary": {
-    "keyword": "specialized precio",
-    "intent": "T",
-    "volume": 10,
-    "kd": 18,
+    "keyword": "specialized e bike",
+    "intent": "TN",
+    "volume": 210,
+    "kd": 17,
     "source": "bank"
    },
    "secondary": [],
@@ -1395,7 +1489,14 @@
     "kd": 9,
     "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "stromer e bike",
+     "volume": 20,
+     "kd": 11,
+     "intent": "T"
+    }
+   ],
    "faq": []
   },
   {
@@ -1494,86 +1595,99 @@
    "faq": []
   },
   {
-   "display": "Victoria bicicleta eléctrica",
+   "display": "Victoria precio",
    "url": "/marcas/victoria/",
    "dePath": "/marken/victoria",
    "name": "Victoria",
    "type": "brand",
    "source": "name",
    "primary": {
-    "keyword": "victoria bicicleta electrica",
+    "keyword": "victoria precio",
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
-   },
-   "secondary": [],
-   "faq": []
-  },
-  {
-   "display": "Winora bicicleta eléctrica",
-   "url": "/marcas/winora/",
-   "dePath": "/marken/winora",
-   "name": "Winora",
-   "type": "brand",
-   "source": "name",
-   "primary": {
-    "keyword": "winora bicicleta electrica",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
-   },
-   "secondary": [],
-   "faq": []
-  },
-  {
-   "display": "Ebike con motor Bosch",
-   "url": "/marcas/bosch/",
-   "dePath": "/marken/bosch",
-   "name": "Bosch motoren",
-   "type": "brand",
-   "source": "bank",
-   "primary": {
-    "keyword": "ebike con motor bosch",
-    "intent": "I",
     "volume": 20,
-    "kd": 14,
+    "kd": 11,
     "source": "bank"
    },
    "secondary": [],
    "faq": []
   },
   {
-   "display": "Shimano bicicleta eléctrica",
+   "display": "Winora e bike",
+   "url": "/marcas/winora/",
+   "dePath": "/marken/winora",
+   "name": "Winora",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "winora e bike",
+    "intent": "IT",
+    "volume": 10,
+    "kd": 8,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bosch oferta",
+   "url": "/marcas/bosch/",
+   "dePath": "/marken/bosch",
+   "name": "Bosch motoren",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bosch oferta",
+    "intent": "IT",
+    "volume": 50,
+    "kd": 27,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "bosch comprar",
+     "volume": 10,
+     "kd": 28,
+     "intent": "T"
+    },
+    {
+     "keyword": "bosch precio",
+     "volume": 10,
+     "kd": 18,
+     "intent": "T"
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Shimano precio",
    "url": "/marcas/shimano/",
    "dePath": "/marken/shimano",
    "name": "Shimano STEPS",
    "type": "brand",
    "source": "name",
    "primary": {
-    "keyword": "shimano bicicleta electrica",
+    "keyword": "shimano precio",
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "volume": 20,
+    "kd": 16,
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
   },
   {
-   "display": "Yamaha bicicleta eléctrica",
+   "display": "Yamaha motor e bike",
    "url": "/marcas/yamaha-motor/",
    "dePath": "/marken/yamaha-motor",
    "name": "Yamaha motoren",
    "type": "brand",
    "source": "name",
    "primary": {
-    "keyword": "yamaha bicicleta electrica",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "yamaha motor e bike",
+    "intent": "IT",
+    "volume": 20,
+    "kd": 13,
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -1816,17 +1930,17 @@
    ]
   },
   {
-   "display": "Silla bebé bicicleta",
+   "display": "Portabultos bicicleta",
    "url": "/accesorios/portaequipajes-remolques/",
    "dePath": "/zubehoer/gepaecktraeger-anhaenger",
    "name": "Portaequipajes y remolques",
    "type": "accessory",
    "source": "bank",
    "primary": {
-    "keyword": "silla bebe bicicleta",
+    "keyword": "portabultos bicicleta",
     "intent": "I",
-    "volume": 880,
-    "kd": 13,
+    "volume": 480,
+    "kd": 15,
     "source": "bank"
    },
    "secondary": [],
@@ -1997,18 +2111,18 @@
    ]
   },
   {
-   "display": "Ropa de lluvia para bicicleta eléctrica",
+   "display": "Impermeable ciclismo",
    "url": "/accesorios/lluvia-ropa/",
    "dePath": "/zubehoer/regenschutz-bekleidung",
    "name": "Ropa de lluvia",
    "type": "accessory",
    "source": "name",
    "primary": {
-    "keyword": "ropa de lluvia para bicicleta electrica",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "impermeable ciclismo",
+    "intent": "I",
+    "volume": 170,
+    "kd": 14,
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -2338,12 +2452,25 @@
    "source": "name",
    "primary": {
     "keyword": "marcas de bicicletas electricas",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "intent": "I",
+    "volume": 140,
+    "kd": 14,
+    "source": "bank"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "mejores marcas bicicletas",
+     "volume": 50,
+     "kd": 19,
+     "intent": "C"
+    },
+    {
+     "keyword": "fabricantes bicicletas electricas",
+     "volume": 20,
+     "kd": 27,
+     "intent": "C"
+    }
+   ],
    "faq": []
   }
  ]

@@ -56,6 +56,14 @@
    "tVolume": 0,
    "ratio": null
   },
+  "/es/marcas/bergamont": {
+   "primary": "bergamont e bike",
+   "intent": "IT",
+   "volume": 30,
+   "bestT": "bergamont e-revox",
+   "tVolume": 10,
+   "ratio": 3
+  },
   "/es/marcas/bulls": {
    "primary": "bulls ebike",
    "intent": "N",
@@ -97,10 +105,34 @@
    "tVolume": 320,
    "ratio": 2.3
   },
+  "/es/marcas/husqvarna": {
+   "primary": "husqvarna e bike",
+   "intent": "IT",
+   "volume": 210,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/kalkhoff": {
+   "primary": "kalkhoff ebike",
+   "intent": "IT",
+   "volume": 10,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
   "/es/marcas/kettler": {
    "primary": "kettler",
    "intent": "N",
    "volume": 390,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/raymon": {
+   "primary": "raymon ebike",
+   "intent": "IT",
+   "volume": 30,
    "bestT": null,
    "tVolume": 0,
    "ratio": null
@@ -113,6 +145,15 @@
    "tVolume": 0,
    "ratio": null
   },
+  "/es/marcas/specialized": {
+   "primary": "specialized e bike",
+   "intent": "TN",
+   "volume": 210,
+   "bestT": "casco bicicleta specialized",
+   "tVolume": 140,
+   "ratio": 1.5,
+   "exception": "the only Transactional alternative is a helmet keyword (casco bicicleta specialized), not a brand-hub keyword"
+  },
   "/es/marcas/trek": {
    "primary": "trek",
    "intent": "N",
@@ -121,18 +162,34 @@
    "tVolume": 320,
    "ratio": 56.6
   },
+  "/es/marcas/winora": {
+   "primary": "winora e bike",
+   "intent": "IT",
+   "volume": 10,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
   "/es/marcas/bosch": {
-   "primary": "ebike con motor bosch",
-   "intent": "I",
+   "primary": "bosch oferta",
+   "intent": "IT",
+   "volume": 50,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas/yamaha-motor": {
+   "primary": "yamaha motor e bike",
+   "intent": "IT",
    "volume": 20,
    "bestT": null,
    "tVolume": 0,
    "ratio": null
   },
   "/es/accesorios/portaequipajes-remolques": {
-   "primary": "silla bebe bicicleta",
+   "primary": "portabultos bicicleta",
    "intent": "I",
-   "volume": 880,
+   "volume": 480,
    "bestT": null,
    "tVolume": 0,
    "ratio": null
@@ -153,6 +210,14 @@
    "tVolume": 0,
    "ratio": null
   },
+  "/es/accesorios/lluvia-ropa": {
+   "primary": "impermeable ciclismo",
+   "intent": "I",
+   "volume": 170,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
   "/es/accesorios/pantallas-electronica": {
    "primary": "gps bicicleta",
    "intent": "C",
@@ -165,6 +230,14 @@
    "primary": "accesorios bici",
    "intent": "C",
    "volume": 720,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/es/marcas": {
+   "primary": "marcas de bicicletas electricas",
+   "intent": "I",
+   "volume": 140,
    "bestT": null,
    "tVolume": 0,
    "ratio": null
