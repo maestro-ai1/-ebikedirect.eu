@@ -1,0 +1,69 @@
+{
+ "accepted": {
+  "/pt/marcas/conway": {
+   "primary": "conway ebike",
+   "intent": "N",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/pt/marcas/ghost": {
+   "primary": "ghost e bike",
+   "intent": "I",
+   "volume": 20,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/pt/marcas/yamaha-motor": {
+   "primary": "bicicleta elétrica yamaha",
+   "intent": "I",
+   "volume": 70,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/pt/acessorios/porta-bagagens-reboques": {
+   "primary": "porta bagagens bicicleta",
+   "intent": "I",
+   "volume": 110,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/pt/acessorios/guarda-lamas-descansos": {
+   "primary": "guarda lamas bicicleta",
+   "intent": "I",
+   "volume": 140,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/pt/acessorios/ferramentas-manutencao": {
+   "primary": "bomba bicicleta",
+   "intent": "I",
+   "volume": 140,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/pt/acessorios/luzes": {
+   "primary": "luzes bicicleta",
+   "intent": "I",
+   "volume": 140,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/pt/acessorios/selins-guiadores": {
+   "primary": "selim bicicleta",
+   "intent": "I",
+   "volume": 720,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  }
+ },
+ "rejected": {}
+}

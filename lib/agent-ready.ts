@@ -51,11 +51,11 @@ export function productRecord(p: Product) {
 }
 
 /** llms.txt (llmstxt.org): H1, blockquote summary, then H2 sections of markdown links. */
-const LANG_LABEL: Record<string, string> = { en: 'English (en)', fr: 'Français (fr)', nl: 'Nederlands (nl)', es: 'Español (es)', it: 'Italiano (it)' };
+const LANG_LABEL: Record<string, string> = { en: 'English (en)', fr: 'Français (fr)', nl: 'Nederlands (nl)', es: 'Español (es)', it: 'Italiano (it)', pt: 'Português (pt)' };
 /** Category, brand and accessory pages of the built languages besides German, as markdown link lists. */
 function langSections(): string[] {
   const out: string[] = [];
-  for (const lg of ['en', 'fr', 'nl', 'es', 'it'] as const) {
+  for (const lg of ['en', 'fr', 'nl', 'es', 'it', 'pt'] as const) {
     const pages = l10nPages(lg);
     out.push(`## ${LANG_LABEL[lg]}`);
     for (const type of ['hub', 'category', 'accessory', 'brand'] as const) {
@@ -111,10 +111,10 @@ export function llmsFullTxt(): string {
   const groups = new Map<string, Product[]>();
   PRODUCTS.forEach((p) => groups.set(p.category, [...(groups.get(p.category) || []), p]));
   const out = [
-    `# ${SITE_NAME}: full catalogue (German, English, French, Dutch, Spanish, Italian)`, '',
+    `# ${SITE_NAME}: full catalogue (German, English, French, Dutch, Spanish, Italian, Portuguese)`, '',
     `> ${PRODUCTS.length} products, prices in euro including 19 % VAT, state of the last build. Every product page exists in German (${SITE}/shop/<slug>), English (${SITE}/en/shop/<slug>), French (${SITE}/fr/shop/<slug>) Dutch (${SITE}/nl/shop/<slug>) and Spanish (${SITE}/es/shop/<slug>). Checkout is done by people on the checkout page.`, ''
   ];
-  const mkSection = (title: string, lg: 'de' | 'en' | 'fr' | 'nl' | 'es' | 'it', prefix: string) => {
+  const mkSection = (title: string, lg: 'de' | 'en' | 'fr' | 'nl' | 'es' | 'it' | 'pt', prefix: string) => {
     out.push(`# ${title}`, '');
     for (const [label, list] of [...groups.entries()].sort((a, b) => b[1].length - a[1].length)) {
       out.push(`## ${label}`, '');
@@ -128,6 +128,7 @@ export function llmsFullTxt(): string {
   mkSection('Nederlands', 'nl', '/nl');
   mkSection('Español', 'es', '/es');
   mkSection('Italiano', 'it', '/it');
+  mkSection('Português', 'pt', '/pt');
   out.push('# Ratgeber (Deutsch)', '');
   getAllPosts().filter((p) => !p.legacy).forEach((p) => out.push(`- [${p.title}](${SITE}/blog/${p.slug}): ${p.description}`));
   out.push('');

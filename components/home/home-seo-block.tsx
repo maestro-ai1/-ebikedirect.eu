@@ -6,7 +6,7 @@ import { localHref } from '@/lib/category-pages';
 import type { Locale } from '@/lib/i18n';
 
 const list = (a: string[], and: string) => (a.length <= 1 ? a.join('') : `${a.slice(0, -1).join(', ')} ${and} ${a[a.length - 1]}`);
-const AND: Partial<Record<Locale, string>> = { de: 'und', en: 'and', fr: 'et', nl: 'en', es: 'y', it: 'e' };
+const AND: Partial<Record<Locale, string>> = { de: 'und', en: 'and', fr: 'et', nl: 'en', es: 'y', it: 'e', pt: 'e' };
 
 export function HomeSeoBlock({ locale }: { locale: Locale }) {
   const copy = HOME_SEO[locale];

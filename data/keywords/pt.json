@@ -8,26 +8,44 @@
    "type": "home",
    "name": "Início",
    "primary": {
-    "keyword": "comprar bicicleta elétrica",
-    "volume": 170,
-    "kd": 13,
-    "intent": "T"
+    "keyword": "bicicleta elétrica",
+    "volume": 9900,
+    "kd": 18,
+    "intent": "C"
    },
-   "secondary": [],
-   "faq": [
+   "secondary": [
     {
-     "keyword": "bicicleta elétrica",
-     "volume": 8100,
-     "kd": 17,
-     "intent": "I"
+     "keyword": "bicicletas elétricas",
+     "volume": 720,
+     "kd": 14,
+     "intent": "C"
     },
     {
-     "keyword": "e bike",
-     "volume": 4400,
-     "kd": 26,
-     "intent": "I"
+     "keyword": "electric bike portugal",
+     "volume": 720,
+     "kd": 18,
+     "intent": "C"
+    },
+    {
+     "keyword": "ebike portugal",
+     "volume": 720,
+     "kd": 14,
+     "intent": "C"
+    },
+    {
+     "keyword": "melhor bicicleta eletrica portugal",
+     "volume": 590,
+     "kd": 14,
+     "intent": "C"
+    },
+    {
+     "keyword": "bicicleta eletrica preço",
+     "volume": 480,
+     "kd": 11,
+     "intent": "T"
     }
-   ]
+   ],
+   "faq": []
   },
   {
    "url": "/bicicletas-eletricas/bicicleta-eletrica-dobravel/",

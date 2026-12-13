@@ -2,9 +2,10 @@ import React from 'react';
 import { productReviews } from '@/lib/product-reviews';
 import { TRUSTPILOT_STATS } from '@/lib/reviews';
 
-const HEAD: Record<string, string> = { de: 'Kundenbewertungen auf Trustpilot', fr: 'Avis clients sur Trustpilot', en: 'Customer reviews on Trustpilot', nl: 'Klantbeoordelingen op Trustpilot', es: 'Opiniones de clientes en Trustpilot', it: 'Recensioni dei clienti su Trustpilot' };
+const HEAD: Record<string, string> = { de: 'Kundenbewertungen auf Trustpilot', fr: 'Avis clients sur Trustpilot', en: 'Customer reviews on Trustpilot', nl: 'Klantbeoordelingen op Trustpilot', es: 'Opiniones de clientes en Trustpilot', it: 'Recensioni dei clienti su Trustpilot', pt: 'Opiniões de clientes no Trustpilot' };
 const SHOP: Record<string, (s: string, n: string) => string> = {
   nl: (s, n) => `Winkelbeoordeling op Trustpilot: ${s.replace('.', ',')} van 5 uit ${n} beoordelingen. Deze beoordelingen gaan over de winkel en het aankoopproces, niet over dit specifieke model.`,
+  pt: (s, n) => `Avaliação da loja no Trustpilot: ${s.replace('.', ',')} de 5 com ${n} avaliações. Estas avaliações referem-se à loja e ao processo de compra, não a este modelo em concreto.`,
   it: (s, n) => `Valutazione del negozio su Trustpilot: ${s.replace('.', ',')} su 5 da ${n} recensioni. Queste recensioni riguardano il negozio e il processo d’acquisto, non questo singolo modello.`,
   es: (s, n) => `Valoración de la tienda en Trustpilot: ${s.replace('.', ',')} de 5 con ${n} opiniones. Estas opiniones se refieren a la tienda y al proceso de compra, no a este modelo concreto.`,
   de: (s, n) => `Shop-Bewertung auf Trustpilot: ${s.replace('.', ',')} von 5 aus ${n} Bewertungen. Die Bewertungen beziehen sich auf den Shop und den Kaufablauf, nicht auf dieses einzelne Modell.`,

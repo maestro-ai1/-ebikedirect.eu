@@ -3,6 +3,7 @@ import type { Locale } from '@/lib/i18n';
 import { buildFrContent, frRelated, frEntry, frH1, frTitle, frDescription, FR_CATEGORY_LABEL } from '@/lib/l10n-product';
 import { localName } from '@/lib/l10n-names';
 import { buildItContent, itRelated, itEntry, itH1, itTitle, itDescription, IT_CATEGORY_LABEL } from '@/lib/l10n-product-it';
+import { buildPtContent, ptRelated, ptEntry, ptH1, ptTitle, ptDescription, PT_CATEGORY_LABEL } from '@/lib/l10n-product-pt';
 import { buildEsContent, esRelated, esEntry, esH1, esTitle, esDescription, ES_CATEGORY_LABEL } from '@/lib/l10n-product-es';
 import { buildNlContent, nlRelated, nlEntry, nlH1, nlTitle, nlDescription, NL_CATEGORY_LABEL } from '@/lib/l10n-product-nl';
 import { buildEnContent, enRelated, enEntry, enH1, enTitle, enDescription, EN_CATEGORY_LABEL } from '@/lib/l10n-product-en';
@@ -27,7 +28,7 @@ export interface ProductKit {
 }
 
 const loc = (lg: string) => (p: Product): Product => ({ ...p, name: localName(lg, p.name) });
-const lf = loc('fr'), le = loc('en'), ln = loc('nl'), les = loc('es'), lit = loc('it');
+const lf = loc('fr'), le = loc('en'), ln = loc('nl'), les = loc('es'), lit = loc('it'), lpt = loc('pt');
 
 const FR: ProductKit = {
   intl: 'fr-FR', build: (p) => buildFrContent(lf(p)), related: frRelated, entry: (p) => frEntry(lf(p)), h1: (p) => frH1(lf(p)), title: (p) => frTitle(lf(p)), description: (p) => frDescription(lf(p)), categoryLabel: FR_CATEGORY_LABEL,
@@ -84,5 +85,16 @@ const IT: ProductKit = {
     wikiLabel: 'Bicicletta a pedalata assistita su Wikipedia', wikiHref: 'https://it.wikipedia.org/wiki/Bicicletta_a_pedalata_assistita', wikiNote: 'Nozioni di base sulla bicicletta elettrica: motore, batteria e normativa.',
   },
 };
-const KITS: Partial<Record<Locale, ProductKit>> = { fr: FR, en: EN, nl: NL, es: ES, it: IT };
+const PT: ProductKit = {
+  intl: 'pt-PT', build: (p) => buildPtContent(lpt(p)), related: ptRelated, entry: (p) => ptEntry(lpt(p)), h1: (p) => ptH1(lpt(p)), title: (p) => ptTitle(lpt(p)), description: (p) => ptDescription(lpt(p)), categoryLabel: PT_CATEGORY_LABEL,
+  ui: {
+    shop: 'Loja', faqH2: (n) => `Perguntas frequentes sobre ${n}`, seeAlso: 'Ver também', brandModels: 'Todos os modelos da marca', category: 'Categoria', accessoryCategory: 'Secção', allRange: 'toda a gama na loja',
+    faqLink: 'Entrega, pagamento e devolução: as FAQ', contactLink: 'Tem dúvidas? Contacte-nos', aboutLink: 'A loja',
+    similar: 'Produtos semelhantes', learnMore: 'Saber mais', aria: (n) => `Informação sobre ${n}`,
+    mfrSite: (b) => `${b}: site do fabricante`, mfrNote: 'Site oficial com todos os modelos e dados técnicos.', boschNote: 'Sistemas de propulsão, baterias e atualizações do fabricante do motor (em inglês).', boschHref: 'https://www.bosch-ebike.com/en/',
+    assocLabel: 'FPCUB', assocHref: 'https://www.fpcub.pt/', assocNote: 'Federação Portuguesa de Cicloturismo e Utilizadores de Bicicleta: informação e conselhos para quem pedala.',
+    wikiLabel: 'Bicicleta elétrica na Wikipédia', wikiHref: 'https://pt.wikipedia.org/wiki/Bicicleta_el%C3%A9trica', wikiNote: 'Noções básicas da bicicleta elétrica: motor, bateria e legislação.',
+  },
+};
+const KITS: Partial<Record<Locale, ProductKit>> = { fr: FR, en: EN, nl: NL, es: ES, it: IT, pt: PT };
 export const productKit = (locale: string): ProductKit | undefined => KITS[locale as Locale];

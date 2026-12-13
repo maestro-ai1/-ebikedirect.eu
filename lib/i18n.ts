@@ -31,7 +31,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
   { code: 'nl', label: 'NL', nativeName: 'Nederlands', country: 'Nederland, België', hreflang: 'nl-NL', regions: ['nl', 'nl-BE'], intl: 'nl-NL', hasKeywordBank: true },
   { code: 'it', label: 'IT', nativeName: 'Italiano', country: 'Italia', hreflang: 'it-IT', regions: ['it'], intl: 'it-IT', hasKeywordBank: true },
   { code: 'es', label: 'ES', nativeName: 'Español', country: 'España', hreflang: 'es-ES', regions: ['es'], intl: 'es-ES', hasKeywordBank: true },
-  { code: 'pt', label: 'PT', nativeName: 'Português', country: 'Portugal', hreflang: 'pt-PT', regions: ['pt'], intl: 'pt-PT', hasKeywordBank: false },
+  { code: 'pt', label: 'PT', nativeName: 'Português', country: 'Portugal', hreflang: 'pt-PT', regions: ['pt'], intl: 'pt-PT', hasKeywordBank: true },
   { code: 'en', label: 'EN', nativeName: 'English', country: 'Europe (English)', hreflang: 'en-GB', regions: ['en', 'en-IE'], intl: 'en-IE', hasKeywordBank: true }
 ];
 

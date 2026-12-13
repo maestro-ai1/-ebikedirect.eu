@@ -1,0 +1,1334 @@
+{
+ "locale": "pt",
+ "pages": [
+  {
+   "display": "Bicicleta elétrica full suspension",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-montanha/",
+   "dePath": "/e-bikes/e-mountainbikes",
+   "name": "Bicicletas elétricas de montanha",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicleta elétrica full suspension",
+    "intent": "T",
+    "volume": 20,
+    "kd": 12
+   },
+   "secondary": [
+    {
+     "keyword": "mountain bike elétrica",
+     "intent": "C",
+     "volume": 20,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bicicleta elétrica btt",
+     "intent": "I",
+     "volume": 140,
+     "kd": 12
+    },
+    {
+     "keyword": "bicicleta elétrica montanha",
+     "intent": "I",
+     "volume": 50,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "Bicicletas elétricas urbanas",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-cidade/",
+   "dePath": "/e-bikes/city-e-bikes",
+   "name": "Bicicletas elétricas urbanas",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletas elétricas urbanas",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Bicicletas elétricas trekking e touring",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-trekking/",
+   "dePath": "/e-bikes/trekking-e-bikes",
+   "name": "Bicicletas elétricas trekking e touring",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletas elétricas trekking e touring",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Bicicleta dobrável elétrica",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-dobravel/",
+   "dePath": "/e-bikes/falt-e-bikes",
+   "name": "Bicicletas elétricas dobráveis",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicleta dobrável elétrica",
+    "intent": "T",
+    "volume": 1300,
+    "kd": 10
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bicicletas elétricas gravel e de estrada",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-gravel-estrada/",
+   "dePath": "/e-bikes/e-rennrad-gravel",
+   "name": "Bicicletas elétricas gravel e de estrada",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletas elétricas gravel e de estrada",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Bicicleta elétrica infantil",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-criancas/",
+   "dePath": "/e-bikes/kinder-jugend",
+   "name": "Bicicletas elétricas para crianças",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicleta elétrica infantil",
+    "intent": "T",
+    "volume": 110,
+    "kd": 8
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "bicicleta elétrica criança",
+     "intent": "I",
+     "volume": 590,
+     "kd": 8
+    }
+   ]
+  },
+  {
+   "display": "Bicicletas elétricas de senhora",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-mulher/",
+   "dePath": "/e-bikes/damen",
+   "name": "Bicicletas elétricas de senhora",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletas elétricas de senhora",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Bicicletas elétricas de homem",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-homem/",
+   "dePath": "/e-bikes/herren",
+   "name": "Bicicletas elétricas de homem",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletas elétricas de homem",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Bicicletas elétricas de carga",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-carga/",
+   "dePath": "/e-bikes/cargo-bikes",
+   "name": "Bicicletas elétricas de carga",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletas elétricas de carga",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": [],
+   "source": "name"
+  },
+  {
+   "display": "Motor bicicleta elétrica",
+   "url": "/bicicletas-eletricas/motor-bateria/",
+   "dePath": "/e-bikes/motor-antrieb",
+   "name": "Motor e bateria",
+   "type": "category",
+   "primary": {
+    "keyword": "motor bicicleta elétrica",
+    "intent": "T",
+    "volume": 110,
+    "kd": 18
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "bicicleta elétrica motor central",
+     "intent": "I",
+     "volume": 20,
+     "kd": 15
+    }
+   ]
+  },
+  {
+   "display": "Babboe bicicleta elétrica",
+   "url": "/marcas/babboe/",
+   "dePath": "/marken/babboe",
+   "name": "Babboe",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "babboe bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bergamont ebike",
+   "url": "/marcas/bergamont/",
+   "dePath": "/marken/bergamont",
+   "name": "Bergamont",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bergamont ebike",
+    "intent": "T",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Brompton ebike",
+   "url": "/marcas/brompton/",
+   "dePath": "/marken/brompton",
+   "name": "Brompton",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "brompton ebike",
+    "intent": "T",
+    "volume": 30,
+    "kd": 19,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "brompton comprar",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "brompton e bike",
+     "intent": "I",
+     "volume": 30,
+     "kd": 18
+    }
+   ]
+  },
+  {
+   "display": "Bulls preço",
+   "url": "/marcas/bulls/",
+   "dePath": "/marken/bulls",
+   "name": "Bulls",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bulls preço",
+    "intent": "T",
+    "volume": 20,
+    "kd": 18,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Cannondale ebike",
+   "url": "/marcas/cannondale/",
+   "dePath": "/marken/cannondale",
+   "name": "Cannondale",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "cannondale ebike",
+    "intent": "T",
+    "volume": 170,
+    "kd": 20,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "cannondale e bike",
+     "intent": "T",
+     "volume": 50,
+     "kd": 18
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Conway ebike",
+   "url": "/marcas/conway/",
+   "dePath": "/marken/conway",
+   "name": "Conway",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "conway ebike",
+    "intent": "N",
+    "volume": 20,
+    "kd": 9,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Cube e bike",
+   "url": "/marcas/cube/",
+   "dePath": "/marken/cube",
+   "name": "Cube",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "cube e bike",
+    "intent": "T",
+    "volume": 210,
+    "kd": 16,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "cube ebike",
+     "intent": "T",
+     "volume": 210,
+     "kd": 21
+    },
+    {
+     "keyword": "cube preço",
+     "intent": "C",
+     "volume": 30,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cube bicicletas elétricas",
+     "intent": "N",
+     "volume": 10,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "Diamant bicicleta elétrica",
+   "url": "/marcas/diamant/",
+   "dePath": "/marken/diamant",
+   "name": "Diamant",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "diamant bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Flyer preço",
+   "url": "/marcas/flyer/",
+   "dePath": "/marken/flyer",
+   "name": "Flyer",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "flyer preço",
+    "intent": "T",
+    "volume": 20,
+    "kd": 8,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "flyer e bike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 9
+    },
+    {
+     "keyword": "flyer ebike",
+     "intent": "T",
+     "volume": 10,
+     "kd": 18
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "flyer promoção",
+     "intent": "I",
+     "volume": 20,
+     "kd": 23
+    }
+   ]
+  },
+  {
+   "display": "Focus e bike",
+   "url": "/marcas/focus/",
+   "dePath": "/marken/focus",
+   "name": "Focus",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "focus e bike",
+    "intent": "T",
+    "volume": 30,
+    "kd": 8,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "focus ebike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 9
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Gazelle e bike",
+   "url": "/marcas/gazelle/",
+   "dePath": "/marken/gazelle",
+   "name": "Gazelle",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "gazelle e bike",
+    "intent": "T",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "gazelle preço",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "gazelle promoção",
+     "intent": "I",
+     "volume": 20,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "Ghost e bike",
+   "url": "/marcas/ghost/",
+   "dePath": "/marken/ghost",
+   "name": "Ghost",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "ghost e bike",
+    "intent": "I",
+    "volume": 20,
+    "kd": 7,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Giant ebike",
+   "url": "/marcas/giant/",
+   "dePath": "/marken/giant",
+   "name": "Giant",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "giant ebike",
+    "intent": "T",
+    "volume": 50,
+    "kd": 16,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "giant e bike",
+     "intent": "N",
+     "volume": 70,
+     "kd": 16
+    }
+   ]
+  },
+  {
+   "display": "Haibike e bike",
+   "url": "/marcas/haibike/",
+   "dePath": "/marken/haibike",
+   "name": "Haibike",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "haibike e bike",
+    "intent": "T",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "haibike trekking",
+     "intent": "T",
+     "volume": 10,
+     "kd": 10
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Hercules bicicleta elétrica",
+   "url": "/marcas/hercules/",
+   "dePath": "/marken/hercules",
+   "name": "Hercules",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "hercules bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Husqvarna e bike",
+   "url": "/marcas/husqvarna/",
+   "dePath": "/marken/husqvarna",
+   "name": "Husqvarna",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "husqvarna e bike",
+    "intent": "T",
+    "volume": 20,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "husqvarna preço",
+     "intent": "T",
+     "volume": 20,
+     "kd": 10
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "husqvarna promoção",
+     "intent": "I",
+     "volume": 20,
+     "kd": 8
+    }
+   ]
+  },
+  {
+   "display": "KTM e bike",
+   "url": "/marcas/ktm/",
+   "dePath": "/marken/ktm",
+   "name": "KTM",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "ktm e bike",
+    "intent": "T",
+    "volume": 480,
+    "kd": 9,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "ktm bicicleta eletrica",
+     "intent": "T",
+     "volume": 140,
+     "kd": 8
+    },
+    {
+     "keyword": "ktm bicicletas elétricas",
+     "intent": "T",
+     "volume": 140,
+     "kd": 13
+    },
+    {
+     "keyword": "ktm comprar",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    },
+    {
+     "keyword": "ktm preço",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    },
+    {
+     "keyword": "ktm promoção",
+     "intent": "T",
+     "volume": 20,
+     "kd": 7
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Kalkhoff e bike",
+   "url": "/marcas/kalkhoff/",
+   "dePath": "/marken/kalkhoff",
+   "name": "Kalkhoff",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "kalkhoff e bike",
+    "intent": "T",
+    "volume": 30,
+    "kd": 11,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Kettler bicicleta elétrica",
+   "url": "/marcas/kettler/",
+   "dePath": "/marken/kettler",
+   "name": "Kettler",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "kettler bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Liv bicicleta elétrica",
+   "url": "/marcas/liv/",
+   "dePath": "/marken/liv",
+   "name": "Liv",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "liv bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Merida ebike",
+   "url": "/marcas/merida/",
+   "dePath": "/marken/merida",
+   "name": "Merida",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "merida ebike",
+    "intent": "T",
+    "volume": 30,
+    "kd": 19,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "merida e bike",
+     "intent": "T",
+     "volume": 20,
+     "kd": 18
+    },
+    {
+     "keyword": "merida preço",
+     "intent": "T",
+     "volume": 20,
+     "kd": 12
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Orbea ebike",
+   "url": "/marcas/orbea/",
+   "dePath": "/marken/orbea",
+   "name": "Orbea",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "orbea ebike",
+    "intent": "T",
+    "volume": 20,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "orbea preço",
+     "intent": "C",
+     "volume": 20,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "orbea e bike",
+     "intent": "N",
+     "volume": 50,
+     "kd": 10
+    }
+   ]
+  },
+  {
+   "display": "QiO bicicleta elétrica",
+   "url": "/marcas/qio/",
+   "dePath": "/marken/qio",
+   "name": "QiO",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "qio bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Raymon bicicleta elétrica",
+   "url": "/marcas/raymon/",
+   "dePath": "/marken/raymon",
+   "name": "Raymon",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "raymon bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Riese & Müller bicicleta elétrica",
+   "url": "/marcas/riese-und-mueller/",
+   "dePath": "/marken/riese-und-mueller",
+   "name": "Riese & Müller",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "riese muller bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Scott ebike",
+   "url": "/marcas/scott/",
+   "dePath": "/marken/scott",
+   "name": "Scott",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "scott ebike",
+    "intent": "T",
+    "volume": 170,
+    "kd": 17,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "scott preço",
+     "intent": "T",
+     "volume": 30,
+     "kd": 10
+    },
+    {
+     "keyword": "scott comprar",
+     "intent": "T",
+     "volume": 10,
+     "kd": 6
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "scott bicicleta eletrica",
+     "intent": "I",
+     "volume": 20,
+     "kd": 14
+    }
+   ]
+  },
+  {
+   "display": "Specialized bicicleta elétrica",
+   "url": "/marcas/specialized/",
+   "dePath": "/marken/specialized",
+   "name": "Specialized",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "specialized bicicleta elétrica",
+    "intent": "T",
+    "volume": 30,
+    "kd": 16,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "specialized comprar",
+     "intent": "T",
+     "volume": 30,
+     "kd": 17
+    },
+    {
+     "keyword": "specialized ebike",
+     "intent": "T",
+     "volume": 30,
+     "kd": 17
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "specialized promoção",
+     "intent": "N",
+     "volume": 20,
+     "kd": 6
+    }
+   ]
+  },
+  {
+   "display": "Stromer bicicleta elétrica",
+   "url": "/marcas/stromer/",
+   "dePath": "/marken/stromer",
+   "name": "Stromer",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "stromer bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Tenways bicicleta elétrica",
+   "url": "/marcas/tenways/",
+   "dePath": "/marken/tenways",
+   "name": "Tenways",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "tenways bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Trek ebike",
+   "url": "/marcas/trek/",
+   "dePath": "/marken/trek",
+   "name": "Trek",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "trek ebike",
+    "intent": "T",
+    "volume": 170,
+    "kd": 18,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "trek promoção",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Urban Arrow bicicleta elétrica",
+   "url": "/marcas/urban-arrow/",
+   "dePath": "/marken/urban-arrow",
+   "name": "Urban Arrow",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "urban arrow bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Victoria bicicleta elétrica",
+   "url": "/marcas/victoria/",
+   "dePath": "/marken/victoria",
+   "name": "Victoria",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "victoria bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Winora bicicleta elétrica",
+   "url": "/marcas/winora/",
+   "dePath": "/marken/winora",
+   "name": "Winora",
+   "type": "brand",
+   "source": "name",
+   "primary": {
+    "keyword": "winora bicicleta elétrica",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bosch ebike",
+   "url": "/marcas/bosch/",
+   "dePath": "/marken/bosch",
+   "name": "Bosch motoren",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bosch ebike",
+    "intent": "T",
+    "volume": 170,
+    "kd": 19,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "bosch promoção",
+     "intent": "I",
+     "volume": 50,
+     "kd": 11
+    },
+    {
+     "keyword": "bosch e bike",
+     "intent": "N",
+     "volume": 20,
+     "kd": 26
+    },
+    {
+     "keyword": "bicicleta elétrica bosch",
+     "intent": "I",
+     "volume": 20,
+     "kd": 15
+    }
+   ]
+  },
+  {
+   "display": "Shimano steps",
+   "url": "/marcas/shimano/",
+   "dePath": "/marken/shimano",
+   "name": "Shimano STEPS",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "shimano steps",
+    "intent": "T",
+    "volume": 30,
+    "kd": 20,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "bicicleta elétrica shimano",
+     "intent": "T",
+     "volume": 20,
+     "kd": 16
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Bicicleta elétrica yamaha",
+   "url": "/marcas/yamaha-motor/",
+   "dePath": "/marken/yamaha-motor",
+   "name": "Yamaha motoren",
+   "type": "brand",
+   "source": "bank",
+   "primary": {
+    "keyword": "bicicleta elétrica yamaha",
+    "intent": "I",
+    "volume": 70,
+    "kd": 19,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Cadeado bicicleta preço",
+   "url": "/acessorios/cadeados/",
+   "dePath": "/zubehoer/schloesser",
+   "name": "Cadeados para bicicleta",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "cadeado bicicleta preço",
+    "intent": "T",
+    "volume": 10,
+    "kd": 6,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "melhores cadeados para bicicleta",
+     "intent": "C",
+     "volume": 10,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "cadeado bicicleta",
+     "intent": "I",
+     "volume": 720,
+     "kd": 19
+    }
+   ]
+  },
+  {
+   "display": "Capacete bicicleta preço",
+   "url": "/acessorios/capacetes/",
+   "dePath": "/zubehoer/helme",
+   "name": "Capacetes para bicicleta",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "capacete bicicleta preço",
+    "intent": "T",
+    "volume": 30,
+    "kd": 9,
+    "source": "bank"
+   },
+   "secondary": [
+    {
+     "keyword": "preço de capacete de bicicleta",
+     "intent": "T",
+     "volume": 10,
+     "kd": 9
+    }
+   ],
+   "faq": []
+  },
+  {
+   "display": "Alforge bicicleta",
+   "url": "/acessorios/bolsas-cestos/",
+   "dePath": "/zubehoer/taschen-koerbe",
+   "name": "Bolsas e cestos",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "alforge bicicleta",
+    "intent": "T",
+    "volume": 320,
+    "kd": 14,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "cesto bicicleta",
+     "intent": "I",
+     "volume": 20,
+     "kd": 16
+    }
+   ]
+  },
+  {
+   "display": "Porta bagagens bicicleta",
+   "url": "/acessorios/porta-bagagens-reboques/",
+   "dePath": "/zubehoer/gepaecktraeger-anhaenger",
+   "name": "Porta-bagagens e reboques",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "porta bagagens bicicleta",
+    "intent": "I",
+    "volume": 110,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Guarda lamas bicicleta",
+   "url": "/acessorios/guarda-lamas-descansos/",
+   "dePath": "/zubehoer/schutzbleche-staender",
+   "name": "Guarda-lamas e descansos",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "guarda lamas bicicleta",
+    "intent": "I",
+    "volume": 140,
+    "kd": 10,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Suportes para telemóvel",
+   "url": "/acessorios/suporte-telemovel/",
+   "dePath": "/zubehoer/handyhalter",
+   "name": "Suportes para telemóvel",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "suportes para telemóvel",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Bomba bicicleta",
+   "url": "/acessorios/ferramentas-manutencao/",
+   "dePath": "/zubehoer/werkzeug-pflege",
+   "name": "Ferramentas e manutenção",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "bomba bicicleta",
+    "intent": "I",
+    "volume": 140,
+    "kd": 18,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "ferramentas bicicleta",
+     "intent": "I",
+     "volume": 50,
+     "kd": 11
+    }
+   ]
+  },
+  {
+   "display": "Chuva e vestuário",
+   "url": "/acessorios/chuva-roupa/",
+   "dePath": "/zubehoer/regenschutz-bekleidung",
+   "name": "Chuva e vestuário",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "chuva e vestuário",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Luzes bicicleta",
+   "url": "/acessorios/luzes/",
+   "dePath": "/zubehoer/beleuchtung",
+   "name": "Luzes para bicicleta",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "luzes bicicleta",
+    "intent": "I",
+    "volume": 140,
+    "kd": 8,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Selim bicicleta",
+   "url": "/acessorios/selins-guiadores/",
+   "dePath": "/zubehoer/sattel-lenker",
+   "name": "Selins e guiadores",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "selim bicicleta",
+    "intent": "I",
+    "volume": 720,
+    "kd": 14,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "guiador bicicleta",
+     "intent": "I",
+     "volume": 320,
+     "kd": 11
+    }
+   ]
+  },
+  {
+   "display": "Ciclocomputadores e GPS",
+   "url": "/acessorios/ciclocomputadores-gps/",
+   "dePath": "/zubehoer/gps-fahrradcomputer",
+   "name": "Ciclocomputadores e GPS",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "ciclocomputadores e gps",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Pedais bicicleta",
+   "url": "/acessorios/pedais/",
+   "dePath": "/zubehoer/pedale",
+   "name": "Pedais para bicicleta",
+   "type": "accessory",
+   "source": "bank",
+   "primary": {
+    "keyword": "pedais bicicleta",
+    "intent": "T",
+    "volume": 140,
+    "kd": 13,
+    "source": "bank"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Acessórios para bicicletas elétricas",
+   "url": "/acessorios/",
+   "dePath": "/zubehoer",
+   "name": "Acessórios para bicicletas elétricas",
+   "type": "accessory",
+   "source": "name",
+   "primary": {
+    "keyword": "acessórios para bicicletas elétricas",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  },
+  {
+   "display": "Marcas de bicicletas elétricas",
+   "url": "/marcas/",
+   "dePath": "/marken",
+   "name": "Marcas",
+   "type": "hub",
+   "source": "name",
+   "primary": {
+    "keyword": "marcas de bicicletas elétricas",
+    "intent": "T",
+    "volume": 0,
+    "kd": null,
+    "source": "name"
+   },
+   "secondary": [],
+   "faq": []
+  }
+ ]
+}

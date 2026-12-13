@@ -63,6 +63,18 @@ export const HOME_SEO: Partial<Record<Locale, HomeSeoCopy>> = {
       { h3: 'Prezzo bici elettrica: pagamento e garanzia', p: 'Il prezzo di ogni bici elettrica è indicato nella sua scheda. Si può pagare con bonifico, carta, Apple Pay, Google Pay o cripto, con il 10 % di sconto in cripto.' }
     ]
   },
+  pt: {
+    at: 'em',
+    h2: 'Comprar bicicleta elétrica online: modelos, marcas e entrega',
+    intro: (n, b) => `Em ebikedirect.eu pode comprar uma bicicleta elétrica online entre ${n} modelos de ${b} marcas, todos disponíveis em stock. A entrega é feita por transportadora com plataforma elevatória, com marcação.`,
+    items: (brands) => [
+      { h3: 'Bicicleta elétrica para todos os usos', p: 'A loja oferece bicicletas elétricas de montanha, trekking, urbanas, de carga e dobráveis. Cada modelo inclui 2 anos de garantia e 30 dias para devolução.', link: { path: '/e-bikes', label: 'Ver todas as bicicletas elétricas' } },
+      { h3: 'Bicicleta elétrica preço: motor e bateria', p: 'Em cada categoria constam o preço, o motor e a bateria de cada bicicleta elétrica, para comparar os modelos com facilidade.' },
+      { h3: 'Melhor bicicleta elétrica: qualidade e preço', p: `Para escolher a melhor bicicleta elétrica em qualidade e preço, compare marcas como ${brands}. Cada marca tem a sua própria página com todos os modelos disponíveis.`, link: { path: '/marken', label: 'Ver todas as marcas' } },
+      { h3: 'Bicicletas elétricas portugal: preços e envio', p: 'Os preços das bicicletas elétricas variam conforme o modelo. A partir de 1.000 € o envio é gratuito, para todos os países; abaixo deste valor aplica-se um custo fixo de transporte de 49 €.' },
+      { h3: 'Comprar bicicleta elétrica: pagamento e garantia', p: 'O preço de cada bicicleta elétrica consta da sua ficha. Pode pagar por transferência, cartão, Apple Pay, Google Pay ou cripto, com 10 % de desconto em cripto.' }
+    ]
+  },
   es: {
     at: 'en',
     h2: 'Comprar bicicleta eléctrica online: modelos, marcas y entrega',
