@@ -7457,19 +7457,13 @@
    "brand": "Merida",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar merida eone-sixty 8000",
+    "keyword": "merida eone-sixty",
+    "volume": 30,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
-    {
-     "keyword": "merida eone-sixty",
-     "intent": "T",
-     "volume": 30,
-     "kd": 13
-    },
     {
      "keyword": "merida e bike",
      "intent": "T",
@@ -9722,11 +9716,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek rail+ 9.7 gen 5",
+    "keyword": "trek rail 9.7",
+    "volume": 30,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -9736,11 +9730,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek fuel+ ex 5 gen 2",
+    "keyword": "trek fuel",
+    "volume": 20,
+    "kd": 21,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -9806,11 +9800,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek rail+ 8 gen 5",
+    "keyword": "trek rail",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -9974,11 +9968,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek rail+ 5 gen 5",
+    "keyword": "trek rail 5",
+    "volume": 10,
+    "kd": 16,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -10496,11 +10490,11 @@
    "brand": "Cannondale",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cannondale habit neo 1",
+    "keyword": "cannondale habit",
+    "volume": 30,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -11151,11 +11145,11 @@
    "brand": "Cannondale",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar cannondale tesoro 1",
+    "keyword": "cannondale tesoro",
+    "volume": 30,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -11715,11 +11709,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle bloom c7",
+    "keyword": "gazelle bloom",
+    "volume": 20,
+    "kd": 17,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -16677,11 +16671,11 @@
    "brand": "Specialized",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar specialized turbo kenevo sl 2",
+    "keyword": "specialized turbo kenevo",
+    "volume": 20,
+    "kd": 16,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -16816,11 +16810,11 @@
    "brand": "Specialized",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar specialized turbo levo 4 pro",
+    "keyword": "specialized turbo levo",
+    "volume": 210,
+    "kd": 18,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -19009,11 +19003,11 @@
    "brand": "Lezyne",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar lezyne co2 kit de reparação",
+    "keyword": "lezyne co2",
+    "volume": 20,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -19037,11 +19031,11 @@
    "brand": "Finish Line",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar finish line dry lube 120 ml",
+    "keyword": "finish line dry",
+    "volume": 10,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -19085,7 +19079,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "muc-off kit",
+     "intent": "T",
+     "volume": 20,
+     "kd": 6
+    }
+   ],
    "faq": []
   },
   "muc-off-bam-pannenreparatur": {
@@ -19099,7 +19100,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "muc-off kit",
+     "intent": "T",
+     "volume": 20,
+     "kd": 6
+    }
+   ],
    "faq": []
   },
   "muc-off-buersten-set-3-in-1": {
@@ -19205,11 +19213,11 @@
    "brand": "Garmin",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar garmin edge 540 ciclocomputador gps",
+    "keyword": "garmin edge",
+    "volume": 480,
+    "kd": 22,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -19261,11 +19269,11 @@
    "brand": "Wahoo",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar wahoo elemnt bolt 3 ciclocomputador gps",
+    "keyword": "wahoo elemnt",
+    "volume": 50,
+    "kd": 19,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -19359,11 +19367,11 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar crankbrothers stamp 7 large flatpedale",
+    "keyword": "crankbrothers stamp",
+    "volume": 20,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -19401,11 +19409,11 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar crankbrothers double shot 2 hybridpedale",
+    "keyword": "crankbrothers double shot",
+    "volume": 20,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
