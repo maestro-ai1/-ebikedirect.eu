@@ -49,12 +49,12 @@
    "ratio": 46.3
   },
   "/e-bikes/trekking-e-bikes": {
-   "primary": "trekking e bike damen",
+   "primary": "trekking bike",
    "intent": "C",
-   "volume": 1300,
-   "bestT": null,
-   "tVolume": 0,
-   "ratio": null
+   "volume": 5400,
+   "bestT": "corratec e bike trekking",
+   "tVolume": 20,
+   "ratio": 270
   },
   "/e-bikes/kinder-jugend": {
    "primary": "kinder e bike",
@@ -414,6 +414,30 @@
    "bestT": "bergamont grandurance 4",
    "tVolume": 590,
    "ratio": 13.7
+  },
+  "/e-bikes/leichte-carbon-e-bikes": {
+   "primary": "light e mtb",
+   "intent": "C",
+   "volume": 1900,
+   "bestT": "bike mtb carbon",
+   "tVolume": 210,
+   "ratio": 9
+  },
+  "/e-bikes/radgroesse": {
+   "primary": "e bike 24 zoll",
+   "intent": "C",
+   "volume": 1600,
+   "bestT": "24 e bike",
+   "tVolume": 590,
+   "ratio": 2.7
+  },
+  "/e-bikes/motor-antrieb": {
+   "primary": "electric motor for e bike",
+   "intent": "C",
+   "volume": 720,
+   "bestT": "motor for e bike",
+   "tVolume": 320,
+   "ratio": 2.3
   }
  },
  "rejected": {}

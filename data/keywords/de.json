@@ -424,17 +424,17 @@
    "type": "category",
    "name": "Leichte & Carbon E-Bikes",
    "primary": {
-    "keyword": "bike mtb carbon",
-    "volume": 210,
-    "kd": 14,
-    "intent": "T"
+    "keyword": "light e mtb",
+    "volume": 1900,
+    "kd": 19,
+    "intent": "C"
    },
    "secondary": [
     {
-     "keyword": "light e mtb",
-     "volume": 1900,
-     "kd": 19,
-     "intent": "C"
+     "keyword": "bike mtb carbon",
+     "volume": 210,
+     "kd": 14,
+     "intent": "T"
     },
     {
      "keyword": "carbon e bike",
@@ -574,10 +574,10 @@
    "type": "category",
    "name": "E-Bikes nach Radgröße (20, 24, 26, 28 Zoll)",
    "primary": {
-    "keyword": "24 e bike",
-    "volume": 590,
-    "kd": 14,
-    "intent": "T"
+    "keyword": "e bike 24 zoll",
+    "volume": 1600,
+    "kd": 11,
+    "intent": "C"
    },
    "secondary": [
     {
@@ -587,10 +587,10 @@
      "intent": "C"
     },
     {
-     "keyword": "e bike 24 zoll",
-     "volume": 1600,
-     "kd": 11,
-     "intent": "C"
+     "keyword": "24 e bike",
+     "volume": 590,
+     "kd": 14,
+     "intent": "T"
     },
     {
      "keyword": "e bike 26 zoll damen",
@@ -1003,17 +1003,17 @@
    "type": "category",
    "name": "Motor & Antrieb",
    "primary": {
-    "keyword": "motor for e bike",
-    "volume": 320,
-    "kd": 10,
-    "intent": "T"
+    "keyword": "electric motor for e bike",
+    "volume": 720,
+    "kd": 22,
+    "intent": "C"
    },
    "secondary": [
     {
-     "keyword": "electric motor for e bike",
-     "volume": 720,
-     "kd": 22,
-     "intent": "C"
+     "keyword": "motor for e bike",
+     "volume": 320,
+     "kd": 10,
+     "intent": "T"
     },
     {
      "keyword": "e bike motoren",
@@ -1078,9 +1078,9 @@
    "type": "category",
    "name": "Trekking-E-Bikes",
    "primary": {
-    "keyword": "trekking e bike damen",
-    "volume": 1300,
-    "kd": 20,
+    "keyword": "trekking bike",
+    "volume": 5400,
+    "kd": 24,
     "intent": "C"
    },
    "secondary": [
@@ -1130,9 +1130,9 @@
      "intent": "I"
     },
     {
-     "keyword": "trekking bike",
-     "volume": 5400,
-     "kd": 24,
+     "keyword": "trekking e bike damen",
+     "volume": 1300,
+     "kd": 20,
      "intent": "C"
     },
     {
@@ -1658,16 +1658,16 @@
    "type": "brand",
    "name": "Haibike",
    "primary": {
-    "keyword": "haibike ebike",
-    "volume": 1300,
-    "kd": 28,
+    "keyword": "electric bikes haibike",
+    "volume": 2900,
+    "kd": 16,
     "intent": "T"
    },
    "secondary": [
     {
-     "keyword": "electric bikes haibike",
-     "volume": 2900,
-     "kd": 16,
+     "keyword": "haibike ebike",
+     "volume": 1300,
+     "kd": 28,
      "intent": "T"
     },
     {
