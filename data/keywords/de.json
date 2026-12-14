@@ -148,6 +148,13 @@
      "volume": 720,
      "kd": 22,
      "intent": "C"
+    },
+    {
+     "keyword": "e mountainbike at",
+     "volume": 30,
+     "kd": 16,
+     "intent": "C",
+     "source": "at-supplement"
     }
    ],
    "faq": [
@@ -823,6 +830,13 @@
      "volume": 390,
      "kd": 18,
      "intent": "T"
+    },
+    {
+     "keyword": "lastenrad wien",
+     "volume": 170,
+     "kd": 21,
+     "intent": "C",
+     "source": "at-supplement"
     }
    ],
    "faq": [
@@ -1087,6 +1101,13 @@
      "volume": 110,
      "kd": 10,
      "intent": "C"
+    },
+    {
+     "keyword": "corratec e bike trekking",
+     "volume": 20,
+     "kd": 8,
+     "intent": "T",
+     "source": "at-supplement"
     }
    ],
    "faq": [
@@ -1521,6 +1542,13 @@
      "volume": 720,
      "kd": 21,
      "intent": "C"
+    },
+    {
+     "keyword": "bosch motor e bike kaufen",
+     "volume": 30,
+     "kd": 11,
+     "intent": "T",
+     "source": "at-supplement"
     }
    ],
    "faq": [
@@ -2325,6 +2353,13 @@
      "volume": 1000,
      "kd": 20,
      "intent": "C"
+    },
+    {
+     "keyword": "flyer e mountainbike",
+     "volume": 30,
+     "kd": 10,
+     "intent": "T",
+     "source": "at-supplement"
     }
    ],
    "faq": [
@@ -4398,7 +4433,15 @@
     "kd": 22,
     "intent": "C"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "stevens elektrofahrrad",
+     "volume": 10,
+     "kd": 11,
+     "intent": "T",
+     "source": "at-supplement"
+    }
+   ],
    "faq": [
     {
      "keyword": "stevens fahrräder e bike",
@@ -4565,6 +4608,13 @@
      "volume": 880,
      "kd": 22,
      "intent": "T"
+    },
+    {
+     "keyword": "elektrofahrrad merida",
+     "volume": 30,
+     "kd": 20,
+     "intent": "T",
+     "source": "at-supplement"
     }
    ],
    "faq": [
