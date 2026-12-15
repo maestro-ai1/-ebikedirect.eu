@@ -232,6 +232,70 @@
    "bestT": null,
    "tVolume": 0,
    "ratio": null
+  },
+  "/nl/shop/tenways-cargo-one": {
+   "primary": "tenways cargo",
+   "intent": "C",
+   "volume": 90,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/shop/gazelle-curb-t9-360-wh-27-5-zoll": {
+   "primary": "gazelle curb t9",
+   "intent": "C",
+   "volume": 90,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/shop/hercules-tessano-hd-i-f5-1040-wh-28-zoll": {
+   "primary": "hercules tessano",
+   "intent": "C",
+   "volume": 10,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/shop/trek-charter-plus-4-enviolo-belt-lowstep-800-wh-27-5-zoll": {
+   "primary": "trek charter 4 elektrische fiets",
+   "intent": "C",
+   "volume": 10,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/shop/cannondale-wonderwagen-neo-1": {
+   "primary": "cannondale wonderwagen neo",
+   "intent": "C",
+   "volume": 40,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/shop/cannondale-cargowagen-neo-1": {
+   "primary": "cannondale cargowagen neo",
+   "intent": "C",
+   "volume": 40,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/shop/cube-kathmandu-hybrid-slt-800": {
+   "primary": "cube kathmandu elektrische fiets",
+   "intent": "C",
+   "volume": 40,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
+  },
+  "/nl/shop/cube-supreme-hybrid-comfort-pro-600": {
+   "primary": "cube supreme comfort",
+   "intent": "C",
+   "volume": 30,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
   }
  },
  "rejected": {}
