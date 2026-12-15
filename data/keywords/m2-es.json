@@ -241,6 +241,14 @@
    "bestT": null,
    "tVolume": 0,
    "ratio": null
+  },
+  "/es": {
+   "primary": "bicis electricas",
+   "intent": "C",
+   "volume": 3600,
+   "bestT": "bicicletas electricas precios",
+   "tVolume": 590,
+   "ratio": 6.1
   }
  },
  "rejected": {}

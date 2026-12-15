@@ -304,6 +304,14 @@
    "bestT": null,
    "tVolume": 0,
    "ratio": null
+  },
+  "/en/accessories/pumps-inflators": {
+   "primary": "electric bike pump",
+   "intent": "C",
+   "volume": 2400,
+   "bestT": "bike pump for sale",
+   "tVolume": 70,
+   "ratio": 34.3
   }
  },
  "rejected": {}
