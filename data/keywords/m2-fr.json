@@ -200,6 +200,14 @@
    "bestT": null,
    "tVolume": 0,
    "ratio": null
+  },
+  "/fr/shop/gazelle-paris-c7": {
+   "primary": "gazelle paris",
+   "intent": "C",
+   "volume": 70,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
   }
  },
  "rejected": {}
