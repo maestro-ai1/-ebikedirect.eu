@@ -58,8 +58,8 @@ export function StoreJsonLd() {
         'priceRange': '€€€€',
         'address': address,
         'openingHoursSpecification': [
-          { '@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '09:00', 'closes': '18:30' },
-          { '@type': 'OpeningHoursSpecification', 'dayOfWeek': 'Saturday', 'opens': '10:00', 'closes': '16:00' }
+          { '@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '09:00', 'closes': '19:30' },
+          { '@type': 'OpeningHoursSpecification', 'dayOfWeek': 'Saturday', 'opens': '10:00', 'closes': '18:00' }
         ],
         'paymentAccepted': 'Bank transfer, Credit Card, Apple Pay, Google Pay, Bitcoin, USDT',
         // no aggregateRating here: Google treats ratings on the shop's own LocalBusiness page as self-serving and flags them as a critical review-snippet issue

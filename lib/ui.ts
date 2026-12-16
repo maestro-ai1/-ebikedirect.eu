@@ -124,7 +124,7 @@ const T: Record<string, Row> = {
   // ---- header, footer, switcher
   'hdr.tagline': ['Premium E-Bike Fachhandel', 'Spécialiste premium du vélo électrique', 'Premium e-bikespecialist', 'Specialista premium di e-bike', 'Especialista premium en bicicletas eléctricas', 'Especialista premium em bicicletas elétricas', 'Premium e-bike specialist'],
   'ft.country': ['Deutschland', 'Allemagne', 'Duitsland', 'Germania', 'Alemania', 'Alemanha', 'Germany'],
-  'ft.hours': ['Mo-Fr: 09:00 - 18:30 Uhr', 'Lun-ven : 09h00 - 18h30', 'Ma-vr: 09:00 - 18:30', 'Lun-ven: 09:00 - 18:30', 'Lun-vie: 09:00 - 18:30', 'Seg-sex: 09:00 - 18:30', 'Mon-Fri: 09:00 - 18:30'],
+  'ft.hours': ['Mo-Fr: 09:00 - 19:30 Uhr', 'Lun-ven : 09h00 - 19h30', 'Ma-vr: 09:00 - 19:30', 'Lun-ven: 09:00 - 19:30', 'Lun-vie: 09:00 - 19:30', 'Seg-sex: 09:00 - 19:30', 'Mon-Fri: 09:00 - 19:30'],
   'ft.imprint': ['Impressum & Pflichtangaben', 'Mentions légales', 'Juridische informatie', 'Note legali', 'Aviso legal', 'Aviso legal', 'Legal notice'],
   'pc.included': ['Im Grundpreis enthalten', 'Inclus dans le prix de base', 'Inbegrepen in de basisprijs', 'Incluso nel prezzo base', 'Incluido en el precio base', 'Incluído no preço base', 'Included in the base price'],
   'pc.itemNo': ['Art.-Nr', 'Réf.', 'Artikelnr.', 'Cod. articolo', 'N.º de artículo', 'N.º de artigo', 'Item no.'],
