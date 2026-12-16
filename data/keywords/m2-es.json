@@ -249,6 +249,14 @@
    "bestT": "bicicletas electricas precios",
    "tVolume": 590,
    "ratio": 6.1
+  },
+  "/es/shop/kalkhoff-endeavour-5-advance-plus": {
+   "primary": "kalkhoff endeavour",
+   "intent": "C",
+   "volume": 30,
+   "bestT": null,
+   "tVolume": 0,
+   "ratio": null
   }
  },
  "rejected": {}

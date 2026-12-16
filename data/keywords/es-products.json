@@ -6,11 +6,11 @@
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff endeavour 5+ advance",
-    "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "keyword": "kalkhoff endeavour",
+    "volume": 30,
+    "kd": 13,
+    "intent": "C",
+    "source": "bank"
    },
    "secondary": [
     {
@@ -1136,11 +1136,11 @@
    "brand": "Brompton",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "comprar brompton electric g line e-motiq urban",
+    "keyword": "brompton electric g",
+    "volume": 20,
+    "kd": 22,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -1364,11 +1364,11 @@
    "brand": "Brompton",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "comprar brompton electric p line e-motiq urban mk2",
+    "keyword": "brompton electric p",
+    "volume": 10,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -1516,11 +1516,11 @@
    "brand": "Brompton",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "comprar brompton electric c line urban",
+    "keyword": "brompton electric",
+    "volume": 140,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3234,11 +3234,11 @@
    "brand": "Cube",
    "category": "E-Kinder",
    "primary": {
-    "keyword": "comprar cube acid 240 hybrid rookie pro 400x",
+    "keyword": "cube acid",
+    "volume": 70,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -3969,11 +3969,11 @@
    "brand": "Conway",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar conway xyron lt 6.0",
+    "keyword": "conway xyron lt",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -4073,11 +4073,11 @@
    "brand": "Conway",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar conway xyron s 2.0",
+    "keyword": "conway xyron s",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -8819,11 +8819,11 @@
    "brand": "Flyer",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar flyer g1 goroc tr 7.33 800 wh 29 pulgadas",
+    "keyword": "flyer g1 goroc",
+    "volume": 10,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -9619,11 +9619,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus jam2 6.9",
+    "keyword": "focus jam2 6.9",
+    "volume": 140,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -9771,11 +9771,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus thron2 6.8 abs",
+    "keyword": "focus thron2 6.8",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10151,11 +10151,11 @@
    "brand": "Focus",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar focus sam2 6.9",
+    "keyword": "focus sam2 6.9",
+    "volume": 260,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -10683,11 +10683,11 @@
    "brand": "Focus",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar focus aventura2 6.8",
+    "keyword": "focus aventura2 6.8",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -11013,11 +11013,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle easyflow c8",
+    "keyword": "gazelle easyflow c8",
+    "volume": 10,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -11525,11 +11525,11 @@
    "brand": "Gazelle",
    "category": "Cargo-E-Bike",
    "primary": {
-    "keyword": "comprar gazelle makki load",
+    "keyword": "gazelle makki load",
+    "volume": 20,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -12211,11 +12211,11 @@
    "brand": "Gazelle",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar gazelle curb c1",
+    "keyword": "gazelle curb",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14133,11 +14133,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike allmtn cf 9",
+    "keyword": "haibike allmtn cf",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -14209,11 +14209,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike alltrail 6",
+    "keyword": "haibike alltrail 6",
+    "volume": 30,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -15581,11 +15581,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar haibike trekking 7",
+    "keyword": "haibike trekking 7",
+    "volume": 30,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -17233,11 +17233,11 @@
    "brand": "Husqvarna",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar husqvarna tourer t2",
+    "keyword": "husqvarna tourer t2",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -18171,11 +18171,11 @@
    "brand": "Kalkhoff",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar kalkhoff entice 3 advance 600 wh 29 pulgadas",
+    "keyword": "kalkhoff entice 3",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -18227,11 +18227,11 @@
    "brand": "Kalkhoff",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar kalkhoff image 3 excite 600 wh 29 pulgadas",
+    "keyword": "kalkhoff image 3",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -22705,11 +22705,11 @@
    "brand": "Orbea",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar orbea kemen adv 30 mid",
+    "keyword": "orbea kemen",
+    "volume": 170,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -23277,11 +23277,11 @@
    "brand": "Orbea",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar orbea carpe 20",
+    "keyword": "orbea carpe",
+    "volume": 390,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -24951,11 +24951,11 @@
    "brand": "Raymon",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar raymon ravor comp",
+    "keyword": "raymon ravor",
+    "volume": 10,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -27359,11 +27359,11 @@
    "brand": "Riese & Müller",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar riese & müller culture vario",
+    "keyword": "riese muller culture",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -30277,11 +30277,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek rail+ 9.8 gx axs t-type gen 5",
+    "keyword": "trek rail 9.8",
+    "volume": 90,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -30809,11 +30809,11 @@
    "brand": "Trek",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar trek powerfly+ 6 gen 5",
+    "keyword": "trek powerfly 6",
+    "volume": 20,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -31439,11 +31439,11 @@
    "brand": "Trek",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar trek charter+ 4 trail lowstep",
+    "keyword": "trek charter",
+    "volume": 10,
+    "kd": 17,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32435,11 +32435,11 @@
    "brand": "Winora",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar winora sinus fs r5f pro",
+    "keyword": "winora sinus",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32573,11 +32573,11 @@
    "brand": "Winora",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar winora yakun r5 pro",
+    "keyword": "winora yakun r5",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32641,11 +32641,11 @@
    "brand": "Winora",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar winora yucatan x9",
+    "keyword": "winora yucatan x9",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -32783,11 +32783,11 @@
    "brand": "Winora",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar winora yakun r5",
+    "keyword": "winora yakun",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -33677,11 +33677,11 @@
    "brand": "Cannondale",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar cannondale synapse neo",
+    "keyword": "cannondale synapse",
+    "volume": 880,
+    "kd": 13,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -33905,11 +33905,11 @@
    "brand": "Cannondale",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar cannondale synapse neo allroad 1",
+    "keyword": "cannondale synapse neo",
+    "volume": 50,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -34801,11 +34801,11 @@
    "brand": "Cannondale",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar cannondale mavaro 2 c64034u",
+    "keyword": "cannondale mavaro 2",
+    "volume": 20,
+    "kd": 25,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -34991,11 +34991,11 @@
    "brand": "Cannondale",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar cannondale flyingv 1",
+    "keyword": "cannondale flyingv",
+    "volume": 10,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -35741,11 +35741,11 @@
    "brand": "Cannondale",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar cannondale tesoro 3+",
+    "keyword": "cannondale tesoro 3",
+    "volume": 20,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -35921,11 +35921,11 @@
    "brand": "Stromer",
    "category": "Speed-Pedelec",
    "primary": {
-    "keyword": "comprar stromer st1",
+    "keyword": "stromer st1",
+    "volume": 20,
+    "kd": 6,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -36026,11 +36026,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle paris c7",
+    "keyword": "gazelle paris",
+    "volume": 20,
+    "kd": 14,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -36538,11 +36538,11 @@
    "brand": "Gazelle",
    "category": "E-City",
    "primary": {
-    "keyword": "comprar gazelle bloom c310",
+    "keyword": "gazelle bloom c310",
+    "volume": 20,
+    "kd": 17,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -37126,11 +37126,11 @@
    "brand": "Haibike",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar haibike trekking 5",
+    "keyword": "haibike trekking",
+    "volume": 140,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -37738,11 +37738,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike hybe 10.5",
+    "keyword": "haibike hybe",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38346,11 +38346,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike adventr se",
+    "keyword": "haibike adventr se",
+    "volume": 20,
+    "kd": 12,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -38422,11 +38422,11 @@
    "brand": "Haibike",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar haibike adventr 9",
+    "keyword": "haibike adventr",
+    "volume": 20,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -39106,11 +39106,11 @@
    "brand": "Cube",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar cube stereo hybrid one22 slx 800 fe",
+    "keyword": "cube stereo one22",
+    "volume": 30,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -42044,11 +42044,11 @@
    "brand": "Cube",
    "category": "Falt-E-Bike",
    "primary": {
-    "keyword": "comprar cube compact hybrid 540",
+    "keyword": "cube compact",
+    "volume": 20,
+    "kd": 17,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -43274,11 +43274,11 @@
    "brand": "KTM",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar ktm macina kapoho 8973",
+    "keyword": "ktm macina kapoho",
+    "volume": 70,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -44516,11 +44516,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar ktm macina aera 873 lfc",
+    "keyword": "ktm macina lfc",
+    "volume": 10,
+    "kd": 4,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -45490,11 +45490,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar ktm macina gran violo",
+    "keyword": "ktm macina gran",
+    "volume": 20,
+    "kd": 10,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -46530,11 +46530,11 @@
    "brand": "KTM",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar ktm macina sport sx pro",
+    "keyword": "ktm macina sx",
+    "volume": 20,
+    "kd": 7,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -46738,11 +46738,11 @@
    "brand": "KTM",
    "category": "E-Kinder",
    "primary": {
-    "keyword": "comprar ktm macina mini me sx 26",
+    "keyword": "ktm macina mini",
+    "volume": 20,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -46796,11 +46796,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar giant reign advanced e+ 0",
+    "keyword": "giant reign e",
+    "volume": 30,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -47536,11 +47536,11 @@
    "brand": "Giant",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar giant newtour e+ 2 lst",
+    "keyword": "giant newtour e",
+    "volume": 10,
+    "kd": 5,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -47820,11 +47820,11 @@
    "brand": "Giant",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar giant fathom e+ 1",
+    "keyword": "giant fathom",
+    "volume": 140,
+    "kd": 20,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -49124,11 +49124,11 @@
    "brand": "Specialized",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar specialized turbo tero x 5.0",
+    "keyword": "specialized turbo",
+    "volume": 140,
+    "kd": 16,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -49244,11 +49244,11 @@
    "brand": "Specialized",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar specialized turbo vado 2 4.0",
+    "keyword": "specialized turbo vado",
+    "volume": 110,
+    "kd": 15,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -51024,11 +51024,11 @@
    "brand": "Orbea",
    "category": "E-MTB",
    "primary": {
-    "keyword": "comprar orbea wild m20 mullet",
+    "keyword": "orbea wild m20",
+    "volume": 320,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -53652,11 +53652,11 @@
    "brand": "Bulls",
    "category": "E-Gravel",
    "primary": {
-    "keyword": "comprar bulls grinder evo sx",
+    "keyword": "bulls grinder evo",
+    "volume": 10,
+    "kd": 8,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -55108,11 +55108,11 @@
    "brand": "Victoria",
    "category": "E-Trekking",
    "primary": {
-    "keyword": "comprar victoria tresalo 7",
+    "keyword": "victoria tresalo 7",
+    "volume": 10,
+    "kd": 1,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [
     {
@@ -56438,11 +56438,11 @@
    "brand": "Lezyne",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar lezyne co2 kit de reparación",
+    "keyword": "lezyne co2",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -56472,8 +56472,28 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "finish line dry lube",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "lubricante cadena bici",
+     "intent": "I",
+     "volume": 260,
+     "kd": 16
+    },
+    {
+     "keyword": "aceite cadena bici",
+     "intent": "I",
+     "volume": 210,
+     "kd": 10
+    }
+   ]
   },
   "finish-line-wet-lube-120-ml": {
    "name": "Finish Line Wet Lube 120 ml",
@@ -56634,7 +56654,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "muc-off set",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
    "faq": []
   },
   "muc-off-schaumspruehr-set": {
@@ -56648,7 +56675,14 @@
     "kd": null,
     "source": "name"
    },
-   "secondary": [],
+   "secondary": [
+    {
+     "keyword": "muc-off set",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
+    }
+   ],
    "faq": []
   },
   "lezyne-m-caddy-satteltasche": {
@@ -56754,8 +56788,22 @@
     "intent": "T",
     "source": "bank"
    },
-   "secondary": [],
-   "faq": []
+   "secondary": [
+    {
+     "keyword": "crane mini suzu",
+     "intent": "T",
+     "volume": 10,
+     "kd": 8
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "timbre bicicleta",
+     "intent": "I",
+     "volume": 720,
+     "kd": 23
+    }
+   ]
   },
   "basil-portland-fahrradklingel-messing": {
    "name": "Basil Portland Timbre de bicicleta Latón",
@@ -56832,11 +56880,11 @@
    "brand": "Wahoo",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar wahoo elemnt bolt 3 ciclocomputador gps",
+    "keyword": "wahoo elemnt",
+    "volume": 320,
+    "kd": 28,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -56930,11 +56978,11 @@
    "brand": "Crankbrothers",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar crankbrothers stamp 7 large flatpedale",
+    "keyword": "crankbrothers stamp 7",
+    "volume": 110,
+    "kd": 11,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
@@ -57030,6 +57078,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 25
+    },
+    {
+     "keyword": "muc-off airmach",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -57076,6 +57130,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 25
+    },
+    {
+     "keyword": "muc-off airmach",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -57122,6 +57182,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 25
+    },
+    {
+     "keyword": "muc-off airmach",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -57168,6 +57234,12 @@
      "intent": "T",
      "volume": 390,
      "kd": 25
+    },
+    {
+     "keyword": "muc-off airmach",
+     "intent": "T",
+     "volume": 20,
+     "kd": 11
     }
    ],
    "faq": [
@@ -57276,11 +57348,11 @@
    "brand": "AGU",
    "category": "Zubehör",
    "primary": {
-    "keyword": "comprar agu poncho de lluvia de manga larga urban outdoor",
+    "keyword": "agu poncho",
+    "volume": 20,
+    "kd": 9,
     "intent": "T",
-    "volume": 0,
-    "kd": null,
-    "source": "name"
+    "source": "bank"
    },
    "secondary": [],
    "faq": []
