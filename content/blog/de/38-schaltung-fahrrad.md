@@ -81,6 +81,8 @@ Springt die Kette, schaltet die Schaltung verzögert oder knackt es im Antrieb, 
 
 Klären Sie Einsatz, Pflegeaufwand und Budget. Wählen Sie für Sport eine Kettenschaltung, für Wartungsarmut eine Nabenschaltung, für Komfort eine stufenlose oder elektronische Lösung. Prüfen Sie Gangzahl, Übersetzungsbereich und Kompatibilität mit dem Motor. Mehr zu den Grundlagen bietet [Wikipedia zur Fahrradschaltung](https://de.wikipedia.org/wiki/Fahrradschaltung).
 
+Zur Nabenschaltung als Alternative lesen Sie [Wikipedia zur Nabenschaltung](https://de.wikipedia.org/wiki/Nabenschaltung).
+
 ## Häufige Fragen (FAQ)
 
 ### Was ist eine Rohloff Schaltung am Fahrrad?

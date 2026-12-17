@@ -75,6 +75,15 @@ Ein stark belastetes Rad braucht kürzere Wartungsintervalle. Kontrollieren Sie 
 
 Je mehr Gewicht, desto länger der Bremsweg. Bremsen Sie früh, nutzen Sie beide Bremsen und halten Sie Abstand. Verteilen Sie das Gepäck tief und mittig, schwere Teile gehören nahe an den Rahmen. Prüfen Sie vor der Fahrt Licht, Bremsen und Reifendruck. Allgemeine Hinweise zu sicherem Radfahren bietet der [ADFC](https://www.adfc.de/). Rechtliche Grundlagen zum Pedelec finden Sie bei [Wikipedia zum Pedelec](https://de.wikipedia.org/wiki/Pedelec).
 
+### Gewichtsangaben auf einen Blick
+
+| Angabe | Bedeutung |
+|---|---|
+| Zulässiges Gesamtgewicht | Fahrer, Gepäck und Rad zusammen |
+| Traglast Gepäckträger | meist etwa 25 Kilogramm, Herstellerangabe prüfen |
+| Laufräder | stabile Felgen, höhere Speichenzahl |
+| Bremsen | große hydraulische Scheibenbremsen |
+
 ## Häufige Fragen (FAQ)
 
 ### Was bedeutet E-Bike 150 kg Gesamtgewicht?

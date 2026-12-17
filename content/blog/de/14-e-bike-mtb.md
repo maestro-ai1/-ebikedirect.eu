@@ -89,6 +89,8 @@ Ein E-Mountainbike wiegt deutlich mehr als ein Rad ohne Motor. Die Datenblätter
 
 Zu einem E-Mountainbike gehört Ausrüstung. Ein passender Helm gehört auf jede Fahrt, auch wenn das Gesetz ihn nicht vorschreibt. Dazu kommen Handschuhe, Brille und für schwieriges Gelände Protektoren. Auf der Werkzeugseite sind Mini-Tool, Ersatzschlauch oder Tubeless-Set, Pumpe und Kettenschloss sinnvoll. Ein stabiles Schloss schützt vor Diebstahl, siehe [Schlösser](/zubehoer/schloesser/). Wer weitere Informationen zu Mountainbikes sucht, findet sie bei [Wikipedia zum Mountainbike](https://de.wikipedia.org/wiki/Mountainbike). Hinweise zu Verhalten im Gelände gibt die [DIMB](https://www.dimb.de/).
 
+Einen allgemeinen Überblick zur Fahrwerkstechnik bietet [Wikipedia zur Federung](https://de.wikipedia.org/wiki/Federung).
+
 ## Häufige Fragen (FAQ)
 
 ### Wie finde ich die richtige Rahmengröße beim MTB?

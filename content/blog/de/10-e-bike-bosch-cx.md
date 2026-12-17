@@ -99,6 +99,8 @@ Motor, Akku und Display dürfen nicht mit Hochdruck gereinigt werden. Verwenden 
 
 Eine Probefahrt entscheidet oft mehr als jedes Datenblatt. Gehen Sie dabei systematisch vor: Fahren Sie dieselbe Strecke mit beiden Motoren, wenn möglich bergauf und auf Schotter. Achten Sie darauf, wie schnell die Unterstützung einsetzt, ob sie sich beim Anfahren natürlich anfühlt und wie der Motor bei niedriger Trittfrequenz reagiert. Testen Sie die Unterstützungsstufen nacheinander und prüfen Sie, ob Display und Bedieneinheit gut ablesbar und erreichbar sind. Fragen Sie nach dem Ladegerät, nach Garantie und Service für das Antriebssystem und notieren Sie sich die Antworten. So vergleichen Sie am Ende nicht Zahlen, sondern echte Fahreindrücke.
 
+Mehr zur Bauart des Antriebs finden Sie bei [Wikipedia zum Mittelmotor](https://de.wikipedia.org/wiki/Mittelmotor).
+
 ## Häufige Fragen (FAQ)
 
 ### Ist der Bosch CX besser als der Shimano EP801?

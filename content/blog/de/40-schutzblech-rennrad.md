@@ -98,6 +98,8 @@ Messen Sie Reifenbreite und Laufradgröße, prüfen Sie Ösen und Reifenfreiheit
 
 Schutzbleche halten nicht nur Kleidung sauber, sondern auch Kette, Bremsen und Rahmen. Besonders im Winter mit Streusalz zahlt sich ein gutes Blech aus, weil Salz Metallteile angreift. Reinigen Sie Rad und Blech nach Salzfahrten und prüfen Sie die Halter. Mehr zu Winterpflege im Beitrag [E-Bike Wartung im Winter](/blog/e-bike-wartung-tipps-fuer-den-winter).
 
+Mehr zum Radtyp bietet [Wikipedia zum Rennrad](https://de.wikipedia.org/wiki/Rennrad).
+
 ## Häufige Fragen (FAQ)
 
 ### Gibt es Schutzbleche für 29 Zoll Räder?

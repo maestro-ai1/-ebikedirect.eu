@@ -85,6 +85,15 @@ Wer das Rad im Auto, im Zug oder im Flugzeug mitnimmt, nimmt den Akku am besten 
 - **Zubehör ohne Prüfzeichen.** Im Straßenverkehr zählen zugelassene Lampen.
 - **Selbst basteln am Antrieb.** Arbeiten am Motor und am Akku gehören in die Werkstatt.
 
+### Ladegerät auf einen Blick
+
+| Thema | Hinweis |
+|---|---|
+| Ladegerät | nur das Original oder ein freigegebenes Gerät nutzen |
+| Ladeort | trocken, bei Raumtemperatur |
+| Ladezeit | hängt von Akku und Ladegerät ab, siehe Herstellerangabe |
+| Sicherheit | nicht unbeaufsichtigt laden, beschädigte Geräte nicht nutzen |
+
 ## Häufige Fragen (FAQ)
 
 ### Wo sitzt der Lichtanschluss am Bosch E-Bike?

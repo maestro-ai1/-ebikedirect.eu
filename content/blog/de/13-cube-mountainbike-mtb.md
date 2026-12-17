@@ -80,6 +80,8 @@ Ein E-Mountainbike braucht mehr als einen Helm. Sinnvoll sind ein passender Helm
 
 Mountainbiker teilen sich Wege mit Wanderern, Reitern und Spaziergängern. Fahren Sie vorausschauend, grüßen Sie, bremsen Sie vor Kurven und lassen Sie Fußgänger passieren. Bleiben Sie auf erlaubten Wegen und beachten Sie lokale Regeln und Sperrungen. Die Deutsche Initiative Mountain Bike (DIMB) beschreibt auf ihrer Seite [DIMB](https://www.dimb.de/) Verhaltensregeln für Mountainbiker. Hintergrundwissen zu Bauformen und Geschichte finden Sie bei [Wikipedia zum Mountainbike](https://de.wikipedia.org/wiki/Mountainbike).
 
+Zur Technik der Federung lesen Sie [Wikipedia zur Federgabel](https://de.wikipedia.org/wiki/Federgabel).
+
 ## Häufige Fragen (FAQ)
 
 ### Welches Cube Elektro Mountainbike eignet sich für Herren?

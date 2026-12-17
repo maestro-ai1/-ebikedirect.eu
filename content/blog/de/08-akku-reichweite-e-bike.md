@@ -112,6 +112,8 @@ Drei typische Fahrer zeigen, wie unterschiedlich die Reichweite ausfallen kann, 
 
 Diese Beispiele zeigen: Nicht die Zahl auf dem Akku entscheidet, sondern das Verhältnis zwischen Kapazität und tatsächlichem Einsatz. Messen Sie nach einigen Fahrten Ihren eigenen Verbrauch, indem Sie Ladestand und Strecke notieren, und passen Sie Ihre Planung entsprechend an.
 
+Weitere Hintergründe zur Technik finden Sie bei [Wikipedia zum Elektrofahrrad](https://de.wikipedia.org/wiki/Elektrofahrrad).
+
 ## Häufige Fragen (FAQ)
 
 ### Wie weit kommt man mit einem 625-Wh-Akku?

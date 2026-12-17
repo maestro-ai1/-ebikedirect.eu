@@ -74,6 +74,8 @@ Ein Rad passt nur, wenn Sie bequem sitzen und sicher stehen. Beim Tiefeinsteiger
 
 Auch ein hochwertiges Rad braucht Pflege. Reinigen Sie es nach nassen Fahrten, schmieren Sie die Kette und prüfen Sie Bremsbeläge und Reifendruck. Bei Riemenantrieb prüfen Sie die Spannung nach Herstellerangabe. Motor, Akku und Display sollten Sie nie mit dem Hochdruckreiniger säubern. Wartung und Software übernimmt der Fachhandel, einen Überblick gibt die Herstellerseite von [Bosch eBike](https://www.bosch-ebike.com/de/). Allgemeine Hinweise zum Radfahren bietet der [ADFC](https://www.adfc.de/).
 
+Eine Einordnung der Rechtslage und Technik bietet [Wikipedia zum Pedelec](https://de.wikipedia.org/wiki/Pedelec).
+
 ## Häufige Fragen (FAQ)
 
 ### Sind Kalkhoff Räder Elektrofahrräder?

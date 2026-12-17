@@ -84,6 +84,18 @@ Viele Hausrat- und Fahrradversicherungen verlangen, dass das Rad mit einem Schlo
 
 Verdrehen Sie nach dem Schließen die Ziffern, damit der Code nicht ablesbar bleibt. Achten Sie darauf, dass niemand beim Öffnen zusieht, und wählen Sie keine Zahlen, die sich aus dem Umfeld erraten lassen. Schmieren Sie die Mechanik gelegentlich mit etwas Öl, damit sie nicht festsitzt.
 
+### Schlossarten im Vergleich
+
+| Typ | Sicherheit | Einsatz |
+|---|---|---|
+| Zahlenschloss mit Kabel | niedrig | kurze Pausen |
+| Zahlenschloss mit Kette | mittel | Alltag, Zusatz |
+| Bügel- oder Faltschloss | hoch | Stadt, längerer Halt |
+
+Mehr zur Auswahl im Beitrag [Fahrradschloss kaufen](/blog/fahrradschloss-kaufen-ratgeber).
+
+Für stärkere Schlösser lesen Sie auch den Beitrag [Fahrradschloss Bügelschloss](/blog/fahrradschloss-buegelschloss-ratgeber).
+
 ## Häufige Fragen (FAQ)
 
 ### Welches Fahrradschloss eignet sich für das E-Bike?

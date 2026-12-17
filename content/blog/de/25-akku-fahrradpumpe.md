@@ -81,6 +81,15 @@ Wer lange Touren fährt, nimmt eine Powerbank für Lampe und Handy mit, dazu das
 
 Eine gute Pannenausrüstung ist klein und ordentlich gepackt: Ersatzschlauch in passender Größe und mit passendem Ventil, Flickzeug, zwei Reifenheber, eine Handpumpe oder ein CO2-Set, ein Multitool und ein Stück Tuch gegen schmutzige Hände. Wer eine Akku-Pumpe nutzt, packt sie dazu und lädt sie vor jeder längeren Tour. Üben Sie den Schlauchwechsel einmal zu Hause, dann klappt er unterwegs in wenigen Minuten. Ein Multitool wie das [Lezyne SV Pro 7 Multitool](/shop/lezyne-sv-pro-7-multitool) deckt die wichtigsten Schrauben ab.
 
+### Akkupumpe auf einen Blick
+
+| Merkmal | Worauf achten? |
+|---|---|
+| Ventiltyp | Dunlop, Schrader oder Presta passend zum Rad |
+| Maximaler Druck | muss zum Reifen passen, Angabe in bar |
+| Akku | Laufzeit und Ladeanschluss |
+| Gewicht | wichtig für Touren und Taschen |
+
 ## Häufige Fragen (FAQ)
 
 ### Wie lange leuchtet ein Akku Fahrradlicht?

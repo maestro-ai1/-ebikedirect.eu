@@ -90,6 +90,15 @@ Nehmen Sie zum Anprobieren Ihre Brille und Ihre übliche Frisur mit, messen Sie 
 
 Reinigen Sie den Helm mit lauwarmem Wasser und milder Seife. Verzichten Sie auf Lösungsmittel. Lagern Sie ihn trocken und nicht in der Sonne. Ersetzen Sie ihn nach einem Sturz oder wenn Schale, Schaum oder Riemen Schäden zeigen. Viele Hersteller empfehlen einen Austausch nach einigen Jahren, prüfen Sie die Angabe in der Anleitung. Weitere Hinweise zu sicherem Radfahren bietet der [ADFC](https://www.adfc.de/).
 
+### Helmauswahl auf einen Blick
+
+| Kriterium | Worauf achten? |
+|---|---|
+| Norm | EN 1078 |
+| Passform | Kopfumfang, Platz für Zopf oder Frisur |
+| Belüftung | viele Öffnungen, Insektenschutz |
+| Sichtbarkeit | helle Farben, Reflektoren, Licht |
+
 ## Häufige Fragen (FAQ)
 
 ### Was ist beim Fahrradhelm mit Visier für Brillenträger wichtig?

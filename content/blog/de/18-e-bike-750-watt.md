@@ -82,6 +82,15 @@ Fragen Sie nach der Nenndauerleistung in Watt, dem Drehmoment in Newtonmetern, d
 
 Die Reichweite hängt von der Energie im Akku ab, nicht von der Motorleistung in Watt. Als grobe Orientierung gilt: Je mehr Wattstunden, desto weiter. Der Verbrauch pro Kilometer schwankt stark mit Gelände, Gewicht, Stufe und Temperatur. Für lange Touren sind 625 bis 800 Wh sinnvoll. Eine genaue Erklärung steht im Beitrag [E-Bike Reichweite](/blog/e-bike-reichweiten-guide-2026-bosch-shimano-specialized), zum Laden lesen Sie [Bosch Charger E-Bike](/blog/bosch-charger-e-bike-ratgeber).
 
+### Leistung auf einen Blick
+
+| Begriff | Bedeutung |
+|---|---|
+| Nennleistung | Dauerleistung des Motors, bei Pedelecs 250 Watt |
+| Spitzenleistung | kurzzeitig höher, beschreibt Reserven |
+| Drehmoment | Anschubkraft in Newtonmetern, wichtig am Berg |
+| Rechtliche Klasse | Pedelec bis 250 Watt und 25 km/h, darüber andere Klassen |
+
 ## Häufige Fragen (FAQ)
 
 ### Ist ein Elektro Bike mit 500 Watt erlaubt?

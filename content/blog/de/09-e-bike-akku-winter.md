@@ -102,6 +102,15 @@ Nicht nur das Rad, auch der Fahrer braucht Schutz. Winddichte Handschuhe, eine M
 
 Ob Sie das Rad im Winter weiterfahren oder einlagern, hängt von Ihrem Alltag ab. Wer täglich pendelt, fährt meist durch, mit angepasster Pflege und kürzeren Intervallen für Reinigung und Schmierung. Wer nur bei gutem Wetter fährt, kann das Rad für drei bis vier Monate einlagern. Dann gilt: Akku mit 30 bis 60 Prozent in die Wohnung, Reifen etwas aufpumpen, Kette schmieren und das Rad an einem trockenen Ort abstellen. Vor der ersten Fahrt im Frühjahr laden Sie den Akku auf, prüfen Bremsen, Beleuchtung und Reifendruck und lassen bei Bedarf eine Inspektion machen. So starten Sie ohne Überraschungen in die neue Saison.
 
+### Akku im Winter auf einen Blick
+
+| Situation | Empfehlung |
+|---|---|
+| Lagerung | trocken, frostfrei, bei etwa 30 bis 60 Prozent Ladung |
+| Laden | bei Zimmertemperatur, nicht bei Frost |
+| Fahrt bei Kälte | Akku erst kurz vorher einsetzen, die Reichweite sinkt |
+| Pause über mehrere Wochen | Ladestand alle paar Monate prüfen |
+
 ## Häufige Fragen (FAQ)
 
 ### Wie lange hält ein E-Bike Akku im Winter?

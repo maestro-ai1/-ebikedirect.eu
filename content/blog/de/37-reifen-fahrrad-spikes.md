@@ -10,7 +10,7 @@ category: Ratgeber
 date: 2026-11-06
 updated: 2026-11-06
 ---
-Glatte Straßen, Raureif auf dem Radweg, dazu das höhere Gewicht eines E-Bikes: Im Winter entscheidet der Reifen über Halt und Sicherheit. Spikes, breite Profile und der richtige Druck helfen, wenn der Boden rutschig ist. Doch dicke Reifen bringen nicht nur im Winter Vorteile, auch Komfort, Grip und Pannenschutz profitieren. Dieser Ratgeber zu Reifen mit Spikes erklärt, wann sie sinnvoll sind, welche Reifenbreiten für E-Bike, Trekkingrad und Rennrad passen und wie Sie mit Platten umgehen. Zubehör finden Sie in der Kategorie [Reifen und Schläuche](/zubehoer/werkzeug-pflege/).
+Reifen Fahrrad Spikes sind im Winter gefragt: Glatte Straßen, Raureif auf dem Radweg, dazu das höhere Gewicht eines E-Bikes: Im Winter entscheidet der Reifen über Halt und Sicherheit. Spikes, breite Profile und der richtige Druck helfen, wenn der Boden rutschig ist. Doch dicke Reifen bringen nicht nur im Winter Vorteile, auch Komfort, Grip und Pannenschutz profitieren. Dieser Ratgeber zu Reifen mit Spikes erklärt, wann sie sinnvoll sind, welche Reifenbreiten für E-Bike, Trekkingrad und Rennrad passen und wie Sie mit Platten umgehen. Zubehör finden Sie in der Kategorie [Reifen und Schläuche](/zubehoer/werkzeug-pflege/).
 
 Hinweis: Wir erklären Bauarten und Kriterien. Zulässige Reifenbreiten, Reifendruck und Freigaben für Ihr Rad entnehmen Sie den Herstellerangaben zu Rahmen, Gabel, Felge und Reifen. Hinweise zu Winterpflege finden Sie im Beitrag [E-Bike Wartung im Winter](/blog/e-bike-wartung-tipps-fuer-den-winter).
 
@@ -92,6 +92,14 @@ Pannenschutzeinlagen aus Gummi oder Kunststoff schützen vor Glas und Dornen, er
 ## Checkliste für den Winter
 
 Wechseln Sie Reifen rechtzeitig vor dem ersten Frost, prüfen Sie Profil und Druck, tauschen Sie verschlissene Reifen aus und kontrollieren Sie Beleuchtung, Bremsen und Kette. Nehmen Sie Flickzeug und Handschuhe mit. Fahren Sie im Winter vorausschauend, bremsen Sie früher und vermeiden Sie plötzliche Lenkbewegungen. Mehr zu Reifen bietet [Wikipedia zum Fahrradreifen](https://de.wikipedia.org/wiki/Fahrradreifen).
+
+### Reifenarten im Winter
+
+| Reifenart | Einsatz |
+|---|---|
+| Spikereifen | Eis und festgefahrener Schnee |
+| Winterreifen ohne Spikes | Schnee, Matsch, kalter Asphalt |
+| Allroundreifen | Sommer und milder Winter |
 
 ## Häufige Fragen (FAQ)
 

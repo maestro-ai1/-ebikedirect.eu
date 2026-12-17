@@ -89,6 +89,8 @@ Auch der beste Helm schützt nur, wenn er richtig sitzt. Setzen Sie ihn waagerec
 
 Ein Helm ist ein Verbrauchsgegenstand. Nach einem Sturz, bei dem der Helm einen Schlag abbekommen hat, muss er ersetzt werden, auch wenn von außen nichts zu sehen ist. Auch ohne Sturz altern Schaum und Kunststoff durch UV-Licht, Schweiß und Temperaturschwankungen. Viele Hersteller empfehlen einen Austausch nach einigen Jahren, die genaue Angabe finden Sie in der Anleitung. Reinigen Sie den Helm mit lauwarmem Wasser und milder Seife, verwenden Sie keine Lösungsmittel und lagern Sie ihn trocken und kühl, nicht im heißen Auto.
 
+Mehr zur Helmauswahl finden Sie im Beitrag [Bester Fahrradhelm](/blog/bester-fahrradhelm-ratgeber) und im Beitrag [Rennradhelm Herren](/blog/rennradhelm-herren-ratgeber). Für Brillenträger lesen Sie [Fahrradhelm mit Visier für Brillenträger](/blog/fahrradhelm-mit-visier-fuer-brillentraeger-ratgeber).
+
 ## Häufige Fragen (FAQ)
 
 ### Wie funktioniert ein Fahrradhelm mit Blinker?

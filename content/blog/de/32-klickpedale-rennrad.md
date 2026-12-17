@@ -91,6 +91,8 @@ Reinigen Sie Pedale regelmäßig, besonders den Mechanismus, in dem sich Schmutz
 
 Zum Pedalieren gehört der Antrieb. Kette und Kassette verschleißen gemeinsam und sollten rechtzeitig gewechselt werden. Wer lange mit einer verschlissenen Kette fährt, beschädigt Kettenblätter und Ritzel und zahlt am Ende mehr. Prüfen Sie die Kettenlänge mit einer Kettenlehre. Die Wahl der Kette hängt vom System ab: Elf-, zwölf- oder dreizehnfach, mechanisch oder elektronisch. Wer elektronisch schaltet, findet Informationen im Beitrag [Schaltung Fahrrad](/blog/schaltung-fahrrad-ratgeber).
 
+Mehr zu Pedalen und Schuhen lesen Sie in den Beiträgen [SPD Pedale Shimano](/blog/spd-pedale-shimano-ratgeber), [Plattformpedale Gravel Bike](/blog/plattformpedale-gravel-bike-ratgeber) und [Fahrradschuhe](/blog/fahrradschuhe-ratgeber).
+
 ## Häufige Fragen (FAQ)
 
 ### Brauche ich fürs Rennrad Klickpedale?

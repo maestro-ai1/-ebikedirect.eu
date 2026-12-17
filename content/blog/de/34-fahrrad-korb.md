@@ -79,6 +79,16 @@ Messen Sie Lenker und Gepäckträger, prüfen Sie Traglast und Befestigung, wäh
 
 Ladung muss so befestigt sein, dass sie nicht herabfallen oder andere gefährden kann, das regelt [§ 22 StVO](https://www.gesetze-im-internet.de/stvo_2013/__22.html). Schwere Dinge gehören nach unten, zerbrechliche nach oben, und Licht und Reflektoren müssen sichtbar bleiben. Üben Sie das Fahren mit Last auf einer ruhigen Strecke. Allgemeine Hinweise zu sicherem Radfahren bietet der [ADFC](https://www.adfc.de/).
 
+Hinweise zu Trägerbauarten bietet [Wikipedia zum Gepäckträger](https://de.wikipedia.org/wiki/Gep%C3%A4cktr%C3%A4ger).
+
+### Korbtypen im Überblick
+
+| Korbtyp | Einsatz |
+|---|---|
+| Lenkerkorb | kleine Einkäufe, griffbereit |
+| Gepäckträgerkorb | größere Lasten, stabiler |
+| Faltkorb | platzsparend, abnehmbar |
+
 ## Häufige Fragen (FAQ)
 
 ### Gibt es einen Fahrrad Korb für Damenräder?

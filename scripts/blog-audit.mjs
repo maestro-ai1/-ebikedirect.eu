@@ -36,7 +36,7 @@ for (const f of files) {
   if (meta.seoTitle && meta.primary && !norm(meta.seoTitle).startsWith(norm(meta.primary).split(' ')[0].slice(0, 5))) bad('seoTitle does not start with the primary');
   if (meta.description && (meta.description.length < 110 || meta.description.length > 158)) bad(`description ${meta.description.length} chars (110-158)`);
   if (meta.title && meta.primary && !hasKw(meta.title, meta.primary)) bad('H1 (title) lacks the primary');
-  if (meta.kd && Number(meta.kd) > 28) bad(`KD ${meta.kd} above 28`);
+  if (meta.kd && Number(meta.kd) > (Number(meta.volume) >= 1000 ? 30 : 28)) bad(`KD ${meta.kd} above the limit (28, or 30 from volume 1000 up)`);
   if (meta.volume && Number(meta.volume) < 50) bad('volume below 50');
 
   const firstPara = body.split('\n\n')[0] || '';

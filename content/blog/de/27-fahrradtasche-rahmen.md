@@ -90,6 +90,8 @@ Reinigen Sie Taschen mit lauwarmem Wasser und mildem Reiniger, lassen Sie sie an
 
 Wer seine Ausrüstung sorgfältig auswählt, braucht oft weniger, als er denkt. Eine kleine Tasche mit Schlauch, Werkzeug und Handy deckt die meisten Pannen ab. Lassen Sie den Rest zu Hause, das Rad bleibt leicht und wendig.
 
+Mehr zum Aufbau des Rahmens, in dem die Tasche sitzt, bietet [Wikipedia zum Fahrradrahmen](https://de.wikipedia.org/wiki/Fahrradrahmen).
+
 ## Häufige Fragen (FAQ)
 
 ### Passt eine Fahrradtasche für das Oberrohr an jedes Rad?

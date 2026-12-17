@@ -85,6 +85,17 @@ Aero-Helme haben weniger Öffnungen und sind schneller, aber wärmer. Belüftete
 
 Prüfen Sie EN-1078-Zeichen, Kopfumfang und Größe, Gewicht, Belüftung, Verstellsystem und Riemen. Probieren Sie den Helm mit Sportbrille und Haarband an und tragen Sie ihn einige Minuten. Achten Sie auf Reflektoren und eine helle Farbe, wenn Sie in der Dämmerung fahren.
 
+### Rennradhelm auf einen Blick
+
+| Merkmal | Wirkung |
+|---|---|
+| Geringes Gewicht | weniger Belastung des Nackens |
+| Viele Öffnungen | gute Kühlung im Sommer |
+| Aero-Form | weniger Luftwiderstand |
+| Rotationsschutz | kann Drehkräfte mindern |
+
+Mehr zur Auswahl im Beitrag [Rennradhelm Herren](/blog/rennradhelm-herren-ratgeber).
+
 ## Häufige Fragen (FAQ)
 
 ### Wie stelle ich den Fahrradhelm richtig ein?
