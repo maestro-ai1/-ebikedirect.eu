@@ -29,6 +29,10 @@ const nextConfig: NextConfig = {
   async redirects() {
     // The French and English pages live under their language prefix; Google logged requests for them without it (404 in Search Console: /marques and /brands 2026-11-20 to 28, /electric-bikes, /accessories, /accessoires 2026-11-28).
     const unprefixed = [
+      // Dutch and Portuguese slugs Google found without the language prefix (404 2026-12-13 to 15). The Dutch rule must come before the French /accessoires rule.
+      {source: '/accessoires/:slug(sloten|helmen|tassen-manden|dragers-kinderzitjes|spatborden-standaards|telefoonhouders|gereedschap-onderhoud|regen-kleding|verlichting|zadels-sturen|displays-elektronica|bidons-bidonhouders|pedalen|pompen)', destination: '/nl/accessoires/:slug', permanent: true},
+      {source: '/bicicletas-eletricas/:slug*', destination: '/pt/bicicletas-eletricas/:slug*', permanent: true},
+      {source: '/acessorios/:slug*', destination: '/pt/acessorios/:slug*', permanent: true},
       {source: '/marques/:slug*', destination: '/fr/marques/:slug*', permanent: true},
       {source: '/brands/:slug([^./]+)*', destination: '/en/brands/:slug*', permanent: true},
       {source: '/electric-bikes/:slug*', destination: '/en/electric-bikes/:slug*', permanent: true},

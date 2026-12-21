@@ -1,5 +1,6 @@
 import type { Product } from '@/lib/types';
 import { PRODUCTS } from '@/lib/products';
+import productKeywords from '@/data/keywords/products.json';
 
 // Pages built from the approved-draft German keyword map (data/keywords/de.json).
 // Stock check: a page exists only when the catalogue really holds what it names.
@@ -114,12 +115,21 @@ export function productsForPath(path: string): Product[] {
     if (def.filter === 'radgroesse') { const sz = (p: Product) => parseFloat(String(p.specs['Laufradgröße']).replace(',', '.')) || 99; list = [...list].sort((a, b) => sz(a) - sz(b)); }
     return def.limit ? list.slice(0, def.limit) : list;
   }
-  if (def.motor) return PRODUCTS.filter((p) => p.category !== 'Zubehör' && new RegExp(def.motor!, 'i').test(p.motor));
-  if (def.brand) return PRODUCTS.filter((p) => p.brand === def.brand);
-  if (def.accessory) return PRODUCTS.filter((p) => p.accessory === def.accessory);
-  if (def.type === 'accessory') return PRODUCTS.filter((p) => p.category === 'Zubehör');
-  if (def.category) return PRODUCTS.filter((p) => p.category === def.category);
-  return PRODUCTS.filter((p) => p.category !== 'Zubehör');
+  if (def.motor) return byVolume(PRODUCTS.filter((p) => p.category !== 'Zubehör' && new RegExp(def.motor!, 'i').test(p.motor)));
+  if (def.brand) return byVolume(PRODUCTS.filter((p) => p.brand === def.brand));
+  if (def.accessory) return byVolume(PRODUCTS.filter((p) => p.accessory === def.accessory));
+  if (def.type === 'accessory') return byVolume(PRODUCTS.filter((p) => p.category === 'Zubehör'));
+  if (def.category) return byVolume(PRODUCTS.filter((p) => p.category === def.category));
+  return byVolume(PRODUCTS.filter((p) => p.category !== 'Zubehör'));
+}
+
+const KEYWORD_VOLUME = new Map<string, number>(
+  Object.entries((productKeywords as { products: Record<string, { primary?: { volume?: number } }> }).products).map(([slug, e]) => [slug, e.primary?.volume ?? 0])
+);
+
+/** Highest search volume first, so the money models sit on listing page 1 and get crawled first. Stable: equal volumes keep catalogue order. */
+function byVolume(list: Product[]): Product[] {
+  return list.map((p, i) => ({ p, i })).sort((a, b) => (KEYWORD_VOLUME.get(b.p.slug) ?? 0) - (KEYWORD_VOLUME.get(a.p.slug) ?? 0) || a.i - b.i).map((x) => x.p);
 }
 
 export function listingPageCount(path: string): number {
