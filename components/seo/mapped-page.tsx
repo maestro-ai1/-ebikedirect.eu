@@ -56,7 +56,7 @@ function specificDescription(path: string, page: KeywordPage): string | null {
   const isBrand = getMappedPage(path)?.type === 'brand';
   const isAccessory = getMappedPage(path)?.type === 'accessory';
   const whats = n === 1
-    ? [`${list[0].brand} ${isAccessory ? 'Artikel' : 'Modell'} für ${fmtPrice} €`, `1 ${isAccessory ? 'Artikel' : 'Modell'} für ${fmtPrice} €`]
+    ? [`1 ${isAccessory ? 'Artikel' : 'Modell'} von ${list[0].brand} für ${fmtPrice} €`, `1 ${isAccessory ? 'Artikel' : 'Modell'} für ${fmtPrice} €`]
     : isBrand
     ? [`${n} lieferbare Modelle ab ${fmtPrice} €`]
     : [`${n} Modelle ab ${fmtPrice} €, unter anderem von ${brands.slice(0, 3).join(', ')}`, `${n} Modelle ab ${fmtPrice} €, unter anderem von ${brands.slice(0, 2).join(', ')}`, `${n} Modelle ab ${fmtPrice} €`];
