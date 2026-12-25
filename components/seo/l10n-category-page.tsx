@@ -6,13 +6,34 @@ import { Breadcrumbs } from '@/components/layout/breadcrumbs';
 import { ProductCard } from '@/components/shop/product-card';
 import { FaqAccordion } from '@/components/ui/faq-accordion';
 import { productsForPath } from '@/lib/mapped-pages';
+import enProducts from '@/data/keywords/en-products.json';
+import esProducts from '@/data/keywords/es-products.json';
+import frProducts from '@/data/keywords/fr-products.json';
+import itProducts from '@/data/keywords/it-products.json';
+import nlProducts from '@/data/keywords/nl-products.json';
+import ptProducts from '@/data/keywords/pt-products.json';
 import { l10nByUrl, l10nPages } from '@/lib/l10n-pages';
 import { L10N, buildCtx, cap, type PageKind } from '@/lib/l10n-strings';
 import type { Locale } from '@/lib/i18n';
 import { localName } from '@/lib/l10n-names';
 import { buildTopics, type Aspect, type TopicLang } from '@/lib/topics';
 
-const SHOWN = 12;
+// Up to 48 models per translated listing (was 12 with no way to reach the rest), highest search volume of that language first.
+const SHOWN = 48;
+
+const LOCALE_VOLUME: Record<string, Map<string, number>> = Object.fromEntries(
+  Object.entries({ en: enProducts, es: esProducts, fr: frProducts, it: itProducts, nl: nlProducts, pt: ptProducts }).map(([l, d]) => [
+    l,
+    new Map(Object.entries((d as { products: Record<string, { primary?: { volume?: number } }> }).products).map(([slug, e]) => [slug, e.primary?.volume ?? 0]))
+  ])
+);
+
+/** Stable sort by the language's own primary-keyword volume; equal volumes keep the German volume order from productsForPath. */
+function byLocaleVolume<T extends { slug: string }>(locale: string, list: T[]): T[] {
+  const v = LOCALE_VOLUME[locale];
+  if (!v) return list;
+  return list.map((p, i) => ({ p, i })).sort((a, b) => (v.get(b.p.slug) ?? 0) - (v.get(a.p.slug) ?? 0) || a.i - b.i).map((x) => x.p);
+}
 
 // Translated category, brand or accessory page: same product list as its German original, copy built from catalogue data (see lib/l10n-strings.ts).
 export function L10nCategoryPage({ locale, url }: { locale: Locale; url: string }) {
@@ -20,7 +41,7 @@ export function L10nCategoryPage({ locale, url }: { locale: Locale; url: string 
   const S = L10N[locale];
   if (!page || !S) notFound();
   const kind = (page.type === 'hub' ? 'brand' : page.type) as PageKind;
-  const all = productsForPath(page.dePath);
+  const all = byLocaleVolume(locale, productsForPath(page.dePath));
   const items = all.slice(0, SHOWN);
   const fmt = (n: number) => new Intl.NumberFormat(S.intl, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
   const ctx = all.length ? buildCtx(all, fmt) : null;

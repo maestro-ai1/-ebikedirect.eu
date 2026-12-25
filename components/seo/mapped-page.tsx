@@ -42,13 +42,45 @@ function pageFor(path: string): KeywordPage | null {
   return { url: path, type: 'brand', name: def.brand, primary: { keyword: `${def.brand.toLowerCase()} e-bike kaufen`, volume: 0, kd: null, intent: 'T' }, secondary: [] };
 }
 
+/** Page-specific meta description from catalogue facts (model count, lowest price, main brands). The shared template repeated one text on every brand and category page. 110 to 158 characters, primary keyword first. */
+function specificDescription(path: string, page: KeywordPage): string | null {
+  const list = productsForPath(path);
+  if (list.length < 1 || !page.primary) return null;
+  const n = list.length;
+  const min = Math.min(...list.map((p) => p.price));
+  const fmtPrice = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 }).format(min);
+  const counts = new Map<string, number>();
+  for (const p of list) counts.set(p.brand, (counts.get(p.brand) || 0) + 1);
+  const brands = [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([b]) => b);
+  const kw = capitalize(page.primary.keyword);
+  const isBrand = getMappedPage(path)?.type === 'brand';
+  const isAccessory = getMappedPage(path)?.type === 'accessory';
+  const whats = n === 1
+    ? [`${list[0].brand} ${isAccessory ? 'Artikel' : 'Modell'} für ${fmtPrice} €`, `1 ${isAccessory ? 'Artikel' : 'Modell'} für ${fmtPrice} €`]
+    : isBrand
+    ? [`${n} lieferbare Modelle ab ${fmtPrice} €`]
+    : [`${n} Modelle ab ${fmtPrice} €, unter anderem von ${brands.slice(0, 3).join(', ')}`, `${n} Modelle ab ${fmtPrice} €, unter anderem von ${brands.slice(0, 2).join(', ')}`, `${n} Modelle ab ${fmtPrice} €`];
+  for (const what of whats) {
+    const base = `${kw}: ${what}.`;
+    const options = [
+      isAccessory ? `${base} Preise und Ausführungen vergleichen. Lieferung per Spedition, 2 Jahre Garantie.` : `${base} Preise, Motor und Akku vergleichen. Lieferung per Spedition, 2 Jahre Garantie.`,
+      `${base} Lieferung per Spedition, 2 Jahre Garantie. Jetzt online bestellen.`,
+      `${base} Lieferung per Spedition, 2 Jahre Garantie.`,
+      `${base} Jetzt online bestellen.`
+    ];
+    const hit = options.find((t) => t.length >= 110 && t.length <= 158);
+    if (hit) return hit;
+  }
+  return null;
+}
+
 export function mappedMetadata(path: string, pageNum = 1): Metadata {
   const page = pageFor(path);
   if (!page || !page.primary || !getMappedPage(path)) return { title: 'Seite nicht gefunden' };
   if (pageNum <= 1) {
     return {
       title: { absolute: page.metaTitle || buildTitle('de', page.primary.keyword) },
-      description: page.metaDescription || buildDescription('de', page.primary.keyword),
+      description: page.metaDescription || specificDescription(path, page) || buildDescription('de', page.primary.keyword),
     };
   }
   // page 2 onward: own title and description, no repetition of page 1 copy
