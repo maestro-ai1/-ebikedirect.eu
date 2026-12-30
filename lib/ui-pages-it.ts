@@ -81,4 +81,6 @@ export const PAGES_IT: Record<string, string> = {
   'contact.msgPh': 'Descriva i suoi desideri o il modello che cerca...',
   'contact.send': 'Invia messaggio',
   'contact.privacy': 'I suoi dati vengono inviati cifrati e trattati rigorosamente secondo la normativa sulla protezione dei dati.',
+  'contact.helpH': 'Come possiamo aiutarla',
+  'contact.helpText': 'Ci scriva se ha bisogno di aiuto per scegliere un modello, una taglia del telaio o la consegna con spedizioniere. La consigliamo su motore, batteria e dotazione, su pagamento e reso e rispondiamo alle domande su un ordine esistente. Ogni e-bike ha 2 anni di garanzia e 30 giorni di diritto di recesso, e la spedizione è gratuita per ordini a partire da 1.000 €. Il modo più rapido per contattarci è WhatsApp o e-mail.',
 };

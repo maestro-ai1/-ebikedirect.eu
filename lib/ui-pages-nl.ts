@@ -81,4 +81,6 @@ export const PAGES_NL: Record<string, string> = {
   'contact.msgPh': 'Beschrijf uw wensen of het gewenste model...',
   'contact.send': 'Bericht verzenden',
   'contact.privacy': 'Uw gegevens worden versleuteld verzonden en strikt volgens de privacywetgeving verwerkt.',
+  'contact.helpH': 'Hoe wij u kunnen helpen',
+  'contact.helpText': 'Schrijf ons als u hulp nodig hebt bij het kiezen van een model, een framemaat of de levering per expeditie. Wij adviseren over motor, accu en uitrusting, over betaling en retour en beantwoorden vragen over een bestaande bestelling. Op elke e-bike zit 2 jaar garantie en 30 dagen retourrecht, en vanaf 1.000 € bestelwaarde is de verzending gratis. Het snelst bereikt u ons via WhatsApp of e-mail.',
 };

@@ -94,6 +94,8 @@ export const PAGES: Record<string, Row> = {
   'contact.msgPh': R('Beschreiben Sie Ihre Anforderungen oder das gewünschte Modell...', 'Décrivez vos besoins ou le modèle souhaité…'),
   'contact.send': R('Nachricht absenden', 'Envoyer le message'),
   'contact.privacy': R('Ihre Daten werden verschlüsselt übertragen und streng nach DSGVO verarbeitet.', 'Vos données sont transmises de manière chiffrée et traitées dans le strict respect du RGPD.'),
+  'contact.helpH': R('So helfen wir Ihnen weiter', 'Comment nous pouvons vous aider'),
+  'contact.helpText': R('Schreiben Sie uns, wenn Sie Hilfe bei der Modellwahl, der Rahmengröße oder der Lieferung per Spedition brauchen. Wir beraten zu Motor, Akku und Ausstattung, zu Zahlung und Rückgabe und beantworten Fragen zu einer bestehenden Bestellung. Auf jedes E-Bike gelten 2 Jahre Garantie und 30 Tage Rückgaberecht, ab 1.000 € Bestellwert ist der Versand kostenfrei. Am schnellsten erreichen Sie uns per WhatsApp oder E-Mail.', 'Écrivez-nous si vous avez besoin d’aide pour choisir un modèle, une taille de cadre ou la livraison par transporteur. Nous vous conseillons sur le moteur, la batterie et l’équipement, sur le paiement et le retour, et répondons à vos questions sur une commande en cours. Chaque vélo électrique bénéficie de 2 ans de garantie et de 30 jours pour le retour, et la livraison est gratuite à partir de 1 000 € d’achat. Le plus rapide : nous contacter par WhatsApp ou par e-mail.'),
 };
 
 for (const [k, v] of Object.entries(PAGES_EN)) { if (PAGES[k]) PAGES[k][6] = v; }

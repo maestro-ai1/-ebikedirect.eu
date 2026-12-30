@@ -89,7 +89,7 @@ export default async function BlogPostPage({ params }: Props) {
             <span className="inline-block px-3 py-1 rounded-md bg-orange-50 text-[#FF5722] text-xs font-bold uppercase tracking-wider">
               {post.category}
             </span>
-            <h1 className="text-2xl sm:text-4xl font-black text-[#131A22] leading-tight">{post.title}</h1>
+            <h1 className="text-2xl sm:text-4xl font-black text-[#131A22] leading-tight">{post.title === post.seoTitle ? `${post.title} (Ratgeber)` : post.title}</h1>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gray-500 pt-2 border-b border-gray-100 pb-4">
               <span className="font-bold text-gray-900">Redaktion ebikedirect.eu</span>
               <span>Veröffentlicht: <time dateTime={post.date}>{formatDateDe(post.date)}</time></span>

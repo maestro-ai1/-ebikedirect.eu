@@ -81,4 +81,6 @@ export const PAGES_EN: Record<string, string> = {
   'contact.msgPh': 'Describe your requirements or the model you want...',
   'contact.send': 'Send message',
   'contact.privacy': 'Your data is transmitted encrypted and processed strictly in line with data protection law.',
+  'contact.helpH': 'How we can help',
+  'contact.helpText': 'Write to us if you need help choosing a model, a frame size or delivery by freight carrier. We advise on motor, battery and equipment, on payment and returns, and answer questions about an existing order. Every e-bike comes with a 2-year warranty and a 30-day right of return, and shipping is free for orders from 1,000 €. The fastest way to reach us is WhatsApp or e-mail.',
 };

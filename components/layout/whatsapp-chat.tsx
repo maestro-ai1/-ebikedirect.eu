@@ -13,7 +13,7 @@ export function WhatsAppChat({ locale }: { locale: string }) {
   const label = LABELS[locale] || LABELS.en;
   return (
     <a
-      href="https://wa.me/491779354855"
+      href="https://api.whatsapp.com/send?phone=491779354855"
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}

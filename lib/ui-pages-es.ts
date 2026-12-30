@@ -81,4 +81,6 @@ export const PAGES_ES: Record<string, string> = {
   'contact.msgPh': 'Describa sus deseos o el modelo que busca...',
   'contact.send': 'Enviar mensaje',
   'contact.privacy': 'Sus datos se envían cifrados y se tratan estrictamente conforme a la normativa de protección de datos.',
+  'contact.helpH': 'Cómo podemos ayudarle',
+  'contact.helpText': 'Escríbanos si necesita ayuda para elegir un modelo, una talla de cuadro o la entrega por transportista. Le asesoramos sobre motor, batería y equipamiento, sobre el pago y la devolución, y respondemos a sus dudas sobre un pedido existente. Cada bicicleta eléctrica incluye 2 años de garantía y 30 días de derecho de devolución, y el envío es gratuito a partir de 1.000 € de pedido. La forma más rápida de contactarnos es WhatsApp o el correo electrónico.',
 };

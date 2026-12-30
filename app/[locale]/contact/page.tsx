@@ -109,7 +109,7 @@ export default function ContactPage() {
                     <strong className="block text-gray-900 font-bold">WhatsApp</strong>
                     <a href="tel:+491779354855" className="text-[#FF5722] font-semibold">+49 177 9354855</a>
                     <span className="text-gray-400"> | </span>
-                    <a href="https://wa.me/491779354855" target="_blank" rel="noopener noreferrer" className="text-[#FF5722] font-semibold">WhatsApp</a>
+                    <a href="https://api.whatsapp.com/send?phone=491779354855" target="_blank" rel="noopener noreferrer" className="text-[#FF5722] font-semibold">WhatsApp</a>
                   </div>
                 </div>
 
@@ -264,6 +264,11 @@ export default function ContactPage() {
             </div>
           </div>
         </div>
+
+        <section aria-labelledby="contact-help" className="mt-8 bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 space-y-2">
+          <h2 id="contact-help" className="text-lg font-bold text-[#131A22]">{u('contact.helpH')}</h2>
+          <p className="text-xs sm:text-sm text-gray-700 leading-relaxed max-w-4xl">{u('contact.helpText')}</p>
+        </section>
       </div>
     </div>
   );
