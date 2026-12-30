@@ -108,6 +108,33 @@ function Pagination({ path, page, total }: { path: string; page: number; total: 
   );
 }
 
+type BrandProduct = { slug: string; name: string; price: number; category: string; motor: string; batteryStandardWh: number };
+
+/** Brand-specific sentence from catalogue facts only (price span, categories, motors, battery range) plus links to up to three models, so brand pages stop sharing one template. */
+function buildBrandFacts(name: string, all: BrandProduct[]): { text: string; top: BrandProduct[] } {
+  // Bikes only: accessories would drag the price floor to a few euros and put "Zubehör" into the motor list.
+  const list = all.filter((p) => p.category !== 'Zubehör');
+  if (list.length === 0) return { text: '', top: [] };
+  const fmt = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 });
+  const prices = list.map((p) => p.price);
+  const min = Math.min(...prices);
+  const max = Math.max(...prices);
+  const rank = (vals: string[]) => {
+    const m = new Map<string, number>();
+    for (const v of vals) if (v) m.set(v, (m.get(v) || 0) + 1);
+    return [...m.entries()].sort((a, b) => b[1] - a[1]).map(([v]) => v);
+  };
+  const cats = rank(list.filter((p) => p.category !== 'Zubehör').map((p) => p.category));
+  const motors = rank(list.map((p) => (p.motor || '').split(',')[0].trim())).slice(0, 2);
+  const wh = list.map((p) => p.batteryStandardWh).filter((w) => w > 0);
+  const parts = [`${name} E-Bikes im Sortiment: Preise von ${fmt.format(min)} € bis ${fmt.format(max)} €`];
+  if (cats.length) parts.push(`Bauarten: ${cats.slice(0, 3).join(', ')}`);
+  if (motors.length) parts.push(`häufigste Motoren: ${motors.join(' und ')}`);
+  if (wh.length) parts.push(`Akkus von ${Math.min(...wh)} bis ${Math.max(...wh)} Wh`);
+  const top = [...list].sort((a, b) => b.price - a.price).slice(0, 3);
+  return { text: `${parts.join('; ')}. Die teuersten Modelle:`, top: top.length ? top : [] };
+}
+
 export function MappedPage({ path, pageNum = 1 }: { path: string; pageNum?: number }) {
   const def = getMappedPage(path);
   const page = pageFor(path);
@@ -121,6 +148,7 @@ export function MappedPage({ path, pageNum = 1 }: { path: string; pageNum?: numb
   const first = pageNum === 1;
   const faqs = first ? buildMappedFaqs(def, page.name, (page.faq || []).slice(0, 5).map((k) => k.keyword), all) : [];
   const topics = first ? buildTopics(page.secondary.slice(0, 5).map((s) => s.keyword), buildMappedAspects(def, page.name, all), 'de', [...new Set(all.map((p) => p.brand)), ...(def.brand ? [def.brand] : [])]) : [];
+  const brandFacts = def.type === 'brand' && all.length > 0 ? buildBrandFacts(page.name, all) : null;
   const h1base = capitalize(page.primary.keyword);
   const h1 = first ? h1base : `${h1base}: Seite ${pageNum}`;
   const banner = BANNERS[path];
@@ -168,6 +196,15 @@ export function MappedPage({ path, pageNum = 1 }: { path: string; pageNum?: numb
               </p>
             ) : (
               <p className="text-sm text-gray-600">Seite {pageNum} von {total}: Modelle {(pageNum - 1) * PER_PAGE + 1} bis {Math.min(pageNum * PER_PAGE, all.length)} von {all.length}.</p>
+            )}
+            {first && def.type === 'brand' && brandFacts && brandFacts.text && (
+              <p className="text-sm text-gray-700 max-w-3xl leading-relaxed">
+                {brandFacts.text}{' '}
+                {brandFacts.top.map((p, i) => (
+                  <React.Fragment key={p.slug}>{i > 0 && (i === brandFacts.top.length - 1 ? ' und ' : ', ')}<Link href={`/shop/${p.slug}`} className="text-[#FF5722] font-semibold hover:underline">{p.name}</Link></React.Fragment>
+                ))}
+                {brandFacts.top.length > 0 && '.'}
+              </p>
             )}
             {first && def.note && <p className="text-sm text-gray-600 max-w-3xl leading-relaxed">{def.note}{def.filter === 'motor-hub' && <> <Link href="/marken/bosch" className="text-[#FF5722] font-semibold hover:underline">Bosch</Link>, <Link href="/marken/shimano" className="text-[#FF5722] font-semibold hover:underline">Shimano</Link>, <Link href="/marken/yamaha-motor" className="text-[#FF5722] font-semibold hover:underline">Yamaha</Link>.</>}</p>}
           </div>

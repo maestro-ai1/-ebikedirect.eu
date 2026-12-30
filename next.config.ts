@@ -48,7 +48,16 @@ const nextConfig: NextConfig = {
       {source: '/biciclette-elettriche/:slug*', destination: '/it/biciclette-elettriche/:slug*', permanent: true},
       {source: '/accessori/:slug*', destination: '/it/accessori/:slug*', permanent: true}
     ];
-    return [...unprefixed, ...Object.entries(REMOVED_PRODUCTS).flatMap(([from, to]) => [
+    // A bare index path (/brands) matched the ':slug*' rule with an empty slug and landed on '/en/brands/' (trailing slash), which cost a second hop. Exact rules go first so the index path redirects once, without the slash.
+    const indexRules = unprefixed
+      .filter((r) => r.destination.endsWith('/:slug*'))
+      .map((r) => ({
+        source: r.source.replace(/\/:slug.*$/, ''),
+        destination: r.destination.replace(/\/:slug\*$/, ''),
+        permanent: true
+      }))
+      .filter((r) => !r.source.includes(':') && !r.destination.includes(':'));
+    return [...indexRules, ...unprefixed, ...Object.entries(REMOVED_PRODUCTS).flatMap(([from, to]) => [
       {source: `/shop/${from}`, destination: `/shop/${to}`, permanent: true},
       {source: `/:locale(fr|nl|it|es|pt)/shop/${from}`, destination: `/:locale/shop/${to}`, permanent: true}
     ])];
