@@ -16,9 +16,9 @@
    },
    "secondary": [
     {
-     "keyword": "e bike günstig",
-     "volume": 3600,
-     "kd": 27,
+     "keyword": "günstiges ebike",
+     "volume": 590,
+     "kd": 26,
      "intent": "C"
     },
     {
@@ -5946,6 +5946,204 @@
      "volume": 70,
      "kd": 10,
      "intent": "-"
+    }
+   ]
+  },
+  {
+   "url": "/e-bikes/guenstig/",
+   "type": "category",
+   "name": "Günstige E-Bikes",
+   "primary": {
+    "keyword": "e bike günstig",
+    "volume": 3600,
+    "kd": 24,
+    "intent": "C",
+    "source": "semrush-gap-2026-12-29"
+   },
+   "secondary": [
+    {
+     "keyword": "damen e bikes günstig",
+     "volume": 880,
+     "kd": 29,
+     "intent": "C"
+    },
+    {
+     "keyword": "e bike angebot",
+     "volume": 720,
+     "kd": 23,
+     "intent": "C"
+    },
+    {
+     "keyword": "herren e bike günstig",
+     "volume": 480,
+     "kd": 22,
+     "intent": "T"
+    },
+    {
+     "keyword": "günstige herren e bikes",
+     "volume": 390,
+     "kd": 22,
+     "intent": "C"
+    },
+    {
+     "keyword": "günstige damen e bikes",
+     "volume": 390,
+     "kd": 20,
+     "intent": "C"
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "günstiges e bike",
+     "volume": 1900,
+     "kd": 31,
+     "intent": "I"
+    },
+    {
+     "keyword": "e bike angebote",
+     "volume": 3600,
+     "kd": 25,
+     "intent": "I"
+    },
+    {
+     "keyword": "e bike günstig kaufen",
+     "volume": 1000,
+     "kd": 32,
+     "intent": "T"
+    },
+    {
+     "keyword": "günstige e bikes",
+     "volume": 3600,
+     "kd": 52,
+     "intent": "C"
+    },
+    {
+     "keyword": "günstiges e bike damen",
+     "volume": 390,
+     "kd": 17,
+     "intent": "C"
+    }
+   ]
+  },
+  {
+   "url": "/e-bikes/e-crossbikes/",
+   "type": "category",
+   "name": "E-Crossbikes",
+   "primary": {
+    "keyword": "e crossbike",
+    "volume": 2400,
+    "kd": 17,
+    "intent": "C",
+    "source": "semrush-gap-2026-12-29"
+   },
+   "secondary": [
+    {
+     "keyword": "e cross bikes",
+     "volume": 1900,
+     "kd": 10,
+     "intent": "C"
+    },
+    {
+     "keyword": "e bike cross",
+     "volume": 720,
+     "kd": 12,
+     "intent": "C"
+    },
+    {
+     "keyword": "e-crossbike",
+     "volume": 590,
+     "kd": 19,
+     "intent": "C"
+    },
+    {
+     "keyword": "ebike cross",
+     "volume": 320,
+     "kd": 10,
+     "intent": "T"
+    },
+    {
+     "keyword": "crossbike elektro",
+     "volume": 260,
+     "kd": 13,
+     "intent": "T"
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "elektro bike cross",
+     "volume": 260,
+     "kd": 16,
+     "intent": "T"
+    },
+    {
+     "keyword": "ecross bike",
+     "volume": 260,
+     "kd": 9,
+     "intent": "C"
+    },
+    {
+     "keyword": "e-cross bikes",
+     "volume": 260,
+     "kd": 9,
+     "intent": "C"
+    },
+    {
+     "keyword": "crossräder herren",
+     "volume": 210,
+     "kd": 14,
+     "intent": "C"
+    }
+   ]
+  },
+  {
+   "url": "/e-bikes/e-fully-mtb/",
+   "type": "category",
+   "name": "E-Fully Mountainbikes",
+   "primary": {
+    "keyword": "e mtb fullys",
+    "volume": 1900,
+    "kd": 21,
+    "intent": "C",
+    "source": "semrush-gap-2026-12-29"
+   },
+   "secondary": [
+    {
+     "keyword": "e fully mtb",
+     "volume": 2400,
+     "kd": 23,
+     "intent": "C"
+    },
+    {
+     "keyword": "giant fully",
+     "volume": 720,
+     "kd": 25,
+     "intent": "T"
+    },
+    {
+     "keyword": "e bike trek fully",
+     "volume": 480,
+     "kd": 15,
+     "intent": "T"
+    },
+    {
+     "keyword": "e fullys",
+     "volume": 320,
+     "kd": 17,
+     "intent": "T"
+    },
+    {
+     "keyword": "e bikes mtb fully",
+     "volume": 320,
+     "kd": 13,
+     "intent": "C"
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "ebike mtb fully",
+     "volume": 320,
+     "kd": 21,
+     "intent": "C"
     }
    ]
   }

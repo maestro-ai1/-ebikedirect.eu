@@ -22,6 +22,9 @@ const CATEGORY_LINKS = [
   { path: '/e-bikes/leichte-carbon-e-bikes', key: 'nav.light' },
   { path: '/e-bikes/radgroesse', key: 'nav.wheel' },
   { path: '/e-bikes/motor-antrieb', key: 'nav.motor' },
+  { path: '/e-bikes/guenstig', key: 'nav.cheap' },
+  { path: '/e-bikes/e-crossbikes', key: 'nav.cross' },
+  { path: '/e-bikes/e-fully-mtb', key: 'nav.fully' },
   { path: '/zubehoer', key: 'nav.acc' }
 ];
 

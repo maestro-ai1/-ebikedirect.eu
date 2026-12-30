@@ -33,6 +33,9 @@ const T: Record<string, Row> = {
   'nav.women': ['Damen-E-Bikes', 'Vélos électriques femme', 'Dames e-bikes', 'E-bike donna', 'E-bikes de mujer', 'E-bikes de senhora', 'Women’s electric bikes'],
   'nav.men': ['Herren-E-Bikes', 'Vélos électriques homme', 'Heren e-bikes', 'E-bike uomo', 'E-bikes de hombre', 'E-bikes de homem', 'Men’s electric bikes'],
   'nav.light': ['Leichte & Carbon E-Bikes', 'Vélos électriques légers et carbone', 'Lichte en carbon e-bikes', 'E-bike leggere e in carbonio', 'E-bikes ligeras y de carbono', 'E-bikes leves e de carbono', 'Light and carbon electric bikes'],
+  'nav.cheap': ['Günstige E-Bikes', 'Vélos électriques pas chers', 'Goedkope e-bikes', 'E-bike economiche', 'E-bikes baratas', 'E-bikes baratas', 'Affordable electric bikes'],
+  'nav.cross': ['E-Crossbikes', 'Vélos électriques cross', 'E-crossbikes', 'E-bike cross', 'E-bikes cross', 'E-bikes cross', 'Electric cross bikes'],
+  'nav.fully': ['E-Fully Mountainbikes', 'VTT électriques tout suspendus', 'Volgeveerde e-mountainbikes', 'E-MTB full suspension', 'E-MTB de doble suspensión', 'E-BTT de suspensão total', 'Full-suspension e-mountain bikes'],
   'nav.wheel': ['E-Bikes nach Radgröße', 'Vélos électriques par taille de roue', 'E-bikes per wielmaat', 'E-bike per misura delle ruote', 'E-bikes por tamaño de rueda', 'E-bikes por tamanho de roda', 'Electric bikes by wheel size'],
   'nav.motor': ['Motor & Antrieb', 'Moteur et entraînement', 'Motor en aandrijving', 'Motore e trasmissione', 'Motor y transmisión', 'Motor e transmissão', 'Motor and drive'],
   // ---- shop page

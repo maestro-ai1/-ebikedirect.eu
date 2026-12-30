@@ -12,7 +12,7 @@ export const HOME_SEO: Partial<Record<Locale, HomeSeoCopy>> = {
     h2: 'E-Bike online kaufen: Auswahl, Preise und Lieferung',
     intro: (n, b) => `Bei ebikedirect.eu können Sie ein E-Bike online kaufen und aus ${n} Modellen von ${b} Marken wählen. Alle Modelle sind ab Lager lieferbar, die Zustellung erfolgt nach Terminabsprache.`,
     items: (brands) => [
-      { h3: 'E-Bike günstig kaufen: Preise und Versandkosten', p: 'Wer ein E-Bike günstig kaufen möchte, findet im Shop Modelle in jeder Preisklasse. Ab 1.000 € Bestellwert ist der Versand kostenfrei, darunter kommt eine Speditionspauschale von 49 € hinzu.', link: { path: '/shop', label: 'Zum Sortiment' } },
+      { h3: 'E-Bike günstig kaufen: Preise und Versandkosten', p: 'Wer ein E-Bike günstig kaufen möchte, findet im Shop Modelle in jeder Preisklasse. Ab 1.000 € Bestellwert ist der Versand kostenfrei, darunter kommt eine Speditionspauschale von 49 € hinzu.', link: { path: '/e-bikes/guenstig', label: 'Günstige E-Bikes ansehen' } },
       { h3: 'Elektrofahrrad Angebote und E-Bike neu entdecken', p: 'Den aktuellen Preis sehen Sie direkt beim Modell, Preise und Ausstattung lassen sich nebeneinander vergleichen. Auf jedes neue E-Bike gelten 2 Jahre Garantie und 30 Tage Rückgaberecht.' },
       { h3: 'E-Bike Hersteller und Marken im Sortiment', p: `Der Shop führt E-Bike Hersteller wie ${brands}. Jede Marke hat eine eigene Seite mit allen lieferbaren Modellen.`, link: { path: '/marken', label: 'Alle Marken ansehen' } },
       { h3: 'E-Bike Deutschland: Lieferung per Spedition', p: 'Die Lieferung nach Deutschland und in weitere Länder erfolgt per Spedition mit Hebebühne nach Terminabsprache.', link: { path: '/e-bikes', label: 'Alle E-Bikes ansehen' } }

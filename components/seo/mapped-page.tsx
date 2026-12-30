@@ -171,7 +171,7 @@ export function MappedPage({ path, pageNum = 1 }: { path: string; pageNum?: numb
   const crumbs = [...parent, { label: page.name, href: path }, ...(first ? [] : [{ label: `Seite ${pageNum}`, href: listingUrl(path, pageNum) }])];
   const posts = getAllPosts().filter((p) => !p.legacy).slice(0, 3);
   const ACC = MAPPED_PAGES.filter((m) => m.type === 'accessory').map((m) => m.path);
-  const siblings = (def.type === 'accessory' ? ACC : def.type === 'brand' ? MAPPED_PAGES.filter((m) => m.type === 'brand' && (m.brand || m.motor)).map((m) => m.path) : ['/e-bikes', '/e-bikes/e-mountainbikes', '/e-bikes/trekking-e-bikes', '/e-bikes/city-e-bikes', '/e-bikes/s-pedelec', '/e-bikes/cargo-bikes', '/e-bikes/falt-e-bikes', '/e-bikes/e-rennrad-gravel', '/e-bikes/kinder-jugend', '/e-bikes/damen', '/e-bikes/herren', '/e-bikes/leichte-carbon-e-bikes', '/e-bikes/radgroesse', '/e-bikes/motor-antrieb'])
+  const siblings = (def.type === 'accessory' ? ACC : def.type === 'brand' ? MAPPED_PAGES.filter((m) => m.type === 'brand' && (m.brand || m.motor)).map((m) => m.path) : ['/e-bikes', '/e-bikes/e-mountainbikes', '/e-bikes/trekking-e-bikes', '/e-bikes/city-e-bikes', '/e-bikes/s-pedelec', '/e-bikes/cargo-bikes', '/e-bikes/falt-e-bikes', '/e-bikes/e-rennrad-gravel', '/e-bikes/kinder-jugend', '/e-bikes/damen', '/e-bikes/herren', '/e-bikes/leichte-carbon-e-bikes', '/e-bikes/radgroesse', '/e-bikes/motor-antrieb', '/e-bikes/guenstig', '/e-bikes/e-crossbikes', '/e-bikes/e-fully-mtb'])
     .filter((s) => s !== path)
     .map((s) => ({ path: s, name: pageFor(s)?.name || getKeywordPage('de', s)?.name || s }));
 

@@ -438,6 +438,30 @@
    "bestT": "motor for e bike",
    "tVolume": 320,
    "ratio": 2.3
+  },
+  "/e-bikes/guenstig": {
+   "primary": "e bike günstig",
+   "intent": "C",
+   "volume": 3600,
+   "bestT": "e-bike günstig kaufen",
+   "tVolume": 1000,
+   "ratio": 3.6
+  },
+  "/e-bikes/e-crossbikes": {
+   "primary": "e crossbike",
+   "intent": "C",
+   "volume": 2400,
+   "bestT": "ebike cross",
+   "tVolume": 320,
+   "ratio": 7.5
+  },
+  "/e-bikes/e-fully-mtb": {
+   "primary": "e mtb fullys",
+   "intent": "C",
+   "volume": 1900,
+   "bestT": "giant fully",
+   "tVolume": 720,
+   "ratio": 2.6
   }
  },
  "rejected": {}
