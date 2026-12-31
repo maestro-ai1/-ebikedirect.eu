@@ -1820,6 +1820,65 @@
    },
    "secondary": [],
    "faq": []
+  },
+  {
+   "display": "Prezzi delle biciclette elettriche",
+   "url": "/biciclette-elettriche/prezzi-biciclette-elettriche/",
+   "dePath": "/e-bikes/guenstig",
+   "name": "Bici elettriche economiche",
+   "type": "category",
+   "primary": {
+    "keyword": "prezzi delle biciclette elettriche",
+    "intent": "T",
+    "volume": 1300,
+    "kd": 27
+   },
+   "secondary": [
+    {
+     "keyword": "prezzo delle biciclette elettriche",
+     "intent": "T",
+     "volume": 1300,
+     "kd": 27
+    },
+    {
+     "keyword": "prezzi delle bici elettriche",
+     "intent": "T",
+     "volume": 1000,
+     "kd": 29
+    },
+    {
+     "keyword": "bici elettrica a poco prezzo",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    },
+    {
+     "keyword": "miglior bici elettrica qualità prezzo",
+     "intent": "C",
+     "volume": 590,
+     "kd": 21
+    },
+    {
+     "keyword": "prezzi bici elettriche",
+     "intent": "T",
+     "volume": 590,
+     "kd": 27
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bici elettrica costo",
+     "intent": "I",
+     "volume": 590,
+     "kd": 28
+    },
+    {
+     "keyword": "bicicletta elettrica costo",
+     "intent": "I",
+     "volume": 590,
+     "kd": 27
+    }
+   ]
   }
  ]
 }

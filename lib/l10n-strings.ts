@@ -399,6 +399,7 @@ const IT: L10nStrings = {
     '/e-bikes/damen': 'Questo elenco comprende i modelli il cui nome, telaio o specifiche indicano un telaio basso o da donna (ad esempio Wave, Low, Easy Entry o Trapez).',
     '/e-bikes/herren': 'Questo elenco comprende i modelli il cui nome, telaio o specifiche indicano un telaio a diamante o da uomo.',
     '/e-bikes/motor-antrieb': 'Una selezione di modelli con il loro motore. Tutti i modelli per produttore di motori sono nelle pagine di Bosch, Shimano e Yamaha.',
+    '/e-bikes/guenstig': 'Questo elenco comprende tutte le e-bike del catalogo fino a 2.500 €, ordinate dal prezzo più basso al più alto. Il prezzo è indicato per ogni modello, senza prezzi barrati e senza costi nascosti.',
   },
   facts: (kind, c, name) => {
     const delivery = 'La consegna avviene con spedizioniere, su appuntamento. 2 anni di garanzia e 30 giorni per il reso.';
