@@ -99,8 +99,9 @@ export function ptH1(p: Product): string {
 export function ptTitle(p: Product): string {
   const e = ptEntry(p);
   const lead = e.primary.source === 'bank' && !p.name.toLowerCase().startsWith(e.primary.keyword.toLowerCase()) ? ptDisplay(e.primary.keyword) : '';
-  const tries = lead ? [`${lead} | ebikedirect.eu`] : [];
-  const name = [`${p.name}: comprar | ebikedirect.eu`, `${p.name} | ebikedirect.eu`];
+  // Spanish uses ": comprar", Portuguese ": comprar online" / ": preço" so the two languages never share a title
+  const tries = lead ? [`${lead}: comprar online | ebikedirect.eu`, `${lead}: preço | ebikedirect.eu`, `${lead} | ebikedirect.eu`] : [];
+  const name = [`${p.name}: comprar online | ebikedirect.eu`, `${p.name}: preço | ebikedirect.eu`, `${p.name} | ebikedirect.eu`];
   const short = p.name.replace(/\s+\d+(,\d+)? polegadas\b/, '').replace(/\s+\d+ Wh\b/, '');
   return [...tries, ...name].find((t) => t.length <= 60) || (p.name.length <= 60 ? p.name : `${short} | ebikedirect.eu`.length <= 60 ? `${short} | ebikedirect.eu` : p.name.slice(0, 60));
 }

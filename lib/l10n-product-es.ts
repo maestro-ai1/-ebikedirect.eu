@@ -99,7 +99,7 @@ export function esH1(p: Product): string {
 export function esTitle(p: Product): string {
   const e = esEntry(p);
   const lead = e.primary.source === 'bank' && !p.name.toLowerCase().startsWith(e.primary.keyword.toLowerCase()) ? esDisplay(e.primary.keyword) : '';
-  const tries = lead ? [`${lead} | ebikedirect.eu`] : [];
+  const tries = lead ? [`${lead}: comprar | ebikedirect.eu`, `${lead} | ebikedirect.eu`] : [];
   const name = [`${p.name}: comprar | ebikedirect.eu`, `${p.name} | ebikedirect.eu`];
   return [...tries, ...name].find((t) => t.length <= 60) || p.name.slice(0, 60);
 }

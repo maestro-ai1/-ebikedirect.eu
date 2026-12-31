@@ -73,11 +73,6 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
                 </Link>
               </li>
               <li>
-                <Link href="/cart" className="hover:text-[#FF5722] transition-colors">
-                  Warenkorb (/cart)
-                </Link>
-              </li>
-              <li>
                 <Link href="/checkout" className="hover:text-[#FF5722] transition-colors">
                   Kasse & Versand (/checkout)
                 </Link>
