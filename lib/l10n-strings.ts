@@ -230,6 +230,7 @@ const NL: L10nStrings = {
     '/e-bikes/damen': 'Deze lijst bevat de modellen waarvan de naam, het frame of de specificaties een lage instap of een damesframe vermelden (bijvoorbeeld Wave, Low, Easy Entry of Trapez).',
     '/e-bikes/herren': 'Deze lijst bevat de modellen waarvan de naam, het frame of de specificaties een diamantframe of een herenframe vermelden.',
     '/e-bikes/motor-antrieb': 'Een selectie van modellen met hun motor. Alle modellen per motorfabrikant vindt u op de pagina’s van Bosch, Shimano en Yamaha.',
+    '/e-bikes/guenstig': 'Deze lijst bevat alle e-bikes uit het assortiment tot € 2.500, gesorteerd van de laagste naar de hoogste prijs. De prijs staat bij elk model, zonder doorgestreepte prijzen en zonder verborgen toeslagen.',
   },
   facts: (kind, c, name) => {
     const delivery = 'De levering gebeurt per vrachtvervoerder, op afspraak. 2 jaar garantie en 30 dagen retour.';

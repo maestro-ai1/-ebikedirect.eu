@@ -1852,6 +1852,59 @@
      "kd": 19
     }
    ]
+  },
+  {
+   "display": "Goede goedkope elektrische fiets",
+   "url": "/elektrische-fietsen/goede-goedkope-elektrische-fiets/",
+   "dePath": "/e-bikes/guenstig",
+   "name": "Goedkope elektrische fietsen",
+   "type": "category",
+   "primary": {
+    "keyword": "goede goedkope elektrische fiets",
+    "intent": "C",
+    "volume": 390,
+    "kd": 25
+   },
+   "secondary": [
+    {
+     "keyword": "beste goedkope elektrische fiets",
+     "intent": "C",
+     "volume": 390,
+     "kd": 26
+    },
+    {
+     "keyword": "beste budget elektrische fiets",
+     "intent": "C",
+     "volume": 260,
+     "kd": 24
+    },
+    {
+     "keyword": "beste elektrische fiets prijs kwaliteit",
+     "intent": "T",
+     "volume": 260,
+     "kd": 26
+    },
+    {
+     "keyword": "beste goedkoopste elektrische fiets",
+     "intent": "C",
+     "volume": 260,
+     "kd": 24
+    },
+    {
+     "keyword": "beste prijs kwaliteit elektrische fiets",
+     "intent": "T",
+     "volume": 260,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "goede en goedkope elektrische fiets",
+     "intent": "C",
+     "volume": 110,
+     "kd": 27
+    }
+   ]
   }
  ]
 }
