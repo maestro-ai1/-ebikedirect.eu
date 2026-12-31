@@ -2755,6 +2755,63 @@
           "intent": "I"
         }
       ]
+    },
+    {
+      "url": "/bicicletas-electricas/bicicleta-electrica-barata/",
+      "type": "category",
+      "name": "Bicicletas eléctricas baratas",
+      "primary": {
+        "keyword": "bicicleta electrica barata",
+        "intent": "C",
+        "volume": 1600,
+        "kd": 17
+      },
+      "secondary": [
+        {
+          "keyword": "bici eléctrica baratas",
+          "intent": "C",
+          "volume": 1600,
+          "kd": 17
+        },
+        {
+          "keyword": "bicicletas eléctricas baratas",
+          "intent": "C",
+          "volume": 1300,
+          "kd": 16
+        },
+        {
+          "keyword": "bici electrica precio",
+          "intent": "T",
+          "volume": 1300,
+          "kd": 29
+        },
+        {
+          "keyword": "mejor bicicleta electrica calidad precio",
+          "intent": "C",
+          "volume": 880,
+          "kd": 13
+        },
+        {
+          "keyword": "precio bicicleta electrica",
+          "intent": "T",
+          "volume": 720,
+          "kd": 16
+        }
+      ],
+      "faq": [
+        {
+          "keyword": "bicicleta eléctrica barata y buena",
+          "intent": "I",
+          "volume": 480,
+          "kd": 14
+        },
+        {
+          "keyword": "bici electrica economica",
+          "intent": "I",
+          "volume": 260,
+          "kd": 11
+        }
+      ]
     }
   ]
 }

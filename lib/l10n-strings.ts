@@ -314,6 +314,7 @@ const ES: L10nStrings = {
     '/e-bikes/damen': 'Esta lista incluye los modelos cuyo nombre, cuadro o especificaciones indican un cuadro bajo o de mujer (por ejemplo Wave, Low, Easy Entry o Trapez).',
     '/e-bikes/herren': 'Esta lista incluye los modelos cuyo nombre, cuadro o especificaciones indican un cuadro diamante o de hombre.',
     '/e-bikes/motor-antrieb': 'Una selección de modelos con su motor. Todos los modelos por fabricante de motor están en las páginas de Bosch, Shimano y Yamaha.',
+    '/e-bikes/guenstig': 'Esta lista incluye todas las e-bikes del catálogo de hasta 2.500 €, ordenadas del precio más bajo al más alto. El precio figura en cada modelo, sin precios tachados ni recargos ocultos.',
   },
   facts: (kind, c, name) => {
     const delivery = 'La entrega se hace por transportista, con cita previa. 2 años de garantía y 30 días de devolución.';

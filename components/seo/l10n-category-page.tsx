@@ -20,6 +20,7 @@ import { buildTopics, type Aspect, type TopicLang } from '@/lib/topics';
 
 // Up to 48 models per translated listing (was 12 with no way to reach the rest), highest search volume of that language first.
 const SHOWN = 48;
+const KEEP_ORDER = new Set(['/e-bikes/guenstig', '/e-bikes/radgroesse']);
 
 const LOCALE_VOLUME: Record<string, Map<string, number>> = Object.fromEntries(
   Object.entries({ en: enProducts, es: esProducts, fr: frProducts, it: itProducts, nl: nlProducts, pt: ptProducts }).map(([l, d]) => [
@@ -41,7 +42,8 @@ export function L10nCategoryPage({ locale, url }: { locale: Locale; url: string 
   const S = L10N[locale];
   if (!page || !S) notFound();
   const kind = (page.type === 'hub' ? 'brand' : page.type) as PageKind;
-  const all = byLocaleVolume(locale, productsForPath(page.dePath));
+  // Pages whose list order is part of what they promise (cheapest first, smallest wheel first) keep the order of the German list; all others sort by the language's keyword volume.
+  const all = KEEP_ORDER.has(page.dePath) ? productsForPath(page.dePath) : byLocaleVolume(locale, productsForPath(page.dePath));
   const items = all.slice(0, SHOWN);
   const fmt = (n: number) => new Intl.NumberFormat(S.intl, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
   const ctx = all.length ? buildCtx(all, fmt) : null;
