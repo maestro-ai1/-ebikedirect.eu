@@ -2729,6 +2729,202 @@
      "kd": 10
     }
    ]
+  },
+  {
+   "display": "Vélo électrique prix",
+   "url": "/velos-electriques/velo-electrique-prix/",
+   "dePath": "/e-bikes/guenstig",
+   "name": "Vélos électriques pas chers",
+   "type": "category",
+   "primary": {
+    "keyword": "velo electrique prix",
+    "intent": "T",
+    "volume": 2900,
+    "kd": 28
+   },
+   "secondary": [
+    {
+     "keyword": "prix des vélos électriques",
+     "intent": "T",
+     "volume": 1900,
+     "kd": 23
+    },
+    {
+     "keyword": "prix des velos electrique",
+     "intent": "T",
+     "volume": 1600,
+     "kd": 27
+    },
+    {
+     "keyword": "prix d'un vélo électrique",
+     "intent": "T",
+     "volume": 1000,
+     "kd": 25
+    },
+    {
+     "keyword": "meilleur vélo électrique pas cher",
+     "intent": "C",
+     "volume": 140,
+     "kd": 22
+    },
+    {
+     "keyword": "vae pas cher",
+     "intent": "C",
+     "volume": 110,
+     "kd": 23
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "velo electrique pas cher",
+     "intent": "I",
+     "volume": 5400,
+     "kd": 25
+    }
+   ]
+  },
+  {
+   "display": "VTT électrique tout suspendu",
+   "url": "/velos-electriques/vtt-electrique-tout-suspendu/",
+   "dePath": "/e-bikes/e-fully-mtb",
+   "name": "VTT électriques tout suspendus",
+   "type": "category",
+   "primary": {
+    "keyword": "vtt electrique tout suspendu",
+    "intent": "I",
+    "volume": 1900,
+    "kd": 14
+   },
+   "secondary": [
+    {
+     "keyword": "vttae tout suspendu",
+     "intent": "T",
+     "volume": 480,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "vtt tout suspendue electrique",
+     "intent": "I",
+     "volume": 1300,
+     "kd": 13
+    },
+    {
+     "keyword": "velo electrique tout suspendu",
+     "intent": "I",
+     "volume": 480,
+     "kd": 14
+    },
+    {
+     "keyword": "vtt électriques tout suspendus",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "vtt électrique homme tout suspendu",
+     "intent": "I",
+     "volume": 260,
+     "kd": 11
+    },
+    {
+     "keyword": "déstockage vtt électrique tout suspendu",
+     "intent": "I",
+     "volume": 210,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Vélo électrique léger",
+   "url": "/velos-electriques/velo-electrique-leger/",
+   "dePath": "/e-bikes/leichte-carbon-e-bikes",
+   "name": "Vélos électriques légers",
+   "type": "category",
+   "primary": {
+    "keyword": "velo electrique leger",
+    "intent": "I",
+    "volume": 1600,
+    "kd": 14
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "vélo route électrique léger et puissant",
+     "intent": "I",
+     "volume": 720,
+     "kd": 14
+    },
+    {
+     "keyword": "velo electrique pliable leger",
+     "intent": "I",
+     "volume": 480,
+     "kd": 21
+    },
+    {
+     "keyword": "vtt electrique leger",
+     "intent": "I",
+     "volume": 260,
+     "kd": 12
+    },
+    {
+     "keyword": "vélo électrique léger et puissant",
+     "intent": "I",
+     "volume": 260,
+     "kd": 12
+    },
+    {
+     "keyword": "vélo électrique ultra léger",
+     "intent": "I",
+     "volume": 70,
+     "kd": 20
+    }
+   ]
+  },
+  {
+   "display": "Vélo électrique 20 pouces",
+   "url": "/velos-electriques/velo-electrique-20-pouces/",
+   "dePath": "/e-bikes/radgroesse",
+   "name": "Vélos électriques par taille de roue",
+   "type": "category",
+   "primary": {
+    "keyword": "velo electrique 20 pouces",
+    "intent": "I",
+    "volume": 480,
+    "kd": 12
+   },
+   "secondary": [
+    {
+     "keyword": "vélo électrique pliant léger 20 pouces",
+     "intent": "T",
+     "volume": 70,
+     "kd": 9
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "vélo électrique 16 pouces",
+     "intent": "I",
+     "volume": 50,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Vélo électrique cross",
+   "url": "/velos-electriques/velo-electrique-cross/",
+   "dePath": "/e-bikes/e-crossbikes",
+   "name": "Vélos électriques cross",
+   "type": "category",
+   "primary": {
+    "keyword": "velo electrique cross",
+    "intent": "I",
+    "volume": 390,
+    "kd": 15
+   },
+   "secondary": [],
+   "faq": []
   }
  ]
 }

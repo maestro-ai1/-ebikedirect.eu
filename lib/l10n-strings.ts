@@ -61,6 +61,11 @@ const FR: L10nStrings = {
     '/e-bikes/damen': 'Cette liste réunit les modèles dont le nom, le cadre ou la fiche technique indique un cadre bas ou une forme de cadre pour femme (par exemple Wave, Low, Easy Entry ou Trapez).',
     '/e-bikes/herren': 'Cette liste réunit les modèles dont le nom, le cadre ou la fiche technique indique un cadre diamant ou un cadre homme.',
     '/e-bikes/motor-antrieb': 'Une sélection de modèles avec leur moteur. Retrouvez tous les modèles par fabricant de moteur sur les pages Bosch, Shimano et Yamaha.',
+    '/e-bikes/guenstig': 'Cette liste comprend tous les vélos électriques du catalogue jusqu’à 2 500 €, classés du prix le plus bas au plus élevé. Le prix figure sur chaque modèle, sans prix barrés ni frais cachés.',
+    '/e-bikes/e-crossbikes': 'Cette liste comprend les modèles dont le nom contient « Cross ».',
+    '/e-bikes/e-fully-mtb': 'Cette liste comprend les VTT électriques dont la fiche du cadre ou la description mentionne une suspension intégrale ou un amortisseur arrière.',
+    '/e-bikes/leichte-carbon-e-bikes': 'Cette liste comprend les modèles dont le cadre est en carbone d’après la liste d’équipement, ainsi que ceux dont le fabricant indique un poids de 22 kg au maximum.',
+    '/e-bikes/radgroesse': 'Sélection de modèles à petites roues (par exemple 16 et 20 pouces), classés du plus petit au plus grand selon la taille indiquée dans la liste d’équipement. Les modèles en 27,5, 28 ou 29 pouces figurent dans les catégories et chez les marques.',
   },
   facts: (kind, c, name) => {
     const items = kind === 'accessory' ? 'article' : 'modèle';
@@ -146,6 +151,11 @@ const EN: L10nStrings = {
     '/e-bikes/damen': 'This list gathers the models whose name, frame or spec sheet shows a step-through or women’s frame shape (for example Wave, Low, Easy Entry or Trapeze).',
     '/e-bikes/herren': 'This list gathers the models whose name, frame or spec sheet shows a diamond frame or a men’s frame.',
     '/e-bikes/motor-antrieb': 'A selection of models with their motors. Find all models by motor maker on the Bosch, Shimano and Yamaha pages.',
+    '/e-bikes/guenstig': 'This list includes every e-bike in the range up to €2,500, sorted from the lowest to the highest price. The price is shown on every model, with no struck-through prices and no hidden surcharges.',
+    '/e-bikes/e-crossbikes': 'This list includes the models whose name contains “Cross”.',
+    '/e-bikes/e-fully-mtb': 'This list includes e-mountain bikes whose frame details or description mention full suspension or a rear shock.',
+    '/e-bikes/leichte-carbon-e-bikes': 'This list includes models with a carbon frame according to the equipment list, and models for which the manufacturer states a weight of 22 kg or less.',
+    '/e-bikes/radgroesse': 'A selection of models with small wheels (for example 16 and 20 inch), sorted from small to large as the size appears in the equipment list. Models with 27.5, 28 or 29 inch wheels are in the categories and brand pages.',
   },
   facts: (kind, c, name) => {
     const delivery = 'Delivery is by freight carrier, by appointment. 2-year warranty and 30-day returns.';
@@ -230,6 +240,10 @@ const NL: L10nStrings = {
     '/e-bikes/damen': 'Deze lijst bevat de modellen waarvan de naam, het frame of de specificaties een lage instap of een damesframe vermelden (bijvoorbeeld Wave, Low, Easy Entry of Trapez).',
     '/e-bikes/herren': 'Deze lijst bevat de modellen waarvan de naam, het frame of de specificaties een diamantframe of een herenframe vermelden.',
     '/e-bikes/motor-antrieb': 'Een selectie van modellen met hun motor. Alle modellen per motorfabrikant vindt u op de pagina’s van Bosch, Shimano en Yamaha.',
+    '/e-bikes/e-crossbikes': 'Deze lijst bevat de modellen waarvan de naam “Cross” bevat.',
+    '/e-bikes/e-fully-mtb': 'Deze lijst bevat elektrische mountainbikes waarvan de framegegevens of de beschrijving een volledige vering of achterdemper vermelden.',
+    '/e-bikes/leichte-carbon-e-bikes': 'Deze lijst bevat modellen met een carbon frame volgens de uitrustingslijst en modellen waarvan de fabrikant een gewicht van ten hoogste 22 kg opgeeft.',
+    '/e-bikes/radgroesse': 'Een selectie van modellen met kleine wielen (bijvoorbeeld 16 en 20 inch), gesorteerd van klein naar groot zoals de maat in de uitrustingslijst staat. Modellen met 27,5, 28 of 29 inch vindt u in de categorieën en bij de merken.',
     '/e-bikes/guenstig': 'Deze lijst bevat alle e-bikes uit het assortiment tot € 2.500, gesorteerd van de laagste naar de hoogste prijs. De prijs staat bij elk model, zonder doorgestreepte prijzen en zonder verborgen toeslagen.',
   },
   facts: (kind, c, name) => {
@@ -315,6 +329,10 @@ const ES: L10nStrings = {
     '/e-bikes/damen': 'Esta lista incluye los modelos cuyo nombre, cuadro o especificaciones indican un cuadro bajo o de mujer (por ejemplo Wave, Low, Easy Entry o Trapez).',
     '/e-bikes/herren': 'Esta lista incluye los modelos cuyo nombre, cuadro o especificaciones indican un cuadro diamante o de hombre.',
     '/e-bikes/motor-antrieb': 'Una selección de modelos con su motor. Todos los modelos por fabricante de motor están en las páginas de Bosch, Shimano y Yamaha.',
+    '/e-bikes/e-crossbikes': 'Esta lista incluye los modelos cuyo nombre contiene «Cross».',
+    '/e-bikes/e-fully-mtb': 'Esta lista incluye las bicicletas eléctricas de montaña cuyo cuadro o descripción indican doble suspensión o amortiguador trasero.',
+    '/e-bikes/leichte-carbon-e-bikes': 'Esta lista incluye los modelos con cuadro de carbono según la lista de equipamiento y los modelos de los que el fabricante indica un peso de 22 kg como máximo.',
+    '/e-bikes/radgroesse': 'Una selección de modelos con ruedas pequeñas (por ejemplo 16 y 20 pulgadas), ordenados de menor a mayor según el tamaño que figura en la lista de equipamiento. Los modelos con 27,5, 28 o 29 pulgadas están en las categorías y en las marcas.',
     '/e-bikes/guenstig': 'Esta lista incluye todas las e-bikes del catálogo de hasta 2.500 €, ordenadas del precio más bajo al más alto. El precio figura en cada modelo, sin precios tachados ni recargos ocultos.',
   },
   facts: (kind, c, name) => {
@@ -400,6 +418,10 @@ const IT: L10nStrings = {
     '/e-bikes/damen': 'Questo elenco comprende i modelli il cui nome, telaio o specifiche indicano un telaio basso o da donna (ad esempio Wave, Low, Easy Entry o Trapez).',
     '/e-bikes/herren': 'Questo elenco comprende i modelli il cui nome, telaio o specifiche indicano un telaio a diamante o da uomo.',
     '/e-bikes/motor-antrieb': 'Una selezione di modelli con il loro motore. Tutti i modelli per produttore di motori sono nelle pagine di Bosch, Shimano e Yamaha.',
+    '/e-bikes/e-crossbikes': 'Questo elenco comprende i modelli il cui nome contiene «Cross».',
+    '/e-bikes/e-fully-mtb': 'Questo elenco comprende le e-MTB il cui telaio o la cui descrizione indicano la doppia sospensione (biammortizzata) o l’ammortizzatore posteriore.',
+    '/e-bikes/leichte-carbon-e-bikes': 'Questo elenco comprende i modelli con telaio in carbonio secondo la lista dell’equipaggiamento e i modelli per i quali il produttore indica un peso massimo di 22 kg.',
+    '/e-bikes/radgroesse': 'Una selezione di modelli con ruote piccole (per esempio 16 e 20 pollici), ordinati dal più piccolo al più grande come indicato nella lista dell’equipaggiamento. I modelli da 27,5, 28 o 29 pollici si trovano nelle categorie e tra i marchi.',
     '/e-bikes/guenstig': 'Questo elenco comprende tutte le e-bike del catalogo fino a 2.500 €, ordinate dal prezzo più basso al più alto. Il prezzo è indicato per ogni modello, senza prezzi barrati e senza costi nascosti.',
   },
   facts: (kind, c, name) => {
@@ -485,6 +507,7 @@ const PT: L10nStrings = {
     '/e-bikes/damen': 'Esta lista inclui os modelos cujo nome, quadro ou especificações indicam um quadro baixo ou de senhora (por exemplo Wave, Low, Easy Entry ou Trapez).',
     '/e-bikes/herren': 'Esta lista inclui os modelos cujo nome, quadro ou especificações indicam um quadro diamante ou de homem.',
     '/e-bikes/motor-antrieb': 'Uma seleção de modelos com o respetivo motor. Todos os modelos por fabricante de motores estão nas páginas da Bosch, Shimano e Yamaha.',
+    '/e-bikes/guenstig': 'Esta lista inclui todas as e-bikes do catálogo até 2.500 €, ordenadas do preço mais baixo para o mais alto. O preço está indicado em cada modelo, sem preços riscados nem custos escondidos.',
   },
   facts: (kind, c, name) => {
     const delivery = 'A entrega é feita por transportadora, com marcação. 2 anos de garantia e 30 dias para devolução.';

@@ -2954,6 +2954,70 @@
           "kd": 27
         }
       ]
+    },
+    {
+      "url": "/elektrische-fietsen/lichtgewicht-elektrische-fiets/",
+      "type": "category",
+      "name": "Lichte elektrische fietsen",
+      "primary": {
+        "keyword": "lichtgewicht elektrische fiets",
+        "intent": "I",
+        "volume": 1300,
+        "kd": 14
+      },
+      "secondary": [],
+      "faq": [
+        {
+          "keyword": "lichte elektrische fiets",
+          "intent": "I",
+          "volume": 1000,
+          "kd": 13
+        },
+        {
+          "keyword": "lichtste elektrische fiets",
+          "intent": "I",
+          "volume": 480,
+          "kd": 12
+        },
+        {
+          "keyword": "beste lichtgewicht elektrische fiets",
+          "intent": "I",
+          "volume": 390,
+          "kd": 13
+        },
+        {
+          "keyword": "licht elektrische fiets",
+          "intent": "I",
+          "volume": 140,
+          "kd": 11
+        },
+        {
+          "keyword": "lichte elektrische fiets voor ouderen",
+          "intent": "I",
+          "volume": 140,
+          "kd": 12
+        }
+      ]
+    },
+    {
+      "url": "/elektrische-fietsen/elektrische-crossfiets/",
+      "type": "category",
+      "name": "Elektrische crossfietsen",
+      "primary": {
+        "keyword": "elektrische crossfiets",
+        "intent": "I",
+        "volume": 480,
+        "kd": 9
+      },
+      "secondary": [],
+      "faq": [
+        {
+          "keyword": "cross elektrische fiets",
+          "intent": "I",
+          "volume": 110,
+          "kd": 11
+        }
+      ]
     }
   ]
 }

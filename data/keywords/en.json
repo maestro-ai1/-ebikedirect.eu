@@ -4446,6 +4446,228 @@
           "intent": "I"
         }
       ]
+    },
+    {
+      "url": "/electric-bikes/cheap-electric-bikes/",
+      "type": "category",
+      "name": "Cheap electric bikes",
+      "primary": {
+        "keyword": "cheap electric bike",
+        "intent": "T",
+        "volume": 4400,
+        "kd": 23
+      },
+      "secondary": [
+        {
+          "keyword": "e bikes for cheap",
+          "intent": "C",
+          "volume": 8100,
+          "kd": 23
+        },
+        {
+          "keyword": "cheapest electric cycle",
+          "intent": "C",
+          "volume": 6600,
+          "kd": 22
+        },
+        {
+          "keyword": "cheap electric bikes",
+          "intent": "C",
+          "volume": 3600,
+          "kd": 26
+        },
+        {
+          "keyword": "cheap ebike",
+          "intent": "C",
+          "volume": 1900,
+          "kd": 21
+        },
+        {
+          "keyword": "best cheap electric bike",
+          "intent": "C",
+          "volume": 390,
+          "kd": 25
+        }
+      ],
+      "faq": []
+    },
+    {
+      "url": "/electric-bikes/electric-mountain-bikes-full-suspension/",
+      "type": "category",
+      "name": "Full-suspension electric mountain bikes",
+      "primary": {
+        "keyword": "electric full suspension mtb",
+        "intent": "I",
+        "volume": 1900,
+        "kd": 16
+      },
+      "secondary": [
+        {
+          "keyword": "electric mountain bike with full suspension",
+          "intent": "T",
+          "volume": 480,
+          "kd": 14
+        },
+        {
+          "keyword": "cube full suspension ebike",
+          "intent": "T",
+          "volume": 260,
+          "kd": 9
+        }
+      ],
+      "faq": [
+        {
+          "keyword": "electric bicycle full suspension",
+          "intent": "I",
+          "volume": 720,
+          "kd": 21
+        },
+        {
+          "keyword": "electric full suspension mountain bikes",
+          "intent": "I",
+          "volume": 390,
+          "kd": 14
+        },
+        {
+          "keyword": "full suspension e bikes",
+          "intent": "I",
+          "volume": 390,
+          "kd": 18
+        },
+        {
+          "keyword": "full suspension electric bikes",
+          "intent": "I",
+          "volume": 390,
+          "kd": 20
+        },
+        {
+          "keyword": "full suspension emtb",
+          "intent": "I",
+          "volume": 390,
+          "kd": 21
+        }
+      ]
+    },
+    {
+      "url": "/electric-bikes/lightweight-electric-bikes/",
+      "type": "category",
+      "name": "Lightweight electric bikes",
+      "primary": {
+        "keyword": "lightweight electric bike",
+        "intent": "C",
+        "volume": 720,
+        "kd": 20
+      },
+      "secondary": [
+        {
+          "keyword": "lightweight ebike",
+          "intent": "C",
+          "volume": 590,
+          "kd": 22
+        },
+        {
+          "keyword": "lightweight electric bikes",
+          "intent": "C",
+          "volume": 590,
+          "kd": 22
+        },
+        {
+          "keyword": "electric bicycle lightweight",
+          "intent": "C",
+          "volume": 390,
+          "kd": 19
+        },
+        {
+          "keyword": "lightweight e bike",
+          "intent": "C",
+          "volume": 390,
+          "kd": 18
+        },
+        {
+          "keyword": "lightweight e bikes",
+          "intent": "C",
+          "volume": 390,
+          "kd": 22
+        }
+      ],
+      "faq": [
+        {
+          "keyword": "light weight electric bike",
+          "intent": "I",
+          "volume": 320,
+          "kd": 17
+        },
+        {
+          "keyword": "carbon electric bike",
+          "intent": "I",
+          "volume": 170,
+          "kd": 17
+        },
+        {
+          "keyword": "carbon e bike",
+          "intent": "I",
+          "volume": 140,
+          "kd": 20
+        }
+      ]
+    },
+    {
+      "url": "/electric-bikes/20-inch-electric-bikes/",
+      "type": "category",
+      "name": "Electric bikes by wheel size",
+      "primary": {
+        "keyword": "20 inch electric bike",
+        "intent": "T",
+        "volume": 480,
+        "kd": 6
+      },
+      "secondary": [
+        {
+          "keyword": "20 inch e bike",
+          "intent": "T",
+          "volume": 320,
+          "kd": 9
+        },
+        {
+          "keyword": "20 inch electric bicycle",
+          "intent": "C",
+          "volume": 170,
+          "kd": 8
+        },
+        {
+          "keyword": "16 inch electric bike",
+          "intent": "T",
+          "volume": 140,
+          "kd": 3
+        },
+        {
+          "keyword": "20 inch ebike",
+          "intent": "T",
+          "volume": 110,
+          "kd": 8
+        }
+      ],
+      "faq": []
+    },
+    {
+      "url": "/electric-bikes/electric-cross-bikes/",
+      "type": "category",
+      "name": "Electric cross bikes",
+      "primary": {
+        "keyword": "electric cross bike",
+        "intent": "I",
+        "volume": 210,
+        "kd": 16
+      },
+      "secondary": [],
+      "faq": [
+        {
+          "keyword": "electric cross bikes",
+          "intent": "I",
+          "volume": 110,
+          "kd": 14
+        }
+      ]
     }
   ]
 }

@@ -2531,6 +2531,174 @@
      "kd": 11
     }
    ]
+  },
+  {
+   "display": "Bicicleta eléctrica doble suspensión",
+   "url": "/bicicletas-electricas/bicicleta-electrica-doble-suspension/",
+   "dePath": "/e-bikes/e-fully-mtb",
+   "name": "Bicicletas eléctricas de doble suspensión",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicleta electrica doble suspension",
+    "intent": "T",
+    "volume": 390,
+    "kd": 11
+   },
+   "secondary": [
+    {
+     "keyword": "bicicletas eléctricas de montaña doble suspensión",
+     "intent": "T",
+     "volume": 210,
+     "kd": 9
+    },
+    {
+     "keyword": "bicicletas eléctricas doble suspensión",
+     "intent": "C",
+     "volume": 170,
+     "kd": 13
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bici electrica doble suspension",
+     "intent": "I",
+     "volume": 590,
+     "kd": 11
+    },
+    {
+     "keyword": "e bikes doble suspension",
+     "intent": "I",
+     "volume": 210,
+     "kd": 10
+    },
+    {
+     "keyword": "ebike doble suspension",
+     "intent": "I",
+     "volume": 210,
+     "kd": 10
+    },
+    {
+     "keyword": "mtb electrica doble suspension",
+     "intent": "I",
+     "volume": 210,
+     "kd": 10
+    },
+    {
+     "keyword": "mountain bike electrica doble suspension",
+     "intent": "I",
+     "volume": 140,
+     "kd": 9
+    }
+   ]
+  },
+  {
+   "display": "Bicicletas eléctricas ligeras",
+   "url": "/bicicletas-electricas/bicicletas-electricas-ligeras/",
+   "dePath": "/e-bikes/leichte-carbon-e-bikes",
+   "name": "Bicicletas eléctricas ligeras",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicletas electricas ligeras",
+    "intent": "C",
+    "volume": 210,
+    "kd": 15
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "bicicleta electrica ligera",
+     "intent": "I",
+     "volume": 260,
+     "kd": 11
+    },
+    {
+     "keyword": "bici electrica ligera",
+     "intent": "I",
+     "volume": 210,
+     "kd": 18
+    },
+    {
+     "keyword": "ebike ligera",
+     "intent": "I",
+     "volume": 170,
+     "kd": 25
+    },
+    {
+     "keyword": "ebike ligeras",
+     "intent": "I",
+     "volume": 170,
+     "kd": 12
+    },
+    {
+     "keyword": "e bike ligera",
+     "intent": "I",
+     "volume": 140,
+     "kd": 11
+    }
+   ]
+  },
+  {
+   "display": "Bicicleta eléctrica 20 pulgadas",
+   "url": "/bicicletas-electricas/bicicleta-electrica-20-pulgadas/",
+   "dePath": "/e-bikes/radgroesse",
+   "name": "Bicicletas eléctricas por tamaño de rueda",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicleta electrica 20 pulgadas",
+    "intent": "T",
+    "volume": 260,
+    "kd": 7
+   },
+   "secondary": [
+    {
+     "keyword": "bicicleta electrica plegable 20 pulgadas",
+     "intent": "T",
+     "volume": 110,
+     "kd": 15
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bici electrica 20 pulgadas",
+     "intent": "I",
+     "volume": 210,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicleta electrica 16 pulgadas",
+     "intent": "I",
+     "volume": 210,
+     "kd": 5
+    },
+    {
+     "keyword": "bicicleta eléctrica de 20 pulgadas",
+     "intent": "I",
+     "volume": 50,
+     "kd": 6
+    }
+   ]
+  },
+  {
+   "display": "Bicicleta cross eléctrica",
+   "url": "/bicicletas-electricas/bicicleta-cross-electrica/",
+   "dePath": "/e-bikes/e-crossbikes",
+   "name": "Bicicletas eléctricas cross",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicleta cross electrica",
+    "intent": "I",
+    "volume": 210,
+    "kd": 11
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "bici cross electrica",
+     "intent": "I",
+     "volume": 50,
+     "kd": 22
+    }
+   ]
   }
  ]
 }

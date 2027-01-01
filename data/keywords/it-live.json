@@ -1879,6 +1879,174 @@
      "kd": 27
     }
    ]
+  },
+  {
+   "display": "Bici elettrica biammortizzata",
+   "url": "/biciclette-elettriche/bici-elettrica-biammortizzata/",
+   "dePath": "/e-bikes/e-fully-mtb",
+   "name": "Bici elettriche biammortizzate",
+   "type": "category",
+   "primary": {
+    "keyword": "bici elettrica biammortizzata",
+    "intent": "C",
+    "volume": 260,
+    "kd": 13
+   },
+   "secondary": [
+    {
+     "keyword": "miglior mtb elettrica biammortizzata",
+     "intent": "C",
+     "volume": 140,
+     "kd": 9
+    },
+    {
+     "keyword": "mountain bike elettrica biammortizzata",
+     "intent": "C",
+     "volume": 70,
+     "kd": 12
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "mtb biammortizzata elettrica",
+     "intent": "I",
+     "volume": 260,
+     "kd": 10
+    },
+    {
+     "keyword": "mtb elettriche biammortizzate",
+     "intent": "I",
+     "volume": 260,
+     "kd": 8
+    },
+    {
+     "keyword": "e bike biammortizzata",
+     "intent": "I",
+     "volume": 210,
+     "kd": 8
+    },
+    {
+     "keyword": "e bike full suspension",
+     "intent": "I",
+     "volume": 210,
+     "kd": 12
+    },
+    {
+     "keyword": "ebike biammortizzata",
+     "intent": "I",
+     "volume": 170,
+     "kd": 12
+    }
+   ]
+  },
+  {
+   "display": "Bici elettrica leggera",
+   "url": "/biciclette-elettriche/bici-elettrica-leggera/",
+   "dePath": "/e-bikes/leichte-carbon-e-bikes",
+   "name": "Bici elettriche leggere",
+   "type": "category",
+   "primary": {
+    "keyword": "bici elettrica leggera",
+    "intent": "I",
+    "volume": 320,
+    "kd": 12
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "e bike leggera",
+     "intent": "I",
+     "volume": 140,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicletta elettrica leggera",
+     "intent": "I",
+     "volume": 90,
+     "kd": 9
+    }
+   ]
+  },
+  {
+   "display": "Bici elettrica 20 pollici",
+   "url": "/biciclette-elettriche/bici-elettrica-20-pollici/",
+   "dePath": "/e-bikes/radgroesse",
+   "name": "Bici elettriche per misura delle ruote",
+   "type": "category",
+   "primary": {
+    "keyword": "bici elettrica 20 pollici",
+    "intent": "T",
+    "volume": 210,
+    "kd": 14
+   },
+   "secondary": [],
+   "faq": [
+    {
+     "keyword": "bici elettrica 16 pollici",
+     "intent": "I",
+     "volume": 140,
+     "kd": 8
+    },
+    {
+     "keyword": "bicicletta elettrica 20 pollici",
+     "intent": "I",
+     "volume": 70,
+     "kd": 13
+    }
+   ]
+  },
+  {
+   "display": "Biciclette elettriche cross",
+   "url": "/biciclette-elettriche/biciclette-elettriche-cross/",
+   "dePath": "/e-bikes/e-crossbikes",
+   "name": "Bici elettriche cross",
+   "type": "category",
+   "primary": {
+    "keyword": "biciclette elettriche cross",
+    "intent": "C",
+    "volume": 260,
+    "kd": 13
+   },
+   "secondary": [
+    {
+     "keyword": "bici cross elettrica prezzo",
+     "intent": "T",
+     "volume": 50,
+     "kd": 7
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bicicletta cross elettrica",
+     "intent": "I",
+     "volume": 480,
+     "kd": 12
+    },
+    {
+     "keyword": "bici da cross elettrica",
+     "intent": "I",
+     "volume": 390,
+     "kd": 10
+    },
+    {
+     "keyword": "bici elettrica cross",
+     "intent": "I",
+     "volume": 320,
+     "kd": 10
+    },
+    {
+     "keyword": "bicicletta da cross elettrica",
+     "intent": "I",
+     "volume": 320,
+     "kd": 13
+    },
+    {
+     "keyword": "e bike cross",
+     "intent": "I",
+     "volume": 210,
+     "kd": 9
+    }
+   ]
   }
  ]
 }

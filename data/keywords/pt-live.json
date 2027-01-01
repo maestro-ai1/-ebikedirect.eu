@@ -1329,6 +1329,65 @@
    },
    "secondary": [],
    "faq": []
+  },
+  {
+   "display": "Bicicleta elétrica preço",
+   "url": "/bicicletas-eletricas/bicicleta-eletrica-preco/",
+   "dePath": "/e-bikes/guenstig",
+   "name": "Bicicletas elétricas baratas",
+   "type": "category",
+   "primary": {
+    "keyword": "bicicleta elétrica preço",
+    "intent": "T",
+    "volume": 480,
+    "kd": 11
+   },
+   "secondary": [
+    {
+     "keyword": "bicicletas elétricas preços",
+     "intent": "T",
+     "volume": 480,
+     "kd": 11
+    },
+    {
+     "keyword": "preço bicicleta elétrica",
+     "intent": "T",
+     "volume": 480,
+     "kd": 11
+    },
+    {
+     "keyword": "bicicletas elétricas baratas",
+     "intent": "C",
+     "volume": 210,
+     "kd": 18
+    },
+    {
+     "keyword": "bicicletas eletricas baratas",
+     "intent": "T",
+     "volume": 210,
+     "kd": 15
+    },
+    {
+     "keyword": "preço de bicicleta elétrica",
+     "intent": "T",
+     "volume": 110,
+     "kd": 10
+    }
+   ],
+   "faq": [
+    {
+     "keyword": "bicicleta elétrica barata",
+     "intent": "IT",
+     "volume": 260,
+     "kd": 15
+    },
+    {
+     "keyword": "quanto custa bicicleta elétrica",
+     "intent": "I",
+     "volume": 110,
+     "kd": 10
+    }
+   ]
   }
  ]
 }

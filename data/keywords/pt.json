@@ -1,474 +1,531 @@
 {
- "locale": "pt",
- "market": "PT",
- "status": "map-v1.0-draft",
- "pages": [
-  {
-   "url": "/",
-   "type": "home",
-   "name": "Início",
-   "primary": {
-    "keyword": "bicicleta elétrica",
-    "volume": 9900,
-    "kd": 18,
-    "intent": "C"
-   },
-   "secondary": [
+  "locale": "pt",
+  "market": "PT",
+  "status": "map-v1.0-draft",
+  "pages": [
     {
-     "keyword": "bicicletas elétricas",
-     "volume": 720,
-     "kd": 14,
-     "intent": "C"
+      "url": "/",
+      "type": "home",
+      "name": "Início",
+      "primary": {
+        "keyword": "bicicleta elétrica",
+        "volume": 9900,
+        "kd": 18,
+        "intent": "C"
+      },
+      "secondary": [
+        {
+          "keyword": "bicicletas elétricas",
+          "volume": 720,
+          "kd": 14,
+          "intent": "C"
+        },
+        {
+          "keyword": "electric bike portugal",
+          "volume": 720,
+          "kd": 18,
+          "intent": "C"
+        },
+        {
+          "keyword": "ebike portugal",
+          "volume": 720,
+          "kd": 14,
+          "intent": "C"
+        },
+        {
+          "keyword": "melhor bicicleta eletrica portugal",
+          "volume": 590,
+          "kd": 14,
+          "intent": "C"
+        },
+        {
+          "keyword": "bicicleta eletrica preço",
+          "volume": 480,
+          "kd": 11,
+          "intent": "T"
+        }
+      ],
+      "faq": []
     },
     {
-     "keyword": "electric bike portugal",
-     "volume": 720,
-     "kd": 18,
-     "intent": "C"
+      "url": "/bicicletas-eletricas/bicicleta-eletrica-dobravel/",
+      "type": "category",
+      "name": "Bicicletas elétricas dobráveis",
+      "primary": {
+        "keyword": "bicicleta dobravel eletrica",
+        "volume": 1300,
+        "kd": 14,
+        "intent": "I"
+      },
+      "secondary": [],
+      "faq": []
     },
     {
-     "keyword": "ebike portugal",
-     "volume": 720,
-     "kd": 14,
-     "intent": "C"
+      "url": "/promocoes/",
+      "type": "category",
+      "name": "Promoções & saldos",
+      "primary": {
+        "keyword": "bicicleta eletrica preço",
+        "volume": 480,
+        "kd": 10,
+        "intent": "T"
+      },
+      "secondary": [
+        {
+          "keyword": "bicicleta elétrica barata",
+          "volume": 260,
+          "kd": 15,
+          "intent": "T"
+        },
+        {
+          "keyword": "preço de bicicleta elétrica",
+          "volume": 110,
+          "kd": 9,
+          "intent": "T"
+        },
+        {
+          "keyword": "bicicletas elétricas preços portugal",
+          "volume": 30,
+          "kd": 6,
+          "intent": "T"
+        },
+        {
+          "keyword": "bicicleta elétrica mais barata",
+          "volume": 20,
+          "kd": 16,
+          "intent": "C"
+        },
+        {
+          "keyword": "bicicleta elétrica vortex preço",
+          "volume": 20,
+          "kd": 3,
+          "intent": "T"
+        }
+      ],
+      "faq": []
     },
     {
-     "keyword": "melhor bicicleta eletrica portugal",
-     "volume": 590,
-     "kd": 14,
-     "intent": "C"
+      "url": "/bicicletas-eletricas/bicicleta-eletrica-usada/",
+      "type": "category",
+      "name": "Bicicletas elétricas usadas",
+      "primary": {
+        "keyword": "bicicleta elétrica usada à venda",
+        "volume": 20,
+        "kd": 11,
+        "intent": "T"
+      },
+      "secondary": [],
+      "faq": [
+        {
+          "keyword": "bicicleta eletrica usada",
+          "volume": 320,
+          "kd": 18,
+          "intent": "I"
+        }
+      ]
     },
     {
-     "keyword": "bicicleta eletrica preço",
-     "volume": 480,
-     "kd": 11,
-     "intent": "T"
+      "url": "/bicicletas-eletricas/motor-bateria/",
+      "type": "category",
+      "name": "Motor & bateria",
+      "primary": {
+        "keyword": "motor bicicleta eletrica",
+        "volume": 110,
+        "kd": 11,
+        "intent": "T"
+      },
+      "secondary": [
+        {
+          "keyword": "motor para bicicleta eletrica",
+          "volume": 110,
+          "kd": 18,
+          "intent": "T"
+        }
+      ],
+      "faq": [
+        {
+          "keyword": "kit motor bicicleta elétrica",
+          "volume": 20,
+          "kd": 10,
+          "intent": "I"
+        },
+        {
+          "keyword": "kit de motor elétrico para bicicleta",
+          "volume": 10,
+          "kd": 14,
+          "intent": "I"
+        }
+      ]
+    },
+    {
+      "url": "/marcas/canyon/",
+      "type": "brand",
+      "name": "Canyon",
+      "primary": {
+        "keyword": "canyon bikes portugal",
+        "volume": 210,
+        "kd": 22,
+        "intent": "T"
+      },
+      "secondary": [
+        {
+          "keyword": "canyon e bike",
+          "volume": 110,
+          "kd": 22,
+          "intent": "T"
+        },
+        {
+          "keyword": "canyon bikes",
+          "volume": 2400,
+          "kd": 29,
+          "intent": "T"
+        }
+      ],
+      "faq": []
+    },
+    {
+      "url": "/marcas/ktm/",
+      "type": "brand",
+      "name": "KTM",
+      "primary": {
+        "keyword": "bicicleta elétrica ktm",
+        "volume": 390,
+        "kd": 8,
+        "intent": "T"
+      },
+      "secondary": [],
+      "faq": [
+        {
+          "keyword": "ktm e bike",
+          "volume": 480,
+          "kd": 14,
+          "intent": "N"
+        },
+        {
+          "keyword": "ktm ebike",
+          "volume": 480,
+          "kd": 18,
+          "intent": "I"
+        }
+      ]
+    },
+    {
+      "url": "/marcas/specialized/",
+      "type": "brand",
+      "name": "Specialized",
+      "primary": {
+        "keyword": "ebikes specialized",
+        "volume": 110,
+        "kd": 28,
+        "intent": "T"
+      },
+      "secondary": [
+        {
+          "keyword": "specialised e bike",
+          "volume": 110,
+          "kd": 19,
+          "intent": "T"
+        },
+        {
+          "keyword": "specialized e bike",
+          "volume": 110,
+          "kd": 26,
+          "intent": "T"
+        }
+      ],
+      "faq": []
+    },
+    {
+      "url": "/marcas/trek/",
+      "type": "brand",
+      "name": "Trek",
+      "primary": {
+        "keyword": "trek electric bike",
+        "volume": 170,
+        "kd": 21,
+        "intent": "T"
+      },
+      "secondary": [
+        {
+          "keyword": "bicicleta eletrica trek",
+          "volume": 140,
+          "kd": 19,
+          "intent": "T"
+        }
+      ],
+      "faq": []
+    },
+    {
+      "url": "/marcas/scott/",
+      "type": "brand",
+      "name": "Scott",
+      "primary": {
+        "keyword": "bicicleta elétrica scott",
+        "volume": 110,
+        "kd": 13,
+        "intent": "I"
+      },
+      "secondary": [],
+      "faq": []
+    },
+    {
+      "url": "/acessorios/capacetes/",
+      "type": "accessory",
+      "name": "Capacetes",
+      "primary": {
+        "keyword": "capacete bicicleta",
+        "volume": 1600,
+        "kd": 15,
+        "intent": "T"
+      },
+      "secondary": [
+        {
+          "keyword": "bicicleta elétrica precisa de capacete",
+          "volume": 30,
+          "kd": 23,
+          "intent": "T"
+        },
+        {
+          "keyword": "capacete bebe bicicleta",
+          "volume": 30,
+          "kd": 13,
+          "intent": "T"
+        },
+        {
+          "keyword": "capacete bicicleta cidade",
+          "volume": 30,
+          "kd": 10,
+          "intent": "T"
+        },
+        {
+          "keyword": "capacete bicicleta preço",
+          "volume": 30,
+          "kd": 6,
+          "intent": "C"
+        },
+        {
+          "keyword": "capacete de bicicleta para crianças",
+          "volume": 30,
+          "kd": 11,
+          "intent": "T"
+        }
+      ],
+      "faq": [
+        {
+          "keyword": "capacete bicicleta crianca",
+          "volume": 480,
+          "kd": 17,
+          "intent": "I"
+        },
+        {
+          "keyword": "capacete de bicicleta",
+          "volume": 320,
+          "kd": 14,
+          "intent": "I"
+        },
+        {
+          "keyword": "capacete bicicleta estrada",
+          "volume": 140,
+          "kd": 11,
+          "intent": "I"
+        },
+        {
+          "keyword": "capacete infantil bicicleta",
+          "volume": 110,
+          "kd": 18,
+          "intent": "I"
+        },
+        {
+          "keyword": "capacete para bicicleta",
+          "volume": 110,
+          "kd": 11,
+          "intent": "I"
+        }
+      ]
+    },
+    {
+      "url": "/acessorios/cadeados/",
+      "type": "accessory",
+      "name": "Cadeados",
+      "primary": {
+        "keyword": "cadeado bicicleta",
+        "volume": 720,
+        "kd": 19,
+        "intent": "T"
+      },
+      "secondary": [
+        {
+          "keyword": "cadeado de bicicleta",
+          "volume": 90,
+          "kd": 18,
+          "intent": "T"
+        },
+        {
+          "keyword": "cadeado para bicicleta u lock",
+          "volume": 30,
+          "kd": 17,
+          "intent": "T"
+        },
+        {
+          "keyword": "cadeado bicicleta kryptonite",
+          "volume": 20,
+          "kd": 10,
+          "intent": "T"
+        },
+        {
+          "keyword": "cadeado bicicleta sport zone",
+          "volume": 20,
+          "kd": 15,
+          "intent": "T"
+        },
+        {
+          "keyword": "cadeado bicicleta u",
+          "volume": 20,
+          "kd": 20,
+          "intent": "T"
+        }
+      ],
+      "faq": [
+        {
+          "keyword": "cadeado para bicicleta",
+          "volume": 720,
+          "kd": 19,
+          "intent": "I"
+        },
+        {
+          "keyword": "cadeado abus bicicleta",
+          "volume": 30,
+          "kd": 16,
+          "intent": "I"
+        },
+        {
+          "keyword": "cadeado bicicleta com alarme",
+          "volume": 30,
+          "kd": 5,
+          "intent": "I"
+        },
+        {
+          "keyword": "cadeado corrente bicicleta",
+          "volume": 30,
+          "kd": 14,
+          "intent": "I"
+        },
+        {
+          "keyword": "corrente com cadeado para bicicleta",
+          "volume": 30,
+          "kd": 15,
+          "intent": "I"
+        }
+      ]
+    },
+    {
+      "url": "/acessorios/baterias/",
+      "type": "accessory",
+      "name": "Baterias",
+      "primary": {
+        "keyword": "bateria de lítio para bicicleta elétrica",
+        "volume": 20,
+        "kd": 6,
+        "intent": "T"
+      },
+      "secondary": [],
+      "faq": [
+        {
+          "keyword": "bateria para bicicleta elétrica",
+          "volume": 90,
+          "kd": 5,
+          "intent": "I"
+        },
+        {
+          "keyword": "bateria de bicicleta elétrica",
+          "volume": 10,
+          "kd": 6,
+          "intent": "I"
+        }
+      ]
+    },
+    {
+      "url": "/acessorios/ecras-eletronica/",
+      "type": "accessory",
+      "name": "Ecrãs & eletrónica",
+      "primary": {
+        "keyword": "kit elétrico bicicleta",
+        "volume": 10,
+        "kd": 17,
+        "intent": "T"
+      },
+      "secondary": [],
+      "faq": [
+        {
+          "keyword": "kit elétrico para bicicleta",
+          "volume": 20,
+          "kd": 15,
+          "intent": "N"
+        },
+        {
+          "keyword": "kit elétrico para bicicleta barato",
+          "volume": 10,
+          "kd": 18,
+          "intent": "I"
+        }
+      ]
+    },
+    {
+      "url": "/bicicletas-eletricas/bicicleta-eletrica-preco/",
+      "type": "category",
+      "name": "Bicicletas elétricas baratas",
+      "primary": {
+        "keyword": "bicicleta elétrica preço",
+        "intent": "T",
+        "volume": 480,
+        "kd": 11
+      },
+      "secondary": [
+        {
+          "keyword": "bicicletas elétricas preços",
+          "intent": "T",
+          "volume": 480,
+          "kd": 11
+        },
+        {
+          "keyword": "preço bicicleta elétrica",
+          "intent": "T",
+          "volume": 480,
+          "kd": 11
+        },
+        {
+          "keyword": "bicicletas elétricas baratas",
+          "intent": "C",
+          "volume": 210,
+          "kd": 18
+        },
+        {
+          "keyword": "bicicletas eletricas baratas",
+          "intent": "T",
+          "volume": 210,
+          "kd": 15
+        },
+        {
+          "keyword": "preço de bicicleta elétrica",
+          "intent": "T",
+          "volume": 110,
+          "kd": 10
+        }
+      ],
+      "faq": [
+        {
+          "keyword": "bicicleta elétrica barata",
+          "intent": "IT",
+          "volume": 260,
+          "kd": 15
+        },
+        {
+          "keyword": "quanto custa bicicleta elétrica",
+          "intent": "I",
+          "volume": 110,
+          "kd": 10
+        }
+      ]
     }
-   ],
-   "faq": []
-  },
-  {
-   "url": "/bicicletas-eletricas/bicicleta-eletrica-dobravel/",
-   "type": "category",
-   "name": "Bicicletas elétricas dobráveis",
-   "primary": {
-    "keyword": "bicicleta dobravel eletrica",
-    "volume": 1300,
-    "kd": 14,
-    "intent": "I"
-   },
-   "secondary": [],
-   "faq": []
-  },
-  {
-   "url": "/promocoes/",
-   "type": "category",
-   "name": "Promoções & saldos",
-   "primary": {
-    "keyword": "bicicleta eletrica preço",
-    "volume": 480,
-    "kd": 10,
-    "intent": "T"
-   },
-   "secondary": [
-    {
-     "keyword": "bicicleta elétrica barata",
-     "volume": 260,
-     "kd": 15,
-     "intent": "T"
-    },
-    {
-     "keyword": "preço de bicicleta elétrica",
-     "volume": 110,
-     "kd": 9,
-     "intent": "T"
-    },
-    {
-     "keyword": "bicicletas elétricas preços portugal",
-     "volume": 30,
-     "kd": 6,
-     "intent": "T"
-    },
-    {
-     "keyword": "bicicleta elétrica mais barata",
-     "volume": 20,
-     "kd": 16,
-     "intent": "C"
-    },
-    {
-     "keyword": "bicicleta elétrica vortex preço",
-     "volume": 20,
-     "kd": 3,
-     "intent": "T"
-    }
-   ],
-   "faq": []
-  },
-  {
-   "url": "/bicicletas-eletricas/bicicleta-eletrica-usada/",
-   "type": "category",
-   "name": "Bicicletas elétricas usadas",
-   "primary": {
-    "keyword": "bicicleta elétrica usada à venda",
-    "volume": 20,
-    "kd": 11,
-    "intent": "T"
-   },
-   "secondary": [],
-   "faq": [
-    {
-     "keyword": "bicicleta eletrica usada",
-     "volume": 320,
-     "kd": 18,
-     "intent": "I"
-    }
-   ]
-  },
-  {
-   "url": "/bicicletas-eletricas/motor-bateria/",
-   "type": "category",
-   "name": "Motor & bateria",
-   "primary": {
-    "keyword": "motor bicicleta eletrica",
-    "volume": 110,
-    "kd": 11,
-    "intent": "T"
-   },
-   "secondary": [
-    {
-     "keyword": "motor para bicicleta eletrica",
-     "volume": 110,
-     "kd": 18,
-     "intent": "T"
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "kit motor bicicleta elétrica",
-     "volume": 20,
-     "kd": 10,
-     "intent": "I"
-    },
-    {
-     "keyword": "kit de motor elétrico para bicicleta",
-     "volume": 10,
-     "kd": 14,
-     "intent": "I"
-    }
-   ]
-  },
-  {
-   "url": "/marcas/canyon/",
-   "type": "brand",
-   "name": "Canyon",
-   "primary": {
-    "keyword": "canyon bikes portugal",
-    "volume": 210,
-    "kd": 22,
-    "intent": "T"
-   },
-   "secondary": [
-    {
-     "keyword": "canyon e bike",
-     "volume": 110,
-     "kd": 22,
-     "intent": "T"
-    },
-    {
-     "keyword": "canyon bikes",
-     "volume": 2400,
-     "kd": 29,
-     "intent": "T"
-    }
-   ],
-   "faq": []
-  },
-  {
-   "url": "/marcas/ktm/",
-   "type": "brand",
-   "name": "KTM",
-   "primary": {
-    "keyword": "bicicleta elétrica ktm",
-    "volume": 390,
-    "kd": 8,
-    "intent": "T"
-   },
-   "secondary": [],
-   "faq": [
-    {
-     "keyword": "ktm e bike",
-     "volume": 480,
-     "kd": 14,
-     "intent": "N"
-    },
-    {
-     "keyword": "ktm ebike",
-     "volume": 480,
-     "kd": 18,
-     "intent": "I"
-    }
-   ]
-  },
-  {
-   "url": "/marcas/specialized/",
-   "type": "brand",
-   "name": "Specialized",
-   "primary": {
-    "keyword": "ebikes specialized",
-    "volume": 110,
-    "kd": 28,
-    "intent": "T"
-   },
-   "secondary": [
-    {
-     "keyword": "specialised e bike",
-     "volume": 110,
-     "kd": 19,
-     "intent": "T"
-    },
-    {
-     "keyword": "specialized e bike",
-     "volume": 110,
-     "kd": 26,
-     "intent": "T"
-    }
-   ],
-   "faq": []
-  },
-  {
-   "url": "/marcas/trek/",
-   "type": "brand",
-   "name": "Trek",
-   "primary": {
-    "keyword": "trek electric bike",
-    "volume": 170,
-    "kd": 21,
-    "intent": "T"
-   },
-   "secondary": [
-    {
-     "keyword": "bicicleta eletrica trek",
-     "volume": 140,
-     "kd": 19,
-     "intent": "T"
-    }
-   ],
-   "faq": []
-  },
-  {
-   "url": "/marcas/scott/",
-   "type": "brand",
-   "name": "Scott",
-   "primary": {
-    "keyword": "bicicleta elétrica scott",
-    "volume": 110,
-    "kd": 13,
-    "intent": "I"
-   },
-   "secondary": [],
-   "faq": []
-  },
-  {
-   "url": "/acessorios/capacetes/",
-   "type": "accessory",
-   "name": "Capacetes",
-   "primary": {
-    "keyword": "capacete bicicleta",
-    "volume": 1600,
-    "kd": 15,
-    "intent": "T"
-   },
-   "secondary": [
-    {
-     "keyword": "bicicleta elétrica precisa de capacete",
-     "volume": 30,
-     "kd": 23,
-     "intent": "T"
-    },
-    {
-     "keyword": "capacete bebe bicicleta",
-     "volume": 30,
-     "kd": 13,
-     "intent": "T"
-    },
-    {
-     "keyword": "capacete bicicleta cidade",
-     "volume": 30,
-     "kd": 10,
-     "intent": "T"
-    },
-    {
-     "keyword": "capacete bicicleta preço",
-     "volume": 30,
-     "kd": 6,
-     "intent": "C"
-    },
-    {
-     "keyword": "capacete de bicicleta para crianças",
-     "volume": 30,
-     "kd": 11,
-     "intent": "T"
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "capacete bicicleta crianca",
-     "volume": 480,
-     "kd": 17,
-     "intent": "I"
-    },
-    {
-     "keyword": "capacete de bicicleta",
-     "volume": 320,
-     "kd": 14,
-     "intent": "I"
-    },
-    {
-     "keyword": "capacete bicicleta estrada",
-     "volume": 140,
-     "kd": 11,
-     "intent": "I"
-    },
-    {
-     "keyword": "capacete infantil bicicleta",
-     "volume": 110,
-     "kd": 18,
-     "intent": "I"
-    },
-    {
-     "keyword": "capacete para bicicleta",
-     "volume": 110,
-     "kd": 11,
-     "intent": "I"
-    }
-   ]
-  },
-  {
-   "url": "/acessorios/cadeados/",
-   "type": "accessory",
-   "name": "Cadeados",
-   "primary": {
-    "keyword": "cadeado bicicleta",
-    "volume": 720,
-    "kd": 19,
-    "intent": "T"
-   },
-   "secondary": [
-    {
-     "keyword": "cadeado de bicicleta",
-     "volume": 90,
-     "kd": 18,
-     "intent": "T"
-    },
-    {
-     "keyword": "cadeado para bicicleta u lock",
-     "volume": 30,
-     "kd": 17,
-     "intent": "T"
-    },
-    {
-     "keyword": "cadeado bicicleta kryptonite",
-     "volume": 20,
-     "kd": 10,
-     "intent": "T"
-    },
-    {
-     "keyword": "cadeado bicicleta sport zone",
-     "volume": 20,
-     "kd": 15,
-     "intent": "T"
-    },
-    {
-     "keyword": "cadeado bicicleta u",
-     "volume": 20,
-     "kd": 20,
-     "intent": "T"
-    }
-   ],
-   "faq": [
-    {
-     "keyword": "cadeado para bicicleta",
-     "volume": 720,
-     "kd": 19,
-     "intent": "I"
-    },
-    {
-     "keyword": "cadeado abus bicicleta",
-     "volume": 30,
-     "kd": 16,
-     "intent": "I"
-    },
-    {
-     "keyword": "cadeado bicicleta com alarme",
-     "volume": 30,
-     "kd": 5,
-     "intent": "I"
-    },
-    {
-     "keyword": "cadeado corrente bicicleta",
-     "volume": 30,
-     "kd": 14,
-     "intent": "I"
-    },
-    {
-     "keyword": "corrente com cadeado para bicicleta",
-     "volume": 30,
-     "kd": 15,
-     "intent": "I"
-    }
-   ]
-  },
-  {
-   "url": "/acessorios/baterias/",
-   "type": "accessory",
-   "name": "Baterias",
-   "primary": {
-    "keyword": "bateria de lítio para bicicleta elétrica",
-    "volume": 20,
-    "kd": 6,
-    "intent": "T"
-   },
-   "secondary": [],
-   "faq": [
-    {
-     "keyword": "bateria para bicicleta elétrica",
-     "volume": 90,
-     "kd": 5,
-     "intent": "I"
-    },
-    {
-     "keyword": "bateria de bicicleta elétrica",
-     "volume": 10,
-     "kd": 6,
-     "intent": "I"
-    }
-   ]
-  },
-  {
-   "url": "/acessorios/ecras-eletronica/",
-   "type": "accessory",
-   "name": "Ecrãs & eletrónica",
-   "primary": {
-    "keyword": "kit elétrico bicicleta",
-    "volume": 10,
-    "kd": 17,
-    "intent": "T"
-   },
-   "secondary": [],
-   "faq": [
-    {
-     "keyword": "kit elétrico para bicicleta",
-     "volume": 20,
-     "kd": 15,
-     "intent": "N"
-    },
-    {
-     "keyword": "kit elétrico para bicicleta barato",
-     "volume": 10,
-     "kd": 18,
-     "intent": "I"
-    }
-   ]
-  }
- ]
+  ]
 }
